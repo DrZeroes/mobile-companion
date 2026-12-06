@@ -4,8 +4,7 @@
 import { h, selectEl } from './dom.mjs';
 import {
   CHIP_FACETS, SELECT_FACETS, SORTS, DEFAULT_DIR, facetOptions, labelKey, classIconUrl, selectedValues, toggleValue,
-  parseSort, traitLabel, traitOptions,
-} from '../catalog-view.mjs';
+  parseSort, traitLabel, traitOptions, activeFilterCount } from '../catalog-view.mjs';
 
 const STATUSES = ['all', 'owned', 'missing', 'wanted'];
 
@@ -93,14 +92,30 @@ function traitPicker(ctx, prefs, pool, onChange) {
 }
 
 // onChange(false) : relancer le filtrage ; onChange(true) : reconstruire toute la vue (réinitialisation).
-export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS } = {}, onChange) {
+export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS } = {}, onChange0) {
   const { t } = ctx;
   const wrap = h('section', { class: 'controls' });
+  // Bouton « ↺ Réinitialiser (n) » dans la barre du haut, visible seulement si un filtre est actif.
+  const resetTop = h('button', {
+    type: 'button', class: 'reset reset-top',
+    onclick: () => {
+      Object.assign(prefs, { query: '', filters: {}, traits: [], naOnly: true, sort: 'id-desc' });
+      if (showStatus) prefs.status = 'all';
+      onChange0(true);
+    },
+  });
+  const syncReset = () => {
+    const n = activeFilterCount(prefs, { showStatus });
+    resetTop.textContent = t('filter.resetN', { n });
+    resetTop.hidden = n === 0;
+  };
+  const onChange = (full) => { onChange0(full); syncReset(); };
   const search = h('input', { type: 'search', class: 'ctl-search', placeholder: t('search.placeholder'), value: prefs.query });
   search.addEventListener('input', () => { prefs.query = search.value; onChange(false); });
   wrap.append(search);
   if (showStatus) wrap.append(statusControl(ctx, prefs, onChange));
-  wrap.append(sortControl(ctx, prefs, onChange, sorts));
+  wrap.append(sortControl(ctx, prefs, onChange, sorts), resetTop);
+  syncReset();
 
   const panel = h('details', { class: 'filter-panel', open: prefs.panelOpen !== false });
   panel.addEventListener('toggle', () => { prefs.panelOpen = panel.open; ctx.savePrefs(); });
@@ -139,14 +154,6 @@ export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS }
   selects.append(
     selectEl([{ value: 'na', label: t('server.na') }, { value: 'all', label: t('server.all') }],
       prefs.naOnly ? 'na' : 'all', (v) => { prefs.naOnly = v !== 'all'; onChange(false); }, { 'aria-label': t('filter.server') }),
-    h('button', {
-      type: 'button', class: 'reset', text: t('filter.reset'),
-      onclick: () => {
-        Object.assign(prefs, { query: '', filters: {}, traits: [], naOnly: true, sort: 'id-desc' });
-        if (showStatus) prefs.status = 'all';
-        onChange(true);
-      },
-    }),
   );
   panel.append(selects);
   wrap.append(panel);

@@ -183,3 +183,14 @@ test('ceRelease : JP exacte / ≈, NA connue, estimation pour une CE pas encore 
   assert.deepEqual(r.na, { date: '2027-07-24', approx: true, estimate: true, passed: false });
   assert.deepEqual(ceRelease({ naAvailable: true }, 720, '2026-12-03'), { jp: null, na: null });
 });
+
+test('activeFilterCount / activeCeFilterCount', async () => {
+  const { activeFilterCount, activeCeFilterCount } = await import('./catalog-view.mjs');
+  const base = { query: '', filters: {}, traits: [], status: 'all', naOnly: true, sort: 'name-asc' };
+  assert.equal(activeFilterCount(base), 0, 'le tri ne compte pas');
+  assert.equal(activeFilterCount({ ...base, query: 'arthur', filters: { rarity: ['5', '4'], npCard: [], gender: 'female' }, traits: ['dragon'], naOnly: false, status: 'owned' }), 6);
+  assert.equal(activeFilterCount({ ...base, status: 'owned' }, { showStatus: false }), 0);
+  const ce = { query: '', rarity: null, ceType: null, obtain: null, status: 'all', naOnly: true, effects: [] };
+  assert.equal(activeCeFilterCount(ce), 0);
+  assert.equal(activeCeFilterCount({ ...ce, rarity: '5', obtain: 'shop', effects: ['npStart', 'buster'] }), 4);
+});

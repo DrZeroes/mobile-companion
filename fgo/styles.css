@@ -175,3 +175,4 @@
 .chip-n { margin-left: auto; font-size: .7rem; color: var(--muted); }
 [hidden] { display: none !important; } /* l'attribut hidden l'emporte sur les display des classes */
 .detail .big.ce-art { max-height: 22rem; object-fit: contain; }
+.reset-top { border-color: var(--accent); color: var(--accent); font-weight: 600; white-space: nowrap; }

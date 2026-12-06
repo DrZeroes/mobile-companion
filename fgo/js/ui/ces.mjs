@@ -1,7 +1,7 @@
 // fgo/js/ui/ces.mjs - onglet Craft Essences.
 import { h, selectEl, pagedGrid } from './dom.mjs';
 import { ceCard } from './cards.mjs';
-import { filterCes, CE_TYPES } from '../catalog-view.mjs';
+import { filterCes, CE_TYPES, activeCeFilterCount } from '../catalog-view.mjs';
 import { CE_EFFECTS, CE_OBTAINS } from '../../scripts/lib/ce-details.mjs';
 
 // Panneau « Effets » : boutons à sélection multiple (une CE doit avoir tous les effets choisis).
@@ -43,7 +43,20 @@ export function render(root, ctx) {
     if (!list.length) { results.append(h('p', { class: 'empty', text: t('grid.empty') })); return; }
     pagedGrid(results, list, (c) => ceCard(c, ctx), t('grid.more'));
   };
-  const update = (key) => (v) => { prefs[key] = v; ctx.savePrefs(); draw(); };
+  const resetTop = h('button', {
+    type: 'button', class: 'reset reset-top',
+    onclick: () => {
+      Object.assign(prefs, { query: '', rarity: null, ceType: null, obtain: null, status: 'all', naOnly: true, effects: [] });
+      ctx.savePrefs();
+      ctx.rerender();
+    },
+  });
+  const syncReset = () => {
+    const n = activeCeFilterCount(prefs);
+    resetTop.textContent = t('filter.resetN', { n });
+    resetTop.hidden = n === 0;
+  };
+  const update = (key) => (v) => { prefs[key] = v; ctx.savePrefs(); draw(); syncReset(); };
   const pool = ctx.state.ces.filter((c) => !prefs.naOnly || c.naAvailable);
   const search = h('input', { type: 'search', class: 'ctl-search', placeholder: t('search.placeholderCe'), value: prefs.query });
   search.addEventListener('input', () => update('query')(search.value));
@@ -62,7 +75,9 @@ export function render(root, ctx) {
       prefs.status, (v) => update('status')(v ?? 'all'), { 'aria-label': t('filter.status') }),
     selectEl([{ value: 'na', label: t('server.na') }, { value: 'all', label: t('server.all') }],
       prefs.naOnly ? 'na' : 'all', (v) => update('naOnly')(v !== 'all'), { 'aria-label': t('filter.server') }),
-    effectPanel(ctx, prefs, pool, () => { ctx.savePrefs(); draw(); })),
+    resetTop,
+    effectPanel(ctx, prefs, pool, () => { ctx.savePrefs(); draw(); syncReset(); })),
   results);
+  syncReset();
   draw();
 }
