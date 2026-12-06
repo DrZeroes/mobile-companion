@@ -1,13 +1,22 @@
 // fgo/js/ui/chaldea.mjs - onglet Ma Chaldéa : servants possédés, édition rapide en ligne.
-import { h, portrait, numberInput, boundsOf, quickFill } from './dom.mjs';
+import { h, portrait, numberInput, boundsOf, quickFill, stars } from './dom.mjs';
 import { filterBar } from './filters.mjs';
-import { filterServants, sortServants, parseSort, CHALDEA_SORTS, DEFAULT_DIR } from '../catalog-view.mjs';
+import { filterServants, sortServants, parseSort, CHALDEA_SORTS, DEFAULT_DIR, classIconUrl } from '../catalog-view.mjs';
 import { setServantField, removeServant, maxLevel } from '../collection.mjs';
 
 function dateInput(value, label, onChange) {
   const i = h('input', { type: 'date', class: 'date-in', value: value ?? '', 'aria-label': label });
   i.addEventListener('change', () => onChange(i.value));
   return i;
+}
+
+// Classe (icône + nom) et rareté sous le nom du servant.
+function rowSub(s, t) {
+  const cls = t(`classGroup.${s.classGroup}`);
+  const icon = classIconUrl(s.classGroup);
+  return h('span', { class: 'row-sub' },
+    icon ? h('img', { class: 'row-class-icon', src: icon, alt: '', loading: 'lazy' }) : null,
+    h('span', { text: cls }), h('span', { class: 'row-stars', text: stars(s.rarity) }));
 }
 
 const INLINE = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond'];
@@ -18,7 +27,8 @@ function row(s, ctx, sortHead) {
   const unit = ctx.state.collection.servants[id];
   return h('div', { class: 'row chaldea-row' },
     h('button', { type: 'button', class: 'row-head', onclick: () => ctx.openDetail(s.id) },
-      portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'), h('span', { class: 'row-name', text: s.name })),
+      portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'),
+      h('span', { class: 'row-id' }, h('span', { class: 'row-name', text: s.name }), rowSub(s, t))),
     h('div', { class: 'fields compact' }, INLINE.map((f) => {
       const [min, max, step] = boundsOf(f);
       const input = numberInput(unit[f], { min, max, step, label: t(`field.${f}`) }, (v, el) => {

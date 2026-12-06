@@ -176,3 +176,7 @@
 [hidden] { display: none !important; } /* l'attribut hidden l'emporte sur les display des classes */
 .detail .big.ce-art { max-height: 22rem; object-fit: contain; }
 .reset-top { border-color: var(--accent); color: var(--accent); font-weight: 600; white-space: nowrap; }
+.row-id { display: flex; flex-direction: column; gap: .15rem; min-width: 0; }
+.row-sub { display: flex; align-items: center; gap: .3rem; font-size: .72rem; font-weight: 400; color: var(--muted); flex-wrap: wrap; }
+.row-class-icon { width: 1.05rem; height: 1.05rem; }
+.row-stars { color: #e0a800; letter-spacing: -.05em; }
