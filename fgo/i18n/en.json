@@ -286,5 +286,6 @@
   "ceEffect.friendPoint": "Friend points",
   "ceEffect.other": "Other",
   "ceDetail.approx": "≈ {date}",
-  "ceDetail.naOnly": "NA exclusive"
+  "ceDetail.naOnly": "NA exclusive",
+  "filter.resetN": "↺ Reset ({n})"
 }

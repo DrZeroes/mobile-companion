@@ -156,6 +156,26 @@ export function ceRelease(ce, lagDays, todayIso) {
   return { jp, na: { date: est, approx: true, estimate: true, passed: est < todayIso.slice(0, 10) } };
 }
 
+// Nombre de filtres actifs (pour le bouton « Réinitialiser (n) ») ; le tri n'en est pas un.
+export function activeFilterCount(prefs, { showStatus = true } = {}) {
+  let n = 0;
+  if (String(prefs.query || '').trim()) n += 1;
+  for (const v of Object.values(prefs.filters || {})) if (Array.isArray(v) ? v.length : (v != null && v !== '')) n += 1;
+  n += (prefs.traits || []).length;
+  if (prefs.naOnly === false) n += 1;
+  if (showStatus && prefs.status && prefs.status !== 'all') n += 1;
+  return n;
+}
+export function activeCeFilterCount(prefs) {
+  let n = 0;
+  if (String(prefs.query || '').trim()) n += 1;
+  for (const k of ['rarity', 'ceType', 'obtain']) if (prefs[k] != null && prefs[k] !== '') n += 1;
+  if (prefs.status && prefs.status !== 'all') n += 1;
+  if (prefs.naOnly === false) n += 1;
+  n += (prefs.effects || []).length;
+  return n;
+}
+
 export function costumeOptions(servant) {
   const seen = new Map();
   return (servant.costumes || []).map((c, i) => {
