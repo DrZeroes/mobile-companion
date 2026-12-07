@@ -287,5 +287,7 @@
   "ceEffect.other": "Autre",
   "ceDetail.approx": "≈ {date}",
   "ceDetail.naOnly": "Exclusive au NA",
-  "filter.resetN": "↺ Réinitialiser ({n})"
+  "filter.resetN": "↺ Réinitialiser ({n})",
+  "action.exportAi": "Exporter pour IA",
+  "action.exportAiHelp": "Fichier texte lisible (noms, classes, NP, skills, CE et effets) à donner à Gemini / ChatGPT pour demander une compo"
 }

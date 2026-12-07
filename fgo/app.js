@@ -1,7 +1,8 @@
 // fgo/app.js - appli FGO : état, chargement, routeur par hash, topbar (thème, langue, export, import).
 import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
-import { downloadJson, readJsonFile, withUpdated } from '../shared/collection-io.mjs';
+import { downloadJson, downloadText, readJsonFile, withUpdated } from '../shared/collection-io.mjs';
+import { toAiMarkdown } from './js/ai-export.mjs';
 import { emptyCollection, migrateFgoCollection } from './js/collection.mjs';
 import { toFategc } from './js/fategc.mjs';
 import { planImport } from './js/io.mjs';
@@ -113,6 +114,7 @@ const ctx = {
 function applyStaticI18n() {
   document.documentElement.lang = state.lang;
   for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = state.t(el.dataset.i18n);
+  for (const el of document.querySelectorAll('[data-i18n-title]')) el.title = state.t(el.dataset.i18nTitle);
   $('#lang-toggle').textContent = state.t(state.lang === 'en' ? 'lang.fr' : 'lang.en');
   syncThemeButton($('#theme-toggle'), state.t);
 }
@@ -197,6 +199,10 @@ async function main() {
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') ctx.closeDetail(); });
   $('#export-btn').addEventListener('click', () => downloadJson(withUpdated(state.collection), 'ma-collection-fgo.json'));
   $('#export-fategc-btn').addEventListener('click', () => downloadJson(toFategc(state.collection), 'fategc-user-data.json'));
+  $('#export-ai-btn').addEventListener('click', async () => {
+    const d = await fetch('data/ce-details.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    downloadText(toAiMarkdown(state.collection, state.servants, state.ces, { details: d?.details || {} }), 'ma-collection-fgo-ia.md', 'text/markdown');
+  });
   $('#import-btn').addEventListener('click', () => $('#import-file').click());
   $('#import-file').addEventListener('change', (e) => {
     const file = e.target.files && e.target.files[0];

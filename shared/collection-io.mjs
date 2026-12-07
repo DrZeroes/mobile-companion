@@ -21,7 +21,10 @@ export function withUpdated(collection, date = new Date()) {
 
 // --- DOM ---
 export function downloadJson(obj, filename) {
-  const blob = new Blob([`${JSON.stringify(obj, null, 2)}\n`], { type: 'application/json' });
+  downloadText(`${JSON.stringify(obj, null, 2)}\n`, filename, 'application/json');
+}
+export function downloadText(text, filename, type = 'text/plain') {
+  const blob = new Blob([text], { type: `${type};charset=utf-8` });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
   a.download = filename;
