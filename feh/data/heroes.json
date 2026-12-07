@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:35:42.849Z",
+  "generatedAt": "2026-12-07T19:08:26.776Z",
   "source": "feheroes.fandom.com Cargo API (Units + UnitStats + LegendaryHero + MythicHero + SummoningAvailability)",
   "count": 1437,
   "heroes": [
@@ -2297,7 +2297,7 @@
         "tiara"
       ],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "野間崇史",
       "actorEn": [
@@ -4345,7 +4345,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "北千里",
       "actorEn": [
@@ -8018,7 +8018,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "夕子",
       "actorEn": [
@@ -9142,7 +9142,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "ayuko",
       "actorEn": [
@@ -9247,7 +9247,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "あんべよしろう",
       "actorEn": [
@@ -11071,7 +11071,7 @@
         "notRandomized"
       ],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "Daisuke Izuka",
       "actorEn": [
@@ -14064,7 +14064,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "shibayama wankuro",
       "actorEn": [
@@ -14166,7 +14166,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "北千里",
       "actorEn": [
@@ -14534,7 +14534,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "鳴瀬うろこ",
       "actorEn": [
@@ -15067,7 +15067,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "めか",
       "actorEn": [
@@ -18879,7 +18879,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "TAPI岡",
       "actorEn": [
@@ -21775,7 +21775,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "ワダサチコ",
       "actorEn": [
@@ -21829,7 +21829,7 @@
         "tiara"
       ],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "村壱 雀",
       "actorEn": [
@@ -22475,7 +22475,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "みく郎",
       "actorEn": [
@@ -22907,7 +22907,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "鳴瀬うろこ",
       "actorEn": [
@@ -23728,7 +23728,7 @@
         "hat"
       ],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "餡こたく",
       "actorEn": [
@@ -25748,7 +25748,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "かわすみ",
       "actorEn": [
@@ -26956,7 +26956,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "argon",
       "actorEn": [
@@ -28865,7 +28865,7 @@
         "tiara"
       ],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "Tobi",
       "actorEn": [
@@ -29976,7 +29976,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "かわすみ",
       "actorEn": [
@@ -31843,7 +31843,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "とよた瑣織",
       "actorEn": [
@@ -40369,7 +40369,9 @@
       "category": "standard",
       "properties": [
         "brave",
-        "specRate_202402"
+        "specRate_202402",
+        "resplendent",
+        "vanaheimr"
       ],
       "blessing": null,
       "poolRarity": 5,
@@ -54261,8 +54263,10 @@
         "notRandomized"
       ],
       "blessing": null,
-      "poolRarity": null,
-      "poolFlags": [],
+      "poolRarity": 5,
+      "poolFlags": [
+        "specialRate"
+      ],
       "artist": "山田孝太郎",
       "actorEn": [
         "Greg Chun",
