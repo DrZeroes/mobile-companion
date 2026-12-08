@@ -1,40 +1,8 @@
 {
-  "generatedAt": "2026-12-01T13:46:58.233Z",
+  "generatedAt": "2026-12-08T17:38:53.533Z",
   "source": "https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/summons.json",
-  "count": 195,
+  "count": 194,
   "banners": [
-    {
-      "id": "2024_re_lilim_harlot_pu4",
-      "name": "復刻 Fate/Grand Order Arcade×Fate/Grand Orderコラボレーションイベントピックアップ4召喚",
-      "type": "limited",
-      "startJP": "2024-06-15",
-      "endJP": "2024-06-28",
-      "image": "https://news.fate-go.jp/wp-content/uploads/2024/re_lilim_harlot_pu4_ednqe/top_banner.png",
-      "imageAlt": "https://media.fgo.wiki/f/f3/复刻_Fate_Grand_Order_Arcade×Fate_Grand_Order联动活动推荐召唤4_jp.png",
-      "link": "https://news.fate-go.jp/2024/re_lilim_harlot_pu4/",
-      "servants": [
-        97,
-        76,
-        75,
-        154,
-        5,
-        78
-      ]
-    },
-    {
-      "id": "2024_intermission20_pu",
-      "name": "幕間の物語キャンペーン第20弾 太公望ピックアップ召喚",
-      "type": "limited",
-      "startJP": "2024-06-21",
-      "endJP": "2024-06-28",
-      "image": "https://news.fate-go.jp/wp-content/uploads/2024/intermission20_pu_jebic/top_banner.png",
-      "imageAlt": "https://media.fgo.wiki/0/0f/幕间物语活动第20弹_太公望推荐召唤_jp.png",
-      "link": "https://news.fate-go.jp/2024/intermission20_pu/",
-      "servants": [
-        331,
-        332
-      ]
-    },
     {
       "id": "2024_dragon_castle_pu",
       "name": "踊るドラゴン･キャッスル！ 阿曇磯良(ひびき＆千鍵)ピックアップ召喚",
@@ -4757,6 +4725,32 @@
       "servants": [
         413,
         415
+      ]
+    },
+    {
+      "id": "2026_12_main_quest_clear_cp_pu",
+      "name": "「メインクエストクリア応援キャンペーン」ピックアップ召喚",
+      "type": "limited",
+      "startJP": "2026-12-01",
+      "endJP": "2026-12-08",
+      "image": "https://news.fate-go.jp/wp-content/uploads/2026/12/main_quest_clear_cp_pu_tjyxq/top_banner.png",
+      "imageAlt": "https://media.fgo.wiki/1/17/「主线关卡通关应援纪念活动」推荐召唤_jp.png",
+      "link": "https://news.fate-go.jp/2026/12/main_quest_clear_cp_pu/",
+      "servants": [
+        440,
+        421,
+        313,
+        381,
+        465,
+        310,
+        246,
+        201,
+        227,
+        119,
+        123,
+        27,
+        118,
+        120
       ]
     }
   ]

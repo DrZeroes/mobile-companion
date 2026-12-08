@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T13:46:58.233Z",
+  "generatedAt": "2026-12-08T17:38:53.533Z",
   "source": "Atlas Academy exports (JP basic_equip_lang_en + NA basic_equip)",
-  "count": 2729,
+  "count": 2730,
   "ces": [
     {
       "id": 1,
@@ -47239,6 +47239,23 @@
       ],
       "obtain": null,
       "releasedJP": "2026-12-01",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null
+    },
+    {
+      "id": 2723,
+      "name": "無間冤罪地獄からの脱出",
+      "rarity": 4,
+      "ceType": "svtEquipCampaign",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_93127100.png",
+      "naAvailable": false,
+      "lvMax": 80,
+      "effects": [
+        "mcExp"
+      ],
+      "obtain": null,
+      "releasedJP": "2026-12-07",
       "releasedJPApprox": false,
       "releasedNA": null,
       "releasedNAApprox": null
