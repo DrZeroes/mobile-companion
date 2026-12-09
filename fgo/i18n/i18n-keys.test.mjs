@@ -5,6 +5,7 @@ import { mergeDicts } from '../../shared/i18n.mjs';
 import { FACETS, ORDERS, CE_TYPES, SORTS } from '../js/catalog-view.mjs';
 import { COUNTERS } from '../js/stats.mjs';
 import { FATEGC_FIELDS } from '../js/collection.mjs';
+import { originOf } from '../js/origins.mjs';
 
 const read = async (u) => JSON.parse(await readFile(u, 'utf8'));
 const en = await read(new URL('./en.json', import.meta.url));
@@ -40,7 +41,8 @@ test('clés dynamiques : facettes, tris, CE, champs, paliers, avertissements', (
 });
 test('valeurs réelles du catalogue : toutes libellées', () => {
   const keys = new Set();
-  for (const s of servants) {
+  for (const s0 of servants) {
+    const s = { ...s0, origin: originOf(s0.id) };
     for (const f of FACETS) for (const v of (Array.isArray(s[f]) ? s[f] : [s[f]])) keys.add(`${f}.${v}`);
     for (const a of s.alignments) keys.add(`alignment.${a}`);
   }
