@@ -12,7 +12,7 @@ const BY_WORK = {
   extra: [5, 13, 18, 33, 49, 52, 62, 65, 74, 123, 163, 164, 165, 166, 167, 235, 244, 424, 425], // EXTRA, CCC, Extella
   prototype: [20, 160],
   kaleid: [136, 137, 236, 286, 388, 449],
-  karaNoKyoukai: [91, 92, 200],
+  karaNoKyoukai: [91, 92, 200, 448], // 448 Jade Rabbit = Shiki (maillot)
   elMelloi: [37, 241, 242, 243, 472, 473],
   kohaAce: [68, 69, 162, 178, 209, 210, 211, 250, 267, 317],
   requiem: [281, 283, 356],
