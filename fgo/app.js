@@ -1,5 +1,6 @@
 // fgo/app.js - appli FGO : état, chargement, routeur par hash, topbar (thème, langue, export, import).
 import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
+import { originOf } from './js/origins.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
 import { downloadJson, downloadText, readJsonFile, withUpdated } from '../shared/collection-io.mjs';
 import { toAiMarkdown } from './js/ai-export.mjs';
@@ -219,7 +220,8 @@ async function main() {
   state.lang = resolveLang(readLs(LS_LANG), navigator.languages || [navigator.language], SUPPORTED);
   state.t = makeTranslator(state.dicts, state.lang);
   if (!servants || !ces) $('#load-error').hidden = false;
-  state.servants = servants?.servants || [];
+  // Œuvre d'origine (liste tenue à la main dans js/origins.mjs).
+  state.servants = (servants?.servants || []).map((s) => ({ ...s, origin: originOf(s.id) }));
   state.ces = ces?.ces || [];
   state.tiers = tierlists?.ranks || {};
   state.tierDate = tierlists?.generatedAt?.slice(0, 10) || null;

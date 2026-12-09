@@ -1,7 +1,8 @@
 // fgo/js/catalog-view.mjs - facettes, libellés, filtres et tri du catalogue FGO. Pur, sans DOM.
 import { CLASS_ORDER, OBTAIN_ORDER } from '../scripts/lib/normalize.mjs';
+import { ORIGIN_ORDER } from './origins.mjs';
 
-export const FACETS = ['classGroup', 'rarity', 'attribute', 'npCard', 'npTarget', 'gender', 'obtain'];
+export const FACETS = ['classGroup', 'rarity', 'attribute', 'npCard', 'npTarget', 'gender', 'obtain', 'origin'];
 export const ORDERS = {
   classGroup: CLASS_ORDER,
   rarity: [5, 4, 3, 2, 1, 0],
@@ -10,6 +11,7 @@ export const ORDERS = {
   npTarget: ['st', 'aoe', 'support'],
   gender: ['female', 'male', 'other'],
   obtain: OBTAIN_ORDER,
+  origin: ORIGIN_ORDER,
 };
 export const CE_TYPES = [
   'normal', 'svtEquipFriendShip', 'svtEquipEvent', 'svtEquipEventReward', 'svtEquipCampaign',
@@ -26,7 +28,7 @@ export const tierValue = (rank) => { const i = TIER_ORDER.indexOf(rank); return 
 export const labelKey = (facet, value) => `${facet}.${value}`;
 
 // Facettes affichées en boutons (sélection multiple) ; les autres restent en listes déroulantes.
-export const CHIP_FACETS = ['classGroup', 'rarity', 'npCard', 'npTarget', 'obtain'];
+export const CHIP_FACETS = ['classGroup', 'rarity', 'npCard', 'npTarget', 'obtain', 'origin'];
 export const SELECT_FACETS = FACETS.filter((f) => !CHIP_FACETS.includes(f));
 
 // Icônes de classe Atlas Academy (classId du jeu, cadre doré « 3 »).

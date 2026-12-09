@@ -94,6 +94,7 @@ function draw(ctx) {
         text: s.npCard ? [t(`npCard.${s.npCard}`), s.npTarget ? t(`npTarget.${s.npTarget}`) : null].filter(Boolean).join(' · ') : '—',
       }),
       h('dt', { text: t('detail.deck') }), h('dd', {}, s.deck.map((c) => h('span', { class: `chip np-${c ?? 'none'}`, text: deckLabel(c).slice(0, 1) }))),
+      h('dt', { text: t('detail.origin') }), h('dd', { text: t(`origin.${s.origin || 'fgo'}`) }),
       h('dt', { text: t('detail.obtain') }), h('dd', { text: (s.obtain || []).map((o) => t(`obtain.${o}`)).join(' · ') || '—' }),
       h('dt', { text: t('detail.releaseJp') }), h('dd', { text: s.releasedJP ? formatDate(s.releasedJP, ctx.state.lang) : '—' }),
       h('dt', { text: t('detail.releaseNa') }), h('dd', { text: naText(s, ctx) }),

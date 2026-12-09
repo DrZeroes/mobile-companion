@@ -15,7 +15,7 @@ const S = [
 const ids = (l) => l.map((s) => s.id);
 
 test('constantes', () => {
-  assert.deepEqual(FACETS, ['classGroup', 'rarity', 'attribute', 'npCard', 'npTarget', 'gender', 'obtain']);
+  assert.deepEqual(FACETS, ['classGroup', 'rarity', 'attribute', 'npCard', 'npTarget', 'gender', 'obtain', 'origin']);
   assert.equal(ORDERS.classGroup.length, 15);
   assert.deepEqual(ORDERS.rarity, [5, 4, 3, 2, 1, 0]);
   assert.deepEqual(SORTS, ['id', 'name', 'rarity']);
@@ -79,7 +79,7 @@ test('costumeOptions : doublons numérotés, nom vide → #N', () => {
 });
 test('filtres multiples (boutons) : OU dans une facette, ET entre facettes', async () => {
   const { selectedValues, toggleValue, CHIP_FACETS, SELECT_FACETS, classIconUrl } = await import('./catalog-view.mjs');
-  assert.deepEqual(CHIP_FACETS, ['classGroup', 'rarity', 'npCard', 'npTarget', 'obtain']);
+  assert.deepEqual(CHIP_FACETS, ['classGroup', 'rarity', 'npCard', 'npTarget', 'obtain', 'origin']);
   assert.deepEqual(SELECT_FACETS, ['attribute', 'gender']);
   assert.deepEqual(selectedValues(['5', 4, '', null]), ['5', '4']);
   assert.deepEqual(selectedValues('arts'), ['arts']);
