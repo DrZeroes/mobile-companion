@@ -4,7 +4,7 @@ import { parseAppMedia, parseGamePress, matchAppMedia, matchGamePress, mergeRank
 
 const li = (rarity, cls, card, alt) => `<li  data-rarity="${rarity}" data-class_2="${cls}" data-card="${card}" data-disp="1"><a href="/x"><img loading="lazy" src="/i.webp" alt="${alt}_アイコン" width="45"></a></li>`;
 const AM = `<tr><th class="servant_rank" data-val="SSS">SSSランク</th></tr><tr><td><ul>${li(5, 'セイバー', 'BBAAQ', 'アルトリア')}</ul></td></tr>
-<tr><th class="servant_rank" data-val="A+">A+ランク</th></tr><tr><td><ul>${li(5, 'キャスター', 'BAAAQ', 'キャストリア')}${li(4, 'セイバー', 'BBAAQ', 'セイバーオルタ')}${li(5, 'ランサー', 'BBAQQ', '水着スカディ')}</ul></td></tr>`;
+<tr><th class="servant_rank" data-val="A+">A+ランク</th></tr><tr><td><ul>${li(5, 'キャスター', 'BAAAQ', 'キャストリア')}${li(4, 'セイバー', 'BBAAQ', 'セイバーオルタ')}${li(5, 'ランサー', 'BBAQQ', '水着スカディ')}<li  data-rarity="4" data-class_2="キャスター" data-card="BAAAQ"><img src="new_b.gif" alt="NEW_logo_アイコン" width="32"><a href="/y"><img loading="lazy"  src="/n.webp" alt="久遠寺有珠_アイコン"></a></li></ul></td></tr>`;
 
 const servants = [
   { id: 2, name: 'Altria Pendragon', classGroup: 'saber', rarity: 5, deck: ['quick', 'arts', 'arts', 'buster', 'buster'], naAvailable: true },
@@ -19,7 +19,8 @@ const jpNames = new Map([[2, 'アルトリア・ペンドラゴン'], [3, 'ア�
 
 test('parseAppMedia : rang courant, nom sans « _アイコン », classe et deck', () => {
   const e = parseAppMedia(AM);
-  assert.equal(e.length, 4);
+  assert.equal(e.length, 5);
+  assert.deepEqual(e[4], { rank: 'A+', name: '久遠寺有珠', rarity: 4, classGroup: 'caster', deck: 'BAAAQ' }, 'logo NEW avant le lien');
   assert.deepEqual(e[0], { rank: 'SSS', name: 'アルトリア', rarity: 5, classGroup: 'saber', deck: 'BBAAQ' });
   assert.equal(e[2].rank, 'A+');
 });
@@ -29,7 +30,7 @@ test('matchAppMedia : surnoms (キャストリア, セイバーオルタ) via cl
   assert.equal(ranks.get(2), 'SSS');
   assert.equal(ranks.get(284), 'A+');
   assert.equal(ranks.get(3), 'A+');
-  assert.deepEqual(unmatched, ['水着スカディ']);
+  assert.deepEqual(unmatched, ['水着スカディ', '久遠寺有珠']);
 });
 
 test('parseGamePress + matchGamePress : rang courant, numéro de collection tiré de l icône, numéro inconnu mis de côté', () => {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T15:36:44.967Z",
+ "generatedAt": "2026-12-09T15:37:44.767Z",
  "sources": {
   "am": "https://appmedia.jp/fategrandorder/1351236",
   "gp": "https://grandorder.gamepress.gg/servant-tier-list"
@@ -1631,6 +1631,7 @@
    "gp": "A"
   },
   "415": {
+   "am": "B",
    "gp": "A+"
   },
   "416": {
@@ -1837,6 +1838,18 @@
   },
   "483": {
    "am": "S"
+  },
+  "484": {
+   "am": "S"
+  },
+  "485": {
+   "am": "A"
+  },
+  "486": {
+   "am": "A+"
+  },
+  "487": {
+   "am": "A"
   }
  }
 }

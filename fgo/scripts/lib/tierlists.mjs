@@ -17,11 +17,12 @@ const JP_CLASS = {
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const attr = (tag, name) => { const m = tag.match(new RegExp(`${name}="([^"]*)"`)); return m ? decode(m[1]) : null; };
 
-// AppMedia : <th class="servant_rank" data-val="S"> puis des <li data-rarity data-class_2 data-card …><img alt="名前_アイコン">.
+// AppMedia : <th class="servant_rank" data-val="S"> puis des <li data-rarity data-class_2 data-card …><img alt="名前_アイコン">
+// (un logo « NEW » peut précéder le lien des servants récents).
 export function parseAppMedia(html) {
   const out = [];
   let rank = null;
-  const re = /<th class="servant_rank" data-val="([^"]+)"|<li\s+(data-rarity="[^>]*)>\s*<a [^>]*>\s*<img [^>]*alt="([^"]*)"/g;
+  const re = /<th class="servant_rank" data-val="([^"]+)"|<li\s+(data-rarity="[^>]*)>\s*(?:<img [^>]*>\s*)?<a [^>]*>\s*<img [^>]*alt="([^"]*)"/g;
   for (const m of html.matchAll(re)) {
     if (m[1]) { rank = decode(m[1]); continue; }
     if (!rank) continue;
@@ -80,7 +81,7 @@ const AM_ALIASES = {
   キャスギル: 145, ランサーオルタ: 78, バーヴァンシー: 311, バーゲスト: 310, メリュジーヌ: 312, プロトクーフーリン: 20,
   サモさん: 132, 水着沖田: 267, メイドオルタ: 179, 水着獅子王: 265,
   アズライール: 474, シエル: 418, アルクェイド: 351, ジナコ: 244, '阿曇磯良(ひびちか)': 416, ミドキャス: 194,
-  '岸波白野(男)': 424, '岸波白野(女)': 425, ラムダリリス: 266, レジライ: 172,
+  '岸波白野(男)': 424, '岸波白野(女)': 425, ラムダリリス: 266, レジライ: 172, 松永弾正: 486,
 };
 
 export function matchAppMedia(entries, servants, jpNames) {
