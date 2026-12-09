@@ -1,14 +1,12 @@
 {
- "generatedAt": "2026-12-09T15:37:44.767Z",
+ "generatedAt": "2026-12-09T15:38:40.664Z",
  "sources": {
   "am": "https://appmedia.jp/fategrandorder/1351236",
   "gp": "https://grandorder.gamepress.gg/servant-tier-list"
  },
  "unmatched": {
   "am": [
-   "マシュパラディン",
-   "水着両儀式",
-   "水着バーヴァンシー"
+   "マシュパラディン"
   ],
   "gp": []
  },
@@ -1548,6 +1546,7 @@
    "gp": "B"
   },
   "392": {
+   "am": "B",
    "gp": "A"
   },
   "393": {
@@ -1735,6 +1734,9 @@
    "am": "A+"
   },
   "447": {
+   "am": "B"
+  },
+  "448": {
    "am": "B"
   },
   "449": {

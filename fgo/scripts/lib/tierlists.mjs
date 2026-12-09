@@ -82,6 +82,7 @@ const AM_ALIASES = {
   サモさん: 132, 水着沖田: 267, メイドオルタ: 179, 水着獅子王: 265,
   アズライール: 474, シエル: 418, アルクェイド: 351, ジナコ: 244, '阿曇磯良(ひびちか)': 416, ミドキャス: 194,
   '岸波白野(男)': 424, '岸波白野(女)': 425, ラムダリリス: 266, レジライ: 172, 松永弾正: 486,
+  水着両儀式: 448, 水着バーヴァンシー: 392, // Jade Rabbit, Cait Cú MikoCer (mêmes voix / illustrateurs)
 };
 
 export function matchAppMedia(entries, servants, jpNames) {
