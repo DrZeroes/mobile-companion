@@ -194,3 +194,15 @@ test('activeFilterCount / activeCeFilterCount', async () => {
   assert.equal(activeCeFilterCount(ce), 0);
   assert.equal(activeCeFilterCount({ ...ce, rarity: '5', obtain: 'shop', effects: ['npStart', 'buster'] }), 4);
 });
+
+test('unitStats : courbe au niveau + Fou ; tri par ATK / PV calculés', async () => {
+  const { unitStats, sortServants } = await import('./catalog-view.mjs');
+  const growth = { atk: [100, 200, 300], hp: [1000, 2000, 3000] };
+  assert.deepEqual(unitStats(growth, { level: 2, atkFou: 1000, hpFou: 2000 }), { atk: 1200, hp: 4000 });
+  assert.deepEqual(unitStats(growth, { level: 120 }), { atk: 300, hp: 3000 }, 'borné à la courbe');
+  assert.equal(unitStats(null, { level: 1 }), null);
+  const list = [{ id: 1, name: 'a', rarity: 5 }, { id: 2, name: 'b', rarity: 5 }, { id: 3, name: 'c', rarity: 5 }];
+  const units = { 1: { atk: 9000 }, 2: { atk: 12000 }, 3: {} };
+  assert.deepEqual(sortServants(list, 'atk-desc', units).map((s) => s.id), [2, 1, 3]);
+  assert.deepEqual(sortServants(list, 'hpFou-asc', { 1: { hpFou: 2000 }, 2: { hpFou: 0 }, 3: { hpFou: 1000 } }).map((s) => s.id), [2, 3, 1]);
+});

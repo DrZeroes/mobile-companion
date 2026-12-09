@@ -1,7 +1,16 @@
 // fgo/js/ui/chaldea.mjs - onglet Ma Chaldéa : servants possédés, édition rapide en ligne.
 import { h, portrait, numberInput, boundsOf, quickFill, stars } from './dom.mjs';
 import { filterBar } from './filters.mjs';
-import { filterServants, sortServants, parseSort, CHALDEA_SORTS, DEFAULT_DIR, classIconUrl } from '../catalog-view.mjs';
+import { filterServants, sortServants, parseSort, CHALDEA_SORTS, DEFAULT_DIR, classIconUrl, unitStats } from '../catalog-view.mjs';
+
+// Courbes ATK / PV (data/servant-stats.json, ~600 Ko), chargées à la première ouverture de l'onglet.
+let growthP = null;
+let growth = null;
+function loadGrowth() {
+  if (!growthP) growthP = fetch('data/servant-stats.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((j) => { growth = j?.stats || {}; return growth; });
+  return growthP;
+}
+const fmt = (n) => (n == null ? '—' : n.toLocaleString('en-US'));
 import { setServantField, removeServant, maxLevel } from '../collection.mjs';
 
 function dateInput(value, label, onChange) {
@@ -19,12 +28,21 @@ function rowSub(s, t) {
     h('span', { text: cls }), h('span', { class: 'row-stars', text: stars(s.rarity) }));
 }
 
-const INLINE = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond'];
+const INLINE = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'atkFou', 'hpFou'];
 
 function row(s, ctx, sortHead) {
   const { t } = ctx;
   const id = String(s.id);
   const unit = ctx.state.collection.servants[id];
+  // ATK / PV calculés (niveau + Fou), mis à jour quand on change le niveau ou les Fou.
+  const atkOut = h('output', { class: 'stat-out' });
+  const hpOut = h('output', { class: 'stat-out' });
+  const syncStats = () => {
+    const st = growth ? unitStats(growth[id], ctx.state.collection.servants[id]) : null;
+    atkOut.textContent = fmt(st?.atk);
+    hpOut.textContent = fmt(st?.hp);
+  };
+  syncStats();
   return h('div', { class: 'row chaldea-row' },
     h('button', { type: 'button', class: 'row-head', onclick: () => ctx.openDetail(s.id) },
       portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'),
@@ -35,6 +53,7 @@ function row(s, ctx, sortHead) {
         const next = setServantField(ctx.state.collection, id, f, v);
         ctx.save(next);
         el.value = next.servants[id][f];
+        syncStats();
       });
       const head = h('span', {}, sortHead(f, t(`short.${f}`)));
       if (f === 'level') {
@@ -42,10 +61,14 @@ function row(s, ctx, sortHead) {
         head.append(' ', quickFill(t('detail.levelMax', { n: top }), top, (v) => {
           ctx.save(setServantField(ctx.state.collection, id, 'level', v));
           input.value = ctx.state.collection.servants[id].level;
+          syncStats();
         }));
       }
-      return h('label', { class: 'field', title: t(`field.${f}`) }, head, input);
-    }), h('label', { class: 'field', title: t('detail.date') }, h('span', {}, sortHead('date', t('short.date'))),
+      return h('label', { class: `field field-${f}`, title: t(`field.${f}`) }, head, input);
+    }),
+    h('div', { class: 'field field-stat', title: t('field.atk') }, h('span', {}, sortHead('atk', t('short.atk'))), atkOut),
+    h('div', { class: 'field field-stat', title: t('field.hp') }, h('span', {}, sortHead('hp', t('short.hp'))), hpOut),
+    h('label', { class: 'field', title: t('detail.date') }, h('span', {}, sortHead('date', t('short.date'))),
       dateInput(unit.date, t('detail.date'), (v) => ctx.save(setServantField(ctx.state.collection, id, 'date', v || null))))),
     h('button', {
       type: 'button', class: 'lang danger', text: t('chaldea.remove'),
@@ -62,8 +85,11 @@ export function render(root, ctx) {
   const results = h('div', { class: 'rows' });
   const draw = () => {
     const owned = new Set(Object.keys(ctx.state.collection.servants));
-    const list = sortServants(filterServants(ctx.state.servants, { ...prefs, status: 'owned', owned }), prefs.sort, ctx.state.collection.servants);
-    results.replaceChildren(h('p', { class: 'grid-count', text: ctx.t('grid.count', { n: list.length }) }));
+    // Valeurs de tri : unité de la collection + ATK / PV calculés.
+    const units = {};
+    for (const [id, u] of Object.entries(ctx.state.collection.servants)) units[id] = { ...u, ...(growth ? unitStats(growth[id], u) : null) };
+    const list = sortServants(filterServants(ctx.state.servants, { ...prefs, status: 'owned', owned }), prefs.sort, units);
+    results.replaceChildren(h('p', { class: 'grid-count', text: `${ctx.t('grid.count', { n: list.length })} · ${ctx.t('chaldea.sortHint')}` }));
     if (!list.length) { results.append(h('p', { class: 'empty', text: ctx.t('chaldea.empty') })); return; }
     results.append(...list.map((s) => row(s, ctx, sortHead)));
   };
@@ -84,4 +110,5 @@ export function render(root, ctx) {
   };
   root.append(filterBar(ctx, prefs, ctx.state.servants, { showStatus: false, sorts: CHALDEA_SORTS }, onChange), results);
   draw();
+  if (!growth) loadGrowth().then(() => { if (results.isConnected) draw(); });
 }

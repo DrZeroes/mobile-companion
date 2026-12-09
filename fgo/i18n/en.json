@@ -289,5 +289,12 @@
   "ceDetail.naOnly": "NA exclusive",
   "filter.resetN": "↺ Reset ({n})",
   "action.exportAi": "Export for AI",
-  "action.exportAiHelp": "Readable text file (names, classes, NP, skills, CEs and effects) to give to Gemini / ChatGPT for team advice"
+  "action.exportAiHelp": "Readable text file (names, classes, NP, skills, CEs and effects) to give to Gemini / ChatGPT for team advice",
+  "short.atkFou": "Fou ATK",
+  "short.hpFou": "Fou HP",
+  "short.atk": "ATK",
+  "short.hp": "HP",
+  "field.atk": "ATK (level + Fou, without CE)",
+  "field.hp": "HP (level + Fou, without CE)",
+  "chaldea.sortHint": "Click a column header to sort"
 }

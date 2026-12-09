@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { fetchExport } from './lib/atlas.mjs';
 import { fetchRoadmap, WIKI } from './lib/fandom.mjs';
 import { ceDetails, svtIdMap, eventAnchors, shopAnchors, dataTimes, releaseDates, mergeMin } from './lib/ce-details.mjs';
-import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList } from './lib/normalize.mjs';
+import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, statsMap } from './lib/normalize.mjs';
 
 export const EXPORTS = {
   servantsJP: 'JP/nice_servant_lore_lang_en.json',
@@ -173,6 +173,8 @@ export async function run({
   const cesCatalog = { generatedAt, source: SOURCE_CES, count: ces.length, ces };
   await writeFile(servantsUrl, `${JSON.stringify(servantsCatalog, null, 2)}\n`, 'utf8');
   await writeFile(cesUrl, `${JSON.stringify(cesCatalog, null, 2)}\n`, 'utf8');
+  const stats = statsMap(raw.servantsJP);
+  if (Object.keys(stats).length) await writeFile(new URL('servant-stats.json', outDir), `${JSON.stringify({ generatedAt, source: 'Atlas Academy JP nice_servant (atkGrowth / hpGrowth)', stats })}\n`, 'utf8');
   if (details) {
     const byId = {};
     for (const c of ces) {
