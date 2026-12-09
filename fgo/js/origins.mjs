@@ -1,15 +1,16 @@
 // fgo/js/origins.mjs - œuvre d'origine des servants (collabs et autres œuvres Fate / TYPE-MOON).
-// Liste tenue à la main (2026-12) : un servant absent vient de Fate/Grand Order. Pur, sans DOM.
+// Liste tenue à la main (2026-12) : un servant absent vient de Fate/Grand Order. Les variantes (maillot, Alter, Lily,
+// autre classe…) suivent l'œuvre du personnage. Pur, sans DOM.
 export const ORIGIN_ORDER = [
   'fgo', 'stayNight', 'zero', 'apocrypha', 'extra', 'prototype', 'kaleid', 'karaNoKyoukai', 'elMelloi',
   'kohaAce', 'requiem', 'strangeFake', 'samuraiRemnant', 'tsukihime', 'mahoyo',
 ];
 
 const BY_WORK = {
-  stayNight: [2, 3, 11, 12, 17, 23, 31, 39, 40, 47, 95, 107, 305, 336], // + hollow ataraxia
-  zero: [32, 48, 71, 108, 109, 110, 111],
-  apocrypha: [6, 14, 34, 50, 59, 75, 76, 82, 85, 93, 94, 140, 199, 203, 206, 207, 208],
-  extra: [5, 13, 18, 33, 49, 52, 62, 65, 74, 123, 163, 164, 165, 166, 167, 235, 244, 424, 425], // EXTRA, CCC, Extella
+  stayNight: [2, 3, 4, 11, 12, 17, 23, 31, 38, 39, 40, 47, 67, 73, 78, 95, 98, 107, 119, 129, 145, 146, 157, 179, 265, 305, 336, 384], // + hollow ataraxia
+  zero: [32, 48, 71, 108, 109, 110, 111, 223],
+  apocrypha: [6, 14, 34, 50, 59, 75, 76, 82, 85, 93, 94, 132, 140, 176, 199, 202, 203, 206, 207, 208, 216, 270, 301, 438],
+  extra: [5, 13, 18, 33, 49, 52, 61, 62, 65, 74, 90, 102, 123, 128, 138, 163, 164, 165, 166, 167, 175, 220, 235, 244, 266, 285, 326, 387, 421, 424, 425, 445, 457, 458], // EXTRA, CCC, Extella
   prototype: [20, 160],
   kaleid: [136, 137, 236, 286, 388, 449],
   karaNoKyoukai: [91, 92, 200, 448], // 448 Jade Rabbit = Shiki (maillot)
