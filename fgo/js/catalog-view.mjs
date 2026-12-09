@@ -94,7 +94,7 @@ const SORT_KEYS = {
   rarity: (a, b) => a.rarity - b.rarity,
 };
 // Tris sur les valeurs de la collection (colonnes de Ma Chaldéa + date d'invocation).
-export const UNIT_SORTS = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'atkFou', 'hpFou', 'atk', 'hp', 'bondNext', 'bondTo10', 'tierAm', 'tierGg', 'date'];
+export const UNIT_SORTS = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'hpFou', 'atkFou', 'hp', 'atk', 'bondNext', 'bondTo10', 'tierAm', 'tierGg', 'date'];
 
 // ATK / PV affichés en jeu (sans CE) : courbe du servant au niveau + Fou. growth = { atk: [], hp: [] } (index = niveau - 1).
 export function unitStats(growth, unit) {
@@ -211,7 +211,7 @@ export function ceRelease(ce, lagDays, todayIso) {
 }
 
 // Plages de Fou (Ma Chaldéa) : { atkFou: { min, max }, hpFou: { min, max } }, bornes incluses, null = libre.
-export const FOU_FIELDS = ['atkFou', 'hpFou'];
+export const FOU_FIELDS = ['hpFou', 'atkFou'];
 const bound = (v) => (v === null || v === undefined || v === '' || !Number.isFinite(Number(v)) ? null : Number(v));
 export function normFouRange(r) {
   const o = r && typeof r === 'object' ? r : {};

@@ -30,7 +30,7 @@ function rowSub(s, t, tiers) {
     h('span', { text: cls }), h('span', { class: 'row-stars', text: stars(s.rarity) }), tierBadges(tiers?.[s.id], t));
 }
 
-const INLINE = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'atkFou', 'hpFou'];
+const INLINE = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'hpFou', 'atkFou'];
 
 function row(s, ctx, sortHead) {
   const { t } = ctx;
