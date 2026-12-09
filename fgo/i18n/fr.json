@@ -181,6 +181,8 @@
   "ces.copies": "Exemplaires",
   "about.source": "Source des données",
   "about.sourceBody": "Catalogue issu d'Atlas Academy, mis à jour chaque semaine : {servants} servants et {ces} Craft Essences (généré le {date}).",
+  "about.tiers": "Tier lists",
+  "about.tiersBody": "Les badges « JP » et « EN » donnent le rang du servant dans deux tier lists, relevées chaque jour (dernière mise à jour : {date}). JP = AppMedia (appmedia.jp), tier list japonaise, de SSS à C. EN = game.guide, synthèse de plusieurs tier lists anglophones, de S à D. Elles ne sont pas toujours d'accord : JP suit le jeu japonais, en avance sur NA. Un servant sans badge n'est pas classé (ou n'a pas pu être reconnu). Les tris « Tier JP » / « Tier EN » mettent le meilleur rang en premier.",
   "about.fategc": "fategc.com",
   "about.fategcBody": "« Exporter pour fategc » crée un fichier à importer sur fategc.com (Servant Progression Manager). Importer un export fategc remplit ton Chaldea ; l'inventaire, le code ami et les autres goal sets sont gardés pour le prochain export.",
   "about.privacy": "Vie privée",

@@ -222,6 +222,7 @@ async function main() {
   state.servants = servants?.servants || [];
   state.ces = ces?.ces || [];
   state.tiers = tierlists?.ranks || {};
+  state.tierDate = tierlists?.generatedAt?.slice(0, 10) || null;
   state.byId = new Map(state.servants.map((s) => [String(s.id), s]));
   state.ceById = new Map(state.ces.map((c) => [String(c.id), c]));
   state.meta = {
