@@ -206,3 +206,18 @@ test('unitStats : courbe au niveau + Fou ; tri par ATK / PV calculés', async ()
   assert.deepEqual(sortServants(list, 'atk-desc', units).map((s) => s.id), [2, 1, 3]);
   assert.deepEqual(sortServants(list, 'hpFou-asc', { 1: { hpFou: 2000 }, 2: { hpFou: 0 }, 3: { hpFou: 1000 } }).map((s) => s.id), [2, 3, 1]);
 });
+
+test('bondInfo : palier suivant, reste jusqu au lien 10, tri croissant par défaut', async () => {
+  const { bondInfo, unitStats, parseSort } = await import('./catalog-view.mjs');
+  const curve = [3000, 9125, 15250, 21375, 27500, 310000, 610000, 930000, 1270000, 1640000, 2730000, 3960000, 5320000, 6820000, 8460000];
+  assert.deepEqual(bondInfo(curve, 0), { bondNext: 3000, bondTo10: 1640000, bondPct: 0 });
+  assert.equal(bondInfo(curve, 10).bondPct, 0, 'au lien 10, la barre repart vers le 15');
+  const b7 = bondInfo(curve, 7);
+  assert.equal(b7.bondNext, 320000);
+  assert.equal(b7.bondTo10, 1030000);
+  assert.deepEqual(bondInfo(curve, 15), { bondNext: null, bondTo10: null, bondPct: 1 });
+  assert.equal(bondInfo(curve, 12).bondTo10, null);
+  assert.deepEqual(bondInfo(undefined, 3), {});
+  assert.equal(unitStats({ atk: [1], hp: [1], bond: curve }, { level: 1, bond: 9 }).bondNext, 370000);
+  assert.equal(parseSort('bondNext').dir, 'asc');
+});

@@ -191,3 +191,14 @@
 .chaldea-row .field { width: 3.1rem; }
 .chaldea-row .field-atkFou, .chaldea-row .field-hpFou { width: 4.1rem; }
 .chaldea-row .field-stat { width: 3.9rem; }
+/* Ma Chaldéa : lien (palier suivant, reste jusqu'au 10, barre de progression jusqu'au 15) */
+.chaldea-row .field-bond { width: 4.3rem; }
+.bond-bar { display: block; height: 4px; border-radius: 2px; background: var(--border); overflow: hidden; }
+.bond-bar::before { content: ''; display: block; height: 100%; width: calc(var(--p, 0) * 100%); background: #e05a8a; }
+.two-heads { display: flex; gap: .45rem; }
+.stat-pair { display: flex; flex-direction: column; }
+.stat-pair .stat-out { padding: 0; line-height: 1.25; font-size: .82rem; }
+.stat-pair .stat-out + .stat-out { font-weight: 500; color: var(--muted); }
+.chaldea-row .field-stat { width: 3.9rem; }
+.chaldea-row .field-bond { width: 3.9rem; }
+.field-bond .bond-bar { margin-top: .15rem; }
