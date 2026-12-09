@@ -90,15 +90,30 @@ const SORT_KEYS = {
   rarity: (a, b) => a.rarity - b.rarity,
 };
 // Tris sur les valeurs de la collection (colonnes de Ma Chaldéa + date d'invocation).
-export const UNIT_SORTS = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'atkFou', 'hpFou', 'atk', 'hp', 'date'];
+export const UNIT_SORTS = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'atkFou', 'hpFou', 'atk', 'hp', 'bondNext', 'bondTo10', 'date'];
 
 // ATK / PV affichés en jeu (sans CE) : courbe du servant au niveau + Fou. growth = { atk: [], hp: [] } (index = niveau - 1).
 export function unitStats(growth, unit) {
   if (!growth || !unit) return null;
   const at = (arr) => arr[Math.min(arr.length, Math.max(1, unit.level || 1)) - 1];
-  return { atk: at(growth.atk) + (unit.atkFou || 0), hp: at(growth.hp) + (unit.hpFou || 0) };
+  return { atk: at(growth.atk) + (unit.atkFou || 0), hp: at(growth.hp) + (unit.hpFou || 0), ...bondInfo(growth.bond, unit.bond || 0) };
 }
-export const DEFAULT_DIR = { id: 'desc', name: 'asc', rarity: 'desc', ...Object.fromEntries(UNIT_SORTS.map((k) => [k, 'desc'])) };
+
+// Lien : curve[i] = points cumulés pour atteindre le lien i + 1. On ne connaît que le niveau (pas les points
+// en cours) : « bondNext » = points du palier suivant, « bondTo10 » = reste jusqu'au lien 10 (CE de lien),
+// comptés depuis le début du niveau actuel (donc au pire). null = déjà atteint / courbe inconnue.
+export function bondInfo(curve, level) {
+  if (!Array.isArray(curve) || !curve.length) return {};
+  const cum = (l) => (l <= 0 ? 0 : curve[Math.min(l, curve.length) - 1]);
+  const max = curve.length;
+  return {
+    bondNext: level < max ? cum(level + 1) - cum(level) : null,
+    bondTo10: level < 10 ? cum(10) - cum(level) : null,
+    // Barre : progression vers le lien 10 (CE de lien), puis du 10 au max.
+    bondPct: level < 10 ? cum(level) / cum(10) : (max > 10 ? Math.min(1, (cum(level) - cum(10)) / (cum(max) - cum(10))) : 1),
+  };
+}
+export const DEFAULT_DIR = { id: 'desc', name: 'asc', rarity: 'desc', ...Object.fromEntries(UNIT_SORTS.map((k) => [k, 'desc'])), bondNext: 'asc', bondTo10: 'asc' };
 
 export function parseSort(sort) {
   const [key, dir] = String(sort || '').split('-');

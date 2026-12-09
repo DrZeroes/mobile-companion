@@ -176,13 +176,16 @@ export function bannerList(summons, sinceSec) {
   return out.sort((a, b) => a.startJP.localeCompare(b.startJP) || a.id.localeCompare(b.id));
 }
 
-// Courbes ATK / PV par niveau (Atlas atkGrowth / hpGrowth, index = niveau - 1, jusqu'au Nv 120).
+// Courbes ATK / PV par niveau (Atlas atkGrowth / hpGrowth, index = niveau - 1, jusqu'au Nv 120)
+// et points de lien cumulés (bondGrowth : bond[i] = total pour atteindre le lien i + 1, jusqu'au lien 15).
 // Fichier à part (servant-stats.json), chargé seulement par Ma Chaldéa.
 export function statsMap(jp) {
   const out = {};
   for (const s of (jp || []).filter(isPlayableServant)) {
     const ok = (a) => Array.isArray(a) && a.length && a.every(Number.isFinite);
-    if (ok(s.atkGrowth) && ok(s.hpGrowth)) out[s.collectionNo] = { atk: s.atkGrowth, hp: s.hpGrowth };
+    if (!ok(s.atkGrowth) || !ok(s.hpGrowth)) continue;
+    out[s.collectionNo] = { atk: s.atkGrowth, hp: s.hpGrowth };
+    if (ok(s.bondGrowth)) out[s.collectionNo].bond = s.bondGrowth.slice(0, 15);
   }
   return out;
 }

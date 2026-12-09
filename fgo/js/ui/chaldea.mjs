@@ -11,6 +11,8 @@ function loadGrowth() {
   return growthP;
 }
 const fmt = (n) => (n == null ? '—' : n.toLocaleString('en-US'));
+// Points de lien compacts : 320k, 1.03M.
+const fmtPts = (n) => (n == null ? '✓' : n >= 1e6 ? `${(n / 1e6).toFixed(2).replace(/\.?0+$/, '')}M` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : String(n));
 import { setServantField, removeServant, maxLevel } from '../collection.mjs';
 
 function dateInput(value, label, onChange) {
@@ -37,10 +39,21 @@ function row(s, ctx, sortHead) {
   // ATK / PV calculés (niveau + Fou), mis à jour quand on change le niveau ou les Fou.
   const atkOut = h('output', { class: 'stat-out' });
   const hpOut = h('output', { class: 'stat-out' });
+  const nextOut = h('output', { class: 'stat-out' });
+  const to10Out = h('output', { class: 'stat-out' });
+  const bondBar = h('span', { class: 'bond-bar' });
   const syncStats = () => {
-    const st = growth ? unitStats(growth[id], ctx.state.collection.servants[id]) : null;
+    const u = ctx.state.collection.servants[id];
+    const st = growth ? unitStats(growth[id], u) : null;
     atkOut.textContent = fmt(st?.atk);
     hpOut.textContent = fmt(st?.hp);
+    const known = st && st.bondPct != null;
+    nextOut.textContent = known ? fmtPts(st.bondNext) : '—';
+    to10Out.textContent = known ? fmtPts(st.bondTo10) : '—';
+    nextOut.title = known && st.bondNext != null ? t('chaldea.bondNextHelp', { n: (u.bond || 0) + 1, pts: fmt(st.bondNext) }) : '';
+    to10Out.title = known && st.bondTo10 != null ? t('chaldea.bondTo10Help', { pts: fmt(st.bondTo10) }) : '';
+    bondBar.style.setProperty('--p', known ? String(st.bondPct) : '0');
+    bondBar.title = known ? t('chaldea.bondBarHelp', { n: u.bond || 0, pct: Math.round(st.bondPct * 100) }) : '';
   };
   syncStats();
   return h('div', { class: 'row chaldea-row' },
@@ -66,8 +79,14 @@ function row(s, ctx, sortHead) {
       }
       return h('label', { class: `field field-${f}`, title: t(`field.${f}`) }, head, input);
     }),
-    h('div', { class: 'field field-stat', title: t('field.atk') }, h('span', {}, sortHead('atk', t('short.atk'))), atkOut),
-    h('div', { class: 'field field-stat', title: t('field.hp') }, h('span', {}, sortHead('hp', t('short.hp'))), hpOut),
+    // ATK et PV dans une colonne, deux lignes (chaque en-tête trie sa valeur).
+    h('div', { class: 'field field-stat', title: `${t('field.atk')} / ${t('field.hp')}` },
+      h('span', { class: 'two-heads' }, sortHead('atk', t('short.atk')), sortHead('hp', t('short.hp'))),
+      h('span', { class: 'stat-pair' }, atkOut, hpOut)),
+    // Lien : palier suivant / reste jusqu'au lien 10, + barre de progression.
+    h('div', { class: 'field field-bond', title: t('chaldea.bondHead') },
+      h('span', { class: 'two-heads' }, sortHead('bondNext', t('short.bondNext')), sortHead('bondTo10', t('short.bondTo10'))),
+      h('span', { class: 'stat-pair' }, nextOut, to10Out), bondBar),
     h('label', { class: 'field', title: t('detail.date') }, h('span', {}, sortHead('date', t('short.date'))),
       dateInput(unit.date, t('detail.date'), (v) => ctx.save(setServantField(ctx.state.collection, id, 'date', v || null))))),
     h('button', {

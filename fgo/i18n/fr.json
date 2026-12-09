@@ -296,5 +296,11 @@
   "short.hp": "PV",
   "field.atk": "ATK (niveau + Fou, sans CE)",
   "field.hp": "PV (niveau + Fou, sans CE)",
-  "chaldea.sortHint": "Clique sur un en-tête de colonne pour trier"
+  "chaldea.sortHint": "Clique sur un en-tête de colonne pour trier",
+  "short.bondNext": "+1",
+  "short.bondTo10": "→10",
+  "chaldea.bondNextHelp": "Points de lien pour passer au lien {n} : {pts} (depuis le début du niveau actuel)",
+  "chaldea.bondTo10Help": "Reste jusqu'au lien 10 (CE de lien) : {pts} points au plus",
+  "chaldea.bondBarHelp": "Lien {n} : {pct} % vers le palier suivant (lien 10, puis 15)",
+  "chaldea.bondHead": "Points de lien : +1 = pour le niveau suivant, →10 = restant jusqu'au lien 10 (CE de lien). Comptés depuis le début du niveau actuel."
 }
