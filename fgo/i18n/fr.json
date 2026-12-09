@@ -302,5 +302,8 @@
   "chaldea.bondNextHelp": "Points de lien pour passer au lien {n} : {pts} (depuis le début du niveau actuel)",
   "chaldea.bondTo10Help": "Reste jusqu'au lien 10 (CE de lien) : {pts} points au plus",
   "chaldea.bondBarHelp": "Lien {n} : {pct} % vers le palier suivant (lien 10, puis 15)",
-  "chaldea.bondHead": "Points de lien : +1 = pour le niveau suivant, →10 = restant jusqu'au lien 10 (CE de lien). Comptés depuis le début du niveau actuel."
+  "chaldea.bondHead": "Points de lien : +1 = pour le niveau suivant, →10 = restant jusqu'au lien 10 (CE de lien). Comptés depuis le début du niveau actuel.",
+  "filter.fou": "Améliorations Fou",
+  "filter.min": "min",
+  "filter.max": "max"
 }
