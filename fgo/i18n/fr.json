@@ -305,5 +305,12 @@
   "chaldea.bondHead": "Points de lien : +1 = pour le niveau suivant, →10 = restant jusqu'au lien 10 (CE de lien). Comptés depuis le début du niveau actuel.",
   "filter.fou": "Améliorations Fou",
   "filter.min": "min",
-  "filter.max": "max"
+  "filter.max": "max",
+  "sort.tierAm": "Tier JP",
+  "sort.tierGg": "Tier EN",
+  "tier.am": "JP",
+  "tier.gg": "EN",
+  "tier.amHelp": "Tier list AppMedia (serveur JP) : {r}",
+  "tier.ggHelp": "Tier list game.guide (anglais, synthèse de 6 tier lists) : {r}",
+  "detail.tiers": "Tier lists"
 }

@@ -210,8 +210,8 @@ async function main() {
     if (file) onImport(file);
   });
 
-  const [servants, ces, en, fr, cEn, cFr] = await Promise.all([
-    loadJson('data/servants.json'), loadJson('data/ces.json'),
+  const [servants, ces, tierlists, en, fr, cEn, cFr] = await Promise.all([
+    loadJson('data/servants.json'), loadJson('data/ces.json'), loadJson('data/tierlists.json'),
     loadJson('i18n/en.json'), loadJson('i18n/fr.json'),
     loadJson('../shared/i18n/en.json'), loadJson('../shared/i18n/fr.json'),
   ]);
@@ -221,6 +221,7 @@ async function main() {
   if (!servants || !ces) $('#load-error').hidden = false;
   state.servants = servants?.servants || [];
   state.ces = ces?.ces || [];
+  state.tiers = tierlists?.ranks || {};
   state.byId = new Map(state.servants.map((s) => [String(s.id), s]));
   state.ceById = new Map(state.ces.map((c) => [String(c.id), c]));
   state.meta = {

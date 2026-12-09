@@ -236,3 +236,13 @@ test('filterFou : bornes min / max incluses, vides ignorées, comptées dans les
   const base = { query: '', filters: {}, traits: [], naOnly: true };
   assert.equal(activeFilterCount({ ...base, fou: { atkFou: { min: 1000, max: 2000 }, hpFou: {} } }), 2);
 });
+
+test('tierValue : ordre SSS → D, inconnu = null ; tri par rang du meilleur au moins bon', async () => {
+  const { tierValue, sortServants, parseSort } = await import('./catalog-view.mjs');
+  assert.equal(tierValue('SSS'), 0);
+  assert.ok(tierValue('A+') < tierValue('A'));
+  assert.equal(tierValue('?'), null);
+  assert.equal(parseSort('tierAm').dir, 'asc');
+  const list = [{ id: 1 }, { id: 2 }, { id: 3 }];
+  assert.deepEqual(sortServants(list, 'tierGg-asc', { 1: { tierGg: tierValue('B') }, 2: { tierGg: tierValue('S') }, 3: {} }).map((s) => s.id), [2, 1, 3]);
+});

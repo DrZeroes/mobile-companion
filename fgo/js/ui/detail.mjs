@@ -1,5 +1,5 @@
 // fgo/js/ui/detail.mjs - fiche détail d'un servant : infos catalogue + édition complète.
-import { h, portrait, selectEl, fieldInput, quickFill, boundsOf, stars, formatDate } from './dom.mjs';
+import { h, portrait, selectEl, fieldInput, quickFill, boundsOf, stars, formatDate, tierBadges } from './dom.mjs';
 import {
   FATEGC_FIELDS, addServant, removeServant, setServantField, setGoal,
   setWanted, setWantedPriority, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel } from '../collection.mjs';
@@ -87,6 +87,9 @@ function draw(ctx) {
       h('dt', { text: t('detail.class') }), h('dd', { text: `${t(`classGroup.${s.classGroup}`)} · ${stars(s.rarity)}` }),
       h('dt', { text: t('detail.attribute') }), h('dd', { text: t(`attribute.${s.attribute}`) }),
       h('dt', { text: t('detail.alignments') }), h('dd', { text: s.alignments.map((a) => t(`alignment.${a}`)).join(' · ') || '—' }),
+      h('dt', { text: t('detail.tiers') }), h('dd', {}, tierBadges(ctx.state.tiers?.[s.id], t) || '—', ' ',
+        h('a', { href: 'https://appmedia.jp/fategrandorder/1351236', target: '_blank', rel: 'noopener', class: 'tier-src', text: 'AppMedia' }), ' · ',
+        h('a', { href: 'https://www.game.guide/fate-grand-order-tier-list', target: '_blank', rel: 'noopener', class: 'tier-src', text: 'game.guide' })),
       h('dt', { text: t('detail.np') }), h('dd', {
         text: s.npCard ? [t(`npCard.${s.npCard}`), s.npTarget ? t(`npTarget.${s.npTarget}`) : null].filter(Boolean).join(' · ') : '—',
       }),

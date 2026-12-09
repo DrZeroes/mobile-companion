@@ -1,7 +1,7 @@
 // fgo/js/ui/chaldea.mjs - onglet Ma Chaldéa : servants possédés, édition rapide en ligne.
-import { h, portrait, numberInput, boundsOf, quickFill, stars } from './dom.mjs';
+import { h, portrait, numberInput, boundsOf, quickFill, stars, tierBadges } from './dom.mjs';
 import { filterBar } from './filters.mjs';
-import { filterServants, sortServants, parseSort, CHALDEA_SORTS, DEFAULT_DIR, classIconUrl, unitStats, filterFou } from '../catalog-view.mjs';
+import { filterServants, sortServants, parseSort, CHALDEA_SORTS, DEFAULT_DIR, classIconUrl, unitStats, filterFou, tierValue } from '../catalog-view.mjs';
 
 // Courbes ATK / PV (data/servant-stats.json, ~600 Ko), chargées à la première ouverture de l'onglet.
 let growthP = null;
@@ -22,12 +22,12 @@ function dateInput(value, label, onChange) {
 }
 
 // Classe (icône + nom) et rareté sous le nom du servant.
-function rowSub(s, t) {
+function rowSub(s, t, tiers) {
   const cls = t(`classGroup.${s.classGroup}`);
   const icon = classIconUrl(s.classGroup);
   return h('span', { class: 'row-sub' },
     icon ? h('img', { class: 'row-class-icon', src: icon, alt: '', loading: 'lazy' }) : null,
-    h('span', { text: cls }), h('span', { class: 'row-stars', text: stars(s.rarity) }));
+    h('span', { text: cls }), h('span', { class: 'row-stars', text: stars(s.rarity) }), tierBadges(tiers?.[s.id], t));
 }
 
 const INLINE = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'atkFou', 'hpFou'];
@@ -37,8 +37,8 @@ function row(s, ctx, sortHead) {
   const id = String(s.id);
   const unit = ctx.state.collection.servants[id];
   // ATK / PV calculés (niveau + Fou), mis à jour quand on change le niveau ou les Fou.
-  const atkOut = h('output', { class: 'stat-out' });
-  const hpOut = h('output', { class: 'stat-out' });
+  const atkOut = h('output', { class: 'stat-out c-atk' });
+  const hpOut = h('output', { class: 'stat-out c-hp' });
   const nextOut = h('output', { class: 'stat-out' });
   const to10Out = h('output', { class: 'stat-out' });
   const bondBar = h('span', { class: 'bond-bar' });
@@ -59,7 +59,7 @@ function row(s, ctx, sortHead) {
   return h('div', { class: 'row chaldea-row' },
     h('button', { type: 'button', class: 'row-head', onclick: () => ctx.openDetail(s.id) },
       portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'),
-      h('span', { class: 'row-id' }, h('span', { class: 'row-name', text: s.name }), rowSub(s, t))),
+      h('span', { class: 'row-id' }, h('span', { class: 'row-name', text: s.name }), rowSub(s, t, ctx.state.tiers))),
     h('div', { class: 'fields compact' }, INLINE.map((f) => {
       const [min, max, step] = boundsOf(f);
       const input = numberInput(unit[f], { min, max, step, label: t(`field.${f}`) }, (v, el) => {
@@ -79,10 +79,10 @@ function row(s, ctx, sortHead) {
       }
       return h('label', { class: `field field-${f}`, title: t(`field.${f}`) }, head, input);
     }),
-    // ATK et PV dans une colonne, deux lignes (chaque en-tête trie sa valeur).
-    h('div', { class: 'field field-stat', title: `${t('field.atk')} / ${t('field.hp')}` },
-      h('span', { class: 'two-heads' }, sortHead('atk', t('short.atk')), sortHead('hp', t('short.hp'))),
-      h('span', { class: 'stat-pair' }, atkOut, hpOut)),
+    // PV puis ATK dans une colonne, deux lignes de couleur (vert = PV, rouge = ATK) ; chaque en-tête trie sa valeur.
+    h('div', { class: 'field field-stat', title: `${t('field.hp')} / ${t('field.atk')}` },
+      h('span', { class: 'two-heads' }, h('span', { class: 'c-hp' }, sortHead('hp', t('short.hp'))), h('span', { class: 'c-atk' }, sortHead('atk', t('short.atk')))),
+      h('span', { class: 'stat-pair' }, hpOut, atkOut)),
     // Lien : palier suivant / reste jusqu'au lien 10, + barre de progression.
     h('div', { class: 'field field-bond', title: t('chaldea.bondHead') },
       h('span', { class: 'two-heads' }, sortHead('bondNext', t('short.bondNext')), sortHead('bondTo10', t('short.bondTo10'))),
@@ -106,7 +106,10 @@ export function render(root, ctx) {
     const owned = new Set(Object.keys(ctx.state.collection.servants));
     // Valeurs de tri : unité de la collection + ATK / PV calculés.
     const units = {};
-    for (const [id, u] of Object.entries(ctx.state.collection.servants)) units[id] = { ...u, ...(growth ? unitStats(growth[id], u) : null) };
+    const tiers = ctx.state.tiers || {};
+    for (const [id, u] of Object.entries(ctx.state.collection.servants)) {
+      units[id] = { ...u, ...(growth ? unitStats(growth[id], u) : null), tierAm: tierValue(tiers[id]?.am), tierGg: tierValue(tiers[id]?.gg) };
+    }
     const list = sortServants(filterFou(filterServants(ctx.state.servants, { ...prefs, status: 'owned', owned }), units, prefs.fou), prefs.sort, units);
     results.replaceChildren(h('p', { class: 'grid-count', text: `${ctx.t('grid.count', { n: list.length })} · ${ctx.t('chaldea.sortHint')}` }));
     if (!list.length) { results.append(h('p', { class: 'empty', text: ctx.t('chaldea.empty') })); return; }
