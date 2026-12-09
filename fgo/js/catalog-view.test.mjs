@@ -221,3 +221,18 @@ test('bondInfo : palier suivant, reste jusqu au lien 10, tri croissant par défa
   assert.equal(unitStats({ atk: [1], hp: [1], bond: curve }, { level: 1, bond: 9 }).bondNext, 370000);
   assert.equal(parseSort('bondNext').dir, 'asc');
 });
+
+test('filterFou : bornes min / max incluses, vides ignorées, comptées dans les filtres actifs', async () => {
+  const { filterFou, normFouRange, activeFilterCount } = await import('./catalog-view.mjs');
+  const list = [{ id: 1 }, { id: 2 }, { id: 3 }];
+  const units = { 1: { atkFou: 2000, hpFou: 2000 }, 2: { atkFou: 1000, hpFou: 0 }, 3: {} };
+  const ids = (r) => filterFou(list, units, r).map((s) => s.id);
+  assert.deepEqual(ids({}), [1, 2, 3]);
+  assert.deepEqual(ids({ atkFou: { min: 1000 } }), [1, 2]);
+  assert.deepEqual(ids({ atkFou: { max: 1000 } }), [2, 3]);
+  assert.deepEqual(ids({ atkFou: { min: 1000 }, hpFou: { max: 1000 } }), [2]);
+  assert.deepEqual(ids({ hpFou: { min: '', max: '' } }), [1, 2, 3]);
+  assert.deepEqual(normFouRange({ atkFou: { min: '500' } }).atkFou, { min: 500, max: null });
+  const base = { query: '', filters: {}, traits: [], naOnly: true };
+  assert.equal(activeFilterCount({ ...base, fou: { atkFou: { min: 1000, max: 2000 }, hpFou: {} } }), 2);
+});

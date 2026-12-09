@@ -4,7 +4,7 @@
 import { h, selectEl } from './dom.mjs';
 import {
   CHIP_FACETS, SELECT_FACETS, SORTS, DEFAULT_DIR, facetOptions, labelKey, classIconUrl, selectedValues, toggleValue,
-  parseSort, traitLabel, traitOptions, activeFilterCount } from '../catalog-view.mjs';
+  parseSort, traitLabel, traitOptions, activeFilterCount, FOU_FIELDS, normFouRange } from '../catalog-view.mjs';
 
 const STATUSES = ['all', 'owned', 'missing', 'wanted'];
 
@@ -92,7 +92,24 @@ function traitPicker(ctx, prefs, pool, onChange) {
 }
 
 // onChange(false) : relancer le filtrage ; onChange(true) : reconstruire toute la vue (réinitialisation).
-export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS } = {}, onChange0) {
+// Plages de Fou ATK / PV : « ≥ [min] ≤ [max] » (Ma Chaldéa).
+function fouRanges(ctx, prefs, onChange) {
+  const { t } = ctx;
+  prefs.fou = normFouRange(prefs.fou);
+  const box = h('div', { class: 'fou-ranges' });
+  for (const f of FOU_FIELDS) {
+    const inp = (side) => {
+      const i = h('input', { type: 'number', class: 'num-in fou-in', min: 0, max: 3000, step: 10, placeholder: t(`filter.${side}`), 'aria-label': `${t(`field.${f}`)} ${t(`filter.${side}`)}` });
+      i.value = prefs.fou[f][side] ?? '';
+      i.addEventListener('change', () => { prefs.fou = normFouRange({ ...prefs.fou, [f]: { ...prefs.fou[f], [side]: i.value } }); onChange(false); });
+      return i;
+    };
+    box.append(h('span', { class: 'fou-range' }, h('strong', { text: t(`field.${f}`) }), ' ≥ ', inp('min'), ' ≤ ', inp('max')));
+  }
+  return box;
+}
+
+export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS, fouRange = false } = {}, onChange0) {
   const { t } = ctx;
   const wrap = h('section', { class: 'controls' });
   // Bouton « ↺ Réinitialiser (n) » dans la barre du haut, visible seulement si un filtre est actif.
@@ -101,6 +118,7 @@ export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS }
     onclick: () => {
       Object.assign(prefs, { query: '', filters: {}, traits: [], naOnly: true, sort: 'id-desc' });
       if (showStatus) prefs.status = 'all';
+      if (fouRange) prefs.fou = normFouRange(null);
       onChange0(true);
     },
   });
@@ -156,6 +174,7 @@ export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS }
       prefs.naOnly ? 'na' : 'all', (v) => { prefs.naOnly = v !== 'all'; onChange(false); }, { 'aria-label': t('filter.server') }),
   );
   panel.append(selects);
+  if (fouRange) panel.append(h('p', { class: 'chip-legend', text: t('filter.fou') }), fouRanges(ctx, prefs, onChange));
   wrap.append(panel);
   return wrap;
 }

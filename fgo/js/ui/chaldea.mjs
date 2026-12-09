@@ -1,7 +1,7 @@
 // fgo/js/ui/chaldea.mjs - onglet Ma Chaldéa : servants possédés, édition rapide en ligne.
 import { h, portrait, numberInput, boundsOf, quickFill, stars } from './dom.mjs';
 import { filterBar } from './filters.mjs';
-import { filterServants, sortServants, parseSort, CHALDEA_SORTS, DEFAULT_DIR, classIconUrl, unitStats } from '../catalog-view.mjs';
+import { filterServants, sortServants, parseSort, CHALDEA_SORTS, DEFAULT_DIR, classIconUrl, unitStats, filterFou } from '../catalog-view.mjs';
 
 // Courbes ATK / PV (data/servant-stats.json, ~600 Ko), chargées à la première ouverture de l'onglet.
 let growthP = null;
@@ -107,7 +107,7 @@ export function render(root, ctx) {
     // Valeurs de tri : unité de la collection + ATK / PV calculés.
     const units = {};
     for (const [id, u] of Object.entries(ctx.state.collection.servants)) units[id] = { ...u, ...(growth ? unitStats(growth[id], u) : null) };
-    const list = sortServants(filterServants(ctx.state.servants, { ...prefs, status: 'owned', owned }), prefs.sort, units);
+    const list = sortServants(filterFou(filterServants(ctx.state.servants, { ...prefs, status: 'owned', owned }), units, prefs.fou), prefs.sort, units);
     results.replaceChildren(h('p', { class: 'grid-count', text: `${ctx.t('grid.count', { n: list.length })} · ${ctx.t('chaldea.sortHint')}` }));
     if (!list.length) { results.append(h('p', { class: 'empty', text: ctx.t('chaldea.empty') })); return; }
     results.append(...list.map((s) => row(s, ctx, sortHead)));
@@ -127,7 +127,7 @@ export function render(root, ctx) {
       },
     }, label, on ? (cur.dir === 'asc' ? ' ↑' : ' ↓') : '');
   };
-  root.append(filterBar(ctx, prefs, ctx.state.servants, { showStatus: false, sorts: CHALDEA_SORTS }, onChange), results);
+  root.append(filterBar(ctx, prefs, ctx.state.servants, { showStatus: false, sorts: CHALDEA_SORTS, fouRange: true }, onChange), results);
   draw();
   if (!growth) loadGrowth().then(() => { if (results.isConnected) draw(); });
 }

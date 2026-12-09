@@ -178,6 +178,29 @@ export function ceRelease(ce, lagDays, todayIso) {
   return { jp, na: { date: est, approx: true, estimate: true, passed: est < todayIso.slice(0, 10) } };
 }
 
+// Plages de Fou (Ma Chaldéa) : { atkFou: { min, max }, hpFou: { min, max } }, bornes incluses, null = libre.
+export const FOU_FIELDS = ['atkFou', 'hpFou'];
+const bound = (v) => (v === null || v === undefined || v === '' || !Number.isFinite(Number(v)) ? null : Number(v));
+export function normFouRange(r) {
+  const o = r && typeof r === 'object' ? r : {};
+  return Object.fromEntries(FOU_FIELDS.map((f) => [f, { min: bound(o[f]?.min), max: bound(o[f]?.max) }]));
+}
+export function fouRangeCount(r) {
+  const n = normFouRange(r);
+  return FOU_FIELDS.reduce((c, f) => c + (n[f].min != null) + (n[f].max != null), 0);
+}
+export function filterFou(list, units, r) {
+  const n = normFouRange(r);
+  if (!fouRangeCount(n)) return list;
+  return list.filter((s) => {
+    const u = units[String(s.id)] || {};
+    return FOU_FIELDS.every((f) => {
+      const v = u[f] || 0;
+      return (n[f].min == null || v >= n[f].min) && (n[f].max == null || v <= n[f].max);
+    });
+  });
+}
+
 // Nombre de filtres actifs (pour le bouton « Réinitialiser (n) ») ; le tri n'en est pas un.
 export function activeFilterCount(prefs, { showStatus = true } = {}) {
   let n = 0;
@@ -186,6 +209,7 @@ export function activeFilterCount(prefs, { showStatus = true } = {}) {
   n += (prefs.traits || []).length;
   if (prefs.naOnly === false) n += 1;
   if (showStatus && prefs.status && prefs.status !== 'all') n += 1;
+  if (prefs.fou) n += fouRangeCount(prefs.fou);
   return n;
 }
 export function activeCeFilterCount(prefs) {

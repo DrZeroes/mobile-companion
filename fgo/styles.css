@@ -202,3 +202,7 @@
 .chaldea-row .field-stat { width: 3.9rem; }
 .chaldea-row .field-bond { width: 3.9rem; }
 .field-bond .bond-bar { margin-top: .15rem; }
+/* Ma Chaldéa : filtres de plage Fou */
+.fou-ranges { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.fou-range { display: inline-flex; align-items: center; gap: .3rem; }
+.fou-in { width: 5rem; }

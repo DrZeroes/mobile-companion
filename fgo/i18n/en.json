@@ -302,5 +302,8 @@
   "chaldea.bondNextHelp": "Bond points to reach bond {n}: {pts} (from the start of the current level)",
   "chaldea.bondTo10Help": "Left until bond 10 (bond CE): at most {pts} points",
   "chaldea.bondBarHelp": "Bond {n}: {pct}% towards the next milestone (bond 10, then 15)",
-  "chaldea.bondHead": "Bond points: +1 = for the next level, →10 = left until bond 10 (bond CE). Counted from the start of the current level."
+  "chaldea.bondHead": "Bond points: +1 = for the next level, →10 = left until bond 10 (bond CE). Counted from the start of the current level.",
+  "filter.fou": "Fou enhancements",
+  "filter.min": "min",
+  "filter.max": "max"
 }
