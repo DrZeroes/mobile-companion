@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseAppMedia, parseGameGuide, matchAppMedia, matchGameGuide, mergeRanks } from './tierlists.mjs';
+import { parseAppMedia, parseGamePress, matchAppMedia, matchGamePress, mergeRanks } from './tierlists.mjs';
 
 const li = (rarity, cls, card, alt) => `<li  data-rarity="${rarity}" data-class_2="${cls}" data-card="${card}" data-disp="1"><a href="/x"><img loading="lazy" src="/i.webp" alt="${alt}_アイコン" width="45"></a></li>`;
 const AM = `<tr><th class="servant_rank" data-val="SSS">SSSランク</th></tr><tr><td><ul>${li(5, 'セイバー', 'BBAAQ', 'アルトリア')}</ul></td></tr>
@@ -32,17 +32,18 @@ test('matchAppMedia : surnoms (キャストリア, セイバーオルタ) via cl
   assert.deepEqual(unmatched, ['水着スカディ']);
 });
 
-test('parseGameGuide + matchGameGuide : homonymes par suffixe de classe, version d origine, alias NA, entités HTML', () => {
-  const row = (r, names) => `<div class="tier-row"><div class="tier-label w-14" style="x">${r}</div><div class="tier-items grid">${names.map((n) => `<img src="a.webp" alt="${n}"/>`).join('')}</div></div>`;
-  const html = row('S', ['Altria Caster', 'Gilgamesh (Caster)']) + row('A', ['Gilgamesh', 'Baobhan Sith', 'Unknown Hero &amp; Co']);
-  const e = parseGameGuide(html);
-  assert.deepEqual(e.map((x) => x.rank + ':' + x.name), ['S:Altria Caster', 'S:Gilgamesh (Caster)', 'A:Gilgamesh', 'A:Baobhan Sith', 'A:Unknown Hero & Co']);
-  const { ranks, unmatched } = matchGameGuide(e, servants);
-  assert.equal(ranks.get(284), 'S', 'homonyme : celui sorti en NA');
-  assert.equal(ranks.get(386), undefined);
-  assert.equal(ranks.get(145), 'S');
-  assert.equal(ranks.get(12), 'A');
-  assert.equal(ranks.get(311), 'A');
-  assert.deepEqual(unmatched, ['Unknown Hero & Co']);
-  assert.deepEqual(mergeRanks(new Map([[2, 'S']]), new Map([[2, 'A'], [12, 'B']])), { 2: { am: 'S', gg: 'A' }, 12: { gg: 'B' } });
+test('parseGamePress + matchGamePress : rang courant, numéro de collection tiré de l icône, numéro inconnu mis de côté', () => {
+  const head = (r) => `<div class="bg-white text-sm px-2  tablet:w-20
+                        rounded-lg p-1 flex items-center justify-center font-bold">${r}</div>`;
+  const card = (slug, icon) => `<div><a class="relative flex" data-discover="true" href="/c/servants/${slug}"><img loading="lazy" class="w-20" width="132" src="https://img.gamepress.gg/grandorder/${icon}_Icon.png?width=132&amp;height=144"/></a></div>`;
+  const html = head('EX') + card('altria-caster', '284_Altria_Caster') + head('EX-') + card('altria-pendragon', '002_Altria_Pendragon')
+    + head('B+') + card('baobhan-sith', '311_Baobhan_Sith') + card('nobody', '999_Nobody');
+  const e = parseGamePress(html);
+  assert.deepEqual(e.map((x) => `${x.rank}:${x.id}`), ['EX:284', 'EX-:2', 'B+:311', 'B+:999']);
+  const { ranks, unmatched } = matchGamePress(e, servants);
+  assert.equal(ranks.get(284), 'EX');
+  assert.equal(ranks.get(2), 'EX-');
+  assert.equal(ranks.get(311), 'B+');
+  assert.deepEqual(unmatched, ['nobody']);
+  assert.deepEqual(mergeRanks(new Map([[2, 'S']]), new Map([[2, 'A'], [12, 'B']])), { 2: { am: 'S', gp: 'A' }, 12: { gp: 'B' } });
 });

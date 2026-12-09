@@ -244,7 +244,7 @@ test('tierValue : ordre SSS → D, inconnu = null ; tri par rang du meilleur au 
   assert.equal(tierValue('?'), null);
   assert.equal(parseSort('tierAm').dir, 'asc');
   const list = [{ id: 1 }, { id: 2 }, { id: 3 }];
-  assert.deepEqual(sortServants(list, 'tierGg-asc', { 1: { tierGg: tierValue('B') }, 2: { tierGg: tierValue('S') }, 3: {} }).map((s) => s.id), [2, 1, 3]);
+  assert.deepEqual(sortServants(list, 'tierGp-asc', { 1: { tierGp: tierValue('B') }, 2: { tierGp: tierValue('S') }, 3: {} }).map((s) => s.id), [2, 1, 3]);
 });
 
 test('tri multiple : parseSorts, nextSort (clic / Maj+clic), départage par le 2e critère', async () => {

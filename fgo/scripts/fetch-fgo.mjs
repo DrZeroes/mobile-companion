@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { fetchExport } from './lib/atlas.mjs';
 import { fetchRoadmap, WIKI } from './lib/fandom.mjs';
 import { ceDetails, svtIdMap, eventAnchors, shopAnchors, dataTimes, releaseDates, mergeMin } from './lib/ce-details.mjs';
-import { fetchTierlists, mergeRanks, APPMEDIA_URL, GAMEGUIDE_URL } from './lib/tierlists.mjs';
+import { fetchTierlists, mergeRanks, APPMEDIA_URL, GAMEPRESS_URL } from './lib/tierlists.mjs';
 import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, statsMap } from './lib/normalize.mjs';
 
 export const EXPORTS = {
@@ -196,7 +196,7 @@ export async function run({
     const banners = bannerList(summons, since);
     await writeFile(new URL('banners.json', outDir), `${JSON.stringify({ generatedAt, source: SUMMONS_URL, count: banners.length, banners }, null, 2)}\n`, 'utf8');
   }
-  // Tier lists (AppMedia JP, game.guide EN) : une source en échec ou trop peu reconnue garde ses rangs précédents.
+  // Tier lists (AppMedia JP, GamePress EN) : une source en échec ou trop peu reconnue garde ses rangs précédents.
   const tl = await (loadTierlists || ((list) => fetchTierlists({ fetchImpl, servants: list, warn })))(servants).catch((err) => { warn(`[fetch-fgo] tier lists indisponibles (${err.message})`); return null; });
   if (tl) {
     const tlUrl = new URL('tierlists.json', outDir);
@@ -204,15 +204,15 @@ export async function run({
     const prevOf = (k) => new Map(Object.entries(prev?.ranks || {}).filter(([, r]) => r[k]).map(([id, r]) => [Number(id), r[k]]));
     const ok = (x) => x && x.ranks.size >= 100;
     if (tl.am && !ok(tl.am)) warn(`[fetch-fgo] AppMedia : seulement ${tl.am.ranks.size} servants reconnus — rangs précédents gardés`);
-    if (tl.gg && !ok(tl.gg)) warn(`[fetch-fgo] game.guide : seulement ${tl.gg.ranks.size} servants reconnus — rangs précédents gardés`);
+    if (tl.gp && !ok(tl.gp)) warn(`[fetch-fgo] GamePress : seulement ${tl.gp.ranks.size} servants reconnus — rangs précédents gardés`);
     const am = ok(tl.am) ? tl.am.ranks : prevOf('am');
-    const gg = ok(tl.gg) ? tl.gg.ranks : prevOf('gg');
-    if (am.size || gg.size) {
+    const gp = ok(tl.gp) ? tl.gp.ranks : prevOf('gp');
+    if (am.size || gp.size) {
       const out = {
         generatedAt,
-        sources: { am: APPMEDIA_URL, gg: GAMEGUIDE_URL },
-        unmatched: { am: ok(tl.am) ? tl.am.unmatched : prev?.unmatched?.am ?? [], gg: ok(tl.gg) ? tl.gg.unmatched : prev?.unmatched?.gg ?? [] },
-        ranks: mergeRanks(am, gg),
+        sources: { am: APPMEDIA_URL, gp: GAMEPRESS_URL },
+        unmatched: { am: ok(tl.am) ? tl.am.unmatched : prev?.unmatched?.am ?? [], gp: ok(tl.gp) ? tl.gp.unmatched : prev?.unmatched?.gp ?? [] },
+        ranks: mergeRanks(am, gp),
       };
       await writeFile(tlUrl, `${JSON.stringify(out, null, 1)}\n`, 'utf8');
     }
