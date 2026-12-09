@@ -119,26 +119,54 @@ export function bondInfo(curve, level) {
 }
 export const DEFAULT_DIR = { id: 'desc', name: 'asc', rarity: 'desc', ...Object.fromEntries(UNIT_SORTS.map((k) => [k, 'desc'])), bondNext: 'asc', bondTo10: 'asc', tierAm: 'asc', tierGg: 'asc' };
 
-export function parseSort(sort) {
-  const [key, dir] = String(sort || '').split('-');
-  if (!SORT_KEYS[key] && !UNIT_SORTS.includes(key)) return { key: 'id', dir: 'desc' };
+// Tri multiple façon Excel : « clé-sens,clé-sens,… » (1er critère, puis départage par le 2e, etc. ; 3 au plus).
+export const MAX_SORTS = 3;
+const parseOne = (part) => {
+  const [key, dir] = String(part || '').trim().split('-');
+  if (!SORT_KEYS[key] && !UNIT_SORTS.includes(key)) return null;
   return { key, dir: dir === 'asc' || dir === 'desc' ? dir : DEFAULT_DIR[key] };
+};
+export function parseSorts(sort) {
+  const out = [];
+  for (const p of String(sort || '').split(',')) { const s = parseOne(p); if (s && !out.some((o) => o.key === s.key)) out.push(s); }
+  return out.length ? out.slice(0, MAX_SORTS) : [{ key: 'id', dir: 'desc' }];
+}
+export function parseSort(sort) { return parseSorts(sort)[0]; }
+const joinSorts = (list) => list.map((s) => `${s.key}-${s.dir}`).join(',');
+
+// Clic sur un critère : seul → inverse le sens s'il était déjà le seul critère, sinon le remplace par ce critère ;
+// additif (Maj + clic) → ajoute le critère à la fin, ou inverse son sens s'il y est déjà.
+export function nextSort(sort, key, additive = false) {
+  const cur = parseSorts(sort);
+  const flip = (d) => (d === 'asc' ? 'desc' : 'asc');
+  if (!additive) return cur.length === 1 && cur[0].key === key ? `${key}-${flip(cur[0].dir)}` : `${key}-${DEFAULT_DIR[key]}`;
+  const i = cur.findIndex((s) => s.key === key);
+  if (i >= 0) return joinSorts(cur.map((s, j) => (j === i ? { ...s, dir: flip(s.dir) } : s)));
+  return joinSorts([...cur, { key, dir: DEFAULT_DIR[key] }].slice(-MAX_SORTS));
+}
+// Position (1, 2, 3) et sens d'un critère dans le tri courant, ou null.
+export function sortRank(sort, key) {
+  const cur = parseSorts(sort);
+  const i = cur.findIndex((s) => s.key === key);
+  return i < 0 ? null : { pos: i + 1, dir: cur[i].dir, multi: cur.length > 1 };
 }
 
 // units : { [id]: servant de la collection } pour les tris UNIT_SORTS ; valeur absente → toujours en fin de liste.
 export function sortServants(list, sort = 'id-desc', units = {}) {
-  const { key, dir } = parseSort(sort);
-  const sign = dir === 'asc' ? 1 : -1;
-  if (UNIT_SORTS.includes(key)) {
+  const crit = parseSorts(sort).map(({ key, dir }) => {
+    const sign = dir === 'asc' ? 1 : -1;
+    if (!UNIT_SORTS.includes(key)) return (a, b) => sign * SORT_KEYS[key](a, b);
     const v = (s) => units[String(s.id)]?.[key] ?? null;
-    return list.slice().sort((a, b) => {
+    return (a, b) => {
       const x = v(a); const y = v(b);
-      if (x == null || y == null) return (x == null) - (y == null) || b.id - a.id;
-      const c = typeof x === 'string' ? x.localeCompare(y) : x - y;
-      return sign * c || b.id - a.id;
-    });
-  }
-  return list.slice().sort((a, b) => sign * SORT_KEYS[key](a, b) || sign * (a.id - b.id));
+      if (x == null || y == null) return (x == null) - (y == null); // valeur absente → en fin de liste
+      return sign * (typeof x === 'string' ? x.localeCompare(y) : x - y);
+    };
+  });
+  // départage final par n° : dans le sens du 1er critère (N°, nom, rareté), décroissant pour les colonnes de Ma Chaldéa
+  const first = parseSort(sort);
+  const tie = !UNIT_SORTS.includes(first.key) && first.dir === 'asc' ? (x, y) => x.id - y.id : (x, y) => y.id - x.id;
+  return list.slice().sort((a, b) => { for (const c of crit) { const r = c(a, b); if (r) return r; } return tie(a, b); });
 }
 
 // Libellé lisible d'un trait Atlas (camelCase → mots) et liste des traits présents, par fréquence.

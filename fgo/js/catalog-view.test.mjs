@@ -246,3 +246,23 @@ test('tierValue : ordre SSS → D, inconnu = null ; tri par rang du meilleur au 
   const list = [{ id: 1 }, { id: 2 }, { id: 3 }];
   assert.deepEqual(sortServants(list, 'tierGg-asc', { 1: { tierGg: tierValue('B') }, 2: { tierGg: tierValue('S') }, 3: {} }).map((s) => s.id), [2, 1, 3]);
 });
+
+test('tri multiple : parseSorts, nextSort (clic / Maj+clic), départage par le 2e critère', async () => {
+  const { parseSorts, nextSort, sortRank, sortServants } = await import('./catalog-view.mjs');
+  assert.deepEqual(parseSorts('rarity-desc,name-asc,bogus,rarity-asc'), [{ key: 'rarity', dir: 'desc' }, { key: 'name', dir: 'asc' }]);
+  assert.deepEqual(parseSorts(''), [{ key: 'id', dir: 'desc' }]);
+  assert.equal(nextSort('id-desc', 'name'), 'name-asc');
+  assert.equal(nextSort('name-asc', 'name'), 'name-desc');
+  assert.equal(nextSort('rarity-desc,name-asc', 'rarity'), 'rarity-desc', 'clic simple : remplace le tri multiple');
+  assert.equal(nextSort('rarity-desc', 'name', true), 'rarity-desc,name-asc');
+  assert.equal(nextSort('rarity-desc,name-asc', 'name', true), 'rarity-desc,name-desc');
+  assert.equal(nextSort('a-x,rarity-desc,name-asc,level-desc'.replace('a-x,', ''), 'bond', true), 'name-asc,level-desc,bond-desc', '3 critères au plus');
+  assert.deepEqual(sortRank('rarity-desc,name-asc', 'name'), { pos: 2, dir: 'asc', multi: true });
+  assert.equal(sortRank('rarity-desc', 'name'), null);
+  const list = [{ id: 1, name: 'Bea', rarity: 5 }, { id: 2, name: 'Ann', rarity: 4 }, { id: 3, name: 'Ann', rarity: 5 }];
+  assert.deepEqual(sortServants(list, 'rarity-desc,name-asc').map((s) => s.id), [3, 1, 2]);
+  assert.deepEqual(sortServants(list, 'name-asc,rarity-asc').map((s) => s.id), [2, 3, 1]);
+  const units = { 1: { level: 90 }, 2: { level: 90 }, 3: { level: 80 } };
+  assert.deepEqual(sortServants(list, 'level-desc,name-asc', units).map((s) => s.id), [2, 1, 3]);
+  assert.deepEqual(sortServants(list, 'id-asc').map((s) => s.id), [1, 2, 3]);
+});

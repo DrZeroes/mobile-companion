@@ -4,7 +4,7 @@
 import { h, selectEl } from './dom.mjs';
 import {
   CHIP_FACETS, SELECT_FACETS, SORTS, DEFAULT_DIR, facetOptions, labelKey, classIconUrl, selectedValues, toggleValue,
-  parseSort, traitLabel, traitOptions, activeFilterCount, FOU_FIELDS, normFouRange } from '../catalog-view.mjs';
+  parseSort, nextSort, sortRank, traitLabel, traitOptions, activeFilterCount, FOU_FIELDS, normFouRange } from '../catalog-view.mjs';
 
 const STATUSES = ['all', 'owned', 'missing', 'wanted'];
 
@@ -23,7 +23,7 @@ function segmented(items, current, onPick, label) {
   for (const it of items) {
     const b = h('button', { type: 'button', class: 'seg-btn', 'aria-pressed': String(it.value === current) },
       h('span', { text: it.label }), it.extra || null);
-    b.addEventListener('click', () => onPick(it.value, b));
+    b.addEventListener('click', (e) => onPick(it.value, b, e));
     group.append(b);
   }
   return group;
@@ -44,11 +44,11 @@ function sortControl(ctx, prefs, onChange, sorts = SORTS) {
   const { t } = ctx;
   const arrows = new Map();
   const sync = () => {
-    const { key, dir } = parseSort(prefs.sort);
     for (const k of sorts) {
-      const arrow = arrows.get(k); // la flèche est dans son bouton
-      arrow.textContent = k === key ? (dir === 'asc' ? ' ↑' : ' ↓') : '';
-      arrow.parentNode?.setAttribute('aria-pressed', String(k === key));
+      const arrow = arrows.get(k); // la flèche est dans son bouton ; « 1↓ 2↑ » en tri multiple
+      const r = sortRank(prefs.sort, k);
+      arrow.textContent = r ? ` ${r.multi ? r.pos : ''}${r.dir === 'asc' ? '↑' : '↓'}` : '';
+      arrow.parentNode?.setAttribute('aria-pressed', String(!!r));
     }
   };
   const items = sorts.map((k) => {
@@ -56,13 +56,12 @@ function sortControl(ctx, prefs, onChange, sorts = SORTS) {
     arrows.set(k, arrow);
     return { value: k, label: t(`sort.${k}`), extra: arrow };
   });
-  const group = segmented(items, parseSort(prefs.sort).key, (k) => {
-    const cur = parseSort(prefs.sort);
-    const dir = cur.key === k ? (cur.dir === 'asc' ? 'desc' : 'asc') : DEFAULT_DIR[k];
-    prefs.sort = `${k}-${dir}`;
+  const group = segmented(items, parseSort(prefs.sort).key, (k, _b, e) => {
+    prefs.sort = nextSort(prefs.sort, k, !!e?.shiftKey);
     sync();
     onChange(false);
   }, t('filter.sort'));
+  group.title = t('filter.sortHelp');
   group.classList.add('sort-group');
   sync();
   return group;

@@ -296,7 +296,7 @@
   "short.hp": "HP",
   "field.atk": "ATK (level + Fou, without CE)",
   "field.hp": "HP (level + Fou, without CE)",
-  "chaldea.sortHint": "Click a column header to sort",
+  "chaldea.sortHint": "Click a header to sort, Shift + click to add a 2nd criterion",
   "short.bondNext": "+1",
   "short.bondTo10": "→10",
   "chaldea.bondNextHelp": "Bond points to reach bond {n}: {pts} (from the start of the current level)",
@@ -312,5 +312,6 @@
   "tier.gg": "EN",
   "tier.amHelp": "AppMedia tier list (JP server): {r}",
   "tier.ggHelp": "game.guide tier list (English, median of 6 tier lists): {r}",
-  "detail.tiers": "Tier lists"
+  "detail.tiers": "Tier lists",
+  "filter.sortHelp": "Click: sort · Shift + click: add a tie-break sort"
 }

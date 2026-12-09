@@ -1,7 +1,7 @@
 // fgo/js/ui/chaldea.mjs - onglet Ma Chaldéa : servants possédés, édition rapide en ligne.
 import { h, portrait, numberInput, boundsOf, quickFill, stars, tierBadges } from './dom.mjs';
 import { filterBar } from './filters.mjs';
-import { filterServants, sortServants, parseSort, CHALDEA_SORTS, DEFAULT_DIR, classIconUrl, unitStats, filterFou, tierValue } from '../catalog-view.mjs';
+import { filterServants, sortServants, nextSort, sortRank, CHALDEA_SORTS, classIconUrl, unitStats, filterFou, tierValue } from '../catalog-view.mjs';
 
 // Courbes ATK / PV (data/servant-stats.json, ~600 Ko), chargées à la première ouverture de l'onglet.
 let growthP = null;
@@ -117,18 +117,18 @@ export function render(root, ctx) {
   };
   const onChange = (full) => { ctx.savePrefs(); if (full) ctx.rerender(); else draw(); };
   // En-têtes de colonne cliquables : 1er clic = décroissant, 2e = croissant (flèche sur la colonne triée).
+  // Clic = trier sur cette colonne ; Maj + clic = l'ajouter comme critère suivant (« 1↓ 2↑ »).
   const sortHead = (key, label) => {
-    const cur = parseSort(prefs.sort);
-    const on = cur.key === key;
+    const r = sortRank(prefs.sort, key);
     return h('button', {
-      type: 'button', class: `col-sort${on ? ' is-on' : ''}`, title: ctx.t('filter.sort'),
+      type: 'button', class: `col-sort${r ? ' is-on' : ''}`, title: ctx.t('filter.sortHelp'),
       onclick: (e) => {
         e.preventDefault();
-        prefs.sort = `${key}-${on ? (cur.dir === 'asc' ? 'desc' : 'asc') : DEFAULT_DIR[key]}`;
+        prefs.sort = nextSort(prefs.sort, key, e.shiftKey);
         ctx.rerender(); // la barre de tri en haut suit aussi
         ctx.savePrefs();
       },
-    }, label, on ? (cur.dir === 'asc' ? ' ↑' : ' ↓') : '');
+    }, label, r ? ` ${r.multi ? r.pos : ''}${r.dir === 'asc' ? '↑' : '↓'}` : '');
   };
   root.append(filterBar(ctx, prefs, ctx.state.servants, { showStatus: false, sorts: CHALDEA_SORTS, fouRange: true }, onChange), results);
   draw();
