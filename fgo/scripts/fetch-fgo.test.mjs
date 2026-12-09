@@ -18,7 +18,7 @@ const fetchImpl = async (url) => {
 const tmpDir = async () => pathToFileURL(`${await mkdtemp(path.join(os.tmpdir(), 'fgo-'))}${path.sep}`);
 const base = (outDir, extra = {}) => ({
   fetchImpl, sleepImpl: async () => {}, now: () => new Date('2026-12-01T06:00:00Z'),
-  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, ...extra,
+  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, ...extra,
 });
 
 test('EXPORTS : les 4 exports Atlas', () => {
@@ -171,4 +171,18 @@ test('run : détails des CE fusionnés dans ces.json + ce-details.json ; échec 
   const c2 = JSON.parse(await readFile(new URL('ces.json', outDir), 'utf8'));
   assert.deepEqual(c2.ces.find((x) => x.id === 191).effects, ['npStart']);
   assert.match(warnings.join(' '), /détails des CE indisponibles/);
+});
+
+test('tier lists : écrit tierlists.json ; une source trop peu reconnue garde ses rangs précédents', async () => {
+  const outDir = await tmpDir();
+  const big = (rank) => new Map(Array.from({ length: 120 }, (_, i) => [i + 1, rank]));
+  await run(base(outDir, { loadTierlists: async () => ({ am: { ranks: big('S'), unmatched: ['x'] }, gg: { ranks: big('A'), unmatched: [] } }) }));
+  const first = JSON.parse(await readFile(new URL('tierlists.json', outDir), 'utf8'));
+  assert.deepEqual(first.ranks['1'], { am: 'S', gg: 'A' });
+  assert.deepEqual(first.unmatched.am, ['x']);
+  const warnings = [];
+  await run(base(outDir, { warn: (m) => warnings.push(m), loadTierlists: async () => ({ am: { ranks: new Map([[1, 'C']]), unmatched: [] }, gg: { ranks: big('B'), unmatched: [] } }) }));
+  const second = JSON.parse(await readFile(new URL('tierlists.json', outDir), 'utf8'));
+  assert.deepEqual(second.ranks['1'], { am: 'S', gg: 'B' }, 'AppMedia (1 seul reconnu) → rangs précédents');
+  assert.ok(warnings.some((w) => w.includes('AppMedia')));
 });

@@ -206,3 +206,18 @@
 .fou-ranges { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 .fou-range { display: inline-flex; align-items: center; gap: .3rem; }
 .fou-in { width: 5rem; }
+/* PV (vert) / ATK (rouge) */
+.c-hp, .c-hp .col-sort, .c-hp .col-sort.is-on { color: #2a9d55; }
+.c-atk, .c-atk .col-sort, .c-atk .col-sort.is-on { color: #d64545; }
+.stat-pair .stat-out + .stat-out { font-weight: 700; }
+.stat-pair .stat-out.c-hp, .stat-pair .stat-out.c-atk { font-weight: 700; }
+/* Tier lists : JP = AppMedia, EN = game.guide */
+.tier-badges { display: inline-flex; gap: .2rem; }
+.tier-badge { font-size: .68rem; font-weight: 700; padding: 0 .3rem; border-radius: 4px; line-height: 1.35; background: #8a8f98; color: #fff; white-space: nowrap; }
+.tier-SSS, .tier-SS { background: #b0306a; }
+.tier-S { background: #d64545; }
+.tier-Ap { background: #e07b2a; }
+.tier-A { background: #d9a400; color: #222; }
+.tier-B { background: #3f9a5a; }
+.tier-C, .tier-D { background: #8a8f98; }
+.tier-src { font-size: .8rem; }

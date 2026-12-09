@@ -296,7 +296,7 @@
   "short.hp": "PV",
   "field.atk": "ATK (niveau + Fou, sans CE)",
   "field.hp": "PV (niveau + Fou, sans CE)",
-  "chaldea.sortHint": "Clique sur un en-tête de colonne pour trier",
+  "chaldea.sortHint": "Clique sur un en-tête pour trier, Maj + clic pour ajouter un 2ᵉ critère",
   "short.bondNext": "+1",
   "short.bondTo10": "→10",
   "chaldea.bondNextHelp": "Points de lien pour passer au lien {n} : {pts} (depuis le début du niveau actuel)",
@@ -305,5 +305,13 @@
   "chaldea.bondHead": "Points de lien : +1 = pour le niveau suivant, →10 = restant jusqu'au lien 10 (CE de lien). Comptés depuis le début du niveau actuel.",
   "filter.fou": "Améliorations Fou",
   "filter.min": "min",
-  "filter.max": "max"
+  "filter.max": "max",
+  "sort.tierAm": "Tier JP",
+  "sort.tierGg": "Tier EN",
+  "tier.am": "JP",
+  "tier.gg": "EN",
+  "tier.amHelp": "Tier list AppMedia (serveur JP) : {r}",
+  "tier.ggHelp": "Tier list game.guide (anglais, synthèse de 6 tier lists) : {r}",
+  "detail.tiers": "Tier lists",
+  "filter.sortHelp": "Clic : trier · Maj + clic : ajouter un critère de tri (départage)"
 }
