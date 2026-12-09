@@ -1,5 +1,5 @@
 // fgo/js/ui/cards.mjs - carte servant (catalogue) et carte Craft Essence.
-import { h, portrait, stars, numberInput, lbSelect } from './dom.mjs';
+import { h, portrait, stars, numberInput, lbSelect, tierBadges } from './dom.mjs';
 import { addServant, removeServant, setWanted, setCe, addCe, removeCe } from '../collection.mjs';
 import { classIconUrl } from '../catalog-view.mjs';
 
@@ -19,7 +19,8 @@ export function servantCard(s, ctx) {
   el.append(
     h('div', { class: 'portrait-wrap' },
       portrait(s.image, s.name, cls.slice(0, 3)),
-      icon ? h('img', { class: 'class-icon', src: icon, alt: cls, title: cls, loading: 'lazy' }) : null),
+      icon ? h('img', { class: 'class-icon', src: icon, alt: cls, title: cls, loading: 'lazy' }) : null,
+      tierBadges(ctx.state.tiers?.[id], t)),
     h('span', { class: 'stars', text: stars(s.rarity) }),
     s.npTarget ? h('span', { class: 'np-target', text: t(`npTargetShort.${s.npTarget}`) }) : null,
     s.obtain?.length ? h('span', { class: 'obtain', text: s.obtain.map((o) => t(`obtain.${o}`)).join(' · ') }) : null,
