@@ -175,3 +175,14 @@ export function bannerList(summons, sinceSec) {
   }
   return out.sort((a, b) => a.startJP.localeCompare(b.startJP) || a.id.localeCompare(b.id));
 }
+
+// Courbes ATK / PV par niveau (Atlas atkGrowth / hpGrowth, index = niveau - 1, jusqu'au Nv 120).
+// Fichier à part (servant-stats.json), chargé seulement par Ma Chaldéa.
+export function statsMap(jp) {
+  const out = {};
+  for (const s of (jp || []).filter(isPlayableServant)) {
+    const ok = (a) => Array.isArray(a) && a.length && a.every(Number.isFinite);
+    if (ok(s.atkGrowth) && ok(s.hpGrowth)) out[s.collectionNo] = { atk: s.atkGrowth, hp: s.hpGrowth };
+  }
+  return out;
+}

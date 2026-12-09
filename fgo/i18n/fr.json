@@ -289,5 +289,12 @@
   "ceDetail.naOnly": "Exclusive au NA",
   "filter.resetN": "↺ Réinitialiser ({n})",
   "action.exportAi": "Exporter pour IA",
-  "action.exportAiHelp": "Fichier texte lisible (noms, classes, NP, skills, CE et effets) à donner à Gemini / ChatGPT pour demander une compo"
+  "action.exportAiHelp": "Fichier texte lisible (noms, classes, NP, skills, CE et effets) à donner à Gemini / ChatGPT pour demander une compo",
+  "short.atkFou": "Fou ATK",
+  "short.hpFou": "Fou PV",
+  "short.atk": "ATK",
+  "short.hp": "PV",
+  "field.atk": "ATK (niveau + Fou, sans CE)",
+  "field.hp": "PV (niveau + Fou, sans CE)",
+  "chaldea.sortHint": "Clique sur un en-tête de colonne pour trier"
 }

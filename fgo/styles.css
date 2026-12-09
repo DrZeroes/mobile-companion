@@ -180,3 +180,14 @@
 .row-sub { display: flex; align-items: center; gap: .3rem; font-size: .72rem; font-weight: 400; color: var(--muted); flex-wrap: wrap; }
 .row-class-icon { width: 1.05rem; height: 1.05rem; }
 .row-stars { color: #e0a800; letter-spacing: -.05em; }
+/* Ma Chaldéa : Fou, ATK / PV calculés, en-têtes triables visibles */
+.chaldea-row .field-atkFou, .chaldea-row .field-hpFou { width: 4.4rem; }
+.chaldea-row .field-stat { width: 4.2rem; }
+.stat-out { display: block; padding: .3rem 0; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-sort { text-decoration: underline dotted; text-underline-offset: 2px; }
+.col-sort.is-on { text-decoration: none; }
+@media (min-width: 1201px) { .chaldea-row { grid-template-columns: 11.5rem 1fr auto; } }
+.chaldea-row .fields.compact { flex-wrap: wrap; row-gap: .4rem; gap: .4rem; }
+.chaldea-row .field { width: 3.1rem; }
+.chaldea-row .field-atkFou, .chaldea-row .field-hpFou { width: 4.1rem; }
+.chaldea-row .field-stat { width: 3.9rem; }

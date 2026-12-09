@@ -90,7 +90,14 @@ const SORT_KEYS = {
   rarity: (a, b) => a.rarity - b.rarity,
 };
 // Tris sur les valeurs de la collection (colonnes de Ma Chaldéa + date d'invocation).
-export const UNIT_SORTS = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'date'];
+export const UNIT_SORTS = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'atkFou', 'hpFou', 'atk', 'hp', 'date'];
+
+// ATK / PV affichés en jeu (sans CE) : courbe du servant au niveau + Fou. growth = { atk: [], hp: [] } (index = niveau - 1).
+export function unitStats(growth, unit) {
+  if (!growth || !unit) return null;
+  const at = (arr) => arr[Math.min(arr.length, Math.max(1, unit.level || 1)) - 1];
+  return { atk: at(growth.atk) + (unit.atkFou || 0), hp: at(growth.hp) + (unit.hpFou || 0) };
+}
 export const DEFAULT_DIR = { id: 'desc', name: 'asc', rarity: 'desc', ...Object.fromEntries(UNIT_SORTS.map((k) => [k, 'desc'])) };
 
 export function parseSort(sort) {
