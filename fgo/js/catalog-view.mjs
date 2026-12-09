@@ -16,10 +16,11 @@ export const CE_TYPES = [
   'svtEquipChocolate', 'svtEquipExp', 'svtEquipManaExchange', 'unknown',
 ];
 export const SORTS = ['id', 'name', 'rarity']; // clés de tri (sens : DEFAULT_DIR, inversable)
-export const CHALDEA_SORTS = [...SORTS, 'date', 'tierAm', 'tierGg']; // + date d'invocation, rangs des tier lists
+export const CHALDEA_SORTS = [...SORTS, 'date', 'tierAm', 'tierGp']; // + date d'invocation, rangs des tier lists
 
-// Tier lists (data/tierlists.json) : AppMedia (JP) SSS → C, game.guide (EN) S → D. Valeur de tri : 0 = meilleur.
-export const TIER_ORDER = ['SSS', 'SS', 'S', 'A+', 'A', 'B', 'C', 'D'];
+// Tier lists (data/tierlists.json) : AppMedia (JP) SSS → C, GamePress (EN) EX → E. Valeur de tri : 0 = meilleur
+// (chaque tri ne compare que les rangs d'une même source : un ordre commun suffit).
+export const TIER_ORDER = ['SSS', 'SS', 'EX', 'EX-', 'S', 'A+', 'A', 'B+', 'B', 'C+', 'C', 'D+', 'D', 'E'];
 export const tierValue = (rank) => { const i = TIER_ORDER.indexOf(rank); return i < 0 ? null : i; };
 
 export const labelKey = (facet, value) => `${facet}.${value}`;
@@ -94,7 +95,7 @@ const SORT_KEYS = {
   rarity: (a, b) => a.rarity - b.rarity,
 };
 // Tris sur les valeurs de la collection (colonnes de Ma Chaldéa + date d'invocation).
-export const UNIT_SORTS = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'hpFou', 'atkFou', 'hp', 'atk', 'bondNext', 'bondTo10', 'tierAm', 'tierGg', 'date'];
+export const UNIT_SORTS = ['npLevel', 'level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5', 'bond', 'hpFou', 'atkFou', 'hp', 'atk', 'bondNext', 'bondTo10', 'tierAm', 'tierGp', 'date'];
 
 // ATK / PV affichés en jeu (sans CE) : courbe du servant au niveau + Fou. growth = { atk: [], hp: [] } (index = niveau - 1).
 export function unitStats(growth, unit) {
@@ -117,7 +118,7 @@ export function bondInfo(curve, level) {
     bondPct: level < 10 ? cum(level) / cum(10) : (max > 10 ? Math.min(1, (cum(level) - cum(10)) / (cum(max) - cum(10))) : 1),
   };
 }
-export const DEFAULT_DIR = { id: 'desc', name: 'asc', rarity: 'desc', ...Object.fromEntries(UNIT_SORTS.map((k) => [k, 'desc'])), bondNext: 'asc', bondTo10: 'asc', tierAm: 'asc', tierGg: 'asc' };
+export const DEFAULT_DIR = { id: 'desc', name: 'asc', rarity: 'desc', ...Object.fromEntries(UNIT_SORTS.map((k) => [k, 'desc'])), bondNext: 'asc', bondTo10: 'asc', tierAm: 'asc', tierGp: 'asc' };
 
 // Tri multiple façon Excel : « clé-sens,clé-sens,… » (1er critère, puis départage par le 2e, etc. ; 3 au plus).
 export const MAX_SORTS = 3;

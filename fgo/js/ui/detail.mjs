@@ -89,7 +89,7 @@ function draw(ctx) {
       h('dt', { text: t('detail.alignments') }), h('dd', { text: s.alignments.map((a) => t(`alignment.${a}`)).join(' · ') || '—' }),
       h('dt', { text: t('detail.tiers') }), h('dd', {}, tierBadges(ctx.state.tiers?.[s.id], t) || '—', ' ',
         h('a', { href: 'https://appmedia.jp/fategrandorder/1351236', target: '_blank', rel: 'noopener', class: 'tier-src', text: 'AppMedia' }), ' · ',
-        h('a', { href: 'https://www.game.guide/fate-grand-order-tier-list', target: '_blank', rel: 'noopener', class: 'tier-src', text: 'game.guide' })),
+        h('a', { href: 'https://grandorder.gamepress.gg/servant-tier-list', target: '_blank', rel: 'noopener', class: 'tier-src', text: 'GamePress' })),
       h('dt', { text: t('detail.np') }), h('dd', {
         text: s.npCard ? [t(`npCard.${s.npCard}`), s.npTarget ? t(`npTarget.${s.npTarget}`) : null].filter(Boolean).join(' · ') : '—',
       }),

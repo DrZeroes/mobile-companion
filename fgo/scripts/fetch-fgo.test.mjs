@@ -176,13 +176,13 @@ test('run : détails des CE fusionnés dans ces.json + ce-details.json ; échec 
 test('tier lists : écrit tierlists.json ; une source trop peu reconnue garde ses rangs précédents', async () => {
   const outDir = await tmpDir();
   const big = (rank) => new Map(Array.from({ length: 120 }, (_, i) => [i + 1, rank]));
-  await run(base(outDir, { loadTierlists: async () => ({ am: { ranks: big('S'), unmatched: ['x'] }, gg: { ranks: big('A'), unmatched: [] } }) }));
+  await run(base(outDir, { loadTierlists: async () => ({ am: { ranks: big('S'), unmatched: ['x'] }, gp: { ranks: big('A'), unmatched: [] } }) }));
   const first = JSON.parse(await readFile(new URL('tierlists.json', outDir), 'utf8'));
-  assert.deepEqual(first.ranks['1'], { am: 'S', gg: 'A' });
+  assert.deepEqual(first.ranks['1'], { am: 'S', gp: 'A' });
   assert.deepEqual(first.unmatched.am, ['x']);
   const warnings = [];
-  await run(base(outDir, { warn: (m) => warnings.push(m), loadTierlists: async () => ({ am: { ranks: new Map([[1, 'C']]), unmatched: [] }, gg: { ranks: big('B'), unmatched: [] } }) }));
+  await run(base(outDir, { warn: (m) => warnings.push(m), loadTierlists: async () => ({ am: { ranks: new Map([[1, 'C']]), unmatched: [] }, gp: { ranks: big('B'), unmatched: [] } }) }));
   const second = JSON.parse(await readFile(new URL('tierlists.json', outDir), 'utf8'));
-  assert.deepEqual(second.ranks['1'], { am: 'S', gg: 'B' }, 'AppMedia (1 seul reconnu) → rangs précédents');
+  assert.deepEqual(second.ranks['1'], { am: 'S', gp: 'B' }, 'AppMedia (1 seul reconnu) → rangs précédents');
   assert.ok(warnings.some((w) => w.includes('AppMedia')));
 });

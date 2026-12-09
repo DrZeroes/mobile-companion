@@ -108,7 +108,7 @@ export function render(root, ctx) {
     const units = {};
     const tiers = ctx.state.tiers || {};
     for (const [id, u] of Object.entries(ctx.state.collection.servants)) {
-      units[id] = { ...u, ...(growth ? unitStats(growth[id], u) : null), tierAm: tierValue(tiers[id]?.am), tierGg: tierValue(tiers[id]?.gg) };
+      units[id] = { ...u, ...(growth ? unitStats(growth[id], u) : null), tierAm: tierValue(tiers[id]?.am), tierGp: tierValue(tiers[id]?.gp) };
     }
     const list = sortServants(filterFou(filterServants(ctx.state.servants, { ...prefs, status: 'owned', owned }), units, prefs.fou), prefs.sort, units);
     results.replaceChildren(h('p', { class: 'grid-count', text: `${ctx.t('grid.count', { n: list.length })} · ${ctx.t('chaldea.sortHint')}` }));

@@ -13,7 +13,7 @@ export function render(root, ctx) {
     sec(t('about.tiers'), t('about.tiersBody', { date: state.tierDate || '—' })),
     h('p', { class: 'about' },
       h('a', { href: 'https://appmedia.jp/fategrandorder/1351236', target: '_blank', rel: 'noopener', text: 'AppMedia (JP)' }), ' · ',
-      h('a', { href: 'https://www.game.guide/fate-grand-order-tier-list', target: '_blank', rel: 'noopener', text: 'game.guide (EN)' })),
+      h('a', { href: 'https://grandorder.gamepress.gg/servant-tier-list', target: '_blank', rel: 'noopener', text: 'GamePress (EN)' })),
     sec(t('about.fategc'), t('about.fategcBody')),
     h('p', { class: 'about', text: t('about.obtainSource') }),
     h('p', { class: 'about', text: t('about.releaseNote', { days: state.meta.naLagDays ?? '—' }) }),
