@@ -4,6 +4,7 @@ export const GAMES = [
   { id: 'feh', path: 'feh/', lsKey: 'feh-collection-v1', field: 'owned', ready: true },
   { id: 'fgo', path: 'fgo/', lsKey: 'fgo-collection-v1', field: 'servants', ready: true },
   { id: 'ptcgp', path: 'ptcgp/', lsKey: 'ptcgp-collection-v1', field: 'cards', ready: true },
+  { id: 'pogo', path: 'pogo/', lsKey: 'pogo-collection-v1', field: 'dex', ready: true },
 ];
 
 export function ownedCount(raw, field) {
