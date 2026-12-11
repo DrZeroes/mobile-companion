@@ -94,10 +94,11 @@ export async function render(view, ctx) {
   // Panneau « Filtres ⇅ » : un bouton par extension (sélection multiple), comme la liste des cartes.
   const panel = h('details', { class: 'filter-panel', open: prefs.panelOpen === true });
   panel.addEventListener('toggle', () => { prefs.panelOpen = panel.open; ctx.savePrefs(); });
-  const setChips = h('div', { class: 'chip-group chip-set' }, codes.map((code) => {
+  // Même présentation que la liste des cartes : code seul, ordre des extensions (A1 → …), nom en info-bulle.
+  const chipCodes = state.sets.map((x) => x.code).filter((c) => codes.includes(c));
+  const setChips = h('div', { class: 'chip-group chip-set' }, chipCodes.map((code) => {
     const btn = h('button', { type: 'button', class: 'chip-btn', title: setName(code), 'aria-pressed': String(prefs.sets.includes(code)) },
-      h('span', { class: 'chip-top' }, h('strong', { text: code }), h('span', { class: 'chip-prog', text: (() => { const g = all.filter(({ m }) => m.set === code); return `${g.filter(({ p }) => isDone(p)).length}/${g.length}`; })() })),
-      h('span', { class: 'chip-sub', text: setName(code) }));
+      h('span', { text: code }));
     btn.addEventListener('click', () => {
       prefs.sets = prefs.sets.includes(code) ? prefs.sets.filter((c) => c !== code) : [...prefs.sets, code];
       btn.setAttribute('aria-pressed', String(prefs.sets.includes(code)));
