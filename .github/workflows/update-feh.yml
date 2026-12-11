@@ -3,7 +3,7 @@ name: Update FEH catalog
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 6 * * 1"  # lundis 06:00 UTC
+    - cron: "0 5 * * *"   # tous les jours 05:00 UTC (FGO 05:20, PTCGP 05:40, PoGo 06:00)
 
 permissions:
   contents: write

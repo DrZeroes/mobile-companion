@@ -62,7 +62,7 @@ export function parseJpHeader(content) {
   return { startJP, endJP: wikiDate(field(hdr, 'end')) || wikiDate(field(hdr, 'displayend')) || startJP };
 }
 
-const HEADERS = { 'user-agent': 'fgo-companion-site (static fan site; weekly)' };
+const HEADERS = { 'user-agent': 'fgo-companion-site (static fan site; daily)' };
 async function api(params, fetchImpl) {
   const url = `${API}?${new URLSearchParams({ format: 'json', formatversion: '2', ...params })}`;
   const r = await fetchImpl(url, { headers: HEADERS });

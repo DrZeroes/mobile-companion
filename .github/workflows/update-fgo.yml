@@ -3,7 +3,7 @@ name: Update FGO catalog
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 6 * * 2"  # mardis 06:00 UTC (FEH : lundi)
+    - cron: "20 5 * * *"  # tous les jours 05:20 UTC
 
 permissions:
   contents: write

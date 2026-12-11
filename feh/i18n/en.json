@@ -201,7 +201,7 @@
   "about.dataTitle": "Data source",
   "about.dataBody": "Hero catalogue and portraits come from the Fire Emblem Heroes Wiki (feheroes.fandom.com), served under CC BY-SA. Portraits are hotlinked from the wiki CDN.",
   "about.updateTitle": "Catalogue updates",
-  "about.updateBody": "The catalogue is regenerated weekly by a GitHub Action (and on demand from the Actions tab); new heroes appear on their own after redeploy. Heroes not yet on the wiki can be added by editing data/heroes.overrides.json in the repo.",
+  "about.updateBody": "The catalogue is regenerated daily by a GitHub Action (and on demand from the Actions tab); new heroes appear on their own after redeploy. Heroes not yet on the wiki can be added by editing data/heroes.overrides.json in the repo.",
   "about.privacyTitle": "Privacy",
   "about.privacyBody": "Your collection is stored only in your browser's localStorage. Use Export / Import to back it up or move it between devices. Nothing is sent anywhere.",
   "about.legalTitle": "Legal",

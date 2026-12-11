@@ -27,7 +27,7 @@
   "stats.total": "{owned} / {total} entries caught ({pct}%)",
   "stats.global": "Overall",
   "about.source": "Data source",
-  "about.sourceBody": "{count} Pokémon and forms (generated on {date}), from pokemon-go-api, updated every Thursday. Releases (shiny, shadow, Dynamax…) are not known, so every box is offered.",
+  "about.sourceBody": "{count} Pokémon and forms (generated on {date}), from pokemon-go-api, updated every day. Releases (shiny, shadow, Dynamax…) are not known, so every box is offered.",
   "about.usage": "How to use",
   "about.usageBody": "Tick the boxes under each Pokémon. Ticking any box (shiny, lucky…) also ticks Caught; unticking Caught clears everything. Mega and Gigantamax only appear for the species that have them.",
   "about.privacy": "Privacy",

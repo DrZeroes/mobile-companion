@@ -3,7 +3,7 @@ name: Update Pokémon GO Pokédex
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 6 * * 4"  # jeudis 06:00 UTC (FEH : lundi, FGO : mardi, PTCGP : mercredi)
+    - cron: "0 6 * * *"   # tous les jours 06:00 UTC
 
 permissions:
   contents: write
