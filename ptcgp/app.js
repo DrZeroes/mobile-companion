@@ -29,7 +29,7 @@ const $ = (sel) => document.querySelector(sel);
 const defaultPrefs = () => ({
   catalogue: { query: '', filters: {}, status: 'all', sort: 'id-asc', panelOpen: false },
   wishlist: { missingOnly: false },
-  missions: { set: '', status: 'all', query: '' },
+  missions: { sets: [], status: 'all', query: '', openSets: {}, panelOpen: false },
 });
 
 const state = {

@@ -141,7 +141,7 @@
   "missions.status.todo": "À faire",
   "missions.summary": "{shown} missions affichées · {done} / {total} terminées",
   "missions.empty": "Aucune mission ne correspond.",
-  "missions.help": "Missions de collection de chaque extension, secrètes comprises. Elles se cochent toutes seules d'après ta collection : ✓ = carte possédée (n'importe laquelle des versions listées), « ? » = condition à vérifier toi-même. Une mission réussie puis la carte échangée ? Ouvre-la et coche « déjà terminée ». Clique sur une carte pour l'ouvrir.",
+  "missions.help": "Elles se cochent toutes seules d'après ta collection (✓ possédée, ✗ manquante, ? à vérifier dans le jeu). Mission réussie puis carte échangée : ouvre-la et coche « déjà terminée ».",
   "missions.versions": " (une des {n} versions)",
   "missions.countOf": "{n} cartes parmi les suivantes (tu en as {have}) : ",
   "missions.rewards": "Récompenses",
