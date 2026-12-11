@@ -151,11 +151,6 @@
 .missions-view .controls { align-items: center; }
 .missions-help { margin: .2rem 1rem .4rem; font-size: .78rem; color: var(--muted); max-width: 62rem; }
 .seg-count { opacity: .7; font-size: .8em; font-variant-numeric: tabular-nums; }
-.missions-view .chip-set { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
-.chip-set .chip-btn { flex-direction: column; align-items: stretch; gap: 0; padding: .35rem .6rem; min-width: 0; }
-.chip-top { display: flex; justify-content: space-between; align-items: baseline; gap: .4rem; }
-.chip-prog { font-size: .7rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.chip-sub { font-size: .7rem; color: var(--muted); font-weight: 400; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .missions { padding: 0 1rem 1rem; display: flex; flex-direction: column; gap: .6rem; }
 .mission-group { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
 .mission-group > summary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(5rem, 12rem) 4.5rem; align-items: center; gap: .8rem;
