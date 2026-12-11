@@ -20,6 +20,7 @@
   "form.base": "Standard",
   "form.regional": "Regional",
   "form.other": "Other forms",
+  "form.costume": "Costumes",
   "grid.count": "{n} shown · {owned} / {total} caught",
   "grid.more": "Show more",
   "grid.empty": "No result for these filters.",
