@@ -108,6 +108,19 @@ function fouRanges(ctx, prefs, onChange) {
   return box;
 }
 
+// Section repliable du panneau Filtres : titre + nombre de choix actifs ; ouverte si l'utilisateur l'a ouverte
+// (mémorisé dans prefs.facetOpen) ou, par défaut, si un choix y est actif.
+function foldSection(ctx, prefs, key, title, count, body) {
+  prefs.facetOpen ||= {};
+  const n = h('span', { class: 'facet-count' });
+  const sync = () => { const c = count(); n.textContent = c ? ` (${c})` : ''; };
+  sync();
+  const sec = h('details', { class: `facet-sec facet-${key}`, open: prefs.facetOpen[key] ?? count() > 0 },
+    h('summary', { class: 'chip-legend' }, h('span', { text: title }), n), body);
+  sec.addEventListener('toggle', () => { prefs.facetOpen[key] = sec.open; ctx.savePrefs(); });
+  return { sec, sync };
+}
+
 export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS, fouRange = false } = {}, onChange0) {
   const { t } = ctx;
   const wrap = h('section', { class: 'controls' });
@@ -143,6 +156,7 @@ export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS, 
     const values = facetOptions(pool, f);
     if (!values.length) continue;
     const group = h('div', { class: `chip-group chip-${f}` });
+    const fold = foldSection(ctx, prefs, f, t(`facet.${f}`), () => selectedValues(prefs.filters[f]).length, group);
     for (const v of values) {
       const on = selectedValues(prefs.filters[f]).includes(String(v));
       const btn = h('button', { type: 'button', class: 'chip-btn', 'aria-pressed': String(on) },
@@ -150,14 +164,17 @@ export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS, 
       btn.addEventListener('click', () => {
         prefs.filters[f] = toggleValue(prefs.filters[f], v);
         btn.setAttribute('aria-pressed', String(selectedValues(prefs.filters[f]).includes(String(v))));
+        fold.sync();
         onChange(false);
       });
       group.append(btn);
     }
-    panel.append(h('p', { class: 'chip-legend', text: t(`facet.${f}`) }), group);
+    panel.append(fold.sec);
   }
 
-  panel.append(h('p', { class: 'chip-legend', text: t('filter.trait') }), traitPicker(ctx, prefs, pool, onChange));
+  const traitFold = foldSection(ctx, prefs, 'traits', t('filter.trait'), () => (prefs.traits || []).length,
+    traitPicker(ctx, prefs, pool, (full) => { traitFold.sync(); onChange(full); }));
+  panel.append(traitFold.sec);
 
   const selects = h('div', { class: 'filter-selects' });
   for (const f of SELECT_FACETS) {
@@ -173,7 +190,11 @@ export function filterBar(ctx, prefs, pool, { showStatus = true, sorts = SORTS, 
       prefs.naOnly ? 'na' : 'all', (v) => { prefs.naOnly = v !== 'all'; onChange(false); }, { 'aria-label': t('filter.server') }),
   );
   panel.append(selects);
-  if (fouRange) panel.append(h('p', { class: 'chip-legend', text: t('filter.fou') }), fouRanges(ctx, prefs, onChange));
+  if (fouRange) {
+    const fouCount = () => FOU_FIELDS.reduce((n, f) => n + (prefs.fou?.[f]?.min != null) + (prefs.fou?.[f]?.max != null), 0);
+    const fouFold = foldSection(ctx, prefs, 'fou', t('filter.fou'), fouCount, fouRanges(ctx, prefs, (full) => { fouFold.sync(); onChange(full); }));
+    panel.append(fouFold.sec);
+  }
   wrap.append(panel);
   return wrap;
 }

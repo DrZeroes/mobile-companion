@@ -81,6 +81,12 @@
 .filter-count { min-width: 1.15rem; height: 1.15rem; padding: 0 .3rem; border-radius: 999px; background: var(--accent);
   color: #fff; font-size: .72rem; display: inline-flex; align-items: center; justify-content: center; }
 .chip-legend { margin: .8rem 0 .35rem; font-size: .8rem; font-weight: 600; color: var(--muted); }
+.facet-sec > summary.chip-legend { cursor: pointer; user-select: none; list-style: none; display: flex; align-items: center; gap: .35rem; margin: .45rem 0 .35rem; }
+.facet-sec > summary::-webkit-details-marker { display: none; }
+.facet-sec > summary::before { content: '▸'; font-size: .75rem; transition: transform .15s; }
+.facet-sec[open] > summary::before { transform: rotate(90deg); }
+.facet-sec > summary:hover { color: var(--text, inherit); }
+.facet-count { color: var(--accent); }
 .chip-group { display: grid; gap: .4rem; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); }
 .chip-rarity, .chip-npCard, .chip-npTarget { grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); }
 .chip-btn { display: flex; align-items: center; gap: .5rem; border: 1px solid var(--border); background: var(--card);
