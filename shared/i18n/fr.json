@@ -29,5 +29,13 @@
   "import.title": "Comment importer ce fichier ?",
   "import.mergeHelp": "Ajoute le contenu du fichier à ta collection. Ce qui n'est pas dans le fichier ne change pas.",
   "import.replaceAll": "Tout remplacer",
-  "import.replaceHelp": "Efface ta collection actuelle et la remplace par le fichier."
+  "import.replaceHelp": "Efface ta collection actuelle et la remplace par le fichier.",
+  "hub.backupTitle": "Sauvegarde",
+  "hub.backupHelp": "Un seul fichier avec toutes tes collections. Sur téléphone, tu peux l'envoyer vers Google Drive, un mail… Pour récupérer : « Restaurer », ou « Importer » dans un jeu.",
+  "hub.backup": "Tout sauvegarder",
+  "hub.restore": "Restaurer",
+  "hub.backupEmpty": "Aucune collection à sauvegarder.",
+  "hub.restoreConfirm": "Remplacer tes collections actuelles par celles du fichier ?\n\n{games}",
+  "hub.restoreDone": "Collections restaurées : {games}.",
+  "hub.restoreError": "Ce fichier n'est pas une sauvegarde complète. Pour un seul jeu, utilise « Importer » dans le jeu."
 }

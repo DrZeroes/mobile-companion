@@ -2,6 +2,8 @@
 import { resolveLang, makeTranslator, mergeDicts } from './shared/i18n.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from './shared/theme.mjs';
 import { GAMES, ownedCount } from './shared/hub-counts.mjs';
+import { buildBackup, restorePlan } from './shared/backup.mjs';
+import { downloadJson, readJsonFile } from './shared/collection-io.mjs';
 
 const LS_LANG = 'mc-lang';
 const LS_THEME = 'mc-theme';
@@ -60,6 +62,33 @@ function render() {
   $('#games').replaceChildren(...GAMES.map(tile));
 }
 
+const gameNames = (ids) => ids.map((id) => tr(`game.${id}`, id.toUpperCase())).join(', ');
+
+function backupAll() {
+  const b = buildBackup(GAMES, readLs);
+  if (!Object.keys(b.games).length) { alert(tr('hub.backupEmpty', 'Aucune collection à sauvegarder.')); return; }
+  downloadJson(b, `mobile-companion-sauvegarde-${b.created}.json`);
+}
+
+async function restoreAll(file) {
+  let plan;
+  try { plan = restorePlan(await readJsonFile(file), GAMES); } catch {
+    alert(tr('hub.restoreError', 'Ce fichier n’est pas une sauvegarde complète.'));
+    return;
+  }
+  if (!plan.length) { alert(tr('hub.backupEmpty', 'Aucune collection à sauvegarder.')); return; }
+  const games = gameNames(plan.map((p) => p.id));
+  if (!confirm(tr('hub.restoreConfirm', games, { games }))) return;
+  try {
+    for (const p of plan) localStorage.setItem(p.lsKey, JSON.stringify(p.collection));
+  } catch {
+    alert(tr('hub.restoreError', 'Restauration impossible.'));
+    return;
+  }
+  render();
+  alert(tr('hub.restoreDone', games, { games }));
+}
+
 async function main() {
   // Listeners et thème d'abord : ils fonctionnent même si les dictionnaires échouent.
   restoreTheme(LS_THEME);
@@ -72,6 +101,14 @@ async function main() {
   $('#theme-toggle').addEventListener('click', () => {
     toggleTheme(LS_THEME);
     syncThemeButton($('#theme-toggle'), themeLabel);
+  });
+
+  $('#backup-btn').addEventListener('click', backupAll);
+  $('#restore-btn').addEventListener('click', () => $('#restore-file').click());
+  $('#restore-file').addEventListener('change', (e) => {
+    const file = e.target.files && e.target.files[0];
+    e.target.value = '';
+    if (file) restoreAll(file);
   });
 
   const [en, fr] = await Promise.all(['en', 'fr'].map(loadDict));

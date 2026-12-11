@@ -12,6 +12,7 @@ const REQUIRED = [
   'action.export', 'action.import', 'import.mode', 'import.merge', 'import.replace',
   'import.cancel', 'import.title', 'import.mergeHelp', 'import.replaceAll', 'import.replaceHelp', 'import.error', 'import.unknown', 'status.all', 'status.owned',
   'status.missing', 'status.wanted', 'error.view',
+  'hub.backupTitle', 'hub.backupHelp', 'hub.backup', 'hub.restore', 'hub.backupEmpty', 'hub.restoreConfirm', 'hub.restoreDone', 'hub.restoreError',
 ];
 
 test('shared en.json contient les clés communes', () => {

@@ -3,6 +3,7 @@ import { askImportMode } from '../shared/import-dialog.mjs';
 import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
 import { downloadJson, readJsonFile, withUpdated } from '../shared/collection-io.mjs';
+import { collectionFor } from '../shared/backup.mjs';
 import { emptyCollection, migratePogoCollection, planImport } from './js/collection.mjs';
 
 const LS_COLLECTION = 'pogo-collection-v1';
@@ -121,7 +122,7 @@ function setLang(lang) {
 async function onImportFile(file) {
   const t = state.t;
   let json;
-  try { json = await readJsonFile(file); } catch { alert(t('import.error')); return; }
+  try { json = collectionFor(await readJsonFile(file), 'pogo'); } catch { alert(t('import.error')); return; }
   const mode = await askImportMode(t);
   if (!mode) return;
   let col;

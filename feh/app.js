@@ -3,6 +3,7 @@ import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { askImportMode } from '../shared/import-dialog.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
 import { mergeSections, unknownIds, withUpdated, downloadJson, readJsonFile } from '../shared/collection-io.mjs';
+import { collectionFor } from '../shared/backup.mjs';
 import { barBlock as sharedBarBlock } from '../shared/stats-bars.mjs';
 import {
   colorHex, classIconPath, moveIconPath, imageCandidates, shortOrigin, displayRarity,
@@ -1917,7 +1918,7 @@ async function main() {
     if (!file) return;
     let incoming;
     try {
-      incoming = migrateCollection(await readJsonFile(file));
+      incoming = migrateCollection(collectionFor(await readJsonFile(file), 'feh'));
     } catch { alert(state.t('import.error')); return; }
     const mode = await askImportMode(state.t);
     if (!mode) return; // annulé : rien n'est importé
