@@ -7,14 +7,14 @@ import {
 
 test('emptyCollection / clampCount', () => {
   assert.equal(MAX_COPIES, 99);
-  assert.deepEqual(emptyCollection('2026-12-01'), { version: 1, updated: '2026-12-01', cards: {}, wanted: {} });
+  assert.deepEqual(emptyCollection('2026-12-01'), { version: 1, updated: '2026-12-01', cards: {}, wanted: {}, missions: {} });
   assert.equal(clampCount(3.7), 3);
   assert.equal(clampCount(-2), 0);
   assert.equal(clampCount(500), 99);
   assert.equal(clampCount('x'), 0);
 });
 test('migratePtcgpCollection : tolère null, retire les 0, borne, normalise wanted', () => {
-  assert.deepEqual(Object.keys(migratePtcgpCollection(null)), ['version', 'updated', 'cards', 'wanted']);
+  assert.deepEqual(Object.keys(migratePtcgpCollection(null)), ['version', 'updated', 'cards', 'wanted', 'missions']);
   const m = migratePtcgpCollection({ cards: { 'A1-001': 7, 'A1-002': 0, 'A1-004': 150, bad: 'x' }, wanted: { 'A1-284': true, x: { priority: 'urgent', note: 3 } } });
   assert.deepEqual(m.cards, { 'A1-001': 7, 'A1-004': 99 });
   assert.deepEqual(m.wanted['A1-284'], { priority: 'normal', note: '' });

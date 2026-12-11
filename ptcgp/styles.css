@@ -146,3 +146,37 @@
 .series-block:not([open]) .series-best-line { margin-bottom: 0; }
 .series-summary h3 { display: inline; }
 .series-summary .series-best-line { margin-top: .2rem; }
+
+/* Missions de collection */
+.missions-help { margin: .2rem 1rem .4rem; font-size: .8rem; color: var(--muted); max-width: 60rem; }
+.missions { padding: 0 1rem 1rem; display: flex; flex-direction: column; gap: .4rem; }
+.mission-set { display: flex; justify-content: space-between; align-items: baseline; margin: 1rem 0 .2rem; font-size: 1rem; border-bottom: 1px solid var(--border); padding-bottom: .2rem; }
+.mission-set-count { font-size: .8rem; color: var(--muted); font-weight: 600; }
+.mission { background: var(--card); border: 1px solid var(--border); border-radius: 10px; }
+.mission > summary { display: grid; grid-template-columns: minmax(0, 1fr) 7rem 4.5rem 6rem; align-items: center; gap: .6rem; padding: .45rem .7rem; cursor: pointer; list-style: none; }
+.mission > summary::-webkit-details-marker { display: none; }
+.mission-name { font-weight: 600; font-size: .88rem; }
+.mission-bar { height: .45rem; border-radius: 99px; background: var(--border); position: relative; overflow: hidden; }
+.mission-bar::after { content: ''; position: absolute; inset: 0 auto 0 0; width: var(--p); background: var(--owned); border-radius: 99px; }
+.mission-prog { font-size: .78rem; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+.mission-badge { justify-self: end; font-size: .68rem; }
+.mission-badge.todo { background: #8a8f98; }
+.mission-badge.started { background: #d9a400; color: #222; }
+.mission-badge.done { background: var(--owned); }
+.mission-badge.check { background: #3d7bd9; }
+.mission-done { opacity: .75; }
+.mission-body { padding: 0 .8rem .7rem; border-top: 1px solid var(--border); }
+.reqs { list-style: none; margin: .5rem 0; padding: 0; display: flex; flex-direction: column; gap: .3rem; font-size: .82rem; }
+.req { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem; }
+.req-mark { width: 1.1rem; font-weight: 700; text-align: center; }
+.req-ok .req-mark { color: var(--owned); }
+.req-missing .req-mark { color: #d64545; }
+.req-unknown .req-mark { color: #3d7bd9; }
+.req-note { color: var(--muted); font-size: .75rem; }
+.req-cards { display: inline-flex; flex-wrap: wrap; gap: .25rem; }
+.req-card { font: inherit; font-size: .75rem; border: 1px solid var(--border); background: var(--bg, transparent); color: var(--fg); border-radius: 6px; padding: .05rem .4rem; cursor: pointer; }
+.req-card.owned { border-color: var(--owned); background: color-mix(in srgb, var(--owned) 15%, transparent); }
+.rewards { margin: .3rem 0 0; font-size: .8rem; }
+.missions-source { margin: .5rem 1rem 1.5rem; font-size: .75rem; color: var(--muted); }
+@media (max-width: 640px) { .mission > summary { grid-template-columns: minmax(0, 1fr) 4rem 5.5rem; } .mission-bar { display: none; } }
+.mission-manual { display: flex; align-items: center; gap: .4rem; margin-top: .5rem; font-size: .8rem; cursor: pointer; }

@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { fetchExport, DEFAULT_UA } from '../../fgo/scripts/lib/atlas.mjs';
 import { flattenSets, buildCards, buildSets, mergePullRates } from './lib/normalize.mjs';
 import { probeCandidates } from '../js/images.mjs';
+import { parseThemedCollections, SEREBII_URL } from './lib/missions.mjs';
 
 export const FLIB = 'https://raw.githubusercontent.com/flibustier/pokemon-tcg-pocket-database/main/dist/';
 export const SOURCES = {
@@ -51,6 +52,12 @@ async function previousCount(url) {
   return prev.count;
 }
 
+async function fetchSerebii(fetchImpl) {
+  const res = await fetchImpl(SEREBII_URL, { headers: { 'User-Agent': DEFAULT_UA }, signal: AbortSignal.timeout(30000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status} ${SEREBII_URL}`);
+  return new TextDecoder('windows-1252').decode(await res.arrayBuffer()); // page sans charset, entités HTML pour l'accentué
+}
+
 export async function run({
   fetchImpl = globalThis.fetch,
   sleepImpl,
@@ -60,6 +67,8 @@ export async function run({
   maxDropRatio = 0.9,
   outDir = new URL('../data/', import.meta.url),
   warn = (msg) => console.warn(msg),
+  loadMissions, // (fetchImpl) → HTML de la page Serebii ; remplaçable en test
+  minMissions = 300,
 } = {}) {
   const opts = { fetchImpl, expect: 'any' };
   if (sleepImpl) opts.sleepImpl = sleepImpl;
@@ -95,6 +104,18 @@ export async function run({
   const setsCatalog = { generatedAt, source: SOURCE_LABEL, rarities: raw.rarities, sets };
   await writeFile(cardsUrl, `${JSON.stringify(cardsCatalog, null, 2)}\n`, 'utf8');
   await writeFile(setsUrl, `${JSON.stringify(setsCatalog, null, 2)}\n`, 'utf8');
+
+  // Missions de collection (Serebii) : en cas d'échec ou de liste trop courte, on garde le fichier précédent.
+  try {
+    const html = await (loadMissions || fetchSerebii)(fetchImpl);
+    if (html != null) {
+      const { missions, unknownSets } = parseThemedCollections(html, sets, cards);
+      if (unknownSets.length) warn(`[fetch-ptcgp] missions : extensions inconnues ignorées (${unknownSets.join(', ')})`);
+      if (missions.length >= minMissions) {
+        await writeFile(new URL('missions.json', outDir), `${JSON.stringify({ generatedAt, source: SEREBII_URL, count: missions.length, missions }, null, 1)}\n`, 'utf8');
+      } else warn(`[fetch-ptcgp] missions : seulement ${missions.length} lues — fichier précédent gardé`);
+    }
+  } catch (err) { warn(`[fetch-ptcgp] missions indisponibles (${err.message})`); }
   return { cards: cardsCatalog, sets: setsCatalog };
 }
 

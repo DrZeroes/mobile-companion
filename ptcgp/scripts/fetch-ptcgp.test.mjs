@@ -21,7 +21,7 @@ const fetchImpl = async (url) => {
 const tmpDir = async () => pathToFileURL(`${await mkdtemp(path.join(os.tmpdir(), 'ptcgp-'))}${path.sep}`);
 const base = (outDir, extra = {}) => ({
   fetchImpl, sleepImpl: async () => {}, now: () => new Date('2026-12-01T06:00:00Z'), minCards: 1, outDir,
-  warn: () => {}, ...extra,
+  warn: () => {}, loadMissions: async () => null, ...extra,
 });
 
 test('SOURCES / FLIB', () => {
