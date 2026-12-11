@@ -66,7 +66,50 @@
     "hasGigantamaxEvolution": false
    }
   },
-  "assetForms": []
+  "assetForms": [
+   {
+    "form": null,
+    "costume": "HALLOWEEN_2017_NOEVOLVE",
+    "isFemale": false,
+    "image": "rat-hw.png",
+    "shinyImage": "rat-hw.s.png"
+   },
+   {
+    "form": null,
+    "costume": "HALLOWEEN_2017_NOEVOLVE",
+    "isFemale": true,
+    "image": "rat-hw-f.png",
+    "shinyImage": "rat-hw-f.s.png"
+   },
+   {
+    "form": "ALOLA",
+    "costume": null,
+    "isFemale": false,
+    "image": "rat-alola-asset.png",
+    "shinyImage": "rat-alola-asset.s.png"
+   },
+   {
+    "form": "FALL_2019",
+    "costume": null,
+    "isFemale": false,
+    "image": "rat-fall.png",
+    "shinyImage": "rat-fall.s.png"
+   },
+   {
+    "form": "GIGANTAMAX",
+    "costume": null,
+    "isFemale": false,
+    "image": "rat-gmax.png",
+    "shinyImage": "rat-gmax.s.png"
+   },
+   {
+    "form": null,
+    "costume": null,
+    "isFemale": false,
+    "image": "rat-base.png",
+    "shinyImage": "rat-base.s.png"
+   }
+  ]
  },
  {
   "id": "UNOWN",

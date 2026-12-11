@@ -4,7 +4,7 @@ import { FLAGS } from './collection.mjs';
 export const GENS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 export const TYPES = ['normal', 'fire', 'water', 'grass', 'electric', 'ice', 'fighting', 'poison', 'ground',
   'flying', 'psychic', 'bug', 'rock', 'ghost', 'dragon', 'dark', 'steel', 'fairy'];
-export const FORM_KINDS = ['base', 'regional', 'other'];
+export const FORM_KINDS = ['base', 'regional', 'other', 'costume'];
 export const SORTS = ['dex', 'name'];
 
 // Méga et Gigamax n'existent que pour certaines espèces.

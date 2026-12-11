@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-11T10:04:18.276Z",
+ "generatedAt": "2026-12-11T10:19:46.020Z",
  "source": "https://pokemon-go-api.github.io/pokemon-go-api/api/pokedex.json",
- "count": 1396,
+ "count": 1690,
  "entries": [
   {
    "key": "1",
@@ -19,6 +19,63 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm1.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm1.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "1-FALL_2019",
+   "dex": 1,
+   "gen": 1,
+   "form": "FALL_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Bulbasaur (Fall 2019)",
+    "fr": "Bulbizarre (Automne 2019)"
+   },
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm1.fFALL_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm1.fFALL_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "1-JAN_2020_NOEVOLVE",
+   "dex": 1,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Bulbasaur (January 2020)",
+    "fr": "Bulbizarre (Janvier 2020)"
+   },
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm1.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm1.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "1-SPRING_2020_NOEVOLVE",
+   "dex": 1,
+   "gen": 1,
+   "form": "SPRING_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Bulbasaur (Spring 2020)",
+    "fr": "Bulbizarre (Printemps 2020)"
+   },
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm1.cSPRING_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm1.cSPRING_2020_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -42,6 +99,25 @@
    "gmax": false
   },
   {
+   "key": "2-JAN_2020_NOEVOLVE",
+   "dex": 2,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Ivysaur (January 2020)",
+    "fr": "Herbizarre (Janvier 2020)"
+   },
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm2.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm2.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "3",
    "dex": 3,
    "gen": 1,
@@ -59,6 +135,44 @@
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm3.s.icon.png",
    "mega": true,
    "gmax": true
+  },
+  {
+   "key": "3-COPY_2019",
+   "dex": 3,
+   "gen": 1,
+   "form": "COPY_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Venusaur (Clone 2019)",
+    "fr": "Florizarre (Clone 2019)"
+   },
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm3.fCOPY_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm3.fCOPY_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "3-JAN_2020_NOEVOLVE",
+   "dex": 3,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Venusaur (January 2020)",
+    "fr": "Florizarre (Janvier 2020)"
+   },
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm3.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm3.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
   },
   {
    "key": "4",
@@ -79,6 +193,60 @@
    "gmax": false
   },
   {
+   "key": "4-FALL_2019",
+   "dex": 4,
+   "gen": 1,
+   "form": "FALL_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Charmander (Fall 2019)",
+    "fr": "Salamèche (Automne 2019)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm4.fFALL_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm4.fFALL_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "4-JAN_2020_NOEVOLVE",
+   "dex": 4,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Charmander (January 2020)",
+    "fr": "Salamèche (Janvier 2020)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm4.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm4.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "4-SPRING_2020_NOEVOLVE",
+   "dex": 4,
+   "gen": 1,
+   "form": "SPRING_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Charmander (Spring 2020)",
+    "fr": "Salamèche (Printemps 2020)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm4.cSPRING_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm4.cSPRING_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "5",
    "dex": 5,
    "gen": 1,
@@ -93,6 +261,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm5.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm5.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "5-JAN_2020_NOEVOLVE",
+   "dex": 5,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Charmeleon (January 2020)",
+    "fr": "Reptincel (Janvier 2020)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm5.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm5.cJAN_2020_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -116,6 +302,44 @@
    "gmax": true
   },
   {
+   "key": "6-COPY_2019",
+   "dex": 6,
+   "gen": 1,
+   "form": "COPY_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Charizard (Clone 2019)",
+    "fr": "Dracaufeu (Clone 2019)"
+   },
+   "types": [
+    "fire",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm6.fCOPY_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm6.fCOPY_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "6-JAN_2020_NOEVOLVE",
+   "dex": 6,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Charizard (January 2020)",
+    "fr": "Dracaufeu (Janvier 2020)"
+   },
+   "types": [
+    "fire",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm6.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm6.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "7",
    "dex": 7,
    "gen": 1,
@@ -130,6 +354,78 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "7-FALL_2019",
+   "dex": 7,
+   "gen": 1,
+   "form": "FALL_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Squirtle (Fall 2019)",
+    "fr": "Carapuce (Automne 2019)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.fFALL_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.fFALL_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "7-JAN_2020_NOEVOLVE",
+   "dex": 7,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Squirtle (January 2020)",
+    "fr": "Carapuce (Janvier 2020)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "7-SPRING_2020_NOEVOLVE",
+   "dex": 7,
+   "gen": 1,
+   "form": "SPRING_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Squirtle (Spring 2020)",
+    "fr": "Carapuce (Printemps 2020)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.cSPRING_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.cSPRING_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "7-SUMMER_2018",
+   "dex": 7,
+   "gen": 1,
+   "form": "SUMMER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Squirtle (Summer 2018)",
+    "fr": "Carapuce (Été 2018)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.cSUMMER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.cSUMMER_2018.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -152,6 +448,42 @@
    "gmax": false
   },
   {
+   "key": "8-JAN_2020_NOEVOLVE",
+   "dex": 8,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Wartortle (January 2020)",
+    "fr": "Carabaffe (Janvier 2020)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm8.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm8.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "8-SUMMER_2018",
+   "dex": 8,
+   "gen": 1,
+   "form": "SUMMER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Wartortle (Summer 2018)",
+    "fr": "Carabaffe (Été 2018)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm8.cSUMMER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm8.cSUMMER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "9",
    "dex": 9,
    "gen": 1,
@@ -168,6 +500,60 @@
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm9.s.icon.png",
    "mega": true,
    "gmax": true
+  },
+  {
+   "key": "9-COPY_2019",
+   "dex": 9,
+   "gen": 1,
+   "form": "COPY_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Blastoise (Clone 2019)",
+    "fr": "Tortank (Clone 2019)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm9.fCOPY_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm9.fCOPY_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "9-JAN_2020_NOEVOLVE",
+   "dex": 9,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Blastoise (January 2020)",
+    "fr": "Tortank (Janvier 2020)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm9.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm9.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "9-SUMMER_2018",
+   "dex": 9,
+   "gen": 1,
+   "form": "SUMMER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Blastoise (Summer 2018)",
+    "fr": "Tortank (Été 2018)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm9.cSUMMER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm9.cSUMMER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
   },
   {
    "key": "10",
@@ -223,6 +609,25 @@
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm12.s.icon.png",
    "mega": false,
    "gmax": true
+  },
+  {
+   "key": "12-FASHION_2021_NOEVOLVE",
+   "dex": 12,
+   "gen": 1,
+   "form": "FASHION_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Butterfree (Fashion 2021)",
+    "fr": "Papilusion (Mode 2021)"
+   },
+   "types": [
+    "bug",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm12.cFASHION_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm12.cFASHION_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
   },
   {
    "key": "13",
@@ -413,6 +818,24 @@
    "gmax": false
   },
   {
+   "key": "20-JAN_2020_NOEVOLVE",
+   "dex": 20,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Raticate (January 2020)",
+    "fr": "Rattatac (Janvier 2020)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm20.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm20.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "21",
    "dex": 21,
    "gen": 1,
@@ -505,6 +928,1554 @@
    "gmax": false
   },
   {
+   "key": "25-ADVENTURE_HAT_2020",
+   "dex": 25,
+   "gen": 1,
+   "form": "ADVENTURE_HAT_2020",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Adventure hat 2020)",
+    "fr": "Pikachu (Aventure chapeau 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fADVENTURE_HAT_2020.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fADVENTURE_HAT_2020.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-ANNIVERSARY",
+   "dex": 25,
+   "gen": 1,
+   "form": "ANNIVERSARY",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Anniversary)",
+    "fr": "Pikachu (Anniversaire)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cANNIVERSARY.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cANNIVERSARY.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-ANNIVERSARY_2022_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "ANNIVERSARY_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Anniversary 2022)",
+    "fr": "Pikachu (Anniversaire 2022)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cANNIVERSARY_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cANNIVERSARY_2022_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-APRIL_2020_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "APRIL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (April 2020)",
+    "fr": "Pikachu (Avril 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cAPRIL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cAPRIL_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-COPY_2019",
+   "dex": 25,
+   "gen": 1,
+   "form": "COPY_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Clone 2019)",
+    "fr": "Pikachu (Clone 2019)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fCOPY_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fCOPY_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-COSTUME_1",
+   "dex": 25,
+   "gen": 1,
+   "form": "COSTUME_1",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Costume 1)",
+    "fr": "Pikachu (Costume 1)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cCOSTUME_1.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cCOSTUME_1.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-COSTUME_2",
+   "dex": 25,
+   "gen": 1,
+   "form": "COSTUME_2",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Costume 2)",
+    "fr": "Pikachu (Costume 2)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cCOSTUME_2.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cCOSTUME_2.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-COSTUME_2020",
+   "dex": 25,
+   "gen": 1,
+   "form": "COSTUME_2020",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Costume 2020)",
+    "fr": "Pikachu (Costume 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fCOSTUME_2020.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fCOSTUME_2020.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-DIWALI_2024",
+   "dex": 25,
+   "gen": 1,
+   "form": "DIWALI_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Diwali 2024)",
+    "fr": "Pikachu (Diwali 2024)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fDIWALI_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fDIWALI_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-DOCTOR",
+   "dex": 25,
+   "gen": 1,
+   "form": "DOCTOR",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Doctor)",
+    "fr": "Pikachu (Docteur)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fDOCTOR.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fDOCTOR.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-FALL_2018",
+   "dex": 25,
+   "gen": 1,
+   "form": "FALL_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Fall 2018)",
+    "fr": "Pikachu (Automne 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cFALL_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cFALL_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-FALL_2019",
+   "dex": 25,
+   "gen": 1,
+   "form": "FALL_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Fall 2019)",
+    "fr": "Pikachu (Automne 2019)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFALL_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFALL_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-FALL_2023_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "FALL_2023_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Fall 2023)",
+    "fr": "Pikachu (Automne 2023)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cFALL_2023_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cFALL_2023_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-FEB_2019",
+   "dex": 25,
+   "gen": 1,
+   "form": "FEB_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (February 2019)",
+    "fr": "Pikachu (Février 2019)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cFEB_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cFEB_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-FLYING_01",
+   "dex": 25,
+   "gen": 1,
+   "form": "FLYING_01",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Flying 01)",
+    "fr": "Pikachu (Volant 01)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_01.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_01.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-FLYING_02",
+   "dex": 25,
+   "gen": 1,
+   "form": "FLYING_02",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Flying 02)",
+    "fr": "Pikachu (Volant 02)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_02.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_02.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-FLYING_03",
+   "dex": 25,
+   "gen": 1,
+   "form": "FLYING_03",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Flying 03)",
+    "fr": "Pikachu (Volant 03)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_03.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_03.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-FLYING_04",
+   "dex": 25,
+   "gen": 1,
+   "form": "FLYING_04",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Flying 04)",
+    "fr": "Pikachu (Volant 04)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_04.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_04.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-FLYING_5TH_ANNIV",
+   "dex": 25,
+   "gen": 1,
+   "form": "FLYING_5TH_ANNIV",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Flying 5th anniversary)",
+    "fr": "Pikachu (Volant 5ᵉ anniversaire)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_5TH_ANNIV.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_5TH_ANNIV.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-FLYING_OKINAWA",
+   "dex": 25,
+   "gen": 1,
+   "form": "FLYING_OKINAWA",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Flying Okinawa)",
+    "fr": "Pikachu (Volant Okinawa)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_OKINAWA.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fFLYING_OKINAWA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOFEST_2021_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOFEST_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Fest 2021)",
+    "fr": "Pikachu (GO Fest 2021)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cGOFEST_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cGOFEST_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOFEST_2022_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOFEST_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Fest 2022)",
+    "fr": "Pikachu (GO Fest 2022)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cGOFEST_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cGOFEST_2022_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOFEST_2024_MTIARA",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOFEST_2024_MTIARA",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Fest 2024 Mtiara)",
+    "fr": "Pikachu (GO Fest 2024 Mtiara)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2024_MTIARA.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2024_MTIARA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOFEST_2024_STIARA",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOFEST_2024_STIARA",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Fest 2024 Stiara)",
+    "fr": "Pikachu (GO Fest 2024 Stiara)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2024_STIARA.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2024_STIARA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOFEST_2025_GOGGLES_BLUE",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOFEST_2025_GOGGLES_BLUE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Fest 2025 goggles blue)",
+    "fr": "Pikachu (GO Fest 2025 lunettes bleu)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_GOGGLES_BLUE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_GOGGLES_BLUE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOFEST_2025_GOGGLES_RED",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOFEST_2025_GOGGLES_RED",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Fest 2025 goggles red)",
+    "fr": "Pikachu (GO Fest 2025 lunettes rouge)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_GOGGLES_RED.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_GOGGLES_RED.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOFEST_2025_GOGGLES_YELLOW",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOFEST_2025_GOGGLES_YELLOW",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Fest 2025 goggles yellow)",
+    "fr": "Pikachu (GO Fest 2025 lunettes jaune)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_GOGGLES_YELLOW.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_GOGGLES_YELLOW.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOFEST_2025_MONOCLE_BLUE",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOFEST_2025_MONOCLE_BLUE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Fest 2025 monocle blue)",
+    "fr": "Pikachu (GO Fest 2025 monocle bleu)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_MONOCLE_BLUE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_MONOCLE_BLUE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOFEST_2025_MONOCLE_RED",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOFEST_2025_MONOCLE_RED",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Fest 2025 monocle red)",
+    "fr": "Pikachu (GO Fest 2025 monocle rouge)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_MONOCLE_RED.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_MONOCLE_RED.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOFEST_2025_MONOCLE_YELLOW",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOFEST_2025_MONOCLE_YELLOW",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Fest 2025 monocle yellow)",
+    "fr": "Pikachu (GO Fest 2025 monocle jaune)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_MONOCLE_YELLOW.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOFEST_2025_MONOCLE_YELLOW.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2023_BANDANA_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2023_BANDANA_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2023 bandana)",
+    "fr": "Pikachu (GO Tour 2023 bandana)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cGOTOUR_2023_BANDANA_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cGOTOUR_2023_BANDANA_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2023_HAT_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2023_HAT_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2023 hat)",
+    "fr": "Pikachu (GO Tour 2023 chapeau)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cGOTOUR_2023_HAT_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cGOTOUR_2023_HAT_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2024_A",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2024_A",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2024 A)",
+    "fr": "Pikachu (GO Tour 2024 A)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2024_A.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2024_A.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2024_A_02",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2024_A_02",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2024 A 02)",
+    "fr": "Pikachu (GO Tour 2024 A 02)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2024_A_02.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2024_A_02.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2024_B",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2024_B",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2024 B)",
+    "fr": "Pikachu (GO Tour 2024 B)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2024_B.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2024_B.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2024_B_02",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2024_B_02",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2024 B 02)",
+    "fr": "Pikachu (GO Tour 2024 B 02)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2024_B_02.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2024_B_02.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2025_A",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2025_A",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2025 A)",
+    "fr": "Pikachu (GO Tour 2025 A)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2025_A.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2025_A.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2025_A_02",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2025_A_02",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2025 A 02)",
+    "fr": "Pikachu (GO Tour 2025 A 02)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2025_A_02.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2025_A_02.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2025_B",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2025_B",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2025 B)",
+    "fr": "Pikachu (GO Tour 2025 B)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2025_B.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2025_B.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2025_B_02",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2025_B_02",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2025 B 02)",
+    "fr": "Pikachu (GO Tour 2025 B 02)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2025_B_02.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2025_B_02.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2026_A",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2026_A",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2026 A)",
+    "fr": "Pikachu (GO Tour 2026 A)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_A.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_A.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2026_A_02",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2026_A_02",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2026 A 02)",
+    "fr": "Pikachu (GO Tour 2026 A 02)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_A_02.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_A_02.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2026_B",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2026_B",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2026 B)",
+    "fr": "Pikachu (GO Tour 2026 B)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_B.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_B.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2026_B_02",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2026_B_02",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2026 B 02)",
+    "fr": "Pikachu (GO Tour 2026 B 02)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_B_02.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_B_02.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2026_C",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2026_C",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2026 C)",
+    "fr": "Pikachu (GO Tour 2026 C)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_C.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_C.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-GOTOUR_2026_C_02",
+   "dex": 25,
+   "gen": 1,
+   "form": "GOTOUR_2026_C_02",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (GO Tour 2026 C 02)",
+    "fr": "Pikachu (GO Tour 2026 C 02)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_C_02.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fGOTOUR_2026_C_02.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-HALLOWEEN_2017",
+   "dex": 25,
+   "gen": 1,
+   "form": "HALLOWEEN_2017",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Halloween 2017)",
+    "fr": "Pikachu (Halloween 2017)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cHALLOWEEN_2017.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cHALLOWEEN_2017.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-HALLOWEEN_2021_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "HALLOWEEN_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Halloween 2021)",
+    "fr": "Pikachu (Halloween 2021)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cHALLOWEEN_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cHALLOWEEN_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-HOENN_2020_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "HOENN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Hoenn 2020)",
+    "fr": "Pikachu (Hoenn 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cHOENN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cHOENN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-HOLIDAY_2016",
+   "dex": 25,
+   "gen": 1,
+   "form": "HOLIDAY_2016",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Holiday 2016)",
+    "fr": "Pikachu (Fêtes 2016)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cHOLIDAY_2016.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cHOLIDAY_2016.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-HOLIDAY_2023",
+   "dex": 25,
+   "gen": 1,
+   "form": "HOLIDAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Holiday 2023)",
+    "fr": "Pikachu (Fêtes 2023)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cHOLIDAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cHOLIDAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-HORIZONS",
+   "dex": 25,
+   "gen": 1,
+   "form": "HORIZONS",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Horizons)",
+    "fr": "Pikachu (Horizons)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fHORIZONS.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fHORIZONS.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-INDONESIA_2025_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "INDONESIA_2025_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Indonesia 2025)",
+    "fr": "Pikachu (Indonésie 2025)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cINDONESIA_2025_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cINDONESIA_2025_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-JAN_2020_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (January 2020)",
+    "fr": "Pikachu (Janvier 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-JAN_2023_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "JAN_2023_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (January 2023)",
+    "fr": "Pikachu (Janvier 2023)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cJAN_2023_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cJAN_2023_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-JEJU",
+   "dex": 25,
+   "gen": 1,
+   "form": "JEJU",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Jeju)",
+    "fr": "Pikachu (Jeju)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fJEJU.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fJEJU.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-JOHTO_2020_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "JOHTO_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Johto 2020)",
+    "fr": "Pikachu (Johto 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cJOHTO_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cJOHTO_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-KANTO_2020_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "KANTO_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Kanto 2020)",
+    "fr": "Pikachu (Kanto 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cKANTO_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cKANTO_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-KARIYUSHI",
+   "dex": 25,
+   "gen": 1,
+   "form": "KARIYUSHI",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Kariyushi)",
+    "fr": "Pikachu (Kariyushi)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fKARIYUSHI.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fKARIYUSHI.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-KURTA",
+   "dex": 25,
+   "gen": 1,
+   "form": "KURTA",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Kurta)",
+    "fr": "Pikachu (Kurta)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fKURTA.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fKURTA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-MAY_2019_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "MAY_2019_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (May 2019)",
+    "fr": "Pikachu (Mai 2019)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cMAY_2019_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cMAY_2019_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-NOVEMBER_2018",
+   "dex": 25,
+   "gen": 1,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (November 2018)",
+    "fr": "Pikachu (Novembre 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-ONE_YEAR_ANNIVERSARY",
+   "dex": 25,
+   "gen": 1,
+   "form": "ONE_YEAR_ANNIVERSARY",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (1st Anniversary)",
+    "fr": "Pikachu (1er anniversaire)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cONE_YEAR_ANNIVERSARY.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cONE_YEAR_ANNIVERSARY.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-PI",
+   "dex": 25,
+   "gen": 1,
+   "form": "PI",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (PI)",
+    "fr": "Pikachu (PI)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cPI.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cPI.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-POP_STAR",
+   "dex": 25,
+   "gen": 1,
+   "form": "POP_STAR",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Pop star)",
+    "fr": "Pikachu (Pop star)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fPOP_STAR.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fPOP_STAR.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-ROCK_STAR",
+   "dex": 25,
+   "gen": 1,
+   "form": "ROCK_STAR",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Rock star)",
+    "fr": "Pikachu (Rock star)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fROCK_STAR.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fROCK_STAR.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-SAFARI_2020_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "SAFARI_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Safari 2020)",
+    "fr": "Pikachu (Safari 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cSAFARI_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cSAFARI_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-SINNOH_2020_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "SINNOH_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Sinnoh 2020)",
+    "fr": "Pikachu (Sinnoh 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cSINNOH_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cSINNOH_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-SPRING_2023",
+   "dex": 25,
+   "gen": 1,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Spring 2023)",
+    "fr": "Pikachu (Printemps 2023)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cSPRING_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-SUMMER_2018",
+   "dex": 25,
+   "gen": 1,
+   "form": "SUMMER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Summer 2018)",
+    "fr": "Pikachu (Été 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cSUMMER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cSUMMER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-SUMMER_2023_A",
+   "dex": 25,
+   "gen": 1,
+   "form": "SUMMER_2023_A",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Summer 2023 A)",
+    "fr": "Pikachu (Été 2023 A)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fSUMMER_2023_A.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fSUMMER_2023_A.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-SUMMER_2023_B",
+   "dex": 25,
+   "gen": 1,
+   "form": "SUMMER_2023_B",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Summer 2023 B)",
+    "fr": "Pikachu (Été 2023 B)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fSUMMER_2023_B.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fSUMMER_2023_B.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-SUMMER_2023_C",
+   "dex": 25,
+   "gen": 1,
+   "form": "SUMMER_2023_C",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Summer 2023 C)",
+    "fr": "Pikachu (Été 2023 C)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fSUMMER_2023_C.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fSUMMER_2023_C.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-SUMMER_2023_D",
+   "dex": 25,
+   "gen": 1,
+   "form": "SUMMER_2023_D",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Summer 2023 D)",
+    "fr": "Pikachu (Été 2023 D)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fSUMMER_2023_D.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fSUMMER_2023_D.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-SUMMER_2023_E",
+   "dex": 25,
+   "gen": 1,
+   "form": "SUMMER_2023_E",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Summer 2023 E)",
+    "fr": "Pikachu (Été 2023 E)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fSUMMER_2023_E.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fSUMMER_2023_E.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-TCG_2022_NOEVOLVE",
+   "dex": 25,
+   "gen": 1,
+   "form": "TCG_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (TCG 2022)",
+    "fr": "Pikachu (JCC 2022)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cTCG_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cTCG_2022_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-TSHIRT_01",
+   "dex": 25,
+   "gen": 1,
+   "form": "TSHIRT_01",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (T-shirt 01)",
+    "fr": "Pikachu (T-shirt 01)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fTSHIRT_01.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fTSHIRT_01.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-TSHIRT_02",
+   "dex": 25,
+   "gen": 1,
+   "form": "TSHIRT_02",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (T-shirt 02)",
+    "fr": "Pikachu (T-shirt 02)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fTSHIRT_02.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fTSHIRT_02.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-TSHIRT_03",
+   "dex": 25,
+   "gen": 1,
+   "form": "TSHIRT_03",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (T-shirt 03)",
+    "fr": "Pikachu (T-shirt 03)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fTSHIRT_03.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fTSHIRT_03.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-VS_2019",
+   "dex": 25,
+   "gen": 1,
+   "form": "VS_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (VS 2019)",
+    "fr": "Pikachu (VS 2019)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fVS_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fVS_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-WCS_2022",
+   "dex": 25,
+   "gen": 1,
+   "form": "WCS_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (WCS 2022)",
+    "fr": "Pikachu (Championnats du monde 2022)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fWCS_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fWCS_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-WCS_2023",
+   "dex": 25,
+   "gen": 1,
+   "form": "WCS_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (WCS 2023)",
+    "fr": "Pikachu (Championnats du monde 2023)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fWCS_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fWCS_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-WCS_2024",
+   "dex": 25,
+   "gen": 1,
+   "form": "WCS_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (WCS 2024)",
+    "fr": "Pikachu (Championnats du monde 2024)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fWCS_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fWCS_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-WCS_2025",
+   "dex": 25,
+   "gen": 1,
+   "form": "WCS_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (WCS 2025)",
+    "fr": "Pikachu (Championnats du monde 2025)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fWCS_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fWCS_2025.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-WINTER_2018",
+   "dex": 25,
+   "gen": 1,
+   "form": "WINTER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Winter 2018)",
+    "fr": "Pikachu (Hiver 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cWINTER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.cWINTER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "25-WINTER_2020",
+   "dex": 25,
+   "gen": 1,
+   "form": "WINTER_2020",
+   "formKind": "costume",
+   "name": {
+    "en": "Pikachu (Winter 2020)",
+    "fr": "Pikachu (Hiver 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fWINTER_2020.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm25.fWINTER_2020.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "26",
    "dex": 26,
    "gen": 1,
@@ -538,6 +2509,258 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.fALOLA.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.fALOLA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-ANNIVERSARY",
+   "dex": 26,
+   "gen": 1,
+   "form": "ANNIVERSARY",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (Anniversary)",
+    "fr": "Raichu (Anniversaire)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cANNIVERSARY.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cANNIVERSARY.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-COSTUME_1",
+   "dex": 26,
+   "gen": 1,
+   "form": "COSTUME_1",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (Costume 1)",
+    "fr": "Raichu (Costume 1)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cCOSTUME_1.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cCOSTUME_1.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-COSTUME_2",
+   "dex": 26,
+   "gen": 1,
+   "form": "COSTUME_2",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (Costume 2)",
+    "fr": "Raichu (Costume 2)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cCOSTUME_2.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cCOSTUME_2.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-FALL_2018",
+   "dex": 26,
+   "gen": 1,
+   "form": "FALL_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (Fall 2018)",
+    "fr": "Raichu (Automne 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cFALL_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cFALL_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-FEB_2019",
+   "dex": 26,
+   "gen": 1,
+   "form": "FEB_2019",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (February 2019)",
+    "fr": "Raichu (Février 2019)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cFEB_2019.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cFEB_2019.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-HALLOWEEN_2017",
+   "dex": 26,
+   "gen": 1,
+   "form": "HALLOWEEN_2017",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (Halloween 2017)",
+    "fr": "Raichu (Halloween 2017)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cHALLOWEEN_2017.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cHALLOWEEN_2017.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-HOLIDAY_2016",
+   "dex": 26,
+   "gen": 1,
+   "form": "HOLIDAY_2016",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (Holiday 2016)",
+    "fr": "Raichu (Fêtes 2016)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cHOLIDAY_2016.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cHOLIDAY_2016.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-HOLIDAY_2023",
+   "dex": 26,
+   "gen": 1,
+   "form": "HOLIDAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (Holiday 2023)",
+    "fr": "Raichu (Fêtes 2023)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cHOLIDAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cHOLIDAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-NOVEMBER_2018",
+   "dex": 26,
+   "gen": 1,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (November 2018)",
+    "fr": "Raichu (Novembre 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-ONE_YEAR_ANNIVERSARY",
+   "dex": 26,
+   "gen": 1,
+   "form": "ONE_YEAR_ANNIVERSARY",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (1st Anniversary)",
+    "fr": "Raichu (1er anniversaire)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cONE_YEAR_ANNIVERSARY.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cONE_YEAR_ANNIVERSARY.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-PI",
+   "dex": 26,
+   "gen": 1,
+   "form": "PI",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (PI)",
+    "fr": "Raichu (PI)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cPI.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cPI.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-SPRING_2023",
+   "dex": 26,
+   "gen": 1,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (Spring 2023)",
+    "fr": "Raichu (Printemps 2023)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cSPRING_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-SUMMER_2018",
+   "dex": 26,
+   "gen": 1,
+   "form": "SUMMER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (Summer 2018)",
+    "fr": "Raichu (Été 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cSUMMER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cSUMMER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "26-WINTER_2018",
+   "dex": 26,
+   "gen": 1,
+   "form": "WINTER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Raichu (Winter 2018)",
+    "fr": "Raichu (Hiver 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cWINTER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm26.cWINTER_2018.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -671,6 +2894,25 @@
    "gmax": false
   },
   {
+   "key": "31-ROYAL_NOEVOLVE",
+   "dex": 31,
+   "gen": 1,
+   "form": "ROYAL_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Nidoqueen (Royal)",
+    "fr": "Nidoqueen (Royal)"
+   },
+   "types": [
+    "poison",
+    "ground"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm31.cROYAL_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm31.cROYAL_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "32",
    "dex": 32,
    "gen": 1,
@@ -707,6 +2949,24 @@
    "gmax": false
   },
   {
+   "key": "33-JAN_2020_NOEVOLVE",
+   "dex": 33,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Nidorino (January 2020)",
+    "fr": "Nidorino (Janvier 2020)"
+   },
+   "types": [
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm33.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm33.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "34",
    "dex": 34,
    "gen": 1,
@@ -722,6 +2982,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm34.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm34.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "34-ROYAL_NOEVOLVE",
+   "dex": 34,
+   "gen": 1,
+   "form": "ROYAL_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Nidoking (Royal)",
+    "fr": "Nidoking (Royal)"
+   },
+   "types": [
+    "poison",
+    "ground"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm34.cROYAL_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm34.cROYAL_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -798,6 +3077,24 @@
    "gmax": false
   },
   {
+   "key": "37-FALL_2022",
+   "dex": 37,
+   "gen": 1,
+   "form": "FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Vulpix (Fall 2022)",
+    "fr": "Goupix (Automne 2022)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm37.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm37.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "38",
    "dex": 38,
    "gen": 1,
@@ -835,6 +3132,24 @@
    "gmax": false
   },
   {
+   "key": "38-FALL_2022",
+   "dex": 38,
+   "gen": 1,
+   "form": "FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Ninetales (Fall 2022)",
+    "fr": "Feunard (Automne 2022)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm38.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm38.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "39",
    "dex": 39,
    "gen": 1,
@@ -854,6 +3169,25 @@
    "gmax": false
   },
   {
+   "key": "39-JAN_2024",
+   "dex": 39,
+   "gen": 1,
+   "form": "JAN_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Jigglypuff (January 2024)",
+    "fr": "Rondoudou (Janvier 2024)"
+   },
+   "types": [
+    "normal",
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm39.cJAN_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm39.cJAN_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "40",
    "dex": 40,
    "gen": 1,
@@ -869,6 +3203,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm40.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm40.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "40-JAN_2024",
+   "dex": 40,
+   "gen": 1,
+   "form": "JAN_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Wigglytuff (January 2024)",
+    "fr": "Grodoudou (Janvier 2024)"
+   },
+   "types": [
+    "normal",
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm40.cJAN_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm40.cJAN_2024.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -1081,6 +3434,24 @@
    "gmax": false
   },
   {
+   "key": "50-FALL_2022",
+   "dex": 50,
+   "gen": 1,
+   "form": "FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Diglett (Fall 2022)",
+    "fr": "Taupiqueur (Automne 2022)"
+   },
+   "types": [
+    "ground"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm50.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm50.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "51",
    "dex": 51,
    "gen": 1,
@@ -1114,6 +3485,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm51.fALOLA.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm51.fALOLA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "51-FALL_2022",
+   "dex": 51,
+   "gen": 1,
+   "form": "FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Dugtrio (Fall 2022)",
+    "fr": "Triopikeur (Automne 2022)"
+   },
+   "types": [
+    "ground"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm51.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm51.cFALL_2022.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -1226,6 +3615,42 @@
    "gmax": false
   },
   {
+   "key": "54-HOLIDAY_2023",
+   "dex": 54,
+   "gen": 1,
+   "form": "HOLIDAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Psyduck (Holiday 2023)",
+    "fr": "Psykokwak (Fêtes 2023)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm54.cHOLIDAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm54.cHOLIDAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "54-SWIM_2025",
+   "dex": 54,
+   "gen": 1,
+   "form": "SWIM_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Psyduck (Swim 2025)",
+    "fr": "Psykokwak (Swim 2025)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm54.fSWIM_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm54.fSWIM_2025.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "55",
    "dex": 55,
    "gen": 1,
@@ -1240,6 +3665,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm55.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm55.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "55-HOLIDAY_2023",
+   "dex": 55,
+   "gen": 1,
+   "form": "HOLIDAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Golduck (Holiday 2023)",
+    "fr": "Akwakwak (Fêtes 2023)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm55.cHOLIDAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm55.cHOLIDAY_2023.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -1762,6 +4205,42 @@
    "gmax": false
   },
   {
+   "key": "77-GALARIAN-GOFEST_2021_NOEVOLVE",
+   "dex": 77,
+   "gen": 1,
+   "form": "GALARIAN-GOFEST_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Galarian Ponyta (GO Fest 2021)",
+    "fr": "Ponyta de Galar (GO Fest 2021)"
+   },
+   "types": [
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm77.fGALARIAN.cGOFEST_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm77.fGALARIAN.cGOFEST_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "77-SPRING_2023_VALOR",
+   "dex": 77,
+   "gen": 1,
+   "form": "SPRING_2023_VALOR",
+   "formKind": "costume",
+   "name": {
+    "en": "Ponyta (Spring 2023 Valor)",
+    "fr": "Ponyta (Printemps 2023 Bravoure)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm77.cSPRING_2023_VALOR.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm77.cSPRING_2023_VALOR.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "78",
    "dex": 78,
    "gen": 1,
@@ -1795,6 +4274,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm78.fGALARIAN.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm78.fGALARIAN.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "78-SPRING_2023_VALOR",
+   "dex": 78,
+   "gen": 1,
+   "form": "SPRING_2023_VALOR",
+   "formKind": "costume",
+   "name": {
+    "en": "Rapidash (Spring 2023 Valor)",
+    "fr": "Galopa (Printemps 2023 Bravoure)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm78.cSPRING_2023_VALOR.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm78.cSPRING_2023_VALOR.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -1836,6 +4333,44 @@
    "gmax": false
   },
   {
+   "key": "79-2020",
+   "dex": 79,
+   "gen": 1,
+   "form": "2020",
+   "formKind": "costume",
+   "name": {
+    "en": "Slowpoke (2020)",
+    "fr": "Ramoloss (2020)"
+   },
+   "types": [
+    "water",
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm79.f2020.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm79.f2020.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "79-PI_NOEVOLVE",
+   "dex": 79,
+   "gen": 1,
+   "form": "PI_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Slowpoke (PI)",
+    "fr": "Ramoloss (PI)"
+   },
+   "types": [
+    "water",
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm79.cPI_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm79.cPI_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "80",
    "dex": 80,
    "gen": 1,
@@ -1870,6 +4405,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.fGALARIAN.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.fGALARIAN.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "80-2021",
+   "dex": 80,
+   "gen": 1,
+   "form": "2021",
+   "formKind": "costume",
+   "name": {
+    "en": "Slowbro (2021)",
+    "fr": "Flagadoss (2021)"
+   },
+   "types": [
+    "water",
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.f2021.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.f2021.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -2061,6 +4615,24 @@
    "gmax": false
   },
   {
+   "key": "88-ANNIVERSARY_2024",
+   "dex": 88,
+   "gen": 1,
+   "form": "ANNIVERSARY_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Grimer (Anniversary 2024)",
+    "fr": "Tadmorv (Anniversaire 2024)"
+   },
+   "types": [
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm88.cANNIVERSARY_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm88.cANNIVERSARY_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "89",
    "dex": 89,
    "gen": 1,
@@ -2094,6 +4666,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm89.fALOLA.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm89.fALOLA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "89-ANNIVERSARY_2024",
+   "dex": 89,
+   "gen": 1,
+   "form": "ANNIVERSARY_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Muk (Anniversary 2024)",
+    "fr": "Grotadmorv (Anniversaire 2024)"
+   },
+   "types": [
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm89.cANNIVERSARY_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm89.cANNIVERSARY_2024.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -2190,6 +4780,82 @@
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.s.icon.png",
    "mega": true,
    "gmax": true
+  },
+  {
+   "key": "94-COSTUME_2020",
+   "dex": 94,
+   "gen": 1,
+   "form": "COSTUME_2020",
+   "formKind": "costume",
+   "name": {
+    "en": "Gengar (Costume 2020)",
+    "fr": "Ectoplasma (Costume 2020)"
+   },
+   "types": [
+    "ghost",
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.fCOSTUME_2020.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.fCOSTUME_2020.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "94-FALL_2022_NOEVOLVE",
+   "dex": 94,
+   "gen": 1,
+   "form": "FALL_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Gengar (Fall 2022)",
+    "fr": "Ectoplasma (Automne 2022)"
+   },
+   "types": [
+    "ghost",
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.cFALL_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.cFALL_2022_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "94-FALL_2023_NOEVOLVE",
+   "dex": 94,
+   "gen": 1,
+   "form": "FALL_2023_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Gengar (Fall 2023)",
+    "fr": "Ectoplasma (Automne 2023)"
+   },
+   "types": [
+    "ghost",
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.cFALL_2023_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.cFALL_2023_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "94-JAN_2020_NOEVOLVE",
+   "dex": 94,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Gengar (January 2020)",
+    "fr": "Ectoplasma (Janvier 2020)"
+   },
+   "types": [
+    "ghost",
+    "poison"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
   },
   {
    "key": "95",
@@ -2432,6 +5098,24 @@
    "gmax": false
   },
   {
+   "key": "104-FALL_2023",
+   "dex": 104,
+   "gen": 1,
+   "form": "FALL_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Cubone (Fall 2023)",
+    "fr": "Osselait (Automne 2023)"
+   },
+   "types": [
+    "ground"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm104.cFALL_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm104.cFALL_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "105",
    "dex": 105,
    "gen": 1,
@@ -2465,6 +5149,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm105.fALOLA.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm105.fALOLA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "105-FALL_2023",
+   "dex": 105,
+   "gen": 1,
+   "form": "FALL_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Marowak (Fall 2023)",
+    "fr": "Ossatueur (Automne 2023)"
+   },
+   "types": [
+    "ground"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm105.cFALL_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm105.cFALL_2023.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -2630,6 +5332,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm113.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm113.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "113-NOVEMBER_2018",
+   "dex": 113,
+   "gen": 1,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Chansey (November 2018)",
+    "fr": "Leveinard (Novembre 2018)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm113.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm113.cNOVEMBER_2018.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -2873,6 +5593,24 @@
    "gmax": false
   },
   {
+   "key": "125-SPRING_2023_INSTINCT",
+   "dex": 125,
+   "gen": 1,
+   "form": "SPRING_2023_INSTINCT",
+   "formKind": "costume",
+   "name": {
+    "en": "Electabuzz (Spring 2023 Instinct)",
+    "fr": "Élektek (Printemps 2023 Intuition)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm125.cSPRING_2023_INSTINCT.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm125.cSPRING_2023_INSTINCT.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "126",
    "dex": 126,
    "gen": 1,
@@ -3039,6 +5777,44 @@
    "gmax": true
   },
   {
+   "key": "131-COSTUME_2020",
+   "dex": 131,
+   "gen": 1,
+   "form": "COSTUME_2020",
+   "formKind": "costume",
+   "name": {
+    "en": "Lapras (Costume 2020)",
+    "fr": "Lokhlass (Costume 2020)"
+   },
+   "types": [
+    "water",
+    "ice"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm131.fCOSTUME_2020.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm131.fCOSTUME_2020.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "131-SPRING_2023_MYSTIC",
+   "dex": 131,
+   "gen": 1,
+   "form": "SPRING_2023_MYSTIC",
+   "formKind": "costume",
+   "name": {
+    "en": "Lapras (Spring 2023 Mystic)",
+    "fr": "Lokhlass (Printemps 2023 Sagesse)"
+   },
+   "types": [
+    "water",
+    "ice"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm131.cSPRING_2023_MYSTIC.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm131.cSPRING_2023_MYSTIC.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "132",
    "dex": 132,
    "gen": 1,
@@ -3075,6 +5851,132 @@
    "gmax": false
   },
   {
+   "key": "133-GOFEST_2024_MTIARA",
+   "dex": 133,
+   "gen": 1,
+   "form": "GOFEST_2024_MTIARA",
+   "formKind": "costume",
+   "name": {
+    "en": "Eevee (GO Fest 2024 Mtiara)",
+    "fr": "Évoli (GO Fest 2024 Mtiara)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.fGOFEST_2024_MTIARA.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.fGOFEST_2024_MTIARA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "133-GOFEST_2024_STIARA",
+   "dex": 133,
+   "gen": 1,
+   "form": "GOFEST_2024_STIARA",
+   "formKind": "costume",
+   "name": {
+    "en": "Eevee (GO Fest 2024 Stiara)",
+    "fr": "Évoli (GO Fest 2024 Stiara)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.fGOFEST_2024_STIARA.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.fGOFEST_2024_STIARA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "133-HOLIDAY_2022",
+   "dex": 133,
+   "gen": 1,
+   "form": "HOLIDAY_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Eevee (Holiday 2022)",
+    "fr": "Évoli (Fêtes 2022)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.cHOLIDAY_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.cHOLIDAY_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "133-JAN_2020_NOEVOLVE",
+   "dex": 133,
+   "gen": 1,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Eevee (January 2020)",
+    "fr": "Évoli (Janvier 2020)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "133-May_2023",
+   "dex": 133,
+   "gen": 1,
+   "form": "May_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Eevee (May 2023)",
+    "fr": "Évoli (Mai 2023)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.cMay_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.cMay_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "133-NOVEMBER_2018",
+   "dex": 133,
+   "gen": 1,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Eevee (November 2018)",
+    "fr": "Évoli (Novembre 2018)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "133-SPRING_2023",
+   "dex": 133,
+   "gen": 1,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Eevee (Spring 2023)",
+    "fr": "Évoli (Printemps 2023)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm133.cSPRING_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "134",
    "dex": 134,
    "gen": 1,
@@ -3089,6 +5991,78 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm134.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm134.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "134-HOLIDAY_2022",
+   "dex": 134,
+   "gen": 1,
+   "form": "HOLIDAY_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Vaporeon (Holiday 2022)",
+    "fr": "Aquali (Fêtes 2022)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm134.cHOLIDAY_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm134.cHOLIDAY_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "134-MAY_2023",
+   "dex": 134,
+   "gen": 1,
+   "form": "MAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Vaporeon (May 2023)",
+    "fr": "Aquali (Mai 2023)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm134.cMAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm134.cMAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "134-NOVEMBER_2018",
+   "dex": 134,
+   "gen": 1,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Vaporeon (November 2018)",
+    "fr": "Aquali (Novembre 2018)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm134.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm134.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "134-SPRING_2023",
+   "dex": 134,
+   "gen": 1,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Vaporeon (Spring 2023)",
+    "fr": "Aquali (Printemps 2023)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm134.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm134.cSPRING_2023.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -3111,6 +6085,78 @@
    "gmax": false
   },
   {
+   "key": "135-HOLIDAY_2022",
+   "dex": 135,
+   "gen": 1,
+   "form": "HOLIDAY_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Jolteon (Holiday 2022)",
+    "fr": "Voltali (Fêtes 2022)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm135.cHOLIDAY_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm135.cHOLIDAY_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "135-MAY_2023",
+   "dex": 135,
+   "gen": 1,
+   "form": "MAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Jolteon (May 2023)",
+    "fr": "Voltali (Mai 2023)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm135.cMAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm135.cMAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "135-NOVEMBER_2018",
+   "dex": 135,
+   "gen": 1,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Jolteon (November 2018)",
+    "fr": "Voltali (Novembre 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm135.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm135.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "135-SPRING_2023",
+   "dex": 135,
+   "gen": 1,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Jolteon (Spring 2023)",
+    "fr": "Voltali (Printemps 2023)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm135.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm135.cSPRING_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "136",
    "dex": 136,
    "gen": 1,
@@ -3125,6 +6171,78 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm136.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm136.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "136-HOLIDAY_2022",
+   "dex": 136,
+   "gen": 1,
+   "form": "HOLIDAY_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Flareon (Holiday 2022)",
+    "fr": "Pyroli (Fêtes 2022)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm136.cHOLIDAY_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm136.cHOLIDAY_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "136-MAY_2023",
+   "dex": 136,
+   "gen": 1,
+   "form": "MAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Flareon (May 2023)",
+    "fr": "Pyroli (Mai 2023)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm136.cMAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm136.cMAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "136-NOVEMBER_2018",
+   "dex": 136,
+   "gen": 1,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Flareon (November 2018)",
+    "fr": "Pyroli (Novembre 2018)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm136.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm136.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "136-SPRING_2023",
+   "dex": 136,
+   "gen": 1,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Flareon (Spring 2023)",
+    "fr": "Pyroli (Printemps 2023)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm136.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm136.cSPRING_2023.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -3242,6 +6360,25 @@
    "gmax": false
   },
   {
+   "key": "142-SUMMER_2023",
+   "dex": 142,
+   "gen": 1,
+   "form": "SUMMER_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Aerodactyl (Summer 2023)",
+    "fr": "Ptéra (Été 2023)"
+   },
+   "types": [
+    "rock",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm142.fSUMMER_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm142.fSUMMER_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "143",
    "dex": 143,
    "gen": 1,
@@ -3258,6 +6395,60 @@
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm143.s.icon.png",
    "mega": false,
    "gmax": true
+  },
+  {
+   "key": "143-GOFEST_2022_NOEVOLVE",
+   "dex": 143,
+   "gen": 1,
+   "form": "GOFEST_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Snorlax (GO Fest 2022)",
+    "fr": "Ronflex (GO Fest 2022)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm143.cGOFEST_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm143.cGOFEST_2022_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "143-NIGHTCAP",
+   "dex": 143,
+   "gen": 1,
+   "form": "NIGHTCAP",
+   "formKind": "costume",
+   "name": {
+    "en": "Snorlax (Nightcap)",
+    "fr": "Ronflex (Bonnet de nuit)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm143.cNIGHTCAP.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm143.cNIGHTCAP.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "143-WILDAREA_2024",
+   "dex": 143,
+   "gen": 1,
+   "form": "WILDAREA_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Snorlax (Wildarea 2024)",
+    "fr": "Ronflex (Wildarea 2024)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm143.fWILDAREA_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm143.fWILDAREA_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
   },
   {
    "key": "144",
@@ -3429,6 +6620,25 @@
    "gmax": false
   },
   {
+   "key": "149-FALL_2023",
+   "dex": 149,
+   "gen": 1,
+   "form": "FALL_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Dragonite (Fall 2023)",
+    "fr": "Dracolosse (Automne 2023)"
+   },
+   "types": [
+    "dragon",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm149.cFALL_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm149.cFALL_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "150",
    "dex": 150,
    "gen": 1,
@@ -3444,6 +6654,42 @@
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm150.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm150.s.icon.png",
    "mega": true,
+   "gmax": false
+  },
+  {
+   "key": "150-A",
+   "dex": 150,
+   "gen": 1,
+   "form": "A",
+   "formKind": "costume",
+   "name": {
+    "en": "Mewtwo (A)",
+    "fr": "Mewtwo (A)"
+   },
+   "types": [
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm150.fA.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm150.fA.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "150-ONE_YEAR_ANNIVERSARY",
+   "dex": 150,
+   "gen": 1,
+   "form": "ONE_YEAR_ANNIVERSARY",
+   "formKind": "costume",
+   "name": {
+    "en": "Mewtwo (1st Anniversary)",
+    "fr": "Mewtwo (1er anniversaire)"
+   },
+   "types": [
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm150.cONE_YEAR_ANNIVERSARY.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm150.cONE_YEAR_ANNIVERSARY.s.icon.png",
+   "mega": false,
    "gmax": false
   },
   {
@@ -3701,6 +6947,25 @@
    "gmax": false
   },
   {
+   "key": "163-JAN_2022_NOEVOLVE",
+   "dex": 163,
+   "gen": 2,
+   "form": "JAN_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Hoothoot (January 2022)",
+    "fr": "Hoothoot (Janvier 2022)"
+   },
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm163.cJAN_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm163.cJAN_2022_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "164",
    "dex": 164,
    "gen": 2,
@@ -3716,6 +6981,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm164.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm164.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "164-JAN_2022_NOEVOLVE",
+   "dex": 164,
+   "gen": 2,
+   "form": "JAN_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Noctowl (January 2022)",
+    "fr": "Noarfang (Janvier 2022)"
+   },
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm164.cJAN_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm164.cJAN_2022_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -3871,6 +7155,186 @@
    "gmax": false
   },
   {
+   "key": "172-ANNIVERSARY",
+   "dex": 172,
+   "gen": 2,
+   "form": "ANNIVERSARY",
+   "formKind": "costume",
+   "name": {
+    "en": "Pichu (Anniversary)",
+    "fr": "Pichu (Anniversaire)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cANNIVERSARY.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cANNIVERSARY.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "172-COSTUME_2",
+   "dex": 172,
+   "gen": 2,
+   "form": "COSTUME_2",
+   "formKind": "costume",
+   "name": {
+    "en": "Pichu (Costume 2)",
+    "fr": "Pichu (Costume 2)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cCOSTUME_2.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cCOSTUME_2.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "172-FALL_2018",
+   "dex": 172,
+   "gen": 2,
+   "form": "FALL_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Pichu (Fall 2018)",
+    "fr": "Pichu (Automne 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cFALL_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cFALL_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "172-HALLOWEEN_2017",
+   "dex": 172,
+   "gen": 2,
+   "form": "HALLOWEEN_2017",
+   "formKind": "costume",
+   "name": {
+    "en": "Pichu (Halloween 2017)",
+    "fr": "Pichu (Halloween 2017)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cHALLOWEEN_2017.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cHALLOWEEN_2017.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "172-HOLIDAY_2016",
+   "dex": 172,
+   "gen": 2,
+   "form": "HOLIDAY_2016",
+   "formKind": "costume",
+   "name": {
+    "en": "Pichu (Holiday 2016)",
+    "fr": "Pichu (Fêtes 2016)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cHOLIDAY_2016.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cHOLIDAY_2016.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "172-NOVEMBER_2018",
+   "dex": 172,
+   "gen": 2,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Pichu (November 2018)",
+    "fr": "Pichu (Novembre 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "172-ONE_YEAR_ANNIVERSARY",
+   "dex": 172,
+   "gen": 2,
+   "form": "ONE_YEAR_ANNIVERSARY",
+   "formKind": "costume",
+   "name": {
+    "en": "Pichu (1st Anniversary)",
+    "fr": "Pichu (1er anniversaire)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cONE_YEAR_ANNIVERSARY.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cONE_YEAR_ANNIVERSARY.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "172-SPRING_2023",
+   "dex": 172,
+   "gen": 2,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Pichu (Spring 2023)",
+    "fr": "Pichu (Printemps 2023)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cSPRING_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "172-SUMMER_2018",
+   "dex": 172,
+   "gen": 2,
+   "form": "SUMMER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Pichu (Summer 2018)",
+    "fr": "Pichu (Été 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cSUMMER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cSUMMER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "172-WINTER_2018",
+   "dex": 172,
+   "gen": 2,
+   "form": "WINTER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Pichu (Winter 2018)",
+    "fr": "Pichu (Hiver 2018)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cWINTER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm172.cWINTER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "173",
    "dex": 173,
    "gen": 2,
@@ -3926,6 +7390,24 @@
    "gmax": false
   },
   {
+   "key": "175-APRIL_2020_NOEVOLVE",
+   "dex": 175,
+   "gen": 2,
+   "form": "APRIL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Togepi (April 2020)",
+    "fr": "Togepi (Avril 2020)"
+   },
+   "types": [
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm175.cAPRIL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm175.cAPRIL_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "176",
    "dex": 176,
    "gen": 2,
@@ -3941,6 +7423,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm176.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm176.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "176-APRIL_2020_NOEVOLVE",
+   "dex": 176,
+   "gen": 2,
+   "form": "APRIL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Togetic (April 2020)",
+    "fr": "Togetic (Avril 2020)"
+   },
+   "types": [
+    "fairy",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm176.cAPRIL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm176.cAPRIL_2020_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -4107,6 +7608,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm185.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm185.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "185-WINTER_2025",
+   "dex": 185,
+   "gen": 2,
+   "form": "WINTER_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Sudowoodo (Winter 2025)",
+    "fr": "Simularbre (Hiver 2025)"
+   },
+   "types": [
+    "rock"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm185.fWINTER_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm185.fWINTER_2025.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -4297,6 +7816,25 @@
    "gmax": false
   },
   {
+   "key": "194-FALL_2023",
+   "dex": 194,
+   "gen": 2,
+   "form": "FALL_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Wooper (Fall 2023)",
+    "fr": "Axoloto (Automne 2023)"
+   },
+   "types": [
+    "water",
+    "ground"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm194.cFALL_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm194.cFALL_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "195",
    "dex": 195,
    "gen": 2,
@@ -4312,6 +7850,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm195.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm195.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "195-FALL_2023",
+   "dex": 195,
+   "gen": 2,
+   "form": "FALL_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Quagsire (Fall 2023)",
+    "fr": "Maraiste (Automne 2023)"
+   },
+   "types": [
+    "water",
+    "ground"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm195.cFALL_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm195.cFALL_2023.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -4334,6 +7891,96 @@
    "gmax": false
   },
   {
+   "key": "196-GOFEST_2024_SSCARF",
+   "dex": 196,
+   "gen": 2,
+   "form": "GOFEST_2024_SSCARF",
+   "formKind": "costume",
+   "name": {
+    "en": "Espeon (GO Fest 2024 Sscarf)",
+    "fr": "Mentali (GO Fest 2024 Sscarf)"
+   },
+   "types": [
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm196.fGOFEST_2024_SSCARF.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm196.fGOFEST_2024_SSCARF.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "196-HOLIDAY_2022",
+   "dex": 196,
+   "gen": 2,
+   "form": "HOLIDAY_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Espeon (Holiday 2022)",
+    "fr": "Mentali (Fêtes 2022)"
+   },
+   "types": [
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm196.cHOLIDAY_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm196.cHOLIDAY_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "196-MAY_2023",
+   "dex": 196,
+   "gen": 2,
+   "form": "MAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Espeon (May 2023)",
+    "fr": "Mentali (Mai 2023)"
+   },
+   "types": [
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm196.cMAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm196.cMAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "196-NOVEMBER_2018",
+   "dex": 196,
+   "gen": 2,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Espeon (November 2018)",
+    "fr": "Mentali (Novembre 2018)"
+   },
+   "types": [
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm196.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm196.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "196-SPRING_2023",
+   "dex": 196,
+   "gen": 2,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Espeon (Spring 2023)",
+    "fr": "Mentali (Printemps 2023)"
+   },
+   "types": [
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm196.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm196.cSPRING_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "197",
    "dex": 197,
    "gen": 2,
@@ -4348,6 +7995,96 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "197-GOFEST_2024_MSCARF",
+   "dex": 197,
+   "gen": 2,
+   "form": "GOFEST_2024_MSCARF",
+   "formKind": "costume",
+   "name": {
+    "en": "Umbreon (GO Fest 2024 Mscarf)",
+    "fr": "Noctali (GO Fest 2024 Mscarf)"
+   },
+   "types": [
+    "dark"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.fGOFEST_2024_MSCARF.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.fGOFEST_2024_MSCARF.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "197-HOLIDAY_2022",
+   "dex": 197,
+   "gen": 2,
+   "form": "HOLIDAY_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Umbreon (Holiday 2022)",
+    "fr": "Noctali (Fêtes 2022)"
+   },
+   "types": [
+    "dark"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.cHOLIDAY_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.cHOLIDAY_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "197-MAY_2023",
+   "dex": 197,
+   "gen": 2,
+   "form": "MAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Umbreon (May 2023)",
+    "fr": "Noctali (Mai 2023)"
+   },
+   "types": [
+    "dark"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.cMAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.cMAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "197-NOVEMBER_2018",
+   "dex": 197,
+   "gen": 2,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Umbreon (November 2018)",
+    "fr": "Noctali (Novembre 2018)"
+   },
+   "types": [
+    "dark"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "197-SPRING_2023",
+   "dex": 197,
+   "gen": 2,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Umbreon (Spring 2023)",
+    "fr": "Noctali (Printemps 2023)"
+   },
+   "types": [
+    "dark"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm197.cSPRING_2023.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -4405,6 +8142,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm199.fGALARIAN.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm199.fGALARIAN.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "199-2022",
+   "dex": 199,
+   "gen": 2,
+   "form": "2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Slowking (2022)",
+    "fr": "Roigada (2022)"
+   },
+   "types": [
+    "water",
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm199.f2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm199.f2022.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -4949,6 +8705,24 @@
    "gmax": false
   },
   {
+   "key": "202-JAN_2020_NOEVOLVE",
+   "dex": 202,
+   "gen": 2,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Wobbuffet (January 2020)",
+    "fr": "Qulbutoké (Janvier 2020)"
+   },
+   "types": [
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm202.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm202.cJAN_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "203",
    "dex": 203,
    "gen": 2,
@@ -5230,6 +9004,25 @@
    "gmax": false
   },
   {
+   "key": "215-FASHION_2021_NOEVOLVE",
+   "dex": 215,
+   "gen": 2,
+   "form": "FASHION_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Sneasel (Fashion 2021)",
+    "fr": "Farfuret (Mode 2021)"
+   },
+   "types": [
+    "dark",
+    "ice"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm215.cFASHION_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm215.cFASHION_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "216",
    "dex": 216,
    "gen": 2,
@@ -5248,6 +9041,24 @@
    "gmax": false
   },
   {
+   "key": "216-HALLOWEEN_2025",
+   "dex": 216,
+   "gen": 2,
+   "form": "HALLOWEEN_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Teddiursa (Halloween 2025)",
+    "fr": "Teddiursa (Halloween 2025)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm216.cHALLOWEEN_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm216.cHALLOWEEN_2025.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "217",
    "dex": 217,
    "gen": 2,
@@ -5262,6 +9073,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm217.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm217.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "217-HALLOWEEN_2025",
+   "dex": 217,
+   "gen": 2,
+   "form": "HALLOWEEN_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Ursaring (Halloween 2025)",
+    "fr": "Ursaring (Halloween 2025)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm217.cHALLOWEEN_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm217.cHALLOWEEN_2025.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -5433,6 +9262,25 @@
    "gmax": false
   },
   {
+   "key": "225-WINTER_2020",
+   "dex": 225,
+   "gen": 2,
+   "form": "WINTER_2020",
+   "formKind": "costume",
+   "name": {
+    "en": "Delibird (Winter 2020)",
+    "fr": "Cadoizo (Hiver 2020)"
+   },
+   "types": [
+    "ice",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm225.fWINTER_2020.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm225.fWINTER_2020.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "226",
    "dex": 226,
    "gen": 2,
@@ -5600,6 +9448,24 @@
    "gmax": false
   },
   {
+   "key": "234-WINTER_2018",
+   "dex": 234,
+   "gen": 2,
+   "form": "WINTER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Stantler (Winter 2018)",
+    "fr": "Cerfrousse (Hiver 2018)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm234.cWINTER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm234.cWINTER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "235",
    "dex": 235,
    "gen": 2,
@@ -5673,6 +9539,25 @@
    "gmax": false
   },
   {
+   "key": "238-FALL_2020_NOEVOLVE",
+   "dex": 238,
+   "gen": 2,
+   "form": "FALL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Smoochum (Fall 2020)",
+    "fr": "Lippouti (Automne 2020)"
+   },
+   "types": [
+    "ice",
+    "psychic"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm238.cFALL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm238.cFALL_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "239",
    "dex": 239,
    "gen": 2,
@@ -5687,6 +9572,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm239.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm239.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "239-SPRING_2023_INSTINCT",
+   "dex": 239,
+   "gen": 2,
+   "form": "SPRING_2023_INSTINCT",
+   "formKind": "costume",
+   "name": {
+    "en": "Elekid (Spring 2023 Instinct)",
+    "fr": "Élekid (Printemps 2023 Intuition)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm239.cSPRING_2023_INSTINCT.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm239.cSPRING_2023_INSTINCT.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -5741,6 +9644,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm242.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm242.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "242-NOVEMBER_2018",
+   "dex": 242,
+   "gen": 2,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Blissey (November 2018)",
+    "fr": "Leuphorie (Novembre 2018)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm242.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm242.cNOVEMBER_2018.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -5944,6 +9865,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm249.fS.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm249.fS.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "249-ONE_YEAR_ANNIVERSARY",
+   "dex": 249,
+   "gen": 2,
+   "form": "ONE_YEAR_ANNIVERSARY",
+   "formKind": "costume",
+   "name": {
+    "en": "Lugia (1st Anniversary)",
+    "fr": "Lugia (1er anniversaire)"
+   },
+   "types": [
+    "psychic",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm249.cONE_YEAR_ANNIVERSARY.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm249.cONE_YEAR_ANNIVERSARY.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -6244,6 +10184,25 @@
    "gmax": false
   },
   {
+   "key": "263-GALARIAN-GOFEST_2021_NOEVOLVE",
+   "dex": 263,
+   "gen": 3,
+   "form": "GALARIAN-GOFEST_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Galarian Zigzagoon (GO Fest 2021)",
+    "fr": "Zigzaton de Galar (GO Fest 2021)"
+   },
+   "types": [
+    "dark",
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm263.fGALARIAN.cGOFEST_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm263.fGALARIAN.cGOFEST_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "264",
    "dex": 264,
    "gen": 3,
@@ -6295,6 +10254,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm265.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm265.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "265-JAN_2020_NOEVOLVE",
+   "dex": 265,
+   "gen": 3,
+   "form": "JAN_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Wurmple (January 2020)",
+    "fr": "Chenipotte (Janvier 2020)"
+   },
+   "types": [
+    "bug"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm265.cJAN_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm265.cJAN_2020_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -6600,6 +10577,25 @@
    "gmax": false
   },
   {
+   "key": "281-FALL_2020_NOEVOLVE",
+   "dex": 281,
+   "gen": 3,
+   "form": "FALL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Kirlia (Fall 2020)",
+    "fr": "Kirlia (Automne 2020)"
+   },
+   "types": [
+    "psychic",
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm281.cFALL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm281.cFALL_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "282",
    "dex": 282,
    "gen": 3,
@@ -6616,6 +10612,25 @@
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm282.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm282.s.icon.png",
    "mega": true,
+   "gmax": false
+  },
+  {
+   "key": "282-GOFEST_2021_NOEVOLVE",
+   "dex": 282,
+   "gen": 3,
+   "form": "GOFEST_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Gardevoir (GO Fest 2021)",
+    "fr": "Gardevoir (GO Fest 2021)"
+   },
+   "types": [
+    "psychic",
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm282.cGOFEST_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm282.cGOFEST_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
    "gmax": false
   },
   {
@@ -6712,6 +10727,24 @@
    "gmax": false
   },
   {
+   "key": "287-SUMMER_2024",
+   "dex": 287,
+   "gen": 3,
+   "form": "SUMMER_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Slakoth (Summer 2024)",
+    "fr": "Parecool (Été 2024)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm287.cSUMMER_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm287.cSUMMER_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "288",
    "dex": 288,
    "gen": 3,
@@ -6730,6 +10763,24 @@
    "gmax": false
   },
   {
+   "key": "288-SUMMER_2024",
+   "dex": 288,
+   "gen": 3,
+   "form": "SUMMER_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Vigoroth (Summer 2024)",
+    "fr": "Vigoroth (Été 2024)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm288.cSUMMER_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm288.cSUMMER_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "289",
    "dex": 289,
    "gen": 3,
@@ -6744,6 +10795,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm289.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm289.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "289-SUMMER_2024",
+   "dex": 289,
+   "gen": 3,
+   "form": "SUMMER_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Slaking (Summer 2024)",
+    "fr": "Monaflèmit (Été 2024)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm289.cSUMMER_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm289.cSUMMER_2024.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -6984,6 +11053,25 @@
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm302.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm302.s.icon.png",
    "mega": true,
+   "gmax": false
+  },
+  {
+   "key": "302-COSTUME_2020",
+   "dex": 302,
+   "gen": 3,
+   "form": "COSTUME_2020",
+   "formKind": "costume",
+   "name": {
+    "en": "Sableye (Costume 2020)",
+    "fr": "Ténéfix (Costume 2020)"
+   },
+   "types": [
+    "dark",
+    "ghost"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm302.fCOSTUME_2020.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm302.fCOSTUME_2020.s.icon.png",
+   "mega": false,
    "gmax": false
   },
   {
@@ -7864,6 +11952,25 @@
    "gmax": false
   },
   {
+   "key": "330-GOFEST_2021_NOEVOLVE",
+   "dex": 330,
+   "gen": 3,
+   "form": "GOFEST_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Flygon (GO Fest 2021)",
+    "fr": "Libégon (GO Fest 2021)"
+   },
+   "types": [
+    "ground",
+    "dragon"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm330.cGOFEST_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm330.cGOFEST_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "331",
    "dex": 331,
    "gen": 3,
@@ -8382,6 +12489,24 @@
    "gmax": false
   },
   {
+   "key": "355-FALL_2022_NOEVOLVE",
+   "dex": 355,
+   "gen": 3,
+   "form": "FALL_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Duskull (Fall 2022)",
+    "fr": "Skelénox (Automne 2022)"
+   },
+   "types": [
+    "ghost"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm355.cFALL_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm355.cFALL_2022_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "356",
    "dex": 356,
    "gen": 3,
@@ -8396,6 +12521,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm356.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm356.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "356-FALL_2022_NOEVOLVE",
+   "dex": 356,
+   "gen": 3,
+   "form": "FALL_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Dusclops (Fall 2022)",
+    "fr": "Téraclope (Automne 2022)"
+   },
+   "types": [
+    "ghost"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm356.cFALL_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm356.cFALL_2022_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -8452,6 +12595,24 @@
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm359.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm359.s.icon.png",
    "mega": true,
+   "gmax": false
+  },
+  {
+   "key": "359-FALL_2022_NOEVOLVE",
+   "dex": 359,
+   "gen": 3,
+   "form": "FALL_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Absol (Fall 2022)",
+    "fr": "Absol (Automne 2022)"
+   },
+   "types": [
+    "dark"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm359.cFALL_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm359.cFALL_2022_NOEVOLVE.s.icon.png",
+   "mega": false,
    "gmax": false
   },
   {
@@ -8524,6 +12685,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm363.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm363.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "363-HOLIDAY_2021_NOEVOLVE",
+   "dex": 363,
+   "gen": 3,
+   "form": "HOLIDAY_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Spheal (Holiday 2021)",
+    "fr": "Obalie (Fêtes 2021)"
+   },
+   "types": [
+    "ice",
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm363.cHOLIDAY_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm363.cHOLIDAY_2021_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -9063,6 +13243,42 @@
    "gmax": false
   },
   {
+   "key": "387-GEMS_1_2021_NOEVOLVE",
+   "dex": 387,
+   "gen": 4,
+   "form": "GEMS_1_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Turtwig (Gems 1 2021)",
+    "fr": "Tortipouss (Gemmes 1 2021)"
+   },
+   "types": [
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm387.cGEMS_1_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm387.cGEMS_1_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "387-GEMS_2_2021_NOEVOLVE",
+   "dex": 387,
+   "gen": 4,
+   "form": "GEMS_2_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Turtwig (Gems 2 2021)",
+    "fr": "Tortipouss (Gemmes 2 2021)"
+   },
+   "types": [
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm387.cGEMS_2_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm387.cGEMS_2_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "388",
    "dex": 388,
    "gen": 4,
@@ -9114,6 +13330,42 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm390.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm390.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "390-GEMS_1_2021_NOEVOLVE",
+   "dex": 390,
+   "gen": 4,
+   "form": "GEMS_1_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Chimchar (Gems 1 2021)",
+    "fr": "Ouisticram (Gemmes 1 2021)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm390.cGEMS_1_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm390.cGEMS_1_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "390-GEMS_2_2021_NOEVOLVE",
+   "dex": 390,
+   "gen": 4,
+   "form": "GEMS_2_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Chimchar (Gems 2 2021)",
+    "fr": "Ouisticram (Gemmes 2 2021)"
+   },
+   "types": [
+    "fire"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm390.cGEMS_2_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm390.cGEMS_2_2021_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -9170,6 +13422,60 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm393.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm393.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "393-GEMS_1_2021_NOEVOLVE",
+   "dex": 393,
+   "gen": 4,
+   "form": "GEMS_1_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Piplup (Gems 1 2021)",
+    "fr": "Tiplouf (Gemmes 1 2021)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm393.cGEMS_1_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm393.cGEMS_1_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "393-GEMS_2_2021_NOEVOLVE",
+   "dex": 393,
+   "gen": 4,
+   "form": "GEMS_2_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Piplup (Gems 2 2021)",
+    "fr": "Tiplouf (Gemmes 2 2021)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm393.cGEMS_2_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm393.cGEMS_2_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "393-HALLOWEEN_2021_NOEVOLVE",
+   "dex": 393,
+   "gen": 4,
+   "form": "HALLOWEEN_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Piplup (Halloween 2021)",
+    "fr": "Tiplouf (Halloween 2021)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm393.cHALLOWEEN_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm393.cHALLOWEEN_2021_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -9355,6 +13661,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm403.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm403.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "403-FALL_2020_NOEVOLVE",
+   "dex": 403,
+   "gen": 4,
+   "form": "FALL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Shinx (Fall 2020)",
+    "fr": "Lixy (Automne 2020)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm403.cFALL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm403.cFALL_2020_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -9968,6 +14292,25 @@
    "gmax": false
   },
   {
+   "key": "426-HALLOWEEN_2021_NOEVOLVE",
+   "dex": 426,
+   "gen": 4,
+   "form": "HALLOWEEN_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Drifblim (Halloween 2021)",
+    "fr": "Grodrive (Halloween 2021)"
+   },
+   "types": [
+    "ghost",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm426.cHALLOWEEN_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm426.cHALLOWEEN_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "427",
    "dex": 427,
    "gen": 4,
@@ -9982,6 +14325,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm427.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm427.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "427-APRIL_2020_NOEVOLVE",
+   "dex": 427,
+   "gen": 4,
+   "form": "APRIL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Buneary (April 2020)",
+    "fr": "Laporeille (Avril 2020)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm427.cAPRIL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm427.cAPRIL_2020_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -10001,6 +14362,24 @@
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm428.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm428.s.icon.png",
    "mega": true,
+   "gmax": false
+  },
+  {
+   "key": "428-APRIL_2020_NOEVOLVE",
+   "dex": 428,
+   "gen": 4,
+   "form": "APRIL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Lopunny (April 2020)",
+    "fr": "Lockpin (Avril 2020)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm428.cAPRIL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm428.cAPRIL_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
    "gmax": false
   },
   {
@@ -10222,6 +14601,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm440.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm440.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "440-NOVEMBER_2018",
+   "dex": 440,
+   "gen": 4,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Happiny (November 2018)",
+    "fr": "Ptiravi (Novembre 2018)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm440.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm440.cNOVEMBER_2018.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -10469,6 +14866,25 @@
    "gmax": false
   },
   {
+   "key": "453-FALL_2020_NOEVOLVE",
+   "dex": 453,
+   "gen": 4,
+   "form": "FALL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Croagunk (Fall 2020)",
+    "fr": "Cradopaud (Automne 2020)"
+   },
+   "types": [
+    "poison",
+    "fighting"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm453.cFALL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm453.cFALL_2020_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "454",
    "dex": 454,
    "gen": 4,
@@ -10484,6 +14900,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm454.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm454.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "454-FALL_2020_NOEVOLVE",
+   "dex": 454,
+   "gen": 4,
+   "form": "FALL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Toxicroak (Fall 2020)",
+    "fr": "Coatox (Automne 2020)"
+   },
+   "types": [
+    "poison",
+    "fighting"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm454.cFALL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm454.cFALL_2020_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -10710,6 +15145,24 @@
    "gmax": false
   },
   {
+   "key": "466-SPRING_2023_INSTINCT",
+   "dex": 466,
+   "gen": 4,
+   "form": "SPRING_2023_INSTINCT",
+   "formKind": "costume",
+   "name": {
+    "en": "Electivire (Spring 2023 Instinct)",
+    "fr": "Élekable (Printemps 2023 Intuition)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm466.cSPRING_2023_INSTINCT.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm466.cSPRING_2023_INSTINCT.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "467",
    "dex": 467,
    "gen": 4,
@@ -10743,6 +15196,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm468.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm468.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "468-APRIL_2020_NOEVOLVE",
+   "dex": 468,
+   "gen": 4,
+   "form": "APRIL_2020_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Togekiss (April 2020)",
+    "fr": "Togekiss (Avril 2020)"
+   },
+   "types": [
+    "fairy",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm468.cAPRIL_2020_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm468.cAPRIL_2020_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -10784,6 +15256,78 @@
    "gmax": false
   },
   {
+   "key": "470-HOLIDAY_2022",
+   "dex": 470,
+   "gen": 4,
+   "form": "HOLIDAY_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Leafeon (Holiday 2022)",
+    "fr": "Phyllali (Fêtes 2022)"
+   },
+   "types": [
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm470.cHOLIDAY_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm470.cHOLIDAY_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "470-MAY_2023",
+   "dex": 470,
+   "gen": 4,
+   "form": "MAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Leafeon (May 2023)",
+    "fr": "Phyllali (Mai 2023)"
+   },
+   "types": [
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm470.cMAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm470.cMAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "470-NOVEMBER_2018",
+   "dex": 470,
+   "gen": 4,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Leafeon (November 2018)",
+    "fr": "Phyllali (Novembre 2018)"
+   },
+   "types": [
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm470.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm470.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "470-SPRING_2023",
+   "dex": 470,
+   "gen": 4,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Leafeon (Spring 2023)",
+    "fr": "Phyllali (Printemps 2023)"
+   },
+   "types": [
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm470.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm470.cSPRING_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "471",
    "dex": 471,
    "gen": 4,
@@ -10798,6 +15342,96 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "471-HOLIDAY_2021_NOEVOLVE",
+   "dex": 471,
+   "gen": 4,
+   "form": "HOLIDAY_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Glaceon (Holiday 2021)",
+    "fr": "Givrali (Fêtes 2021)"
+   },
+   "types": [
+    "ice"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.cHOLIDAY_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.cHOLIDAY_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "471-HOLIDAY_2022",
+   "dex": 471,
+   "gen": 4,
+   "form": "HOLIDAY_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Glaceon (Holiday 2022)",
+    "fr": "Givrali (Fêtes 2022)"
+   },
+   "types": [
+    "ice"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.cHOLIDAY_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.cHOLIDAY_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "471-MAY_2023",
+   "dex": 471,
+   "gen": 4,
+   "form": "MAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Glaceon (May 2023)",
+    "fr": "Givrali (Mai 2023)"
+   },
+   "types": [
+    "ice"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.cMAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.cMAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "471-NOVEMBER_2018",
+   "dex": 471,
+   "gen": 4,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Glaceon (November 2018)",
+    "fr": "Givrali (Novembre 2018)"
+   },
+   "types": [
+    "ice"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "471-SPRING_2023",
+   "dex": 471,
+   "gen": 4,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Glaceon (Spring 2023)",
+    "fr": "Givrali (Printemps 2023)"
+   },
+   "types": [
+    "ice"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm471.cSPRING_2023.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -10910,6 +15544,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm477.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm477.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "477-FALL_2022_NOEVOLVE",
+   "dex": 477,
+   "gen": 4,
+   "form": "FALL_2022_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Dusknoir (Fall 2022)",
+    "fr": "Noctunoir (Automne 2022)"
+   },
+   "types": [
+    "ghost"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm477.cFALL_2022_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm477.cFALL_2022_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -12269,6 +16921,24 @@
    "gmax": false
   },
   {
+   "key": "522-FASHION_2021_NOEVOLVE",
+   "dex": 522,
+   "gen": 5,
+   "form": "FASHION_2021_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Blitzle (Fashion 2021)",
+    "fr": "Zébibron (Mode 2021)"
+   },
+   "types": [
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm522.cFASHION_2021_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm522.cFASHION_2021_NOEVOLVE.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "523",
    "dex": 523,
    "gen": 5,
@@ -12713,6 +17383,25 @@
    "gmax": false
   },
   {
+   "key": "546-SPRING_2024",
+   "dex": 546,
+   "gen": 5,
+   "form": "SPRING_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Cottonee (Spring 2024)",
+    "fr": "Doudouvet (Printemps 2024)"
+   },
+   "types": [
+    "grass",
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm546.cSPRING_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm546.cSPRING_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "547",
    "dex": 547,
    "gen": 5,
@@ -12728,6 +17417,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm547.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm547.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "547-SPRING_2024",
+   "dex": 547,
+   "gen": 5,
+   "form": "SPRING_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Whimsicott (Spring 2024)",
+    "fr": "Farfaduvet (Printemps 2024)"
+   },
+   "types": [
+    "grass",
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm547.cSPRING_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm547.cSPRING_2024.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -13416,6 +18124,24 @@
    "gmax": false
   },
   {
+   "key": "572-FASHION_2025",
+   "dex": 572,
+   "gen": 5,
+   "form": "FASHION_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Minccino (Fashion 2025)",
+    "fr": "Chinchidou (Mode 2025)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm572.cFASHION_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm572.cFASHION_2025.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "573",
    "dex": 573,
    "gen": 5,
@@ -13430,6 +18156,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm573.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm573.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "573-FASHION_2025",
+   "dex": 573,
+   "gen": 5,
+   "form": "FASHION_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Cinccino (Fashion 2025)",
+    "fr": "Pashmilla (Mode 2025)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm573.cFASHION_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm573.cFASHION_2025.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -14361,6 +19105,24 @@
    "gmax": false
   },
   {
+   "key": "613-WINTER_2020",
+   "dex": 613,
+   "gen": 5,
+   "form": "WINTER_2020",
+   "formKind": "costume",
+   "name": {
+    "en": "Cubchoo (Winter 2020)",
+    "fr": "Polarhume (Hiver 2020)"
+   },
+   "types": [
+    "ice"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm613.fWINTER_2020.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm613.fWINTER_2020.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "614",
    "dex": 614,
    "gen": 5,
@@ -14375,6 +19137,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm614.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm614.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "614-WINTER_2020",
+   "dex": 614,
+   "gen": 5,
+   "form": "WINTER_2020",
+   "formKind": "costume",
+   "name": {
+    "en": "Beartic (Winter 2020)",
+    "fr": "Polagriffe (Hiver 2020)"
+   },
+   "types": [
+    "ice"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm614.fWINTER_2020.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm614.fWINTER_2020.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -15503,6 +20283,24 @@
    "gmax": false
   },
   {
+   "key": "656-FALL_2024",
+   "dex": 656,
+   "gen": 6,
+   "form": "FALL_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Froakie (Fall 2024)",
+    "fr": "Grenousse (Automne 2024)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm656.cFALL_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm656.cFALL_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "657",
    "dex": 657,
    "gen": 6,
@@ -15517,6 +20315,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm657.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm657.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "657-FALL_2024",
+   "dex": 657,
+   "gen": 6,
+   "form": "FALL_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Frogadier (Fall 2024)",
+    "fr": "Croâporal (Automne 2024)"
+   },
+   "types": [
+    "water"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm657.cFALL_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm657.cFALL_2024.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -15537,6 +20353,25 @@
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm658.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm658.s.icon.png",
    "mega": true,
+   "gmax": false
+  },
+  {
+   "key": "658-FALL_2024",
+   "dex": 658,
+   "gen": 6,
+   "form": "FALL_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Greninja (Fall 2024)",
+    "fr": "Amphinobi (Automne 2024)"
+   },
+   "types": [
+    "water",
+    "dark"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm658.cFALL_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm658.cFALL_2024.s.icon.png",
+   "mega": false,
    "gmax": false
   },
   {
@@ -17944,6 +22779,78 @@
    "gmax": false
   },
   {
+   "key": "700-HOLIDAY_2022",
+   "dex": 700,
+   "gen": 6,
+   "form": "HOLIDAY_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Sylveon (Holiday 2022)",
+    "fr": "Nymphali (Fêtes 2022)"
+   },
+   "types": [
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm700.cHOLIDAY_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm700.cHOLIDAY_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "700-MAY_2023",
+   "dex": 700,
+   "gen": 6,
+   "form": "MAY_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Sylveon (May 2023)",
+    "fr": "Nymphali (Mai 2023)"
+   },
+   "types": [
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm700.cMAY_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm700.cMAY_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "700-NOVEMBER_2018",
+   "dex": 700,
+   "gen": 6,
+   "form": "NOVEMBER_2018",
+   "formKind": "costume",
+   "name": {
+    "en": "Sylveon (November 2018)",
+    "fr": "Nymphali (Novembre 2018)"
+   },
+   "types": [
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm700.cNOVEMBER_2018.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm700.cNOVEMBER_2018.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "700-SPRING_2023",
+   "dex": 700,
+   "gen": 6,
+   "form": "SPRING_2023",
+   "formKind": "costume",
+   "name": {
+    "en": "Sylveon (Spring 2023)",
+    "fr": "Nymphali (Printemps 2023)"
+   },
+   "types": [
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm700.cSPRING_2023.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm700.cSPRING_2023.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "701",
    "dex": 701,
    "gen": 6,
@@ -17978,6 +22885,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm702.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm702.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "702-WINTER_2024",
+   "dex": 702,
+   "gen": 6,
+   "form": "WINTER_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Dedenne (Winter 2024)",
+    "fr": "Dedenne (Hiver 2024)"
+   },
+   "types": [
+    "electric",
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm702.cWINTER_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm702.cWINTER_2024.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -18245,6 +23171,82 @@
    "gmax": false
   },
   {
+   "key": "710-AVERAGE-FALL_2022",
+   "dex": 710,
+   "gen": 6,
+   "form": "AVERAGE-FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Pumpkaboo (Medium Variety) (Fall 2022)",
+    "fr": "Pitrouille (Variété Moyenne) (Automne 2022)"
+   },
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm710.fAVERAGE.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm710.fAVERAGE.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "710-LARGE-FALL_2022",
+   "dex": 710,
+   "gen": 6,
+   "form": "LARGE-FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Pumpkaboo (Large Variety) (Fall 2022)",
+    "fr": "Pitrouille (Variété Grande) (Automne 2022)"
+   },
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm710.fLARGE.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm710.fLARGE.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "710-SMALL-FALL_2022",
+   "dex": 710,
+   "gen": 6,
+   "form": "SMALL-FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Pumpkaboo (Small Variety) (Fall 2022)",
+    "fr": "Pitrouille (Variété Petite) (Automne 2022)"
+   },
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm710.fSMALL.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm710.fSMALL.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "710-SUPER-FALL_2022",
+   "dex": 710,
+   "gen": 6,
+   "form": "SUPER-FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Pumpkaboo (Jumbo Variety) (Fall 2022)",
+    "fr": "Pitrouille (Variété Giga) (Automne 2022)"
+   },
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm710.fSUPER.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm710.fSUPER.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "711",
    "dex": 711,
    "gen": 6,
@@ -18340,6 +23342,82 @@
    "gmax": false
   },
   {
+   "key": "711-AVERAGE-FALL_2022",
+   "dex": 711,
+   "gen": 6,
+   "form": "AVERAGE-FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Gourgeist (Medium Variety) (Fall 2022)",
+    "fr": "Banshitrouye (Variété Moyenne) (Automne 2022)"
+   },
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm711.fAVERAGE.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm711.fAVERAGE.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "711-LARGE-FALL_2022",
+   "dex": 711,
+   "gen": 6,
+   "form": "LARGE-FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Gourgeist (Large Variety) (Fall 2022)",
+    "fr": "Banshitrouye (Variété Grande) (Automne 2022)"
+   },
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm711.fLARGE.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm711.fLARGE.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "711-SMALL-FALL_2022",
+   "dex": 711,
+   "gen": 6,
+   "form": "SMALL-FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Gourgeist (Small Variety) (Fall 2022)",
+    "fr": "Banshitrouye (Variété Petite) (Automne 2022)"
+   },
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm711.fSMALL.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm711.fSMALL.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "711-SUPER-FALL_2022",
+   "dex": 711,
+   "gen": 6,
+   "form": "SUPER-FALL_2022",
+   "formKind": "costume",
+   "name": {
+    "en": "Gourgeist (Jumbo Variety) (Fall 2022)",
+    "fr": "Banshitrouye (Variété Giga) (Automne 2022)"
+   },
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm711.fSUPER.cFALL_2022.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm711.fSUPER.cFALL_2022.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "712",
    "dex": 712,
    "gen": 6,
@@ -18414,6 +23492,25 @@
    "gmax": false
   },
   {
+   "key": "714-HALLOWEEN_2025",
+   "dex": 714,
+   "gen": 6,
+   "form": "HALLOWEEN_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Noibat (Halloween 2025)",
+    "fr": "Sonistrelle (Halloween 2025)"
+   },
+   "types": [
+    "flying",
+    "dragon"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm714.cHALLOWEEN_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm714.cHALLOWEEN_2025.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "715",
    "dex": 715,
    "gen": 6,
@@ -18433,6 +23530,25 @@
    "gmax": false
   },
   {
+   "key": "715-HALLOWEEN_2025",
+   "dex": 715,
+   "gen": 6,
+   "form": "HALLOWEEN_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Noivern (Halloween 2025)",
+    "fr": "Bruyverne (Halloween 2025)"
+   },
+   "types": [
+    "flying",
+    "dragon"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm715.cHALLOWEEN_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm715.cHALLOWEEN_2025.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "716",
    "dex": 716,
    "gen": 6,
@@ -18447,6 +23563,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm716.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm716.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "716-NEUTRAL",
+   "dex": 716,
+   "gen": 6,
+   "form": "NEUTRAL",
+   "formKind": "costume",
+   "name": {
+    "en": "Xerneas (Neutral)",
+    "fr": "Xerneas (Neutral)"
+   },
+   "types": [
+    "fairy"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm716.fNEUTRAL.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm716.fNEUTRAL.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -18698,6 +23832,25 @@
    "gmax": false
   },
   {
+   "key": "722-FALL_2024",
+   "dex": 722,
+   "gen": 7,
+   "form": "FALL_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Rowlet (Fall 2024)",
+    "fr": "Brindibou (Automne 2024)"
+   },
+   "types": [
+    "grass",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm722.cFALL_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm722.cFALL_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "723",
    "dex": 723,
    "gen": 7,
@@ -18713,6 +23866,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm723.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm723.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "723-FALL_2024",
+   "dex": 723,
+   "gen": 7,
+   "form": "FALL_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Dartrix (Fall 2024)",
+    "fr": "Efflèche (Automne 2024)"
+   },
+   "types": [
+    "grass",
+    "flying"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm723.cFALL_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm723.cFALL_2024.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -18751,6 +23923,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm724.fHISUIAN.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm724.fHISUIAN.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "724-FALL_2024",
+   "dex": 724,
+   "gen": 7,
+   "form": "FALL_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Decidueye (Fall 2024)",
+    "fr": "Archéduc (Automne 2024)"
+   },
+   "types": [
+    "grass",
+    "ghost"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm724.cFALL_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm724.cFALL_2024.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -18995,6 +24186,25 @@
    "gmax": false
   },
   {
+   "key": "737-WINTER_2025",
+   "dex": 737,
+   "gen": 7,
+   "form": "WINTER_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Charjabug (Winter 2025)",
+    "fr": "Chrysapile (Hiver 2025)"
+   },
+   "types": [
+    "bug",
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm737.fWINTER_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm737.fWINTER_2025.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "738",
    "dex": 738,
    "gen": 7,
@@ -19010,6 +24220,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm738.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm738.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "738-WINTER_2025",
+   "dex": 738,
+   "gen": 7,
+   "form": "WINTER_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Vikavolt (Winter 2025)",
+    "fr": "Lucanon (Hiver 2025)"
+   },
+   "types": [
+    "bug",
+    "electric"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm738.fWINTER_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm738.fWINTER_2025.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -19586,6 +24815,25 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm760.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm760.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "760-WILDAREA_2025",
+   "dex": 760,
+   "gen": 7,
+   "form": "WILDAREA_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Bewear (Wildarea 2025)",
+    "fr": "Chelours (Wildarea 2025)"
+   },
+   "types": [
+    "normal",
+    "fighting"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm760.fWILDAREA_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm760.fWILDAREA_2025.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -21551,6 +26799,24 @@
    "gmax": false
   },
   {
+   "key": "831-WINTER_2024",
+   "dex": 831,
+   "gen": 8,
+   "form": "WINTER_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Wooloo (Winter 2024)",
+    "fr": "Moumouton (Hiver 2024)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm831.cWINTER_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm831.cWINTER_2024.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "832",
    "dex": 832,
    "gen": 8,
@@ -21565,6 +26831,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm832.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm832.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "832-WINTER_2024",
+   "dex": 832,
+   "gen": 8,
+   "form": "WINTER_2024",
+   "formKind": "costume",
+   "name": {
+    "en": "Dubwool (Winter 2024)",
+    "fr": "Moumouflon (Hiver 2024)"
+   },
+   "types": [
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm832.cWINTER_2024.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm832.cWINTER_2024.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -22400,6 +27684,24 @@
    "gmax": false
   },
   {
+   "key": "870-GOFEST_2025_TRAIN_CONDUCTOR",
+   "dex": 870,
+   "gen": 8,
+   "form": "GOFEST_2025_TRAIN_CONDUCTOR",
+   "formKind": "costume",
+   "name": {
+    "en": "Falinks (GO Fest 2025 Train Conductor)",
+    "fr": "Hexadron (GO Fest 2025 Train Conductor)"
+   },
+   "types": [
+    "fighting"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm870.fGOFEST_2025_TRAIN_CONDUCTOR.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm870.fGOFEST_2025_TRAIN_CONDUCTOR.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "871",
    "dex": 871,
    "gen": 8,
@@ -23203,6 +28505,25 @@
    "gmax": false
   },
   {
+   "key": "901-HALLOWEEN_2025",
+   "dex": 901,
+   "gen": 9,
+   "form": "HALLOWEEN_2025",
+   "formKind": "costume",
+   "name": {
+    "en": "Ursaluna (Halloween 2025)",
+    "fr": "Ursaking (Halloween 2025)"
+   },
+   "types": [
+    "ground",
+    "normal"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm901.cHALLOWEEN_2025.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm901.cHALLOWEEN_2025.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
    "key": "903",
    "dex": 903,
    "gen": 9,
@@ -23330,6 +28651,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm907.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm907.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "907-HORIZONS_2025_NOEVOLVE",
+   "dex": 907,
+   "gen": 9,
+   "form": "HORIZONS_2025_NOEVOLVE",
+   "formKind": "costume",
+   "name": {
+    "en": "Floragato (Horizons 2025)",
+    "fr": "Matourgeon (Horizons 2025)"
+   },
+   "types": [
+    "grass"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm907.cHORIZONS_2025_NOEVOLVE.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm907.cHORIZONS_2025_NOEVOLVE.s.icon.png",
    "mega": false,
    "gmax": false
   },
@@ -25261,6 +30600,24 @@
    ],
    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm999.icon.png",
    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm999.s.icon.png",
+   "mega": false,
+   "gmax": false
+  },
+  {
+   "key": "999-COIN_A1",
+   "dex": 999,
+   "gen": 9,
+   "form": "COIN_A1",
+   "formKind": "costume",
+   "name": {
+    "en": "Gimmighoul (Coin A1)",
+    "fr": "Mordudor (Coin A1)"
+   },
+   "types": [
+    "ghost"
+   ],
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm999.fCOIN_A1.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm999.fCOIN_A1.s.icon.png",
    "mega": false,
    "gmax": false
   },
