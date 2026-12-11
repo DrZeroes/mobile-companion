@@ -1,0 +1,147 @@
+[
+ {
+  "id": "CHARIZARD",
+  "formId": "CHARIZARD",
+  "dexNr": 6,
+  "generation": 1,
+  "names": {
+   "English": "Charizard",
+   "French": "Dracaufeu"
+  },
+  "primaryType": {
+   "type": "POKEMON_TYPE_FIRE"
+  },
+  "secondaryType": {
+   "type": "POKEMON_TYPE_FLYING"
+  },
+  "assets": {
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm6.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm6.s.icon.png"
+  },
+  "hasMegaEvolution": true,
+  "hasGigantamaxEvolution": true,
+  "regionForms": {},
+  "assetForms": []
+ },
+ {
+  "id": "RATTATA",
+  "formId": "RATTATA",
+  "dexNr": 19,
+  "generation": 1,
+  "names": {
+   "English": "Rattata",
+   "French": "Rattata"
+  },
+  "primaryType": {
+   "type": "POKEMON_TYPE_NORMAL"
+  },
+  "secondaryType": null,
+  "assets": {
+   "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm19.icon.png",
+   "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm19.s.icon.png"
+  },
+  "hasMegaEvolution": false,
+  "hasGigantamaxEvolution": false,
+  "regionForms": {
+   "RATTATA_ALOLA": {
+    "id": "RATTATA",
+    "formId": "RATTATA_ALOLA",
+    "dexNr": 19,
+    "generation": 1,
+    "names": {
+     "English": "Alolan Rattata",
+     "French": "Rattata d'Alola"
+    },
+    "primaryType": {
+     "type": "POKEMON_TYPE_DARK"
+    },
+    "secondaryType": {
+     "type": "POKEMON_TYPE_NORMAL"
+    },
+    "assets": {
+     "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm19.fALOLA.icon.png",
+     "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm19.fALOLA.s.icon.png"
+    },
+    "hasMegaEvolution": false,
+    "hasGigantamaxEvolution": false
+   }
+  },
+  "assetForms": []
+ },
+ {
+  "id": "UNOWN",
+  "formId": "UNOWN",
+  "dexNr": 201,
+  "generation": 2,
+  "names": {
+   "English": "Unown",
+   "French": "Zarbi"
+  },
+  "primaryType": {
+   "type": "POKEMON_TYPE_PSYCHIC"
+  },
+  "secondaryType": null,
+  "assets": null,
+  "hasMegaEvolution": false,
+  "hasGigantamaxEvolution": false,
+  "regionForms": {
+   "UNOWN_A": {
+    "id": "UNOWN",
+    "formId": "UNOWN_A",
+    "dexNr": 201,
+    "generation": 2,
+    "names": {
+     "English": "Unown",
+     "French": "Zarbi"
+    },
+    "primaryType": {
+     "type": "POKEMON_TYPE_PSYCHIC"
+    },
+    "secondaryType": null,
+    "assets": null,
+    "hasMegaEvolution": false,
+    "hasGigantamaxEvolution": false
+   },
+   "UNOWN_QUESTION_MARK": {
+    "id": "UNOWN",
+    "formId": "UNOWN_QUESTION_MARK",
+    "dexNr": 201,
+    "generation": 2,
+    "names": {
+     "English": "Unown",
+     "French": "Zarbi"
+    },
+    "primaryType": {
+     "type": "POKEMON_TYPE_PSYCHIC"
+    },
+    "secondaryType": null,
+    "assets": null,
+    "hasMegaEvolution": false,
+    "hasGigantamaxEvolution": false
+   }
+  },
+  "assetForms": [
+   {
+    "form": "UNOWN_A",
+    "costume": "HOLIDAY",
+    "isFemale": false,
+    "image": "costume.png",
+    "shinyImage": "costume.s.png"
+   },
+   {
+    "form": "UNOWN_A",
+    "costume": null,
+    "isFemale": false,
+    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm201.fUNOWN_A.icon.png",
+    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm201.fUNOWN_A.s.icon.png"
+   },
+   {
+    "form": "UNOWN_QUESTION_MARK",
+    "costume": null,
+    "isFemale": false,
+    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm201.fUNOWN_QUESTION_MARK.icon.png",
+    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm201.fUNOWN_QUESTION_MARK.s.icon.png"
+   }
+  ]
+ }
+]

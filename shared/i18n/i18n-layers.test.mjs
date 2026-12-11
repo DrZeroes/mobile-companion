@@ -22,6 +22,7 @@ const PAGES = [
   { html: 'feh/index.html', dir: 'feh/i18n/' },
   { html: 'fgo/index.html', dir: 'fgo/i18n/' },
   { html: 'ptcgp/index.html', dir: 'ptcgp/i18n/' },
+  { html: 'pogo/index.html', dir: 'pogo/i18n/' },
 ];
 
 for (const { html, dir } of PAGES) {

@@ -7,6 +7,7 @@ la collection reste dans le navigateur, export / import JSON.
 |---|---|---|
 | Fire Emblem Heroes | `feh/` | wiki Fandom (Cargo API), MAJ hebdo (`update-feh.yml`) |
 | Fate/Grand Order | `fgo/` | Atlas Academy, MAJ hebdo (`update-fgo.yml`) ; export/import compatible fategc.com |
+| Pokémon GO | `pogo/` | pokemon-go-api (Pokédex), MAJ hebdo le jeudi (`update-pogo.yml`) ; cases Attrapé, Chromatique, Chanceux, Obscur, Purifié, 100 %, Dynamax, Gigamax, Méga |
 | Pokémon TCG Pocket | `ptcgp/` | flibustier/pokemon-tcg-pocket-database (MIT), MAJ hebdo (`update-ptcgp.yml`) ; import du Google Sheet « PTCGP Tracking » |
 
 Code commun : `shared/` (i18n, thème, export/import, jauges de stats, CSS de base).

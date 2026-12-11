@@ -1,0 +1,38 @@
+name: Update Pokémon GO Pokédex
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 4"  # jeudis 06:00 UTC (FEH : lundi, FGO : mardi, PTCGP : mercredi)
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run tests
+        run: node --test
+
+      - name: Regenerate catalog
+        run: node pogo/scripts/fetch-pogo.mjs
+
+      - name: Commit if changed
+        run: |
+          if ! git diff --quiet -I'"generatedAt":' -- pogo/data/pokedex.json; then
+            git config user.name "pogo-bot"
+            git config user.email "pogo-bot@users.noreply.github.com"
+            git add pogo/data/pokedex.json
+            git commit -m "chore: update pogo pokedex ($(date -u +%F))"
+            git push
+          else
+            echo "No substantive pokedex changes."
+          fi

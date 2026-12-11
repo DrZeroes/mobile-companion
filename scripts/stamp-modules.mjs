@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-export const PAGES = ['index.html', 'feh/index.html', 'fgo/index.html', 'ptcgp/index.html'];
+export const PAGES = ['index.html', 'feh/index.html', 'fgo/index.html', 'ptcgp/index.html', 'pogo/index.html'];
 const SPEC_RE = /['"`](\.{1,2}\/[^'"`\s]+\.m?js)['"`]/g; // chaînes « ./x.mjs », « ../y.js » (imports statiques et dynamiques)
 const MAP_RE = /\n?[ \t]*<script type="importmap" data-stamp>[\s\S]*?<\/script>/;
 const ENTRY_RE = /<script type="module" src="([^"?]+)(?:\?v=[0-9a-f]+)?"><\/script>/;
