@@ -141,7 +141,7 @@
   "missions.status.todo": "To do",
   "missions.summary": "{shown} missions shown · {done} / {total} completed",
   "missions.empty": "No matching mission.",
-  "missions.help": "Collection missions for each expansion, secret ones included. ✓ = card owned (any of the listed versions). “?” = condition to check yourself in the game. Click a mission to see its cards and rewards, then a card to open it.",
+  "missions.help": "Collection missions for each expansion, secret ones included. They complete automatically from your collection: ✓ = card owned (any of the listed versions), “?” = condition to check yourself. Completed a mission and then traded the card away? Open it and tick “already completed”. Click a card to open it.",
   "missions.versions": " (one of {n} versions)",
   "missions.countOf": "{n} of the following cards (you have {have}): ",
   "missions.rewards": "Rewards",
@@ -152,5 +152,7 @@
   "missions.item.packHourglass": "Pack Hourglass",
   "missions.item.shopTicket": "Shop Ticket",
   "missions.item.emblemTicket": "Emblem Ticket ({set})",
-  "missions.source": "Mission and reward list:"
+  "missions.source": "Mission and reward list:",
+  "missions.manual": "I already completed it in the game (even if I no longer have the cards)",
+  "missions.manualHelp": "Marked as completed by hand"
 }

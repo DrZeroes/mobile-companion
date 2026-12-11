@@ -9,8 +9,11 @@ export function reqDone(req, cards) {
   return null;
 }
 
-// { done, total, unknown, status } ; status : 'done' | 'check' (reste à vérifier à la main) | 'started' | 'todo'.
-export function missionProgress(mission, cards) {
+export const missionKey = (m) => `${m.set}|${m.name}`;
+
+// { done, total, unknown, status, manual } ; status : 'done' | 'check' (reste à vérifier à la main) | 'started' | 'todo'.
+// manualDone : { [missionKey]: true } — une mission cochée à la main est terminée quoi que dise la collection.
+export function missionProgress(mission, cards, manualDone = {}) {
   let done = 0; let total = 0; let unknown = 0;
   for (const r of mission.reqs) {
     const ok = reqDone(r, cards);
@@ -18,8 +21,9 @@ export function missionProgress(mission, cards) {
     total += 1;
     if (ok) done += 1;
   }
-  const status = done === total ? (unknown ? 'check' : 'done') : done > 0 ? 'started' : 'todo';
-  return { done, total, unknown, status };
+  const manual = !!manualDone[missionKey(mission)];
+  const status = manual || (done === total && !unknown) ? 'done' : done === total ? 'check' : done > 0 ? 'started' : 'todo';
+  return { done, total, unknown, status, manual };
 }
 
 export const MISSION_STATUSES = ['all', 'todo', 'started', 'done'];

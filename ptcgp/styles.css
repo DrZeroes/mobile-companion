@@ -179,3 +179,4 @@
 .rewards { margin: .3rem 0 0; font-size: .8rem; }
 .missions-source { margin: .5rem 1rem 1.5rem; font-size: .75rem; color: var(--muted); }
 @media (max-width: 640px) { .mission > summary { grid-template-columns: minmax(0, 1fr) 4rem 5.5rem; } .mission-bar { display: none; } }
+.mission-manual { display: flex; align-items: center; gap: .4rem; margin-top: .5rem; font-size: .8rem; cursor: pointer; }

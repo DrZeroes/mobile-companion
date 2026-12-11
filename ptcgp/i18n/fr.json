@@ -141,7 +141,7 @@
   "missions.status.todo": "À faire",
   "missions.summary": "{shown} missions affichées · {done} / {total} terminées",
   "missions.empty": "Aucune mission ne correspond.",
-  "missions.help": "Missions de collection de chaque extension, secrètes comprises. ✓ = carte possédée (n'importe laquelle des versions listées). « ? » = condition à vérifier toi-même dans le jeu. Clique sur une mission pour voir ses cartes et ses récompenses, puis sur une carte pour l'ouvrir.",
+  "missions.help": "Missions de collection de chaque extension, secrètes comprises. Elles se cochent toutes seules d'après ta collection : ✓ = carte possédée (n'importe laquelle des versions listées), « ? » = condition à vérifier toi-même. Une mission réussie puis la carte échangée ? Ouvre-la et coche « déjà terminée ». Clique sur une carte pour l'ouvrir.",
   "missions.versions": " (une des {n} versions)",
   "missions.countOf": "{n} cartes parmi les suivantes (tu en as {have}) : ",
   "missions.rewards": "Récompenses",
@@ -152,5 +152,7 @@
   "missions.item.packHourglass": "Sablier de booster",
   "missions.item.shopTicket": "Ticket boutique",
   "missions.item.emblemTicket": "Ticket emblème ({set})",
-  "missions.source": "Liste des missions et récompenses :"
+  "missions.source": "Liste des missions et récompenses :",
+  "missions.manual": "Je l'ai déjà terminée dans le jeu (même si je n'ai plus les cartes)",
+  "missions.manualHelp": "Marquée terminée à la main"
 }

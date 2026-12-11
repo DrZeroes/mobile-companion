@@ -11,9 +11,24 @@ test('reqDone / missionProgress : une parmi, n parmi, quantité, texte', () => {
   assert.equal(reqDone({ kind: 'qty', qty: 2, ids: ['A1-033'] }, cards), true);
   assert.equal(reqDone({ kind: 'text', text: 'x' }, cards), null);
   const m = (reqs) => missionProgress({ reqs }, cards);
-  assert.deepEqual(m([{ kind: 'one', ids: ['A1-001'] }, { kind: 'one', ids: ['A1-002'] }]), { done: 1, total: 2, unknown: 0, status: 'started' });
+  assert.deepEqual(m([{ kind: 'one', ids: ['A1-001'] }, { kind: 'one', ids: ['A1-002'] }]), { done: 1, total: 2, unknown: 0, status: 'started', manual: false });
   assert.equal(m([{ kind: 'one', ids: ['A1-001'] }]).status, 'done');
   assert.equal(m([{ kind: 'one', ids: ['A1-001'] }, { kind: 'text', text: 'x' }]).status, 'check');
   assert.equal(m([{ kind: 'one', ids: ['A1-002'] }]).status, 'todo');
   assert.ok(statusMatches('todo', 'started') && statusMatches('done', 'check') && !statusMatches('done', 'started'));
+});
+
+test('missions cochées à la main : terminées même sans les cartes ; enregistrées dans la collection', async () => {
+  const { missionKey } = await import('./missions.mjs');
+  const { setMissionDone, migratePtcgpCollection, emptyCollection } = await import('./collection.mjs');
+  const mission = { set: 'A1', name: 'First Choice', reqs: [{ kind: 'one', ids: ['A1-001'] }, { kind: 'text', text: 'x' }] };
+  assert.equal(missionKey(mission), 'A1|First Choice');
+  let col = setMissionDone(emptyCollection('2026-12-11'), missionKey(mission), true);
+  assert.deepEqual(col.missions, { 'A1|First Choice': true });
+  const p = missionProgress(mission, {}, col.missions);
+  assert.equal(p.status, 'done');
+  assert.equal(p.manual, true);
+  assert.deepEqual(migratePtcgpCollection({ missions: { a: true, b: 'oui' } }).missions, { a: true });
+  col = setMissionDone(col, missionKey(mission), false);
+  assert.deepEqual(col.missions, {});
 });

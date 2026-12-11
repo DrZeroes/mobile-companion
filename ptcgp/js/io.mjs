@@ -8,7 +8,7 @@ export function planImport(json, current, { merge = false, cardIds = new Set() }
   if (!isNative(json)) throw new Error('import.error');
   const cur = migratePtcgpCollection(current);
   const inc = migratePtcgpCollection(json);
-  const collection = migratePtcgpCollection(merge ? mergeSections(cur, inc, ['cards', 'wanted']) : inc);
+  const collection = migratePtcgpCollection(merge ? mergeSections(cur, inc, ['cards', 'wanted', 'missions']) : inc);
   return { collection, unknown: unknownIds(collection, ['cards', 'wanted'], cardIds).size };
 }
 

@@ -1,7 +1,8 @@
 // ptcgp/js/ui/missions.mjs - onglet Missions : missions de collection (secrètes ou non) par extension, avec
 // prérequis cochés d'après la collection et récompenses. Données : data/missions.json (Serebii, mis à jour par le script).
 import { h, selectEl } from './dom.mjs';
-import { reqDone, missionProgress, MISSION_STATUSES, statusMatches } from '../missions.mjs';
+import { reqDone, missionProgress, missionKey, MISSION_STATUSES, statusMatches } from '../missions.mjs';
+import { setMissionDone } from '../collection.mjs';
 
 let cache = null;
 const load = () => (cache ||= fetch('data/missions.json').then((r) => (r.ok ? r.json() : null)).catch(() => null));
@@ -33,12 +34,15 @@ export async function render(view, ctx) {
     return r.qty ? `${label} × ${r.qty}` : label;
   };
 
-  const all = data.missions.map((m) => ({ m, p: missionProgress(m, cards) }));
+  let all = [];
+  const compute = () => { all = data.missions.map((m) => ({ m, p: missionProgress(m, cards, state.collection.missions || {}) })); };
+  compute();
   const codes = [...new Set(data.missions.map((m) => m.set))];
 
   const query = h('input', { type: 'search', class: 'ctl-search', placeholder: t('missions.search'), value: prefs.query || '' });
   const list = h('div', { class: 'missions' });
   const summary = h('p', { class: 'grid-count' });
+  const open = new Set(); // missions dépliées, gardées ouvertes quand on redessine
   const draw = () => {
     const q = (prefs.query || '').trim().toLowerCase();
     const shown = all.filter(({ m, p }) => (!prefs.set || m.set === prefs.set) && statusMatches(prefs.status, p.status)
@@ -80,15 +84,24 @@ export async function render(view, ctx) {
 
   const missionCard = (m, p) => {
     const pct = p.total ? Math.round((100 * p.done) / p.total) : 0;
-    const det = h('details', { class: `mission mission-${p.status}` },
+    const key = missionKey(m);
+    const manual = h('label', { class: 'mission-manual' },
+      h('input', { type: 'checkbox', checked: p.manual, onchange: (e) => {
+        ctx.save(setMissionDone(ctx.state.collection, key, e.target.checked));
+        open.add(key); compute(); draw();
+      } }),
+      h('span', { text: t('missions.manual') }));
+    const det = h('details', { class: `mission mission-${p.status}`, open: open.has(key) },
       h('summary', {},
         h('span', { class: 'mission-name', text: m.name }),
         h('span', { class: 'mission-bar', style: `--p:${pct}%`, title: `${p.done} / ${p.total}` }),
         h('span', { class: 'mission-prog', text: `${p.done} / ${p.total}${p.unknown ? ' + ?' : ''}` }),
-        h('span', { class: `badge mission-badge ${p.status}`, text: t(`missions.status.${p.status}`) })),
+        h('span', { class: `badge mission-badge ${p.status}`, text: t(`missions.status.${p.status}`) + (p.manual ? ' ✎' : ''), title: p.manual ? t('missions.manualHelp') : null })),
       h('div', { class: 'mission-body' },
         h('ul', { class: 'reqs' }, m.reqs.map(reqItem)),
-        m.rewards.length ? h('p', { class: 'rewards' }, h('strong', { text: `${t('missions.rewards')} : ` }), m.rewards.map(rewardLabel).join(' · ')) : null));
+        m.rewards.length ? h('p', { class: 'rewards' }, h('strong', { text: `${t('missions.rewards')} : ` }), m.rewards.map(rewardLabel).join(' · ')) : null,
+        manual));
+    det.addEventListener('toggle', () => { if (det.open) open.add(key); else open.delete(key); });
     return det;
   };
 

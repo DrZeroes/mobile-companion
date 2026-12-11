@@ -1,11 +1,12 @@
-// ptcgp/js/collection.mjs - collection TCG Pocket : nombre d'exemplaires par carte + wishlist. Pur, immuable.
+// ptcgp/js/collection.mjs - collection TCG Pocket : nombre d'exemplaires par carte + wishlist + missions marquées
+// terminées à la main (missions : { 'A1|First Choice': true }). Pur, immuable.
 
 export const MAX_COPIES = 99;
 const PRIORITIES = new Set(['high', 'normal']);
 const todayIso = () => new Date().toISOString().slice(0, 10);
 
 export function emptyCollection(today = todayIso()) {
-  return { version: 1, updated: today, cards: {}, wanted: {} };
+  return { version: 1, updated: today, cards: {}, wanted: {}, missions: {} };
 }
 
 export function clampCount(n) {
@@ -33,6 +34,7 @@ export function migratePtcgpCollection(raw) {
     updated: typeof r.updated === 'string' ? r.updated : todayIso(),
     cards,
     wanted: Object.fromEntries(Object.entries(asObject(r.wanted)).map(([id, w]) => [id, normWanted(w)])),
+    missions: Object.fromEntries(Object.keys(asObject(r.missions)).filter((k) => r.missions[k] === true).map((k) => [k, true])),
   };
 }
 
@@ -70,3 +72,10 @@ export function setWantedNote(col, id, note) {
 }
 
 export const ownedIds = (col) => new Set(Object.keys(col.cards));
+
+// Mission marquée terminée à la main (réussie puis carte échangée, etc.).
+export function setMissionDone(col, key, on) {
+  const missions = { ...(col.missions || {}) };
+  if (on) missions[key] = true; else delete missions[key];
+  return { ...col, missions };
+}
