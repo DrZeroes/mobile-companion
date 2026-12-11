@@ -20,6 +20,7 @@ const VIEW_MODULES = {
   sets: './js/ui/sets-view.mjs',
   stats: './js/ui/stats-view.mjs',
   wishlist: './js/ui/wishlist.mjs',
+  missions: './js/ui/missions.mjs',
   about: './js/ui/about.mjs',
 };
 const VIEWS = Object.keys(VIEW_MODULES);
@@ -28,6 +29,7 @@ const $ = (sel) => document.querySelector(sel);
 const defaultPrefs = () => ({
   catalogue: { query: '', filters: {}, status: 'all', sort: 'id-asc', panelOpen: false },
   wishlist: { missingOnly: false },
+  missions: { set: '', status: 'all', query: '' },
 });
 
 const state = {
