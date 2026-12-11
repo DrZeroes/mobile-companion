@@ -3,7 +3,7 @@ name: Update PTCGP catalog
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 6 * * 3"  # mercredis 06:00 UTC (FEH : lundi, FGO : mardi)
+    - cron: "40 5 * * *"  # tous les jours 05:40 UTC
 
 permissions:
   contents: write

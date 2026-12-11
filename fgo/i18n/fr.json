@@ -180,7 +180,7 @@
   "ces.mlb": "MLB",
   "ces.copies": "Exemplaires",
   "about.source": "Source des données",
-  "about.sourceBody": "Catalogue issu d'Atlas Academy, mis à jour chaque semaine : {servants} servants et {ces} Craft Essences (généré le {date}).",
+  "about.sourceBody": "Catalogue issu d'Atlas Academy, mis à jour chaque jour : {servants} servants et {ces} Craft Essences (généré le {date}).",
   "about.tiers": "Tier lists",
   "about.tiersBody": "Les badges « JP » et « EN » donnent le rang du servant dans deux tier lists, relevées chaque jour (dernière mise à jour : {date}). JP = AppMedia (appmedia.jp), tier list japonaise, de SSS à C. EN = GamePress (grandorder.gamepress.gg), tier list de référence du serveur NA/US, de EX à E. Elles ne sont pas toujours d'accord : JP suit le jeu japonais, en avance sur NA ; pour ton compte NA, regarde EN. Un servant sans badge n'est pas classé (ou n'a pas pu être reconnu). Les tris « Tier JP » / « Tier EN » mettent le meilleur rang en premier.",
   "about.fategc": "fategc.com",

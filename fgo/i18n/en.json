@@ -180,7 +180,7 @@
   "ces.mlb": "MLB",
   "ces.copies": "Copies",
   "about.source": "Data source",
-  "about.sourceBody": "Catalogue from Atlas Academy, updated every week: {servants} servants and {ces} Craft Essences (generated {date}).",
+  "about.sourceBody": "Catalogue from Atlas Academy, updated every day: {servants} servants and {ces} Craft Essences (generated {date}).",
   "about.tiers": "Tier lists",
   "about.tiersBody": "The “JP” and “EN” badges show the servant's rank in two tier lists, fetched every day (last update: {date}). JP = AppMedia (appmedia.jp), a Japanese tier list, SSS to C. EN = GamePress (grandorder.gamepress.gg), the reference tier list for the NA/US server, EX to E. They don't always agree: JP follows the Japanese game, which is ahead of NA; for an NA account, look at EN. A servant without a badge is unranked (or couldn't be matched). The “Tier JP” / “Tier EN” sorts put the best rank first.",
   "about.fategc": "fategc.com",

@@ -27,7 +27,7 @@
   "stats.total": "{owned} / {total} entrées attrapées ({pct} %)",
   "stats.global": "Ensemble",
   "about.source": "Source des données",
-  "about.sourceBody": "{count} Pokémon et formes (généré le {date}), issus de pokemon-go-api, mis à jour chaque jeudi. Les sorties (chromatique, obscur, Dynamax…) ne sont pas connues : toutes les cases sont proposées.",
+  "about.sourceBody": "{count} Pokémon et formes (généré le {date}), issus de pokemon-go-api, mis à jour chaque jour. Les sorties (chromatique, obscur, Dynamax…) ne sont pas connues : toutes les cases sont proposées.",
   "about.usage": "Utilisation",
   "about.usageBody": "Coche les cases sous chaque Pokémon. Cocher une case (chromatique, chanceux…) coche aussi Attrapé ; décocher Attrapé efface tout. Méga et Gigamax n’apparaissent que pour les espèces concernées.",
   "about.privacy": "Vie privée",
