@@ -20,7 +20,7 @@ const VIEWS = Object.keys(VIEW_MODULES);
 const $ = (sel) => document.querySelector(sel);
 
 const defaultPrefs = () => ({
-  dex: { query: '', status: 'all', sort: 'dex-asc', panelOpen: false, gens: [], types: [], formKinds: [], missing: [] },
+  dex: { query: '', status: 'all', sort: 'dex-asc', panelOpen: false, gens: [], types: [], formKinds: [], missing: [], releases: [] },
   stats: { open: {} },
 });
 
@@ -51,7 +51,7 @@ function loadPrefs() {
     const saved = JSON.parse(readLs(LS_PREFS) || '{}');
     for (const k of Object.keys(p)) if (saved[k] && typeof saved[k] === 'object') Object.assign(p[k], saved[k]);
   } catch { /* défauts */ }
-  for (const k of ['gens', 'types', 'formKinds', 'missing']) if (!Array.isArray(p.dex[k])) p.dex[k] = [];
+  for (const k of ['gens', 'types', 'formKinds', 'missing', 'releases']) if (!Array.isArray(p.dex[k])) p.dex[k] = [];
   return p;
 }
 
@@ -61,6 +61,13 @@ const ctx = {
   save(collection) { state.collection = collection; writeLs(LS_COLLECTION, JSON.stringify(collection)); },
   savePrefs() { writeLs(LS_PREFS, JSON.stringify(state.prefs)); },
   rerender: () => renderView(),
+  async openDetail(key, onChange) {
+    try { (await import('./js/ui/detail.mjs')).openDetail(key, ctx, onChange); } catch (err) { console.error(err); }
+  },
+  async closeDetail() {
+    if ($('#detail').hidden) return;
+    try { (await import('./js/ui/detail.mjs')).closeDetail(); } catch (err) { console.error(err); }
+  },
 };
 
 function applyStaticI18n() {
@@ -90,6 +97,7 @@ async function renderView() {
 }
 
 function setView(v, { push = true } = {}) {
+  ctx.closeDetail();
   state.view = VIEWS.includes(v) ? v : 'dex';
   writeLs(LS_VIEW, state.view);
   if (push && location.hash !== `#/${state.view}`) history.replaceState(null, '', `#/${state.view}`);
@@ -102,6 +110,7 @@ async function loadJson(url) {
 }
 
 function setLang(lang) {
+  ctx.closeDetail();
   state.lang = lang;
   state.t = makeTranslator(state.dicts, lang);
   writeLs(LS_LANG, lang);
@@ -131,6 +140,8 @@ async function main() {
   $('#lang-toggle').addEventListener('click', () => setLang(state.lang === 'en' ? 'fr' : 'en'));
   for (const tab of document.querySelectorAll('.tab')) tab.addEventListener('click', () => setView(tab.dataset.view));
   window.addEventListener('hashchange', () => setView(hashView() || 'dex', { push: false }));
+  $('#detail-close').addEventListener('click', () => ctx.closeDetail());
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') ctx.closeDetail(); });
   $('#export-btn').addEventListener('click', () => downloadJson(withUpdated(state.collection), 'ma-collection-pogo.json'));
   $('#import-btn').addEventListener('click', () => $('#import-file').click());
   $('#import-file').addEventListener('change', (e) => {

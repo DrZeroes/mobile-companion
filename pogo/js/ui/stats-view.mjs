@@ -12,7 +12,10 @@ export function render(root, ctx) {
   root.append(h('p', { class: 'stats-total', text: t('stats.total', {
     owned: all.owned, total: all.total, pct: all.total ? Math.round((all.owned * 100) / all.total) : 0,
   }) }));
-  for (const flag of FLAGS) {
+  const wanted = Object.keys(state.collection.wanted || {}).length;
+  const dupes = Object.values(dex).filter((x) => x.dupe).length;
+  root.append(h('p', { class: 'stats-line', text: t('stats.extra', { wanted, dupes }) }));
+  for (const flag of FLAGS.filter((x) => x !== 'dupe')) {
     const rows = [{ label: t('stats.global'), ...progress(state.entries, dex, flag) }];
     for (const g of GENS) {
       const p = progress(state.entries.filter((e) => e.gen === g), dex, flag);

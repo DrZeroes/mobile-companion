@@ -8,7 +8,8 @@ export function render(root, ctx) {
   root.append(
     sec(t('about.source'), t('about.sourceBody', { count: state.meta.count ?? 0, date })),
     h('p', { class: 'about' },
-      h('a', { href: 'https://github.com/pokemon-go-api/pokemon-go-api', target: '_blank', rel: 'noopener', text: 'pokemon-go-api' })),
+      h('a', { href: 'https://github.com/pokemon-go-api/pokemon-go-api', target: '_blank', rel: 'noopener', text: 'pokemon-go-api' }),
+      ' · ', h('a', { href: 'https://pokemongo.fandom.com/', target: '_blank', rel: 'noopener', text: 'Pokémon GO Wiki (CC BY-SA)' })),
     sec(t('about.usage'), t('about.usageBody')),
     sec(t('about.privacy'), t('about.privacyBody')),
     sec(t('about.legal'), t('about.fanSite')),

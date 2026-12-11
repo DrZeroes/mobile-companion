@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { mergeDicts } from '../../shared/i18n.mjs';
 import { FLAGS } from '../js/collection.mjs';
-import { GENS, TYPES, FORM_KINDS, SORTS } from '../js/dex-view.mjs';
+import { GENS, TYPES, FORM_KINDS, SORTS, RELEASES, STATUSES } from '../js/dex-view.mjs';
 
 const read = async (u) => JSON.parse(await readFile(u, 'utf8'));
 const en = await read(new URL('./en.json', import.meta.url));
@@ -25,6 +25,6 @@ test('clés dynamiques', () => {
     ...FORM_KINDS.map((k) => `form.${k}`), ...SORTS.map((s) => `sort.${s}`),
     ...['gen', 'type', 'form', 'missing'].map((f) => `facet.${f}`),
     ...['dex', 'stats', 'about'].map((v) => `nav.${v}`),
-    'status.all', 'status.caught', 'status.missing',
+    ...STATUSES.map((x) => `status.${x}`), ...RELEASES.map((x) => `release.${x}`), 'facet.release',
   ]), []);
 });
