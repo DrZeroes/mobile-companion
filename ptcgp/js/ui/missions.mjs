@@ -1,6 +1,6 @@
 // ptcgp/js/ui/missions.mjs - onglet Missions : missions de collection (secrètes ou non) par extension, avec
 // prérequis cochés d'après la collection et récompenses. Données : data/missions.json (Serebii, mis à jour par le script).
-import { h, selectEl } from './dom.mjs';
+import { h } from './dom.mjs';
 import { reqDone, missionProgress, missionKey, MISSION_STATUSES, statusMatches } from '../missions.mjs';
 import { setMissionDone } from '../collection.mjs';
 
@@ -14,7 +14,7 @@ export async function render(view, ctx) {
   const data = await load();
   if (!root.isConnected) return; // onglet changé pendant le chargement
   if (!data?.missions?.length) { root.append(h('p', { class: 'empty', text: t('missions.unavailable') })); return; }
-  const prefs = (state.prefs.missions ||= { set: '', status: 'all', query: '' });
+  const prefs = (state.prefs.missions ||= { sets: [], status: 'all', query: '' });
   const cards = state.collection.cards;
   const cardName = (id) => { const c = state.byId.get(id); return c ? (state.lang === 'en' ? c.name.en : c.name.fr || c.name.en) : id; };
   const setName = (code) => { const s = state.setByCode.get(code); return s ? (state.lang === 'en' ? s.name.en : s.name.fr || s.name.en) : code; };
@@ -39,47 +39,105 @@ export async function render(view, ctx) {
   compute();
   const codes = [...new Set(data.missions.map((m) => m.set))];
 
+  // prefs : { sets: [codes], status, query, openSets: { code: bool } } ; ancien « set » unique repris.
+  if (prefs.set && !prefs.sets) prefs.sets = [prefs.set];
+  delete prefs.set;
+  prefs.sets ||= [];
+  prefs.openSets ||= {};
+  const inSets = (m) => !prefs.sets.length || prefs.sets.includes(m.set);
+  const isDone = (p) => p.status === 'done' || p.status === 'check';
+
   const query = h('input', { type: 'search', class: 'ctl-search', placeholder: t('missions.search'), value: prefs.query || '' });
+  const statusBox = h('div', { class: 'segmented', role: 'group', 'aria-label': t('missions.statusLabel') });
   const list = h('div', { class: 'missions' });
   const summary = h('p', { class: 'grid-count' });
   const open = new Set(); // missions dépliées, gardées ouvertes quand on redessine
+
+  const drawStatus = () => {
+    const scope = all.filter(({ m }) => inSets(m));
+    statusBox.replaceChildren(...MISSION_STATUSES.map((st) => {
+      const n = scope.filter(({ p }) => statusMatches(st, p.status)).length;
+      return h('button', {
+        type: 'button', class: 'seg-btn', 'aria-pressed': String((prefs.status || 'all') === st),
+        onclick: () => { prefs.status = st; ctx.savePrefs(); draw(); },
+      }, h('span', { text: t(`missions.filter.${st}`) }), h('span', { class: 'seg-count', text: ` ${n}` }));
+    }));
+  };
+
   const draw = () => {
+    drawStatus();
     const q = (prefs.query || '').trim().toLowerCase();
-    const shown = all.filter(({ m, p }) => (!prefs.set || m.set === prefs.set) && statusMatches(prefs.status, p.status)
+    const shown = all.filter(({ m, p }) => inSets(m) && statusMatches(prefs.status, p.status)
       && (!q || m.name.toLowerCase().includes(q) || m.reqs.some((r) => (r.ids || []).some((id) => cardName(id).toLowerCase().includes(q)))));
-    const done = all.filter(({ m, p }) => (!prefs.set || m.set === prefs.set) && (p.status === 'done' || p.status === 'check')).length;
-    const inScope = all.filter(({ m }) => !prefs.set || m.set === prefs.set).length;
-    summary.textContent = t('missions.summary', { shown: shown.length, done, total: inScope });
+    const scope = all.filter(({ m }) => inSets(m));
+    summary.textContent = t('missions.summary', { shown: shown.length, done: scope.filter(({ p }) => isDone(p)).length, total: scope.length });
     list.replaceChildren();
     if (!shown.length) { list.append(h('p', { class: 'empty', text: t('missions.empty') })); return; }
+    const filtering = !!q || prefs.sets.length > 0;
     for (const code of codes) {
       const group = shown.filter(({ m }) => m.set === code);
       if (!group.length) continue;
       const setAll = all.filter(({ m }) => m.set === code);
-      const setDone = setAll.filter(({ p }) => p.status === 'done' || p.status === 'check').length;
-      list.append(h('h3', { class: 'mission-set' }, h('span', { text: `${setName(code)} (${code})` }),
-        h('span', { class: 'mission-set-count', text: `${setDone} / ${setAll.length}` })));
-      for (const { m, p } of group) list.append(missionCard(m, p));
+      const setDone = setAll.filter(({ p }) => isDone(p)).length;
+      const pct = Math.round((100 * setDone) / setAll.length);
+      const sec = h('details', { class: 'mission-group', open: prefs.openSets[code] ?? (filtering || code === codes[0]) },
+        h('summary', {},
+          h('span', { class: 'mission-group-name' }, h('strong', { text: setName(code) }), h('span', { class: 'mission-group-code', text: code })),
+          h('span', { class: 'mission-bar', style: `--p:${pct}%`, title: `${pct} %` }),
+          h('span', { class: 'mission-group-count', text: `${setDone} / ${setAll.length}` })),
+        h('div', { class: 'mission-list' }, group.map(({ m, p }) => missionCard(m, p))));
+      sec.addEventListener('toggle', () => { prefs.openSets[code] = sec.open; ctx.savePrefs(); });
+      list.append(sec);
     }
   };
 
+  // Panneau « Filtres ⇅ » : un bouton par extension (sélection multiple), comme la liste des cartes.
+  const panel = h('details', { class: 'filter-panel', open: prefs.panelOpen === true });
+  panel.addEventListener('toggle', () => { prefs.panelOpen = panel.open; ctx.savePrefs(); });
+  const setChips = h('div', { class: 'chip-group chip-set' }, codes.map((code) => {
+    const btn = h('button', { type: 'button', class: 'chip-btn', title: setName(code), 'aria-pressed': String(prefs.sets.includes(code)) },
+      h('span', { class: 'chip-top' }, h('strong', { text: code }), h('span', { class: 'chip-prog', text: (() => { const g = all.filter(({ m }) => m.set === code); return `${g.filter(({ p }) => isDone(p)).length}/${g.length}`; })() })),
+      h('span', { class: 'chip-sub', text: setName(code) }));
+    btn.addEventListener('click', () => {
+      prefs.sets = prefs.sets.includes(code) ? prefs.sets.filter((c) => c !== code) : [...prefs.sets, code];
+      btn.setAttribute('aria-pressed', String(prefs.sets.includes(code)));
+      syncReset(); ctx.savePrefs(); draw();
+    });
+    return btn;
+  }));
+  const reset = h('button', { type: 'button', class: 'reset', text: t('filter.reset'), onclick: () => {
+    Object.assign(prefs, { sets: [], status: 'all', query: '' }); ctx.savePrefs(); ctx.rerender();
+  } });
+  const syncReset = () => { reset.hidden = !prefs.sets.length && !prefs.query && (prefs.status || 'all') === 'all'; };
+  panel.append(h('summary', {}, h('span', { text: t('filter.title') }), h('span', { class: 'filter-arrows', 'aria-hidden': 'true', text: '⇅' })),
+    h('p', { class: 'chip-legend', text: t('missions.set') }), setChips);
+
+  // Prérequis : une carte = une pastille (✓ / ✗) ; plusieurs versions = pastille nom + numéros ; n parmi / quantité /
+  // texte = ligne pleine largeur.
   const reqItem = (r) => {
     const ok = reqDone(r, cards);
+    const state3 = ok === null ? 'unknown' : ok ? 'ok' : 'missing';
     const mark = h('span', { class: 'req-mark', text: ok === null ? '?' : ok ? '✓' : '✗' });
-    const cls = `req req-${ok === null ? 'unknown' : ok ? 'ok' : 'missing'}`;
-    if (r.kind === 'text') return h('li', { class: cls }, mark, h('em', { text: r.text }));
-    const owned = r.ids.filter((id) => (cards[id] || 0) > 0);
-    const link = (id) => h('button', { type: 'button', class: `req-card${(cards[id] || 0) > 0 ? ' owned' : ''}`, onclick: () => ctx.openDetail(id), text: `${cardName(id)} ${id}` });
+    const has = (id) => (cards[id] || 0) > 0;
+    const idBtn = (id, label) => h('button', { type: 'button', class: `req-id${has(id) ? ' owned' : ''}`, title: `${cardName(id)} ${id}`, onclick: () => ctx.openDetail(id), text: label ?? id });
+    if (r.kind === 'text') return h('li', { class: `req req-wide req-${state3}` }, mark, h('em', { text: r.text }));
     if (r.kind === 'qty') {
       const have = Math.max(0, ...r.ids.map((id) => cards[id] || 0));
-      return h('li', { class: cls }, mark, h('span', { text: `${r.qty} × ` }), link(r.ids[0]), h('span', { class: 'req-note', text: ` (${have} / ${r.qty})` }));
+      return h('li', { class: `req req-wide req-${state3}` }, mark, h('span', { text: `${r.qty} × ${cardName(r.ids[0])}` }), idBtn(r.ids[0]), h('span', { class: 'req-note', text: `${have} / ${r.qty}` }));
     }
     if (r.kind === 'count') {
-      return h('li', { class: cls }, mark, h('span', { text: t('missions.countOf', { n: r.n, have: owned.length }) }), h('span', { class: 'req-cards' }, r.ids.map(link)));
+      const n = r.ids.filter(has).length;
+      return h('li', { class: `req req-wide req-${state3}` }, mark, h('span', { text: t('missions.countOf', { n: r.n, have: n }) }),
+        h('span', { class: 'req-ids' }, r.ids.map((id) => idBtn(id, `${cardName(id)} ${id}`))));
     }
-    const head = r.label ? h('strong', { text: state.lang === 'en' ? r.label : cardName(r.ids[0]) }) : null;
-    const versions = r.ids.length > 1 ? h('span', { class: 'req-note', text: t('missions.versions', { n: r.ids.length }) }) : null;
-    return h('li', { class: cls }, mark, head, versions, h('span', { class: 'req-cards' }, (r.label ? r.ids : r.ids).map(link)));
+    const name = state.lang === 'en' && r.label ? r.label : cardName(r.ids[0]);
+    if (r.ids.length === 1) {
+      return h('li', { class: `req req-chip req-${state3}` },
+        h('button', { type: 'button', class: 'req-chip-btn', title: r.ids[0], onclick: () => ctx.openDetail(r.ids[0]) }, mark, h('span', { text: name }), h('span', { class: 'req-note', text: r.ids[0] })));
+    }
+    return h('li', { class: `req req-chip req-${state3}`, title: t('missions.versions', { n: r.ids.length }).trim() },
+      h('span', { class: 'req-chip-btn as-label' }, mark, h('span', { text: name })),
+      h('span', { class: 'req-ids' }, r.ids.map((id) => idBtn(id))));
   };
 
   const missionCard = (m, p) => {
@@ -105,13 +163,10 @@ export async function render(view, ctx) {
     return det;
   };
 
-  query.addEventListener('input', () => { prefs.query = query.value; ctx.savePrefs(); draw(); });
-  const setSel = selectEl([{ value: '', label: t('missions.allSets') }, ...codes.map((c) => ({ value: c, label: `${setName(c)} (${c})` }))],
-    prefs.set || '', (v) => { prefs.set = v; ctx.savePrefs(); draw(); }, { 'aria-label': t('missions.set') });
-  const statusSel = selectEl(MISSION_STATUSES.map((s) => ({ value: s, label: t(`missions.filter.${s}`) })),
-    prefs.status || 'all', (v) => { prefs.status = v; ctx.savePrefs(); draw(); }, { 'aria-label': t('missions.statusLabel') });
+  query.addEventListener('input', () => { prefs.query = query.value; syncReset(); ctx.savePrefs(); draw(); });
+  syncReset();
   root.append(
-    h('section', { class: 'controls' }, query, setSel, statusSel),
+    h('section', { class: 'controls' }, query, statusBox, reset, panel),
     h('p', { class: 'missions-help', text: t('missions.help') }),
     summary, list,
     h('p', { class: 'missions-source' }, h('span', { text: `${t('missions.source')} ` }),

@@ -141,7 +141,7 @@
   "missions.status.todo": "To do",
   "missions.summary": "{shown} missions shown · {done} / {total} completed",
   "missions.empty": "No matching mission.",
-  "missions.help": "Collection missions for each expansion, secret ones included. They complete automatically from your collection: ✓ = card owned (any of the listed versions), “?” = condition to check yourself. Completed a mission and then traded the card away? Open it and tick “already completed”. Click a card to open it.",
+  "missions.help": "They complete automatically from your collection (✓ owned, ✗ missing, ? check in the game). Completed then traded the card away? Open it and tick “already completed”.",
   "missions.versions": " (one of {n} versions)",
   "missions.countOf": "{n} of the following cards (you have {have}): ",
   "missions.rewards": "Rewards",
