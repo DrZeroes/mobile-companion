@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T10:33:40.980Z",
+ "generatedAt": "2026-12-12T21:46:02.191Z",
  "source": "https://pokemon-go-api.github.io/pokemon-go-api/api/pokedex.json",
  "wiki": "https://pokemongo.fandom.com",
  "count": 1690,
@@ -28646,7 +28646,7 @@
    "gmax": false,
    "rel": {
     "released": "2021-07-17",
-    "shiny": null,
+    "shiny": "2025-02-21",
     "shadow": null,
     "dynamax": null,
     "gmax": null,
@@ -28674,7 +28674,7 @@
    "gmax": false,
    "rel": {
     "released": "2021-07-17",
-    "shiny": null,
+    "shiny": "2025-02-21",
     "shadow": null,
     "dynamax": null,
     "gmax": null,
@@ -28702,7 +28702,7 @@
    "gmax": false,
    "rel": {
     "released": "2021-07-17",
-    "shiny": null,
+    "shiny": "2025-02-21",
     "shadow": null,
     "dynamax": null,
     "gmax": null,
@@ -36333,7 +36333,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36360,7 +36360,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36387,7 +36387,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36414,7 +36414,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36441,7 +36441,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36468,7 +36468,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36495,7 +36495,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36522,7 +36522,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36549,7 +36549,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36576,7 +36576,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36603,7 +36603,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36630,7 +36630,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36657,7 +36657,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36684,7 +36684,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
@@ -36711,7 +36711,7 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2026-11-14",
+    "released": "2026-12-11",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
