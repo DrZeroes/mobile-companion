@@ -1,8 +1,273 @@
 {
-  "generatedAt": "2026-12-07T19:08:26.776Z",
+  "generatedAt": "2026-12-12T20:24:25.284Z",
   "source": "feheroes.fandom.com Cargo API (Units + UnitStats + LegendaryHero + MythicHero + SummoningAvailability)",
-  "count": 1437,
+  "count": 1442,
   "heroes": [
+    {
+      "id": "Buccar Demon Bear",
+      "name": "Buccar",
+      "title": "Demon Bear",
+      "titleFr": null,
+      "person": "Buccar",
+      "color": "v",
+      "weapon": "axe",
+      "move": "infantry",
+      "gender": "male",
+      "origin": "Fire Emblem: Fortune's Weave",
+      "origins": [
+        "Fire Emblem: Fortune's Weave"
+      ],
+      "category": "ghb",
+      "properties": [
+        "limited",
+        "ghb"
+      ],
+      "blessing": null,
+      "poolRarity": null,
+      "poolFlags": [],
+      "artist": "創-taro",
+      "actorEn": [
+        "Chris Okawa"
+      ],
+      "actorJp": [
+        "石井隆之"
+      ],
+      "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/89/Buccar_Demon_Bear_Face_FC.webp",
+      "imageFull": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/4b/Buccar_Demon_Bear_Face.webp",
+      "releaseDate": "2026-12-09",
+      "nameFr": null,
+      "book": "10",
+      "partner": null,
+      "aliases": [],
+      "intId": 1442,
+      "stats": {
+        "base": [
+          22,
+          11,
+          8,
+          10,
+          8
+        ],
+        "growth": [
+          75,
+          90,
+          50,
+          90,
+          40
+        ]
+      }
+    },
+    {
+      "id": "Mu Young Seeker",
+      "name": "Mu",
+      "title": "Young Seeker",
+      "titleFr": null,
+      "person": "Mu",
+      "color": "v",
+      "weapon": "axe",
+      "move": "infantry",
+      "gender": "female",
+      "origin": "Fire Emblem: Fortune's Weave",
+      "origins": [
+        "Fire Emblem: Fortune's Weave"
+      ],
+      "category": "standard",
+      "properties": [],
+      "blessing": null,
+      "poolRarity": 5,
+      "poolFlags": [],
+      "artist": "∀ir",
+      "actorEn": [
+        "Asante Mango"
+      ],
+      "actorJp": [
+        "山口茜"
+      ],
+      "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/df/Mu_Young_Seeker_Face_FC.webp",
+      "imageFull": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bd/Mu_Young_Seeker_Face.webp",
+      "releaseDate": "2026-12-08",
+      "nameFr": null,
+      "book": "10",
+      "partner": null,
+      "aliases": [],
+      "intId": 1441,
+      "stats": {
+        "base": [
+          16,
+          11,
+          12,
+          7,
+          5
+        ],
+        "growth": [
+          65,
+          90,
+          85,
+          85,
+          50
+        ]
+      }
+    },
+    {
+      "id": "Olympia Bluest of Roses",
+      "name": "Olympia",
+      "title": "Bluest of Roses",
+      "titleFr": null,
+      "person": "Olympia",
+      "color": "g",
+      "weapon": "tome",
+      "move": "infantry",
+      "gender": "female",
+      "origin": "Fire Emblem: Fortune's Weave",
+      "origins": [
+        "Fire Emblem: Fortune's Weave"
+      ],
+      "category": "attuned",
+      "properties": [
+        "attuned"
+      ],
+      "blessing": null,
+      "poolRarity": null,
+      "poolFlags": [],
+      "artist": "岡田学彌",
+      "actorEn": [
+        "Madeline Dorroh"
+      ],
+      "actorJp": [
+        "巽悠衣子"
+      ],
+      "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/9/98/Olympia_Bluest_of_Roses_Face_FC.webp",
+      "imageFull": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f7/Olympia_Bluest_of_Roses_Face.webp",
+      "releaseDate": "2026-12-08",
+      "nameFr": null,
+      "book": "10",
+      "partner": null,
+      "aliases": [],
+      "intId": 1439,
+      "stats": {
+        "base": [
+          16,
+          11,
+          13,
+          3,
+          12
+        ],
+        "growth": [
+          50,
+          90,
+          75,
+          30,
+          85
+        ]
+      }
+    },
+    {
+      "id": "Sirocco The Fiery Wind",
+      "name": "Sirocco",
+      "title": "The Fiery Wind",
+      "titleFr": null,
+      "person": "Sirocco",
+      "color": "b",
+      "weapon": "tome",
+      "move": "infantry",
+      "gender": "male",
+      "origin": "Fire Emblem: Fortune's Weave",
+      "origins": [
+        "Fire Emblem: Fortune's Weave"
+      ],
+      "category": "rearmed",
+      "properties": [
+        "rearmed",
+        "hat"
+      ],
+      "blessing": null,
+      "poolRarity": null,
+      "poolFlags": [],
+      "artist": "オットン",
+      "actorEn": [
+        "Daman Mills"
+      ],
+      "actorJp": [
+        "三浦勝之"
+      ],
+      "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/26/Sirocco_The_Fiery_Wind_Face_FC.webp",
+      "imageFull": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/22/Sirocco_The_Fiery_Wind_Face.webp",
+      "releaseDate": "2026-12-08",
+      "nameFr": null,
+      "book": "10",
+      "partner": null,
+      "aliases": [],
+      "intId": 1440,
+      "stats": {
+        "base": [
+          18,
+          10,
+          10,
+          8,
+          9
+        ],
+        "growth": [
+          50,
+          90,
+          90,
+          50,
+          50
+        ]
+      }
+    },
+    {
+      "id": "Veronica Closing Miracle",
+      "name": "Veronica",
+      "title": "Closing Miracle",
+      "titleFr": null,
+      "person": "Veronica",
+      "color": "b",
+      "weapon": "tome",
+      "move": "cavalry",
+      "gender": "female",
+      "origin": "Fire Emblem Heroes",
+      "origins": [
+        "Fire Emblem Heroes"
+      ],
+      "category": "chosen",
+      "properties": [
+        "chosen"
+      ],
+      "blessing": null,
+      "poolRarity": null,
+      "poolFlags": [],
+      "artist": "コザキユースケ",
+      "actorEn": [
+        "Wendee Lee"
+      ],
+      "actorJp": [
+        "日高里菜"
+      ],
+      "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/6/6a/Veronica_Closing_Miracle_Face_FC.webp",
+      "imageFull": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c5/Veronica_Closing_Miracle_Face.webp",
+      "releaseDate": "2026-12-08",
+      "nameFr": null,
+      "book": "10",
+      "partner": null,
+      "aliases": [],
+      "intId": 1438,
+      "stats": {
+        "base": [
+          17,
+          11,
+          11,
+          4,
+          8
+        ],
+        "growth": [
+          50,
+          85,
+          90,
+          45,
+          50
+        ]
+      }
+    },
     {
       "id": "Alvig Past-Trekker",
       "name": "Alvíg",
@@ -54263,10 +54528,8 @@
         "notRandomized"
       ],
       "blessing": null,
-      "poolRarity": 5,
-      "poolFlags": [
-        "specialRate"
-      ],
+      "poolRarity": null,
+      "poolFlags": [],
       "artist": "山田孝太郎",
       "actorEn": [
         "Greg Chun",
