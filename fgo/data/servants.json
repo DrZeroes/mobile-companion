@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:38:53.533Z",
+  "generatedAt": "2026-12-12T20:53:24.195Z",
   "source": "Atlas Academy exports (JP nice_servant_lore_lang_en + NA basic_servant) + Chaldea (chaldea-center/chaldea-data, obtain)",
   "count": 475,
   "naLagDays": 720,
@@ -18822,7 +18822,7 @@
       "costumes": [],
       "image": "https://static.atlasacademy.io/JP/Faces/f_7050000.png",
       "imageFull": "https://static.atlasacademy.io/JP/CharaGraph/705000/705000a@1.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "obtain": [
         "permanent"
       ],
@@ -18861,7 +18861,7 @@
       "costumes": [],
       "image": "https://static.atlasacademy.io/JP/Faces/f_28008000.png",
       "imageFull": "https://static.atlasacademy.io/JP/CharaGraph/2800800/2800800a@1.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "obtain": [
         "eventReward"
       ],

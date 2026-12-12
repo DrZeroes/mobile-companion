@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T17:38:53.533Z",
+  "generatedAt": "2026-12-12T20:53:24.195Z",
   "source": "Atlas Academy exports (JP basic_equip_lang_en + NA basic_equip)",
-  "count": 2730,
+  "count": 2731,
   "ces": [
     {
       "id": 1,
@@ -36653,7 +36653,7 @@
       "obtain": "bond",
       "releasedJP": "2024-08-28",
       "releasedJPApprox": false,
-      "releasedNA": "2026-07-29",
+      "releasedNA": "2026-08-07",
       "releasedNAApprox": true
     },
     {
@@ -36671,7 +36671,7 @@
       "obtain": "bond",
       "releasedJP": "2024-08-28",
       "releasedJPApprox": false,
-      "releasedNA": "2026-07-29",
+      "releasedNA": "2026-08-07",
       "releasedNAApprox": true
     },
     {
@@ -36688,7 +36688,7 @@
       "obtain": "bond",
       "releasedJP": "2024-08-28",
       "releasedJPApprox": false,
-      "releasedNA": "2026-07-29",
+      "releasedNA": "2026-08-07",
       "releasedNAApprox": true
     },
     {
@@ -36707,7 +36707,7 @@
       "obtain": "permanent",
       "releasedJP": "2024-08-28",
       "releasedJPApprox": false,
-      "releasedNA": "2026-07-29",
+      "releasedNA": "2026-08-07",
       "releasedNAApprox": true
     },
     {
@@ -36725,7 +36725,7 @@
       "obtain": "permanent",
       "releasedJP": "2024-08-28",
       "releasedJPApprox": false,
-      "releasedNA": "2026-07-29",
+      "releasedNA": "2026-08-07",
       "releasedNAApprox": true
     },
     {
@@ -36972,7 +36972,7 @@
       "obtain": "limited",
       "releasedJP": "2024-11-13",
       "releasedJPApprox": false,
-      "releasedNA": "2026-10-23",
+      "releasedNA": "2026-11-13",
       "releasedNAApprox": true
     },
     {
@@ -36993,7 +36993,7 @@
       "obtain": "limited",
       "releasedJP": "2024-11-13",
       "releasedJPApprox": false,
-      "releasedNA": "2026-10-23",
+      "releasedNA": "2026-11-13",
       "releasedNAApprox": true
     },
     {
@@ -37012,7 +37012,7 @@
       "obtain": "limited",
       "releasedJP": "2024-11-13",
       "releasedJPApprox": false,
-      "releasedNA": "2026-10-23",
+      "releasedNA": "2026-11-13",
       "releasedNAApprox": true
     },
     {
@@ -37050,7 +37050,7 @@
       "obtain": "bond",
       "releasedJP": "2024-11-13",
       "releasedJPApprox": false,
-      "releasedNA": "2026-10-23",
+      "releasedNA": "2026-11-13",
       "releasedNAApprox": true
     },
     {
@@ -37068,7 +37068,7 @@
       "obtain": "bond",
       "releasedJP": "2024-11-13",
       "releasedJPApprox": false,
-      "releasedNA": "2026-10-23",
+      "releasedNA": "2026-11-13",
       "releasedNAApprox": true
     },
     {
@@ -37107,11 +37107,11 @@
     },
     {
       "id": 2144,
-      "name": "Lamp in Hand",
+      "name": "The Light I Hold",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94081800.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 100,
       "effects": [
         "npDamage",
@@ -37121,16 +37121,16 @@
       "obtain": "limited",
       "releasedJP": "2024-12-11",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-11",
+      "releasedNAApprox": true
     },
     {
       "id": 2145,
-      "name": "FLower Doll",
+      "name": "Flower Doll",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94081900.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 80,
       "effects": [
         "npDamage",
@@ -37140,8 +37140,8 @@
       "obtain": "limited",
       "releasedJP": "2024-12-11",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-11",
+      "releasedNAApprox": true
     },
     {
       "id": 2146,
@@ -37149,7 +37149,7 @@
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94082000.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 60,
       "effects": [
         "npGain",
@@ -37160,8 +37160,8 @@
       "obtain": "limited",
       "releasedJP": "2024-12-11",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-11",
+      "releasedNAApprox": true
     },
     {
       "id": 2147,
@@ -37169,7 +37169,7 @@
       "rarity": 5,
       "ceType": "svtEquipEventReward",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94082100.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 100,
       "effects": [
         "npStart",
@@ -37182,16 +37182,16 @@
       "obtain": "eventReward",
       "releasedJP": "2024-12-11",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-11",
+      "releasedNAApprox": false
     },
     {
       "id": 2148,
-      "name": "Feast of the Eagle Witch",
+      "name": "Eagle Witch's Party",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93088500.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 80,
       "effects": [
         "npGain",
@@ -37200,8 +37200,8 @@
       "obtain": "bond",
       "releasedJP": "2024-12-11",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-11",
+      "releasedNAApprox": true
     },
     {
       "id": 2149,
@@ -37209,7 +37209,7 @@
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93088600.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 80,
       "effects": [
         "npGain",
@@ -37218,8 +37218,8 @@
       "obtain": "bond",
       "releasedJP": "2024-12-11",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-11",
+      "releasedNAApprox": true
     },
     {
       "id": 2150,
@@ -47256,6 +47256,23 @@
       ],
       "obtain": null,
       "releasedJP": "2026-12-07",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null
+    },
+    {
+      "id": 2724,
+      "name": "カルデア学園ウィンターキャンプ",
+      "rarity": 4,
+      "ceType": "svtEquipCampaign",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_93127000.png",
+      "naAvailable": false,
+      "lvMax": 80,
+      "effects": [
+        "mcExp"
+      ],
+      "obtain": null,
+      "releasedJP": "2026-12-10",
       "releasedJPApprox": false,
       "releasedNA": null,
       "releasedNAApprox": null

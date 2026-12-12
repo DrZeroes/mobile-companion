@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T17:38:53.533Z",
+  "generatedAt": "2026-12-12T20:53:24.195Z",
   "source": "https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/summons.json",
-  "count": 194,
+  "count": 195,
   "banners": [
     {
       "id": "2024_dragon_castle_pu",
@@ -4751,6 +4751,22 @@
         27,
         118,
         120
+      ]
+    },
+    {
+      "id": "2026_12_christmas2026_cp_pu",
+      "name": "「クリスマス2026」開幕直前ピックアップ召喚",
+      "type": "limited",
+      "startJP": "2026-12-09",
+      "endJP": "2026-12-23",
+      "image": "https://news.fate-go.jp/wp-content/uploads/2026/12/christmas2026_cp_pu_cudxc/top_banner.png",
+      "imageAlt": "https://media.fgo.wiki/9/94/「圣诞节2026」开幕前夕推荐召唤_jp.png",
+      "link": "https://news.fate-go.jp/2026/12/christmas2026_cp_pu/",
+      "servants": [
+        429,
+        300,
+        232,
+        142
       ]
     }
   ]
