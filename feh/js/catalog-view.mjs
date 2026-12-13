@@ -186,6 +186,18 @@ function cmpDex(a, b, dir = 1) {
   return cmpReleaseDateAsc(a, b) || cmpName(a, b);
 }
 
+// Exemplaires de la caserne triés par date d'obtention (« Obtenu le »), un par un : le 2e exemplaire d'un héros
+// obtenu hier passe devant le premier obtenu l'an dernier. Sans date : toujours à la fin.
+export function sortUnitsByObtained(entries, dir = 'desc') {
+  const sign = dir === 'asc' ? 1 : -1;
+  return [...entries].sort((a, b) => {
+    const da = a.unit.date || ''; const db = b.unit.date || '';
+    if (!da !== !db) return da ? -1 : 1;
+    if (da !== db) return (da < db ? -1 : 1) * sign;
+    return cmpReleaseDesc(a.hero, b.hero) || a.idx - b.idx;
+  });
+}
+
 export function sortHeroes(heroes, key = 'release-desc') {
   const out = [...heroes];
   switch (key) {

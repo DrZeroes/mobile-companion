@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  buildFacetOptions, applyFilters, sortHeroes, groupByPerson, orderedBy, poolTier, isDancer,
+  buildFacetOptions, applyFilters, sortHeroes, sortUnitsByObtained, groupByPerson, orderedBy, poolTier, isDancer,
   foldText, CATEGORY_ORDER,
 } from './catalog-view.mjs';
 
@@ -223,4 +223,15 @@ test('applyFilters : blessing null/"" ne filtre rien', () => {
   assert.equal(applyFilters(heroes, { blessing: null }, '').length, 2);
   assert.equal(applyFilters(heroes, { blessing: '' }, '').length, 2);
   assert.equal(applyFilters(heroes, {}, '').length, 2);
+});
+
+test('sortUnitsByObtained : par exemplaire, sans date à la fin dans les deux sens', () => {
+  const A = { name: 'A', releaseDate: '2020-01-01' }; const B = { name: 'B', releaseDate: '2022-08-09' };
+  const list = [
+    { hero: A, idx: 0, unit: {} }, { hero: A, idx: 1, unit: { date: '2025-01-01' } },
+    { hero: B, idx: 0, unit: { date: '2026-12-13' } }, { hero: B, idx: 1, unit: { date: '2024-01-01' } },
+  ];
+  const ids = (l) => l.map((e) => e.hero.name + e.idx).join(' ');
+  assert.equal(ids(sortUnitsByObtained(list)), 'B0 A1 B1 A0');
+  assert.equal(ids(sortUnitsByObtained(list, 'asc')), 'B1 A1 B0 A0');
 });

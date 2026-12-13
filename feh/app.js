@@ -10,7 +10,7 @@ import {
   colorHex, classIconPath, moveIconPath, imageCandidates, shortOrigin, displayRarity,
 } from './js/hero-media.mjs';
 import {
-  buildFacetOptions, applyFilters, sortHeroes, groupByPerson, orderedBy, poolTier, isDancer,
+  buildFacetOptions, applyFilters, sortHeroes, sortUnitsByObtained, groupByPerson, orderedBy, poolTier, isDancer,
   originGroup, GAME_GROUPS,
   CATEGORY_ORDER, BLESSING_ORDER, COLOR_ORDER, WEAPON_ORDER, MOVE_ORDER,
 } from './js/catalog-view.mjs';
@@ -624,7 +624,9 @@ function buildControlsBar(ns, pool, onChange, onFullRender) {
   const sl = document.createElement('span');
   sl.textContent = state.t('sort.label');
   sortWrap.appendChild(sl);
-  for (const [key, i18n] of [['dex', 'sort.byDex'], ['release', 'sort.byDate'], ['name', 'sort.byName']]) {
+  const sorts = [['dex', 'sort.byDex'], ['release', 'sort.byDate'], ['name', 'sort.byName']];
+  if (ns === state.caserne) sorts.splice(2, 0, ['obtained', 'sort.byObtained']);
+  for (const [key, i18n] of sorts) {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'sortbtn';
@@ -634,7 +636,7 @@ function buildControlsBar(ns, pool, onChange, onFullRender) {
     if (active) b.dataset.dir = ns.sort.endsWith('asc') ? '▲' : '▼';
     b.addEventListener('click', () => {
       if (ns.sort.startsWith(key)) ns.sort = ns.sort.endsWith('asc') ? `${key}-desc` : `${key}-asc`;
-      else ns.sort = key === 'release' ? 'release-desc' : `${key}-asc`;
+      else ns.sort = key === 'release' || key === 'obtained' ? `${key}-desc` : `${key}-asc`;
       writePrefs();
       (onFullRender || onChange)();
     });
@@ -649,7 +651,14 @@ function caserneHeroList() {
   const heroesById = new Map(state.heroes.map((h) => [h.id, h]));
   const owned = Object.keys(state.collection.owned).map((id) => heroesById.get(id)).filter(Boolean);
   const filtered = applyFilters(owned, state.caserne.filters, state.caserne.query);
-  return sortHeroes(filtered, state.caserne.sort);
+  if (!state.caserne.sort.startsWith('obtained')) return sortHeroes(filtered, state.caserne.sort);
+  return [...new Set(caserneUnits(filtered).map((e) => e.hero))]; // même ordre que les cartes (flèches de la fiche)
+}
+// Une entrée par exemplaire, dans l'ordre d'affichage.
+function caserneUnits(heroes) {
+  const units = heroes.flatMap((hero) => state.collection.owned[hero.id].map((unit, idx) => ({ hero, unit, idx })));
+  const [key, dir] = state.caserne.sort.split('-');
+  return key === 'obtained' ? sortUnitsByObtained(units, dir) : units;
 }
 
 function renderCaserne() {
@@ -704,9 +713,8 @@ function renderCaserneList() {
   const grid = document.createElement('main');
   grid.className = 'grid caserne-grid';
   grid.classList.toggle('editing', state.caserne.edit);
-  for (const hero of list) {
-    const units = state.collection.owned[hero.id];
-    units.forEach((unit, idx) => grid.appendChild(caserneCard(hero, unit, idx, units.length)));
+  for (const { hero, unit, idx } of caserneUnits(list)) {
+    grid.appendChild(caserneCard(hero, unit, idx, state.collection.owned[hero.id].length));
   }
   listBox.appendChild(grid);
 }
@@ -798,6 +806,9 @@ function caserneCard(hero, unit, idx, total) {
   ].filter(Boolean).join(' '));
   addBadge('cc-b-sup', unit.support ? state.t(`support.${unit.support}`) : '');
   addBadge('cc-b-df', unit.dragonflowers > 0 ? `🌸${unit.dragonflowers}` : '');
+  if (state.caserne.sort.startsWith('obtained') && unit.date) {
+    addBadge('', new Date(`${unit.date}T00:00`).toLocaleDateString(state.lang === 'fr' ? 'fr-FR' : 'en-GB'));
+  }
   if (!badges.childElementCount) {
     const s = document.createElement('span');
     s.className = 'cc-b cc-b-empty';
