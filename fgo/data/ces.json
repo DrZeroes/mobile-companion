@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:53:24.195Z",
+  "generatedAt": "2026-12-13T20:03:13.551Z",
   "source": "Atlas Academy exports (JP basic_equip_lang_en + NA basic_equip)",
   "count": 2731,
   "ces": [
@@ -46524,7 +46524,7 @@
         "npStart",
         "damage"
       ],
-      "obtain": null,
+      "obtain": "permanent",
       "releasedJP": "2026-08-02",
       "releasedJPApprox": false,
       "releasedNA": null,
@@ -47237,7 +47237,7 @@
       "effects": [
         "bond"
       ],
-      "obtain": null,
+      "obtain": "shop",
       "releasedJP": "2026-12-01",
       "releasedJPApprox": false,
       "releasedNA": null,
@@ -47254,7 +47254,7 @@
       "effects": [
         "mcExp"
       ],
-      "obtain": null,
+      "obtain": "campaign",
       "releasedJP": "2026-12-07",
       "releasedJPApprox": false,
       "releasedNA": null,
@@ -47271,7 +47271,7 @@
       "effects": [
         "mcExp"
       ],
-      "obtain": null,
+      "obtain": "campaign",
       "releasedJP": "2026-12-10",
       "releasedJPApprox": false,
       "releasedNA": null,

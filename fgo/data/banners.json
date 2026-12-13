@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T20:53:24.195Z",
+  "generatedAt": "2026-12-13T20:03:13.551Z",
   "source": "https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/summons.json",
-  "count": 195,
+  "count": 197,
   "banners": [
     {
       "id": "2024_dragon_castle_pu",
@@ -4767,6 +4767,35 @@
         300,
         232,
         142
+      ]
+    },
+    {
+      "id": "2026_12_christmas2026_cp_pu2",
+      "name": "「クリスマス2026」開幕直前 ジャンヌ･ダルク(アーチャー)ピックアップ召喚",
+      "type": "limited",
+      "startJP": "2026-12-09",
+      "endJP": "2026-12-23",
+      "image": "https://news.fate-go.jp/wp-content/uploads/2026/12/christmas2026_cp_pu2_fqgeq/top_banner.png",
+      "imageAlt": "https://media.fgo.wiki/9/90/「圣诞节2026」开幕前夕_贞德(Archer)推荐召唤_jp.png",
+      "link": "https://news.fate-go.jp/2026/12/christmas2026_cp_pu2/",
+      "servants": [
+        216,
+        202
+      ]
+    },
+    {
+      "id": "2026_12_winter2026-2027_cp1_pu",
+      "name": "「FGO カルデア学園 ウィンターキャンプ 2026-2027」開催記念キャンペーン カルナピックアップ召喚",
+      "type": "limited",
+      "startJP": "2026-12-10",
+      "endJP": "2026-12-17",
+      "image": "https://news.fate-go.jp/wp-content/uploads/2026/12/winter2026-2027_cp1_pu_tmzpq/top_banner.png",
+      "imageAlt": "https://media.fgo.wiki/8/8f/「FGO_迦勒底学园_冬令营_2026-2027」举办纪念活动_迦尔纳推荐召唤_jp.png",
+      "link": "https://news.fate-go.jp/2026/12/winter2026-2027_cp1_pu/",
+      "servants": [
+        85,
+        463,
+        13
       ]
     }
   ]
