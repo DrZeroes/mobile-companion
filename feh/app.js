@@ -113,7 +113,6 @@ function partnerFor(hero) {
 }
 
 // Le tri par date de sortie a laissé la place à la date d'ajout (catalogue et caserne).
-const migrateSort = (s) => String(s).replace(/^release-/, 'obtained-');
 
 function readPrefs() {
   try {
@@ -124,7 +123,7 @@ function readPrefs() {
         if (state.filters[f] === '') state.filters[f] = null;
       }
       if (typeof p.query === 'string') state.query = p.query;
-      if (p.sort) state.sort = migrateSort(p.sort);
+      if (p.sort) state.sort = String(p.sort);
       state.group = !!p.group;
       state.quickAdd = !!p.quickAdd;
       if (STATUSES.includes(p.status)) state.status = p.status;
@@ -132,7 +131,7 @@ function readPrefs() {
         Object.assign(state.caserne.filters, p.caserne.filters || {});
         for (const f of FACETS) if (state.caserne.filters[f] === '') state.caserne.filters[f] = null;
         if (typeof p.caserne.query === 'string') state.caserne.query = p.caserne.query;
-        if (p.caserne.sort) state.caserne.sort = migrateSort(p.caserne.sort);
+        if (p.caserne.sort) state.caserne.sort = String(p.caserne.sort);
         state.caserne.edit = !!p.caserne.edit;
         if (PLACES.includes(p.caserne.place)) state.caserne.place = p.caserne.place;
       }
@@ -640,8 +639,8 @@ function buildControlsBar(ns, pool, onChange, onFullRender) {
   const sl = document.createElement('span');
   sl.textContent = state.t('sort.label');
   sortWrap.appendChild(sl);
-  const dated = ns === state.caserne ? ['obtained', 'sort.byObtained'] : ['release', 'sort.byDate'];
-  const sorts = [['dex', 'sort.byDex'], dated, ['name', 'sort.byName']];
+  const sorts = [['dex', 'sort.byDex'], ['release', 'sort.byDate'],
+    ...(ns === state.caserne ? [['obtained', 'sort.byObtained']] : []), ['name', 'sort.byName']];
   for (const [key, i18n] of sorts) {
     const b = document.createElement('button');
     b.type = 'button';
@@ -1886,7 +1885,7 @@ function onSortClick(dim) {
   if (cur.startsWith(dim)) {
     state.sort = cur.endsWith('asc') ? `${dim}-desc` : `${dim}-asc`;
   } else {
-    state.sort = dim === 'obtained' ? 'obtained-desc' : `${dim}-asc`;
+    state.sort = dim === 'obtained' || dim === 'release' ? `${dim}-desc` : `${dim}-asc`;
   }
   writePrefs();
   syncSortButtons();
@@ -1960,6 +1959,7 @@ async function main() {
   });
   $('#search').addEventListener('input', (e) => { state.query = e.target.value; writePrefs(); recompute(); });
   $('#sort-dex').addEventListener('click', () => onSortClick('dex'));
+  $('#sort-release').addEventListener('click', () => onSortClick('release'));
   $('#sort-date').addEventListener('click', () => onSortClick('obtained'));
   $('#sort-name').addEventListener('click', () => onSortClick('name'));
   $('#group-toggle').addEventListener('change', (e) => { state.group = e.target.checked; writePrefs(); recompute(); });
