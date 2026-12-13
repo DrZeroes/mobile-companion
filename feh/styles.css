@@ -122,10 +122,8 @@
   .detail { inset: 0 0 0 auto; width: 26rem; max-height: 100vh; border-radius: 0;
     border-left: 1px solid var(--border); border-top: none; }
 }
-.detail-bar { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; gap: .6rem;
-  margin: 0 -1.1rem .6rem; padding: .7rem 1.1rem .5rem; background: var(--card);
-  border-bottom: 1px solid var(--border); }
-.detail-close { margin-left: auto; border: 1px solid var(--border); background: var(--bg);
+.detail { --detail-pad: 1.1rem; }
+.detail-close { border: 1px solid var(--border); background: var(--bg);
   color: var(--fg); border-radius: 8px; padding: .3rem .6rem; cursor: pointer; }
 .detail-nav { display: flex; align-items: center; justify-content: space-between; gap: .5rem; flex: 1; }
 .detail-nav-btn { flex: 0 0 auto; min-width: 2.4rem; border: 1px solid var(--border);

@@ -67,3 +67,10 @@ details.stat-block:not([open]) > summary { margin-bottom: 0; }
 .import-choice:hover, .import-choice:focus-visible { border-color: var(--accent); outline: none; }
 .import-choice.is-danger:hover, .import-choice.is-danger:focus-visible { border-color: #c0392b; }
 .import-cancel { align-self: flex-end; border: 1px solid var(--border); background: none; color: var(--fg); border-radius: 8px; padding: .4rem .9rem; cursor: pointer; font: inherit; }
+
+/* Fiche détail : fond cliquable pour fermer, barre « Fermer » qui reste visible au défilement. */
+.detail-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.3); z-index: 19; cursor: pointer; }
+.detail-bar { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; gap: .6rem;
+  margin: 0 calc(-1 * var(--detail-pad, 1rem)) .6rem; padding: .7rem var(--detail-pad, 1rem) .5rem;
+  background: var(--card); border-bottom: 1px solid var(--border); }
+.detail-bar .detail-close { float: none; margin-left: auto; }

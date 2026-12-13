@@ -1,5 +1,6 @@
 // app.js - câblage DOM du catalogue (lecture seule). Module ES, chemins relatifs.
 import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
+import { bindDetailBackdrop } from '../shared/detail-panel.mjs';
 import { askImportMode } from '../shared/import-dialog.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
 import { mergeSections, unknownIds, withUpdated, downloadJson, readJsonFile } from '../shared/collection-io.mjs';
@@ -1992,6 +1993,7 @@ async function main() {
     recompute();
   });
   $('#detail-close').addEventListener('click', closeDetail);
+  bindDetailBackdrop($('#detail'), closeDetail);
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') { closeDetail(); return; }
     if ($('#detail').hidden || (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight')) return;

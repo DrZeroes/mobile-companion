@@ -1,5 +1,6 @@
 // pogo/app.js - appli Pokémon GO : état, chargement, routeur par hash, topbar (thème, langue, export, import).
 import { askImportMode } from '../shared/import-dialog.mjs';
+import { bindDetailBackdrop } from '../shared/detail-panel.mjs';
 import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
 import { downloadJson, readJsonFile, withUpdated } from '../shared/collection-io.mjs';
@@ -144,6 +145,7 @@ async function main() {
   for (const tab of document.querySelectorAll('.tab')) tab.addEventListener('click', () => setView(tab.dataset.view));
   window.addEventListener('hashchange', () => setView(hashView() || 'dex', { push: false }));
   $('#detail-close').addEventListener('click', () => ctx.closeDetail());
+  bindDetailBackdrop($('#detail'), () => ctx.closeDetail());
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') ctx.closeDetail(); });
   $('#export-btn').addEventListener('click', () => downloadJson(withUpdated(state.collection), 'ma-collection-pogo.json'));
   $('#import-btn').addEventListener('click', () => $('#import-file').click());

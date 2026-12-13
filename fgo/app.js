@@ -10,6 +10,7 @@ import { emptyCollection, migrateFgoCollection } from './js/collection.mjs';
 import { toFategc } from './js/fategc.mjs';
 import { planImport } from './js/io.mjs';
 import { askImportMode } from '../shared/import-dialog.mjs';
+import { bindDetailBackdrop } from '../shared/detail-panel.mjs';
 
 const LS_COLLECTION = 'fgo-collection-v1';
 const LS_LANG = 'fgo-lang';
@@ -201,6 +202,7 @@ async function main() {
   for (const tab of document.querySelectorAll('.tab')) tab.addEventListener('click', () => setView(tab.dataset.view));
   window.addEventListener('hashchange', () => setView(hashView() || 'catalogue', { push: false }));
   $('#detail-close').addEventListener('click', () => ctx.closeDetail());
+  bindDetailBackdrop($('#detail'), () => ctx.closeDetail());
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') ctx.closeDetail(); });
   $('#export-btn').addEventListener('click', () => downloadJson(withUpdated(state.collection), 'ma-collection-fgo.json'));
   $('#export-fategc-btn').addEventListener('click', () => downloadJson(toFategc(state.collection), 'fategc-user-data.json'));
