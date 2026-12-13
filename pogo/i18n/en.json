@@ -31,7 +31,7 @@
   "about.usage": "How to use",
   "about.usageBody": "Tick the boxes under each Pokémon; click its card to open its details (release dates, shiny picture). Ticking any box (shiny, lucky, duplicate…) also ticks Caught; unticking Caught clears everything. ☆ adds it to the wishlist, independently.",
   "about.privacy": "Privacy",
-  "about.privacyBody": "Your collection stays in this browser (localStorage). Nothing is sent anywhere; use Export to back it up.",
+  "about.privacyBody": "By default, your collection stays in this browser (localStorage). If you sign in with Google from the home page, it is also stored online (Firebase, a Google service), tied to your account and not accessible to other users. Export gives you a copy in a file.",
   "about.legal": "Legal",
   "about.fanSite": "Unofficial fan site. Pokémon © Nintendo / Creatures Inc. / GAME FREAK inc. / The Pokémon Company; Pokémon GO © Niantic.",
   "type.normal": "Normal",

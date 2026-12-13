@@ -3,6 +3,8 @@ import { askImportMode } from '../shared/import-dialog.mjs';
 import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
 import { downloadJson, readJsonFile, withUpdated } from '../shared/collection-io.mjs';
+import { collectionFor } from '../shared/backup.mjs';
+import { attachCloud } from '../shared/cloud-game.mjs';
 import { emptyCollection, migratePogoCollection, planImport } from './js/collection.mjs';
 
 const LS_COLLECTION = 'pogo-collection-v1';
@@ -55,10 +57,11 @@ function loadPrefs() {
   return p;
 }
 
+let cloud = null; // synchro en ligne, branchée à la fin de main()
 const ctx = {
   state,
   get t() { return state.t; },
-  save(collection) { state.collection = collection; writeLs(LS_COLLECTION, JSON.stringify(collection)); },
+  save(collection) { state.collection = collection; writeLs(LS_COLLECTION, JSON.stringify(collection)); cloud?.saved(); },
   savePrefs() { writeLs(LS_PREFS, JSON.stringify(state.prefs)); },
   rerender: () => renderView(),
   async openDetail(key, onChange) {
@@ -121,7 +124,7 @@ function setLang(lang) {
 async function onImportFile(file) {
   const t = state.t;
   let json;
-  try { json = await readJsonFile(file); } catch { alert(t('import.error')); return; }
+  try { json = collectionFor(await readJsonFile(file), 'pogo'); } catch { alert(t('import.error')); return; }
   const mode = await askImportMode(t);
   if (!mode) return;
   let col;
@@ -164,6 +167,10 @@ async function main() {
   state.meta = { generatedAt: dex?.generatedAt ?? null, count: state.entries.length, source: dex?.source ?? null };
   applyStaticI18n();
   setView(hashView() || readLs(LS_VIEW) || 'dex', { push: false });
+  cloud = attachCloud('pogo', {
+    t: (k) => state.t(k),
+    reload() { state.collection = loadCollection(); ctx.closeDetail(); renderView(); },
+  });
 }
 
 main();

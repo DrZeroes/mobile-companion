@@ -3,6 +3,8 @@ import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { askImportMode } from '../shared/import-dialog.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
 import { mergeSections, unknownIds, withUpdated, downloadJson, readJsonFile } from '../shared/collection-io.mjs';
+import { collectionFor } from '../shared/backup.mjs';
+import { attachCloud } from '../shared/cloud-game.mjs';
 import { barBlock as sharedBarBlock } from '../shared/stats-bars.mjs';
 import {
   colorHex, classIconPath, moveIconPath, imageCandidates, shortOrigin, displayRarity,
@@ -62,8 +64,10 @@ function loadCollection() {
     state.collection = migrateCollection(raw ? JSON.parse(raw) : null);
   } catch { state.collection = emptyCollection(); }
 }
+let cloud = null; // synchro en ligne, branchée à la fin de main()
 function saveCollection() {
   try { localStorage.setItem(LS_COLLECTION, JSON.stringify(state.collection)); } catch { /* ignore */ }
+  cloud?.saved();
 }
 function isOwned(id) { return !!state.collection.owned[id]; }
 function updateCollectionCount() {
@@ -1917,7 +1921,7 @@ async function main() {
     if (!file) return;
     let incoming;
     try {
-      incoming = migrateCollection(await readJsonFile(file));
+      incoming = migrateCollection(collectionFor(await readJsonFile(file), 'feh'));
     } catch { alert(state.t('import.error')); return; }
     const mode = await askImportMode(state.t);
     if (!mode) return; // annulé : rien n'est importé
@@ -1938,6 +1942,11 @@ async function main() {
     if (entries[0].isIntersecting) fillViewport();
   }, { rootMargin: '600px' }).observe(sentinel);
   window.addEventListener('resize', fillViewport);
+
+  cloud = attachCloud('feh', {
+    t: (k) => state.t(k),
+    reload() { loadCollection(); closeDetail(); updateCollectionCount(); recompute(); renderView(); },
+  });
 }
 
 main();

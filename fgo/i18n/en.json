@@ -186,7 +186,7 @@
   "about.fategc": "fategc.com",
   "about.fategcBody": "“Export for fategc” creates a file you can import on fategc.com (Servant Progression Manager). Importing a fategc export fills your Chaldea; inventory, friend code and other goal sets are kept for the next export.",
   "about.privacy": "Privacy",
-  "about.privacyBody": "Your collection stays in this browser (localStorage). Nothing is sent anywhere; use Export to back it up.",
+  "about.privacyBody": "By default, your collection stays in this browser (localStorage). If you sign in with Google from the home page, it is also stored online (Firebase, a Google service), tied to your account and not accessible to other users. Export gives you a copy in a file.",
   "about.legal": "Legal",
   "about.fanSite": "Unofficial fan site. Fate/Grand Order © TYPE-MOON / FGO PROJECT.",
   "facet.origin": "Origin",

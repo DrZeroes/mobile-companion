@@ -31,7 +31,7 @@
   "about.usage": "Utilisation",
   "about.usageBody": "Coche les cases sous chaque Pokémon ; clique sur sa carte pour voir sa fiche (dates d’arrivée, image chromatique). Cocher une case (chromatique, chanceux, doublon…) coche aussi Attrapé ; décocher Attrapé efface tout. ☆ ajoute à la wishlist, indépendamment du reste.",
   "about.privacy": "Vie privée",
-  "about.privacyBody": "Ta collection reste dans ce navigateur (localStorage). Rien n’est envoyé nulle part ; utilise Exporter pour la sauvegarder.",
+  "about.privacyBody": "Par défaut, ta collection reste dans ce navigateur (localStorage). Si tu te connectes avec Google depuis l'accueil, elle est aussi enregistrée en ligne (Firebase, un service de Google), liée à ton compte et inaccessible aux autres utilisateurs. Exporter te donne une copie dans un fichier.",
   "about.legal": "Mentions légales",
   "about.fanSite": "Site de fan non officiel. Pokémon © Nintendo / Creatures Inc. / GAME FREAK inc. / The Pokémon Company ; Pokémon GO © Niantic.",
   "type.normal": "Normal",

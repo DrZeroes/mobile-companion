@@ -3,6 +3,8 @@ import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { originOf } from './js/origins.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
 import { downloadJson, downloadText, readJsonFile, withUpdated } from '../shared/collection-io.mjs';
+import { collectionFor } from '../shared/backup.mjs';
+import { attachCloud } from '../shared/cloud-game.mjs';
 import { toAiMarkdown } from './js/ai-export.mjs';
 import { emptyCollection, migrateFgoCollection } from './js/collection.mjs';
 import { toFategc } from './js/fategc.mjs';
@@ -71,12 +73,14 @@ function loadPrefs() {
   return p;
 }
 
+let cloud = null; // synchro en ligne, branchée à la fin de main()
 const ctx = {
   state,
   get t() { return state.t; },
   save(collection) {
     state.collection = collection;
     writeLs(LS_COLLECTION, JSON.stringify(collection));
+    cloud?.saved();
   },
   savePrefs() { writeLs(LS_PREFS, JSON.stringify(state.prefs)); },
   rerender: () => renderView(),
@@ -168,7 +172,7 @@ function setLang(lang) {
 async function onImport(file) {
   const t = state.t;
   let json;
-  try { json = await readJsonFile(file); } catch { alert(t('import.error')); return; }
+  try { json = collectionFor(await readJsonFile(file), 'fgo'); } catch { alert(t('import.error')); return; }
   const mode = await askImportMode(t);
   if (!mode) return; // annulé : rien n'est importé
   const merge = mode === 'merge';
@@ -233,6 +237,10 @@ async function main() {
   };
   applyStaticI18n();
   setView(hashView() || readLs(LS_VIEW) || 'catalogue', { push: false });
+  cloud = attachCloud('fgo', {
+    t: (k) => state.t(k),
+    reload() { state.collection = loadCollection(); ctx.closeDetail(); renderView(); },
+  });
 }
 
 main();

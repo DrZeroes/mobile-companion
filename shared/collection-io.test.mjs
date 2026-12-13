@@ -26,3 +26,11 @@ test('withUpdated : date du jour au format ISO, copie', () => {
   assert.equal(out.updated, '2026-12-01');
   assert.equal(col.updated, undefined);
 });
+test('shareCandidates : .json puis repli .txt ; texte seul pour un .md', async () => {
+  const { shareCandidates } = await import('./collection-io.mjs');
+  assert.deepEqual(shareCandidates('ma-collection-feh.json', 'application/json'), [
+    { name: 'ma-collection-feh.json', type: 'application/json' },
+    { name: 'ma-collection-feh.txt', type: 'text/plain' },
+  ]);
+  assert.equal(shareCandidates('a.md', 'text/plain').length, 1);
+});

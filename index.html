@@ -21,11 +21,32 @@
 
   <main id="games" class="games"></main>
 
+  <section class="backup" aria-labelledby="cloud-title">
+    <h2 id="cloud-title" data-i18n="cloud.title">Synchronisation en ligne</h2>
+    <p class="backup-help" data-i18n="cloud.help">Connecte-toi avec Google pour garder tes collections en ligne et les retrouver sur tous tes appareils.</p>
+    <p id="cloud-state" class="cloud-state" role="status" hidden></p>
+    <div class="backup-actions">
+      <button id="cloud-in" type="button" class="lang" data-i18n="cloud.signIn">Se connecter avec Google</button>
+      <button id="cloud-sync" type="button" class="lang" data-i18n="cloud.sync" hidden>Synchroniser</button>
+      <button id="cloud-out" type="button" class="lang" data-i18n="cloud.signOut" hidden>Se déconnecter</button>
+    </div>
+  </section>
+
+  <section class="backup" aria-labelledby="backup-title">
+    <h2 id="backup-title" data-i18n="hub.backupTitle">Sauvegarde</h2>
+    <p class="backup-help" data-i18n="hub.backupHelp">Un seul fichier avec toutes tes collections. Sur téléphone, tu peux l'envoyer vers Google Drive, un mail…</p>
+    <div class="backup-actions">
+      <button id="backup-btn" type="button" class="lang" data-i18n="hub.backup">Tout sauvegarder</button>
+      <button id="restore-btn" type="button" class="lang" data-i18n="hub.restore">Restaurer</button>
+      <input id="restore-file" type="file" accept="application/json,.json,text/plain,.txt" hidden>
+    </div>
+  </section>
+
   <footer class="foot">
     <a href="https://github.com/DrZeroes/mobile-companion">github.com/DrZeroes/mobile-companion</a>
   </footer>
 
-    <script type="importmap" data-stamp>{"imports":{"./shared/hub-counts.mjs":"./shared/hub-counts.mjs?v=1e86db4049","./shared/i18n.mjs":"./shared/i18n.mjs?v=196340dc6e","./shared/theme.mjs":"./shared/theme.mjs?v=a9b5815187"}}</script>
-  <script type="module" src="hub.js?v=be87b1909f"></script>
+    <script type="importmap" data-stamp>{"imports":{"./shared/backup.mjs":"./shared/backup.mjs?v=eed165a330","./shared/cloud-merge.mjs":"./shared/cloud-merge.mjs?v=641ade7945","./shared/cloud-sync.mjs":"./shared/cloud-sync.mjs?v=1cb08632bd","./shared/cloud.mjs":"./shared/cloud.mjs?v=4ed21e3384","./shared/collection-io.mjs":"./shared/collection-io.mjs?v=90fc1b4c8e","./shared/hub-counts.mjs":"./shared/hub-counts.mjs?v=1e86db4049","./shared/i18n.mjs":"./shared/i18n.mjs?v=196340dc6e","./shared/theme.mjs":"./shared/theme.mjs?v=a9b5815187"}}</script>
+  <script type="module" src="hub.js?v=794e500a59"></script>
 </body>
 </html>

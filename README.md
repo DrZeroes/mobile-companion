@@ -1,7 +1,7 @@
 # Mes jeux mobile companion
 
 Suivi de collection de mes jeux mobile — site statique (GitHub Pages), sans compte :
-la collection reste dans le navigateur, export / import JSON.
+la collection reste dans le navigateur, export / import JSON, synchronisation en ligne facultative (Firebase, règles dans `firestore.rules`).
 
 | Jeu | Dossier | Catalogue |
 |---|---|---|
