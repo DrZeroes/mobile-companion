@@ -214,5 +214,10 @@
   "stats40.total": "Total",
   "stats40.hint": "5★ niv. 40, fusions, fleurs et IV compris — sans arme ni compétences",
   "stats40.only5": "Calcul disponible en 5★ uniquement",
-  "stats40.none": "Stats indisponibles pour ce héros"
+  "stats40.none": "Stats indisponibles pour ce héros",
+  "place.label": "Héros affichés",
+  "place.all": "Tous",
+  "place.active": "Hors réserve",
+  "place.reserve": "En réserve",
+  "place.badge": "Réserve"
 }

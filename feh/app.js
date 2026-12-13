@@ -19,7 +19,7 @@ import {
   ownedIdSet, collectionStats, filterByStatus,
   addUnit, removeUnit, setUnit, setWanted, wantedIdSet,
   setManualCount, manualsTotal, manualsByRarity,
-  setWantedPriority, setWantedNote, setProject, localToday,
+  setWantedPriority, setWantedNote, setProject, localToday, inPlace,
 } from './js/collection.mjs';
 import {
   distribution, topCopies, wishlistSummary,
@@ -37,6 +37,7 @@ const LS_COLLECTION = 'feh-collection-v1';
 const COLLECTION_SECTIONS = ['owned', 'wanted', 'manuals'];
 const LS_VIEW = 'feh-view';
 const VIEWS = ['catalogue', 'caserne', 'stats', 'wishlist', 'manuels', 'about'];
+const PLACES = ['all', 'active', 'reserve'];
 const STATUSES = ['all', 'owned', 'missing', 'wanted'];
 const GH_REPO = 'DrZeroes/mobile-companion';
 const APP_VERSION = '0.3.0';
@@ -51,7 +52,7 @@ const state = {
   collection: emptyCollection(), status: 'all', wishMissingOnly: false, detailCtx: null,
   statsClosed: [], frManual: {},
   caserne: {
-    filters: Object.fromEntries(FACETS.map((f) => [f, null])), query: '', sort: 'obtained-desc', edit: false,
+    filters: Object.fromEntries(FACETS.map((f) => [f, null])), query: '', sort: 'obtained-desc', edit: false, place: 'all',
   },
   manuels: {
     filters: Object.fromEntries(FACETS.map((f) => [f, null])), query: '', sort: 'release-desc', rarity: null,
@@ -132,6 +133,7 @@ function readPrefs() {
         if (typeof p.caserne.query === 'string') state.caserne.query = p.caserne.query;
         if (p.caserne.sort) state.caserne.sort = migrateSort(p.caserne.sort);
         state.caserne.edit = !!p.caserne.edit;
+        if (PLACES.includes(p.caserne.place)) state.caserne.place = p.caserne.place;
       }
       if (Array.isArray(p.statsClosed)) state.statsClosed = p.statsClosed.filter((x) => typeof x === 'string');
       if (p.manuels && typeof p.manuels === 'object') {
@@ -662,14 +664,16 @@ function buildControlsBar(ns, pool, onChange, onFullRender) {
 
 function caserneHeroList() {
   const heroesById = new Map(state.heroes.map((h) => [h.id, h]));
-  const owned = Object.keys(state.collection.owned).map((id) => heroesById.get(id)).filter(Boolean);
+  const owned = Object.keys(state.collection.owned).map((id) => heroesById.get(id)).filter(Boolean)
+    .filter((h) => state.collection.owned[h.id].some((u) => inPlace(u, state.caserne.place)));
   const filtered = applyFilters(owned, state.caserne.filters, state.caserne.query);
   if (!state.caserne.sort.startsWith('obtained')) return sortHeroes(filtered, state.caserne.sort);
   return [...new Set(caserneUnits(filtered).map((e) => e.hero))]; // même ordre que les cartes (flèches de la fiche)
 }
 // Une entrée par exemplaire, dans l'ordre d'affichage.
 function caserneUnits(heroes) {
-  const units = heroes.flatMap((hero) => state.collection.owned[hero.id].map((unit, idx) => ({ hero, unit, idx })));
+  const units = heroes.flatMap((hero) => state.collection.owned[hero.id].map((unit, idx) => ({ hero, unit, idx })))
+    .filter((e) => inPlace(e.unit, state.caserne.place));
   const [key, dir] = state.caserne.sort.split('-');
   return key === 'obtained' ? sortUnitsByObtained(units, dir) : units;
 }
@@ -697,19 +701,43 @@ function renderCaserne() {
   });
   bar.appendChild(editBtn);
   box.appendChild(bar);
+  const places = document.createElement('div');
+  places.id = 'caserne-places';
+  places.className = 'places';
+  places.setAttribute('role', 'group');
+  places.setAttribute('aria-label', state.t('place.label'));
+  box.appendChild(places);
   const listBox = document.createElement('div');
   listBox.id = 'caserne-list';
   box.appendChild(listBox);
   renderCaserneList();
 }
 
+// Tous / Hors réserve / En réserve, avec le nombre d'exemplaires.
+function renderPlaces() {
+  const seg = $('#caserne-places');
+  if (!seg) return;
+  const known = new Set(state.heroes.map((h) => h.id));
+  const units = Object.entries(state.collection.owned).filter(([id]) => known.has(id)).flatMap(([, us]) => us);
+  seg.replaceChildren(...PLACES.map((place) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'sortbtn';
+    b.textContent = `${state.t(`place.${place}`)} (${units.filter((u) => inPlace(u, place)).length})`;
+    b.setAttribute('aria-pressed', state.caserne.place === place ? 'true' : 'false');
+    b.addEventListener('click', () => { state.caserne.place = place; writePrefs(); renderCaserneList(); });
+    return b;
+  }));
+}
+
 function renderCaserneList() {
+  renderPlaces();
   const listBox = $('#caserne-list');
   if (!listBox) return;
   listBox.innerHTML = '';
   const list = caserneHeroList();
 
-  const nUnits = list.reduce((a, h) => a + state.collection.owned[h.id].length, 0);
+  const nUnits = caserneUnits(list).length;
   const count = document.createElement('p');
   count.className = 'grid-count';
   count.textContent = state.t('grid.count', { n: nUnits });
@@ -818,6 +846,7 @@ function caserneCard(hero, unit, idx, total) {
     unit.ivMinus ? `−${state.t(`iv.${unit.ivMinus}`)}` : '',
   ].filter(Boolean).join(' '));
   addBadge('cc-b-sup', unit.support ? state.t(`support.${unit.support}`) : '');
+  addBadge('cc-b-res', unit.reserve ? `📦 ${state.t('place.badge')}` : '');
   addBadge('cc-b-df', unit.dragonflowers > 0 ? `🌸${unit.dragonflowers}` : '');
   if (state.caserne.sort.startsWith('obtained') && unit.date) {
     addBadge('', new Date(`${unit.date}T00:00`).toLocaleDateString(state.lang === 'fr' ? 'fr-FR' : 'en-GB'));
@@ -896,6 +925,16 @@ function caserneCard(hero, unit, idx, total) {
     saveCollection();
   });
   edit.appendChild(sup);
+
+  // La carte reste affichée même si elle sort du filtre, pour pouvoir annuler un clic malheureux.
+  const res = document.createElement('label');
+  res.className = 'cc-res';
+  const resBox = document.createElement('input');
+  resBox.type = 'checkbox';
+  resBox.checked = !!unit.reserve;
+  resBox.addEventListener('change', () => { patch({ reserve: resBox.checked }); renderPlaces(); });
+  res.append(resBox, `📦 ${state.t('place.reserve')}`);
+  edit.appendChild(res);
 
   if (idx === total - 1) {
     const add = document.createElement('button');
@@ -1673,6 +1712,18 @@ function openDetail(hero, unitIndex = 0) {
     relBtn.addEventListener('click', () => applyDate(hero.releaseDate));
     dateWrap.append(date, todayBtn, relBtn);
     addRow('field.date', dateWrap);
+
+    const resRow = document.createElement('label');
+    resRow.className = 'owned-row';
+    const resCb = document.createElement('input');
+    resCb.type = 'checkbox';
+    resCb.checked = !!unit.reserve;
+    resCb.addEventListener('change', () => {
+      state.collection = setUnit(state.collection, hero.id, idx, { reserve: resCb.checked });
+      saveCollection();
+    });
+    resRow.append(resCb, document.createTextNode(` ${state.t('place.reserve')}`));
+    ed.appendChild(resRow);
 
     const projRow = document.createElement('label');
     projRow.className = 'owned-row';

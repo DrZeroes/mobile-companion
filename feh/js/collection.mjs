@@ -49,6 +49,7 @@ function normUnit(e) {
     support: RANKS.has(o.support) ? o.support : null,
     date: typeof o.date === 'string' && DATE_RE.test(o.date) ? o.date : null,
     project: normProject(o.project),
+    ...(o.reserve === true ? { reserve: true } : {}), // mis en réserve dans le jeu ; absent sinon
   };
 }
 
@@ -141,6 +142,9 @@ export function localToday(d = new Date()) {
 // Exemplaire ajouté maintenant : « Obtenu le » = aujourd'hui, modifiable dans la fiche.
 const addedUnit = () => ({ ...freshUnit(), date: localToday() });
 
+// Filtre de la caserne : 'all', 'active' (hors réserve) ou 'reserve'.
+export const inPlace = (unit, place) => place === 'all' || (place === 'reserve') === (unit.reserve === true);
+
 export function setOwned(col, id, owned) {
   const next = migrateCollection(col);
   if (owned) {
@@ -187,10 +191,12 @@ export function setUnit(col, id, index, patch) {
     ...('ivPlus' in patch ? { ivPlus: IVS.has(patch.ivPlus) ? patch.ivPlus : null } : {}),
     ...('ivMinus' in patch ? { ivMinus: IVS.has(patch.ivMinus) ? patch.ivMinus : null } : {}),
     ...('support' in patch ? { support: RANKS.has(patch.support) ? patch.support : null } : {}),
+    ...('reserve' in patch ? { reserve: patch.reserve === true } : {}),
     ...('date' in patch
       ? { date: typeof patch.date === 'string' && DATE_RE.test(patch.date) ? patch.date : null }
       : {}),
   };
+  if (!merged.reserve) delete merged.reserve;
   next.owned[id] = units.map((u, i) => (i === index ? merged : u));
   next.updated = today();
   return next;

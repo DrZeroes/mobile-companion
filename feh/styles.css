@@ -285,6 +285,9 @@ img { max-width: 100%; }
 .cc-b-df { color: #d46aa8; border-color: color-mix(in srgb, #d46aa8 45%, var(--border)); }
 .cc-b-empty { color: var(--muted); font-weight: 400; font-style: italic; border-color: transparent; }
 
+.cc-b-res { color: var(--muted); }
+.places { display: flex; flex-wrap: wrap; gap: .4rem; padding: .8rem 1rem 0; }
+
 /* bascule résumé <-> édition */
 .caserne-grid:not(.editing) .cc-edit { display: none; }
 .caserne-grid.editing .cc-badges { display: none; }
@@ -293,6 +296,8 @@ img { max-width: 100%; }
   border: 1px solid var(--border); border-radius: 5px; background: var(--card); color: var(--fg); }
 .cc-edit .cc-merges { text-align: center; }
 .cc-edit .cc-sup-sel { grid-column: 1 / -1; }
+.cc-res { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: .3rem; font-size: .72rem; cursor: pointer; }
+.cc-edit .cc-res input { width: auto; }
 .cc-df { grid-column: 1 / -1; display: flex; align-items: center; gap: .3rem;
   border: 1px solid var(--border); border-radius: 5px; padding: 0 .3rem; }
 .cc-df b { font-size: .7rem; line-height: 1; }

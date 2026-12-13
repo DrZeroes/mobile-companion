@@ -214,5 +214,10 @@
   "stats40.total": "Total",
   "stats40.hint": "5★ Lv. 40 incl. merges, dragonflowers and IVs — without weapon or skills",
   "stats40.only5": "Only computed for 5★",
-  "stats40.none": "No stats available for this hero"
+  "stats40.none": "No stats available for this hero",
+  "place.label": "Heroes shown",
+  "place.all": "All",
+  "place.active": "Not in reserve",
+  "place.reserve": "In reserve",
+  "place.badge": "Reserve"
 }
