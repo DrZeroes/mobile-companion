@@ -10,7 +10,7 @@ import {
   colorHex, classIconPath, moveIconPath, imageCandidates, shortOrigin, displayRarity,
 } from './js/hero-media.mjs';
 import {
-  buildFacetOptions, applyFilters, sortHeroes, sortUnitsByObtained, groupByPerson, orderedBy, poolTier, isDancer,
+  buildFacetOptions, applyFilters, sortHeroes, sortUnitsByObtained, sortHeroesByObtained, groupByPerson, orderedBy, poolTier, isDancer,
   originGroup, GAME_GROUPS,
   CATEGORY_ORDER, BLESSING_ORDER, COLOR_ORDER, WEAPON_ORDER, MOVE_ORDER,
 } from './js/catalog-view.mjs';
@@ -19,7 +19,7 @@ import {
   ownedIdSet, collectionStats, filterByStatus,
   addUnit, removeUnit, setUnit, setWanted, wantedIdSet,
   setManualCount, manualsTotal, manualsByRarity,
-  setWantedPriority, setWantedNote, setProject,
+  setWantedPriority, setWantedNote, setProject, localToday,
 } from './js/collection.mjs';
 import {
   distribution, topCopies, wishlistSummary,
@@ -46,12 +46,12 @@ const quickActive = () => state.quickAdd && state.view === 'catalogue';
 const state = {
   heroes: [], dicts: {}, lang: 'en', t: (k) => k,
   filters: Object.fromEntries(FACETS.map((f) => [f, null])),
-  query: '', sort: 'release-desc', group: false, quickAdd: false,
+  query: '', sort: 'obtained-desc', group: false, quickAdd: false,
   list: [], shown: 0, view: 'catalogue',
   collection: emptyCollection(), status: 'all', wishMissingOnly: false, detailCtx: null,
   statsClosed: [], frManual: {},
   caserne: {
-    filters: Object.fromEntries(FACETS.map((f) => [f, null])), query: '', sort: 'release-desc', edit: false,
+    filters: Object.fromEntries(FACETS.map((f) => [f, null])), query: '', sort: 'obtained-desc', edit: false,
   },
   manuels: {
     filters: Object.fromEntries(FACETS.map((f) => [f, null])), query: '', sort: 'release-desc', rarity: null,
@@ -110,6 +110,9 @@ function partnerFor(hero) {
     .join(', ');
 }
 
+// Le tri par date de sortie a laissé la place à la date d'ajout (catalogue et caserne).
+const migrateSort = (s) => String(s).replace(/^release-/, 'obtained-');
+
 function readPrefs() {
   try {
     const p = JSON.parse(localStorage.getItem(LS_PREFS) || '{}');
@@ -119,7 +122,7 @@ function readPrefs() {
         if (state.filters[f] === '') state.filters[f] = null;
       }
       if (typeof p.query === 'string') state.query = p.query;
-      if (p.sort) state.sort = p.sort;
+      if (p.sort) state.sort = migrateSort(p.sort);
       state.group = !!p.group;
       state.quickAdd = !!p.quickAdd;
       if (STATUSES.includes(p.status)) state.status = p.status;
@@ -127,7 +130,7 @@ function readPrefs() {
         Object.assign(state.caserne.filters, p.caserne.filters || {});
         for (const f of FACETS) if (state.caserne.filters[f] === '') state.caserne.filters[f] = null;
         if (typeof p.caserne.query === 'string') state.caserne.query = p.caserne.query;
-        if (p.caserne.sort) state.caserne.sort = p.caserne.sort;
+        if (p.caserne.sort) state.caserne.sort = migrateSort(p.caserne.sort);
         state.caserne.edit = !!p.caserne.edit;
       }
       if (Array.isArray(p.statsClosed)) state.statsClosed = p.statsClosed.filter((x) => typeof x === 'string');
@@ -218,7 +221,7 @@ function syncFilterControls() {
 function hasActiveControls() {
   return FACETS.some((f) => state.filters[f])
     || state.query !== ''
-    || state.sort !== 'release-desc'
+    || state.sort !== 'obtained-desc'
     || state.group
     || state.status !== 'all';
 }
@@ -430,7 +433,7 @@ function fillViewport() {
 function renderGroups() {
   const grid = $('#grid');
   grid.classList.add('grouped');
-  for (const g of groupByPerson(state.list)) {
+  for (const g of groupByPerson(state.list, { keepOrder: true })) {
     const det = document.createElement('details');
     det.className = 'group-card';
     const sum = document.createElement('summary');
@@ -451,10 +454,20 @@ function renderGroups() {
   }
 }
 
+function catalogueSort(heroes) {
+  const [key, dir] = state.sort.split('-');
+  return key === 'obtained' ? sortHeroesByObtained(heroes, state.collection.owned, dir) : sortHeroes(heroes, state.sort);
+}
+// Après un ajout ou un changement de date : remet le catalogue dans l'ordre, sans redessiner pour rien.
+function resortIfStale() {
+  if (!state.sort.startsWith('obtained')) return;
+  const next = catalogueSort(state.list);
+  if (next.some((h, i) => h !== state.list[i])) recompute();
+}
 function recompute() {
   syncResetButton();
   const filtered = applyFilters(state.heroes, state.filters, state.query);
-  state.list = sortHeroes(filtered, state.sort);
+  state.list = catalogueSort(filtered);
   if (state.status === 'wanted') {
     const w = wantedIdSet(state.collection);
     state.list = state.list.filter((h) => w.has(h.id));
@@ -611,7 +624,7 @@ function buildControlsBar(ns, pool, onChange, onFullRender) {
   reset.addEventListener('click', () => {
     for (const f of FACETS) ns.filters[f] = null;
     ns.query = '';
-    ns.sort = 'release-desc';
+    ns.sort = ns === state.caserne ? 'obtained-desc' : 'release-desc';
     writePrefs();
     (onFullRender || onChange)();
   });
@@ -624,8 +637,8 @@ function buildControlsBar(ns, pool, onChange, onFullRender) {
   const sl = document.createElement('span');
   sl.textContent = state.t('sort.label');
   sortWrap.appendChild(sl);
-  const sorts = [['dex', 'sort.byDex'], ['release', 'sort.byDate'], ['name', 'sort.byName']];
-  if (ns === state.caserne) sorts.splice(2, 0, ['obtained', 'sort.byObtained']);
+  const dated = ns === state.caserne ? ['obtained', 'sort.byObtained'] : ['release', 'sort.byDate'];
+  const sorts = [['dex', 'sort.byDex'], dated, ['name', 'sort.byName']];
   for (const [key, i18n] of sorts) {
     const b = document.createElement('button');
     b.type = 'button';
@@ -1651,7 +1664,7 @@ function openDetail(hero, unitIndex = 0) {
     todayBtn.type = 'button';
     todayBtn.className = 'date-preset';
     todayBtn.textContent = state.t('field.dateToday');
-    todayBtn.addEventListener('click', () => applyDate(new Date().toISOString().slice(0, 10)));
+    todayBtn.addEventListener('click', () => applyDate(localToday()));
     const relBtn = document.createElement('button');
     relBtn.type = 'button';
     relBtn.className = 'date-preset';
@@ -1797,6 +1810,7 @@ function closeDetail() {
   state.detailCtx = null;
   if (state.view === 'caserne') renderCaserneList();
   else if (state.view === 'manuels') renderManuels();
+  else if (state.view === 'catalogue') resortIfStale();
 }
 
 function syncSortButtons() {
@@ -1813,7 +1827,7 @@ function onSortClick(dim) {
   if (cur.startsWith(dim)) {
     state.sort = cur.endsWith('asc') ? `${dim}-desc` : `${dim}-asc`;
   } else {
-    state.sort = dim === 'release' ? 'release-desc' : `${dim}-asc`;
+    state.sort = dim === 'obtained' ? 'obtained-desc' : `${dim}-asc`;
   }
   writePrefs();
   syncSortButtons();
@@ -1887,7 +1901,7 @@ async function main() {
   });
   $('#search').addEventListener('input', (e) => { state.query = e.target.value; writePrefs(); recompute(); });
   $('#sort-dex').addEventListener('click', () => onSortClick('dex'));
-  $('#sort-date').addEventListener('click', () => onSortClick('release'));
+  $('#sort-date').addEventListener('click', () => onSortClick('obtained'));
   $('#sort-name').addEventListener('click', () => onSortClick('name'));
   $('#group-toggle').addEventListener('change', (e) => { state.group = e.target.checked; writePrefs(); recompute(); });
   $('#quick-add').addEventListener('click', () => {
@@ -1905,7 +1919,7 @@ async function main() {
   $('#filter-reset').addEventListener('click', () => {
     for (const f of FACETS) state.filters[f] = null;
     state.query = '';
-    state.sort = 'release-desc';
+    state.sort = 'obtained-desc';
     state.group = false;
     state.quickAdd = false;
     state.status = 'all';

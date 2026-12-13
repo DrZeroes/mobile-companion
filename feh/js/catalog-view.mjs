@@ -203,6 +203,14 @@ export function sortUnitsByObtained(entries, dir = 'desc') {
   });
 }
 
+// Héros triés par date d'ajout à la caserne (exemplaire le plus récent). Sans date ou non possédés : à la fin,
+// du plus récemment sorti au plus ancien.
+export function sortHeroesByObtained(heroes, owned, dir = 'desc') {
+  return sortUnitsByObtained(heroes.map((hero, idx) => ({
+    hero, idx, unit: { date: (owned[hero.id] || []).reduce((m, u) => (u.date > m ? u.date : m), '') },
+  })), dir).map((e) => e.hero);
+}
+
 export function sortHeroes(heroes, key = 'release-desc') {
   const out = [...heroes];
   switch (key) {
@@ -235,7 +243,8 @@ export function sortHeroes(heroes, key = 'release-desc') {
   return out;
 }
 
-export function groupByPerson(heroes) {
+// keepOrder : groupes dans l'ordre de la liste reçue, au lieu de la sortie la plus récente.
+export function groupByPerson(heroes, { keepOrder = false } = {}) {
   const groups = new Map();
   for (const h of heroes) {
     const key = h.person || h.id;
@@ -248,6 +257,6 @@ export function groupByPerson(heroes) {
     colors: COLOR_ORDER.filter((c) => hs.some((h) => h.color === c)),
     _max: hs.reduce((m, h) => (h.releaseDate > m ? h.releaseDate : m), ''),
   }));
-  list.sort((a, b) => (a._max < b._max ? 1 : a._max > b._max ? -1 : a.person.localeCompare(b.person)));
+  if (!keepOrder) list.sort((a, b) => (a._max < b._max ? 1 : a._max > b._max ? -1 : a.person.localeCompare(b.person)));
   return list.map(({ _max, ...g }) => g);
 }

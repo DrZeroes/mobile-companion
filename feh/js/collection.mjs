@@ -133,10 +133,18 @@ export function migrateCollection(raw) {
   };
 }
 
+// Date du jour au fuseau de l'appareil (toISOString donnerait la veille entre minuit et 1 h ou 2 h).
+export function localToday(d = new Date()) {
+  const p = (n) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+}
+// Exemplaire ajouté maintenant : « Obtenu le » = aujourd'hui, modifiable dans la fiche.
+const addedUnit = () => ({ ...freshUnit(), date: localToday() });
+
 export function setOwned(col, id, owned) {
   const next = migrateCollection(col);
   if (owned) {
-    if (!next.owned[id]) next.owned[id] = [freshUnit()];
+    if (!next.owned[id]) next.owned[id] = [addedUnit()];
   } else {
     delete next.owned[id];
   }
@@ -148,7 +156,7 @@ export function setOwned(col, id, owned) {
 export function addUnit(col, id) {
   const next = migrateCollection(col);
   if (!next.owned[id]) next.owned[id] = [];
-  next.owned[id] = [...next.owned[id], freshUnit()];
+  next.owned[id] = [...next.owned[id], addedUnit()];
   next.updated = today();
   return next;
 }

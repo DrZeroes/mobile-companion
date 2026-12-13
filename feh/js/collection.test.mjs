@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   emptyCollection, clampMerges, clampCount, migrateCollection,
-  setOwned, addUnit, removeUnit, setUnit, setSupport, setProject,
+  setOwned, localToday, addUnit, removeUnit, setUnit, setSupport, setProject,
   ownedIdSet, unitCount, collectionStats, filterByStatus,
   setWanted, wantedIdSet, setWantedPriority, setWantedNote,
   setManualCount, manualsTotal, manualsByRarity,
@@ -71,7 +71,7 @@ test('migrateCollection tolère null / owned non conforme', () => {
 test('setOwned ajoute une unité / retire le héros', () => {
   let c = emptyCollection();
   c = setOwned(c, 'Marth X', true);
-  assert.deepEqual(c.owned['Marth X'], [U()]);
+  assert.deepEqual(c.owned['Marth X'], [U({ date: localToday() })]);
   c = setOwned(c, 'Marth X', true); // idempotent
   assert.equal(c.owned['Marth X'].length, 1);
   c = setOwned(c, 'Marth X', false);
@@ -208,4 +208,12 @@ test('migrateCollection : ancien manuels entier -> 5★', () => {
   assert.deepEqual(c.manuals.A, { 5: 3 });
   assert.deepEqual(c.manuals.B, { 3: 1, 5: 2 });
   assert.ok(!('C' in c.manuals));
+});
+
+test('ajout : daté du jour, à l\'heure locale ; re-cocher un héros possédé ne change rien', () => {
+  assert.equal(localToday(new Date(2026, 11, 14, 0, 30)), '2026-12-14');
+  let c = addUnit(setOwned(emptyCollection(), 'X', true), 'X');
+  assert.deepEqual(c.owned.X.map((u) => u.date), [localToday(), localToday()]);
+  c = setUnit(c, 'X', 0, { date: '2020-02-02' });
+  assert.equal(setOwned(c, 'X', true).owned.X[0].date, '2020-02-02');
 });
