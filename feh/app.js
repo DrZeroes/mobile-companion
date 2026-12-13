@@ -1470,6 +1470,9 @@ function openDetail(hero, unitIndex = 0) {
   const sibs = detailSiblings();
   const pos = sibs.findIndex((x) => x && x.id === hero.id);
   state.detailCtx = pos >= 0 ? { list: sibs, pos } : null;
+  // Barre collante (Fermer + ‹ ›) : reste visible quand on fait défiler la fiche sur téléphone.
+  const bar = $('#detail-bar');
+  bar.querySelector('.detail-nav')?.remove();
   if (pos >= 0 && sibs.length > 1) {
     const nav = document.createElement('div');
     nav.className = 'detail-nav';
@@ -1487,7 +1490,7 @@ function openDetail(hero, unitIndex = 0) {
     posTxt.className = 'detail-nav-pos';
     posTxt.textContent = `${pos + 1} / ${sibs.length}`;
     nav.append(mk('‹', -1, pos <= 0), posTxt, mk('›', 1, pos >= sibs.length - 1));
-    body.appendChild(nav);
+    bar.prepend(nav);
   }
 
   body.appendChild(portrait(hero, 'big', [hero.imageFull, hero.image].filter(Boolean)));
@@ -1854,7 +1857,11 @@ function openDetail(hero, unitIndex = 0) {
 
   body.appendChild(ed);
 
-  $('#detail').hidden = false;
+  const detail = $('#detail');
+  // Nouvelle fiche (ouverture, ‹ ›) : on repart du haut ; pas après un clic dans l'éditeur (même héros).
+  if (detail.hidden || detail.dataset.hero !== String(hero.id)) detail.scrollTop = 0;
+  detail.dataset.hero = hero.id;
+  detail.hidden = false;
 }
 function closeDetail() {
   $('#detail').hidden = true;
