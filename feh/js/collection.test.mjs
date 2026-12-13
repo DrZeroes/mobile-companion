@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   emptyCollection, clampMerges, clampCount, migrateCollection,
-  setOwned, localToday, addUnit, removeUnit, setUnit, setSupport, setProject,
+  setOwned, localToday, inPlace, addUnit, removeUnit, setUnit, setSupport, setProject,
   ownedIdSet, unitCount, collectionStats, filterByStatus,
   setWanted, wantedIdSet, setWantedPriority, setWantedNote,
   setManualCount, manualsTotal, manualsByRarity,
@@ -216,4 +216,13 @@ test('ajout : daté du jour, à l\'heure locale ; re-cocher un héros possédé 
   assert.deepEqual(c.owned.X.map((u) => u.date), [localToday(), localToday()]);
   c = setUnit(c, 'X', 0, { date: '2020-02-02' });
   assert.equal(setOwned(c, 'X', true).owned.X[0].date, '2020-02-02');
+});
+
+test('réserve : par exemplaire, conservée à la relecture, absente une fois retirée', () => {
+  let c = migrateCollection({ owned: { A: [{}, {}] } });
+  c = migrateCollection(JSON.parse(JSON.stringify(setUnit(c, 'A', 1, { reserve: true }))));
+  assert.deepEqual(c.owned.A, [U(), U({ reserve: true })]);
+  assert.equal(setUnit(c, 'A', 1, { merges: 3 }).owned.A[1].reserve, true);
+  assert.deepEqual(['all', 'active', 'reserve'].map((p) => c.owned.A.filter((u) => inPlace(u, p)).length), [2, 1, 1]);
+  assert.deepEqual(setUnit(c, 'A', 1, { reserve: false }).owned.A[1], U());
 });
