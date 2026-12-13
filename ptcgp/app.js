@@ -4,6 +4,7 @@ import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
 import { downloadJson, readJsonFile, withUpdated } from '../shared/collection-io.mjs';
 import { collectionFor } from '../shared/backup.mjs';
+import { attachCloud } from '../shared/cloud-game.mjs';
 import { emptyCollection, migratePtcgpCollection } from './js/collection.mjs';
 import { planImport, applySheetImport } from './js/io.mjs';
 import { importSheet } from './js/sheet-import.mjs';
@@ -65,10 +66,11 @@ function loadPrefs() {
   return p;
 }
 
+let cloud = null; // synchro en ligne, branchée à la fin de main()
 const ctx = {
   state,
   get t() { return state.t; },
-  save(collection) { state.collection = collection; writeLs(LS_COLLECTION, JSON.stringify(collection)); },
+  save(collection) { state.collection = collection; writeLs(LS_COLLECTION, JSON.stringify(collection)); cloud?.saved(); },
   savePrefs() { writeLs(LS_PREFS, JSON.stringify(state.prefs)); },
   rerender: () => renderView(),
   async openDetail(id) {
@@ -217,6 +219,10 @@ async function main() {
   state.meta = { generatedAt: cards?.generatedAt ?? null, cardsCount: state.cards.length, setsCount: state.sets.length };
   applyStaticI18n();
   setView(hashView() || readLs(LS_VIEW) || 'home', { push: false });
+  cloud = attachCloud('ptcgp', {
+    t: (k) => state.t(k),
+    reload() { state.collection = syncLinked(loadCollection(), state.groups); ctx.closeDetail(); renderView(); },
+  });
 }
 
 main();

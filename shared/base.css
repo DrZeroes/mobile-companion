@@ -29,6 +29,7 @@ body { margin: 0; background: var(--bg); color: var(--fg);
 .lang { border: 1px solid var(--border); background: var(--card); color: var(--fg);
   border-radius: 8px; padding: .35rem .6rem; cursor: pointer; font-weight: 600; }
 a.lang { text-decoration: none; display: inline-block; }
+.lang[hidden] { display: none; }
 /* topbar right cluster */
 .topbar-right { display: flex; align-items: center; gap: .4rem; margin-left: auto; flex-wrap: wrap;
   justify-content: flex-end; }

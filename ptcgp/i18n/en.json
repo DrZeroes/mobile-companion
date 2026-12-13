@@ -107,7 +107,7 @@
   "about.sheet": "Google Sheet import",
   "about.sheetBody": "« Import my Google Sheet » reads your « PTCGP Tracking » sheet once (each expansion tab, the owned box and the copies column). After that, track your collection here.",
   "about.privacy": "Privacy",
-  "about.privacyBody": "Your collection stays in this browser (localStorage). Nothing is sent anywhere; use Export to back it up.",
+  "about.privacyBody": "By default, your collection stays in this browser (localStorage). If you sign in with Google from the home page, it is also stored online (Firebase, a Google service), tied to your account and not accessible to other users. Export gives you a copy in a file.",
   "about.legal": "Legal",
   "about.fanSite": "Unofficial fan site. Pokémon © Nintendo / Creatures Inc. / GAME FREAK inc. / The Pokémon Company.",
   "detail.reprints": "Same card in",

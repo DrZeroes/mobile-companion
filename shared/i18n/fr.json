@@ -37,5 +37,17 @@
   "hub.backupEmpty": "Aucune collection à sauvegarder.",
   "hub.restoreConfirm": "Remplacer tes collections actuelles par celles du fichier ?\n\n{games}",
   "hub.restoreDone": "Collections restaurées : {games}.",
-  "hub.restoreError": "Ce fichier n'est pas une sauvegarde complète. Pour un seul jeu, utilise « Importer » dans le jeu."
+  "hub.restoreError": "Ce fichier n'est pas une sauvegarde complète. Pour un seul jeu, utilise « Importer » dans le jeu.",
+  "cloud.title": "Synchronisation en ligne",
+  "cloud.help": "Connecte-toi avec Google pour garder tes collections en ligne et les retrouver sur tous tes appareils. Facultatif : sans connexion, tout reste dans ce navigateur.",
+  "cloud.signIn": "Se connecter avec Google",
+  "cloud.signOut": "Se déconnecter",
+  "cloud.sync": "Synchroniser",
+  "cloud.busy": "Synchronisation…",
+  "cloud.ok": "Synchronisé",
+  "cloud.error": "Synchronisation impossible pour le moment. Tes données restent sur cet appareil.",
+  "cloud.out": "Session expirée : reconnecte-toi.",
+  "cloud.popup": "Fenêtre de connexion bloquée par le navigateur : réessaie, ou autorise les fenêtres pour ce site.",
+  "cloud.signInError": "Connexion impossible. Réessaie dans un moment.",
+  "cloud.otherAccount": "Cet appareil contient les collections d'un autre compte.\n\nOK : les fusionner avec ce compte. Annuler : ne pas se connecter."
 }

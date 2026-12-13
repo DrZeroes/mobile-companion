@@ -12,6 +12,7 @@ a.game-tile:hover, a.game-tile:focus-visible { border-color: var(--accent); }
 .backup { max-width: 48rem; margin: 0 auto 2rem; padding: 0 1rem; text-align: center; }
 .backup h2 { font-size: 1rem; margin: 0 0 .3rem; }
 .backup-help { color: var(--muted); font-size: .85rem; margin: 0 0 .7rem; }
+.cloud-state { font-size: .9rem; margin: 0 0 .7rem; overflow-wrap: anywhere; }
 .backup-actions { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
 .foot { text-align: center; padding: 1rem; font-size: .8rem; color: var(--muted); }
 .foot a { color: inherit; }
