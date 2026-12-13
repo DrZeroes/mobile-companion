@@ -366,5 +366,6 @@ img { max-width: 100%; }
 .about-block { margin: 1rem; max-width: 42rem; }
 .about-block h3 { margin: 0 0 .3rem; font-size: .95rem; }
 .about-block p { margin: 0; color: var(--fg); }
-.manual-inline { justify-content: flex-start; gap: .6rem; flex-wrap: wrap; }
+.detail .manual-inline select { width: auto; flex: 0 0 auto; }
+.manual-inline { display: flex; align-items: center; justify-content: flex-start; gap: .6rem; flex-wrap: wrap; }
 .manual-inline span { font-size: .8rem; color: var(--muted); font-weight: 600; }

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  buildFacetOptions, applyFilters, sortHeroes, sortUnitsByObtained, groupByPerson, orderedBy, poolTier, isDancer,
+  buildFacetOptions, applyFilters, sortHeroes, sortUnitsByObtained, sortHeroesByObtained, groupByPerson, orderedBy, poolTier, isDancer,
   foldText, CATEGORY_ORDER,
 } from './catalog-view.mjs';
 
@@ -50,7 +50,7 @@ const H = (o) => ({
   gender: o.gender ?? 'male', origin: (o.origins ?? ['G1']).join(','), origins: o.origins ?? ['G1'],
   category: o.category ?? 'standard', blessing: o.blessing ?? null,
   poolRarity: o.poolRarity ?? null, artist: o.artist ?? '', actorEn: o.actorEn ?? [], actorJp: o.actorJp ?? [],
-  releaseDate: o.releaseDate ?? '2020-01-01',
+  releaseDate: o.releaseDate ?? '2020-01-01', intId: o.intId ?? null,
 });
 
 const DATA = [
@@ -234,4 +234,22 @@ test('sortUnitsByObtained : par exemplaire, sans date à la fin dans les deux se
   const ids = (l) => l.map((e) => e.hero.name + e.idx).join(' ');
   assert.equal(ids(sortUnitsByObtained(list)), 'B0 A1 B1 A0');
   assert.equal(ids(sortUnitsByObtained(list, 'asc')), 'B1 A1 B0 A0');
+});
+
+test('sortHeroes : même date de sortie → ordre d\'ajout au jeu', () => {
+  const d = [
+    H({ name: 'Mu', releaseDate: '2026-12-08', intId: 1441 }), H({ name: 'Veronica', releaseDate: '2026-12-08', intId: 1438 }),
+    H({ name: 'Buccar', releaseDate: '2026-12-09', intId: 1442 }), H({ name: 'Olympia', releaseDate: '2026-12-08', intId: 1439 }),
+  ];
+  assert.deepEqual(sortHeroes(d, 'release-desc').map((h) => h.name), ['Buccar', 'Mu', 'Olympia', 'Veronica']);
+  assert.deepEqual(sortHeroes(d, 'release-asc').map((h) => h.name), ['Veronica', 'Olympia', 'Mu', 'Buccar']);
+});
+
+test('sortHeroesByObtained : dernier exemplaire ajouté, puis le reste par sortie', () => {
+  const d = [H({ name: 'Vieux', releaseDate: '2018-01-01' }), H({ name: 'Neuf', releaseDate: '2026-12-08' }),
+    H({ name: 'Moyen', releaseDate: '2022-08-09' }), H({ name: 'SansDate', releaseDate: '2025-01-01' })];
+  const owned = { Vieux: [{ date: '2024-01-01' }, { date: '2026-12-13' }], Moyen: [{ date: '2026-01-01' }], SansDate: [{ date: null }] };
+  assert.deepEqual(sortHeroesByObtained(d, owned).map((h) => h.name), ['Vieux', 'Moyen', 'Neuf', 'SansDate']);
+  assert.deepEqual(sortHeroesByObtained(d, owned, 'asc').map((h) => h.name), ['Moyen', 'Vieux', 'Neuf', 'SansDate']);
+  assert.deepEqual(groupByPerson(sortHeroesByObtained(d, owned), { keepOrder: true }).map((g) => g.person), ['Vieux', 'Moyen', 'Neuf', 'SansDate']);
 });

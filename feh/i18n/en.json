@@ -168,6 +168,7 @@
   "caserne.blank": "±0 neutral",
   "stats.units": "{n} copies across the barracks",
   "detail.addManual": "+1 combat manual",
+  "detail.manualRarity": "Manual rarity",
   "detail.manuals": "Combat manuals",
   "wishlist.empty": "No hero marked as wanted.",
   "manuels.empty": "No combat manual recorded.",
