@@ -168,6 +168,7 @@
   "caserne.blank": "±0 neutre",
   "stats.units": "{n} exemplaires en caserne",
   "detail.addManual": "+1 manuel de combat",
+  "detail.manualRarity": "Rareté du manuel",
   "detail.manuals": "Manuels de combat",
   "wishlist.empty": "Aucun héros marqué comme voulu.",
   "manuels.empty": "Aucun manuel de combat enregistré.",

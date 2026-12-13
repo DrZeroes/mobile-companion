@@ -1741,10 +1741,15 @@ function openDetail(hero, unitIndex = 0) {
     ed.append(nl, ni);
   }
 
+  // Libellé à gauche : sans lui, la rareté du manuel passait pour celle du héros.
+  const manLabel = document.createElement('label');
+  manLabel.textContent = state.t('detail.manuals');
   const manRow = document.createElement('div');
-  manRow.className = 'owned-row manual-inline';
+  manRow.className = 'manual-inline';
   const manStar = document.createElement('select');
   manStar.className = 'star-sel star-5';
+  manStar.setAttribute('aria-label', state.t('detail.manualRarity'));
+  manStar.title = state.t('detail.manualRarity');
   manStar.addEventListener('change', () => starClass(manStar));
   for (const v of ['5', '4', '3']) {
     const o = document.createElement('option');
@@ -1754,14 +1759,15 @@ function openDetail(hero, unitIndex = 0) {
   const manBtn = document.createElement('button');
   manBtn.type = 'button';
   manBtn.className = 'lang';
-  manBtn.textContent = state.t('detail.addManual');
+  manBtn.textContent = '+1';
+  manBtn.title = state.t('detail.addManual');
+  manBtn.setAttribute('aria-label', manBtn.title);
   const manCount = document.createElement('span');
   const syncMan = () => {
     const by = manualsByRarity(state.collection, hero.id);
     const shown = ['5', '4', '3'].filter((r) => by[r]);
     manCount.textContent = '';
     if (!shown.length) return;
-    manCount.append(`${state.t('detail.manuals')}: `);
     shown.forEach((r, i) => {
       if (i) manCount.append(' · ');
       const s = document.createElement('span');
@@ -1780,7 +1786,7 @@ function openDetail(hero, unitIndex = 0) {
     syncMan();
   });
   manRow.append(manStar, manBtn, manCount);
-  ed.appendChild(manRow);
+  ed.append(manLabel, manRow);
 
   body.appendChild(ed);
 
