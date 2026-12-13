@@ -157,10 +157,15 @@ export function applyFilters(heroes, filters = {}, query = '') {
   });
 }
 
+// Même jour de sortie : ordre d'ajout au jeu (intId croît à chaque nouveau héros).
+const cmpAdded = (a, b) => (Number.isFinite(a.intId) && Number.isFinite(b.intId) ? a.intId - b.intId : 0);
+
 function cmpReleaseDesc(a, b) {
   const da = a.releaseDate ?? '';
   const db = b.releaseDate ?? '';
   if (da !== db) return da < db ? 1 : -1;
+  const added = cmpAdded(b, a);
+  if (added) return added;
   return String(a.name).localeCompare(String(b.name));
 }
 
@@ -204,7 +209,7 @@ export function sortHeroes(heroes, key = 'release-desc') {
     case 'release-asc':
       out.sort((a, b) => {
         const d = cmpReleaseDateAsc(a, b);
-        return d !== 0 ? d : cmpName(a, b);
+        return d || cmpAdded(a, b) || cmpName(a, b);
       });
       break;
     case 'name-asc':
