@@ -7,6 +7,7 @@
     {
       "id": 1,
       "name": "Mash Kyrielight",
+      "aliases": [],
       "className": "shielder",
       "classGroup": "shielder",
       "rarity": 4,
@@ -84,6 +85,7 @@
     {
       "id": 2,
       "name": "Altria Pendragon",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -139,6 +141,9 @@
     {
       "id": 3,
       "name": "Altria Pendragon (Alter)",
+      "aliases": [
+        "Saber Alter"
+      ],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -191,6 +196,9 @@
     {
       "id": 4,
       "name": "Altria Pendragon (Lily)",
+      "aliases": [
+        "Saber Lily"
+      ],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -239,6 +247,7 @@
     {
       "id": 5,
       "name": "Nero Claudius",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -297,6 +306,7 @@
     {
       "id": 6,
       "name": "Siegfried",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -350,6 +360,7 @@
     {
       "id": 7,
       "name": "Gaius Julius Caesar",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 3,
@@ -397,6 +408,7 @@
     {
       "id": 8,
       "name": "Altera",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -447,6 +459,7 @@
     {
       "id": 9,
       "name": "Gilles de Rais",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 3,
@@ -490,6 +503,7 @@
     {
       "id": 10,
       "name": "Chevalier d'Eon",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -532,6 +546,7 @@
     {
       "id": 11,
       "name": "Emiya",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -579,6 +594,7 @@
     {
       "id": 12,
       "name": "Gilgamesh",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -625,6 +641,7 @@
     {
       "id": 13,
       "name": "Robin Hood",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 3,
@@ -673,6 +690,7 @@
     {
       "id": 14,
       "name": "Atalante",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -716,6 +734,7 @@
     {
       "id": 15,
       "name": "Euryale",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 3,
@@ -769,6 +788,7 @@
     {
       "id": 16,
       "name": "Arash",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 1,
@@ -811,6 +831,7 @@
     {
       "id": 17,
       "name": "Cú Chulainn",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 3,
@@ -858,6 +879,7 @@
     {
       "id": 18,
       "name": "Elisabeth Báthory",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -898,6 +920,7 @@
     {
       "id": 19,
       "name": "Musashibou Benkei",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 2,
@@ -941,6 +964,7 @@
     {
       "id": 20,
       "name": "Cú Chulainn (Prototype)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 3,
@@ -986,6 +1010,7 @@
     {
       "id": 21,
       "name": "Leonidas I",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 2,
@@ -1027,6 +1052,7 @@
     {
       "id": 22,
       "name": "Romulus",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 3,
@@ -1069,6 +1095,7 @@
     {
       "id": 23,
       "name": "Medusa",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 3,
@@ -1122,6 +1149,7 @@
     {
       "id": 24,
       "name": "Georgios",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 2,
@@ -1164,6 +1192,7 @@
     {
       "id": 25,
       "name": "Edward Teach",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 2,
@@ -1209,6 +1238,7 @@
     {
       "id": 26,
       "name": "Boudica",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 3,
@@ -1252,6 +1282,7 @@
     {
       "id": 27,
       "name": "Ushiwakamaru",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 3,
@@ -1302,6 +1333,7 @@
     {
       "id": 28,
       "name": "Alexander",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 3,
@@ -1348,6 +1380,7 @@
     {
       "id": 29,
       "name": "Marie Antoinette",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -1388,6 +1421,7 @@
     {
       "id": 30,
       "name": "Martha",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -1430,6 +1464,7 @@
     {
       "id": 31,
       "name": "Medea",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 3,
@@ -1474,6 +1509,7 @@
     {
       "id": 32,
       "name": "Gilles de Rais",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 3,
@@ -1513,6 +1549,7 @@
     {
       "id": 33,
       "name": "Hans Christian Andersen",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 2,
@@ -1553,6 +1590,7 @@
     {
       "id": 34,
       "name": "William Shakespeare",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 2,
@@ -1592,6 +1630,7 @@
     {
       "id": 35,
       "name": "Mephistopheles",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 3,
@@ -1634,6 +1673,7 @@
     {
       "id": 36,
       "name": "Wolfgang Amadeus Mozart",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 1,
@@ -1673,6 +1713,7 @@
     {
       "id": 37,
       "name": "Zhuge Liang (Lord El-Melloi II)",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -1714,6 +1755,7 @@
     {
       "id": 38,
       "name": "Cú Chulainn",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 3,
@@ -1766,6 +1808,7 @@
     {
       "id": 39,
       "name": "Sasaki Kojirou",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 1,
@@ -1806,6 +1849,7 @@
     {
       "id": 40,
       "name": "Hassan of the Cursed Arm",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 2,
@@ -1846,6 +1890,7 @@
     {
       "id": 41,
       "name": "Stheno",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -1892,6 +1937,7 @@
     {
       "id": 42,
       "name": "Jing Ke",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 3,
@@ -1932,6 +1978,7 @@
     {
       "id": 43,
       "name": "Charles-Henri Sanson",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 2,
@@ -1977,6 +2024,7 @@
     {
       "id": 44,
       "name": "Phantom of the Opera",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 2,
@@ -2018,6 +2066,7 @@
     {
       "id": 45,
       "name": "Mata Hari",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 1,
@@ -2057,6 +2106,7 @@
     {
       "id": 46,
       "name": "Carmilla",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -2098,6 +2148,7 @@
     {
       "id": 47,
       "name": "Heracles",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -2145,6 +2196,7 @@
     {
       "id": 48,
       "name": "Lancelot",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -2187,6 +2239,7 @@
     {
       "id": 49,
       "name": "Lu Bu Fengxian",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 3,
@@ -2228,6 +2281,7 @@
     {
       "id": 50,
       "name": "Spartacus",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 1,
@@ -2268,6 +2322,7 @@
     {
       "id": 51,
       "name": "Sakata Kintoki",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -2318,6 +2373,7 @@
     {
       "id": 52,
       "name": "Vlad III",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -2362,6 +2418,7 @@
     {
       "id": 53,
       "name": "Asterios",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 1,
@@ -2406,6 +2463,7 @@
     {
       "id": 54,
       "name": "Caligula",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 2,
@@ -2447,6 +2505,7 @@
     {
       "id": 55,
       "name": "Darius III",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 3,
@@ -2489,6 +2548,7 @@
     {
       "id": 56,
       "name": "Kiyohime",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 3,
@@ -2541,6 +2601,7 @@
     {
       "id": 57,
       "name": "Eric Bloodaxe",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 2,
@@ -2581,6 +2642,7 @@
     {
       "id": 58,
       "name": "Tamamo Cat",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -2629,6 +2691,7 @@
     {
       "id": 59,
       "name": "Jeanne d'Arc",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -2674,6 +2737,7 @@
     {
       "id": 60,
       "name": "Orion",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -2719,6 +2783,7 @@
     {
       "id": 61,
       "name": "Elisabeth Báthory (Halloween)",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -2760,6 +2825,7 @@
     {
       "id": 62,
       "name": "Tamamo-no-Mae",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -2806,6 +2872,7 @@
     {
       "id": 63,
       "name": "David",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 3,
@@ -2851,6 +2918,7 @@
     {
       "id": 64,
       "name": "Hektor",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 3,
@@ -2893,6 +2961,7 @@
     {
       "id": 65,
       "name": "Francis Drake",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -2932,6 +3001,7 @@
     {
       "id": 66,
       "name": "Anne Bonny & Mary Read",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -2972,6 +3042,7 @@
     {
       "id": 67,
       "name": "Medea (Lily)",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -3014,6 +3085,7 @@
     {
       "id": 68,
       "name": "Okita Souji",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -3063,6 +3135,7 @@
     {
       "id": 69,
       "name": "Oda Nobunaga",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -3104,6 +3177,7 @@
     {
       "id": 70,
       "name": "Scáthach",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -3150,6 +3224,7 @@
     {
       "id": 71,
       "name": "Diarmuid Ua Duibhne",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 3,
@@ -3193,6 +3268,7 @@
     {
       "id": 72,
       "name": "Fergus mac Róich",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 3,
@@ -3239,6 +3315,7 @@
     {
       "id": 73,
       "name": "Altria Pendragon (Santa Alter)",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -3284,6 +3361,7 @@
     {
       "id": 74,
       "name": "Nursery Rhyme",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -3323,6 +3401,7 @@
     {
       "id": 75,
       "name": "Jack the Ripper",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -3371,6 +3450,7 @@
     {
       "id": 76,
       "name": "Mordred",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -3427,6 +3507,7 @@
     {
       "id": 77,
       "name": "Nikola Tesla",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -3466,6 +3547,7 @@
     {
       "id": 78,
       "name": "Altria Pendragon (Alter)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -3514,6 +3596,7 @@
     {
       "id": 79,
       "name": "Paracelsus von Hohenheim",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 3,
@@ -3561,6 +3644,7 @@
     {
       "id": 80,
       "name": "Charles Babbage",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 3,
@@ -3603,6 +3687,7 @@
     {
       "id": 81,
       "name": "Henry Jekyll & Hyde",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 3,
@@ -3653,6 +3738,7 @@
     {
       "id": 82,
       "name": "Frankenstein",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -3695,6 +3781,7 @@
     {
       "id": 84,
       "name": "Arjuna",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -3745,6 +3832,7 @@
     {
       "id": 85,
       "name": "Karna",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -3805,6 +3893,7 @@
     {
       "id": 86,
       "name": "Mysterious Heroine X",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -3855,6 +3944,7 @@
     {
       "id": 87,
       "name": "Fionn mac Cumhaill",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -3899,6 +3989,7 @@
     {
       "id": 88,
       "name": "Brynhild",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -3946,6 +4037,7 @@
     {
       "id": 89,
       "name": "Beowulf",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -3989,6 +4081,7 @@
     {
       "id": 90,
       "name": "Nero Claudius (Bride)",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -4032,6 +4125,7 @@
     {
       "id": 91,
       "name": "Ryougi Shiki (Saber)",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -4086,6 +4180,7 @@
     {
       "id": 92,
       "name": "Ryougi Shiki (Assassin)",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -4125,6 +4220,7 @@
     {
       "id": 93,
       "name": "Amakusa Shirou",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -4169,6 +4265,7 @@
     {
       "id": 94,
       "name": "Astolfo",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -4218,6 +4315,7 @@
     {
       "id": 95,
       "name": "Gilgamesh (Child)",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 3,
@@ -4265,6 +4363,7 @@
     {
       "id": 96,
       "name": "Edmond Dantès",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -4309,6 +4408,7 @@
     {
       "id": 97,
       "name": "Florence Nightingale",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -4348,6 +4448,7 @@
     {
       "id": 98,
       "name": "Cú Chulainn (Alter)",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -4398,6 +4499,7 @@
     {
       "id": 99,
       "name": "Queen Medb",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -4451,6 +4553,7 @@
     {
       "id": 100,
       "name": "Helena Blavatsky",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -4496,6 +4599,7 @@
     {
       "id": 101,
       "name": "Rama",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -4544,6 +4648,7 @@
     {
       "id": 102,
       "name": "Li Shuwen",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -4583,6 +4688,7 @@
     {
       "id": 103,
       "name": "Thomas Edison",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -4622,6 +4728,7 @@
     {
       "id": 104,
       "name": "Geronimo",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 3,
@@ -4664,6 +4771,7 @@
     {
       "id": 105,
       "name": "Billy the Kid",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 3,
@@ -4705,6 +4813,7 @@
     {
       "id": 106,
       "name": "Jeanne d'Arc (Alter)",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -4750,6 +4859,7 @@
     {
       "id": 107,
       "name": "Aŋra Mainiiu",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 0,
@@ -4788,6 +4898,7 @@
     {
       "id": 108,
       "name": "Iskandar",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -4833,6 +4944,7 @@
     {
       "id": 109,
       "name": "Emiya (Assassin)",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -4873,6 +4985,7 @@
     {
       "id": 110,
       "name": "Hassan of the Hundred Personas",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 3,
@@ -4913,6 +5026,7 @@
     {
       "id": 111,
       "name": "Irisviel (Holy Grail)",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -4957,6 +5071,7 @@
     {
       "id": 112,
       "name": "Shuten-Douji",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -5011,6 +5126,7 @@
     {
       "id": 113,
       "name": "Xuanzang Sanzang",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -5052,6 +5168,7 @@
     {
       "id": 114,
       "name": "Minamoto-no-Raikou",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -5098,6 +5215,7 @@
     {
       "id": 115,
       "name": "Sakata Kintoki (Rider)",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -5144,6 +5262,7 @@
     {
       "id": 116,
       "name": "Ibaraki-Douji",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -5188,6 +5307,7 @@
     {
       "id": 117,
       "name": "Fuuma \"Evil-wind\" Kotarou",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 3,
@@ -5234,6 +5354,7 @@
     {
       "id": 118,
       "name": "Ozymandias",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -5281,6 +5402,7 @@
     {
       "id": 119,
       "name": "Altria Pendragon (Lancer)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -5329,6 +5451,7 @@
     {
       "id": 120,
       "name": "Nitocris",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -5380,6 +5503,7 @@
     {
       "id": 121,
       "name": "Lancelot",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -5431,6 +5555,7 @@
     {
       "id": 122,
       "name": "Tristan",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -5479,6 +5604,7 @@
     {
       "id": 123,
       "name": "Gawain",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -5534,6 +5660,7 @@
     {
       "id": 124,
       "name": "Hassan of the Serenity",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 3,
@@ -5580,6 +5707,7 @@
     {
       "id": 125,
       "name": "Tawara Touta",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 3,
@@ -5621,6 +5749,7 @@
     {
       "id": 126,
       "name": "Bedivere",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 3,
@@ -5675,6 +5804,7 @@
     {
       "id": 127,
       "name": "Leonardo da Vinci",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -5714,6 +5844,9 @@
     {
       "id": 128,
       "name": "Tamamo-no-Mae (Lancer)",
+      "aliases": [
+        "Tamamo Summer"
+      ],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -5762,6 +5895,7 @@
     {
       "id": 129,
       "name": "Altria Pendragon (Archer)",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -5809,6 +5943,7 @@
     {
       "id": 130,
       "name": "Marie Antoinette (Caster)",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -5849,6 +5984,7 @@
     {
       "id": 131,
       "name": "Anne Bonny & Mary Read (Archer)",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -5890,6 +6026,7 @@
     {
       "id": 132,
       "name": "Mordred (Rider)",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -5935,6 +6072,7 @@
     {
       "id": 133,
       "name": "Scáthach (Assassin)",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -5976,6 +6114,7 @@
     {
       "id": 134,
       "name": "Kiyohime (Lancer)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -6021,6 +6160,7 @@
     {
       "id": 135,
       "name": "Martha (Ruler)",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 4,
@@ -6060,6 +6200,7 @@
     {
       "id": 136,
       "name": "Illyasviel von Einzbern",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -6108,6 +6249,7 @@
     {
       "id": 137,
       "name": "Chloe von Einzbern",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -6152,6 +6294,7 @@
     {
       "id": 138,
       "name": "Elisabeth Báthory (Brave)",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -6195,6 +6338,7 @@
     {
       "id": 139,
       "name": "Cleopatra",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -6239,6 +6383,7 @@
     {
       "id": 140,
       "name": "Vlad III (EXTRA)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -6281,6 +6426,7 @@
     {
       "id": 141,
       "name": "Jeanne d'Arc Alter Santa Lily",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -6322,6 +6468,7 @@
     {
       "id": 142,
       "name": "Ishtar",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -6369,6 +6516,7 @@
     {
       "id": 143,
       "name": "Enkidu",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -6417,6 +6565,7 @@
     {
       "id": 144,
       "name": "Quetzalcoatl",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -6466,6 +6615,7 @@
     {
       "id": 145,
       "name": "Gilgamesh",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -6515,6 +6665,7 @@
     {
       "id": 146,
       "name": "Medusa",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -6560,6 +6711,7 @@
     {
       "id": 147,
       "name": "Gorgon",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 4,
@@ -6602,6 +6754,7 @@
     {
       "id": 148,
       "name": "Jaguar Warrior",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 3,
@@ -6647,6 +6800,7 @@
     {
       "id": 150,
       "name": "Merlin",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -6699,6 +6853,7 @@
     {
       "id": 153,
       "name": "Miyamoto Musashi",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -6739,6 +6894,7 @@
     {
       "id": 154,
       "name": "\"First Hassan\"",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -6779,6 +6935,7 @@
     {
       "id": 155,
       "name": "Mysterious Heroine X (Alter)",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -6823,6 +6980,7 @@
     {
       "id": 156,
       "name": "James Moriarty",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -6868,6 +7026,7 @@
     {
       "id": 157,
       "name": "Emiya (Alter)",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -6907,6 +7066,7 @@
     {
       "id": 158,
       "name": "Hessian Lobo",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 4,
@@ -6949,6 +7109,7 @@
     {
       "id": 159,
       "name": "Yan Qing",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -6996,6 +7157,7 @@
     {
       "id": 160,
       "name": "Arthur Pendragon (Prototype)",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -7050,6 +7212,7 @@
     {
       "id": 161,
       "name": "Hijikata Toshizo",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -7096,6 +7259,7 @@
     {
       "id": 162,
       "name": "Chacha",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -7136,6 +7300,7 @@
     {
       "id": 163,
       "name": "Meltryllis",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -7182,6 +7347,7 @@
     {
       "id": 164,
       "name": "Passionlip",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 4,
@@ -7233,6 +7399,7 @@
     {
       "id": 165,
       "name": "Suzuka Gozen",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -7280,6 +7447,7 @@
     {
       "id": 166,
       "name": "BB",
+      "aliases": [],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 4,
@@ -7322,6 +7490,7 @@
     {
       "id": 167,
       "name": "Sessyoin Kiara",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -7361,6 +7530,7 @@
     {
       "id": 169,
       "name": "Scheherazade",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -7400,6 +7570,7 @@
     {
       "id": 170,
       "name": "Wu Zetian",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -7441,6 +7612,7 @@
     {
       "id": 171,
       "name": "Penthesilea",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -7491,6 +7663,7 @@
     {
       "id": 172,
       "name": "Christopher Columbus",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 3,
@@ -7531,6 +7704,7 @@
     {
       "id": 173,
       "name": "Sherlock Holmes",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -7568,6 +7742,7 @@
     {
       "id": 174,
       "name": "Paul Bunyan",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 1,
@@ -7618,6 +7793,7 @@
     {
       "id": 175,
       "name": "Nero Claudius (Caster)",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -7662,6 +7838,7 @@
     {
       "id": 176,
       "name": "Frankenstein (Saber)",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -7707,6 +7884,7 @@
     {
       "id": 177,
       "name": "Nitocris (Assassin)",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -7754,6 +7932,7 @@
     {
       "id": 178,
       "name": "Oda Nobunaga (Berserker)",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -7796,6 +7975,9 @@
     {
       "id": 179,
       "name": "Altria Pendragon Alter (Rider)",
+      "aliases": [
+        "Maid Alter"
+      ],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -7842,6 +8024,7 @@
     {
       "id": 180,
       "name": "Helena Blavatsky (Archer)",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -7882,6 +8065,7 @@
     {
       "id": 181,
       "name": "Minamoto-no-Raikou (Lancer)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -7929,6 +8113,7 @@
     {
       "id": 182,
       "name": "Ishtar (Rider)",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -7977,6 +8162,7 @@
     {
       "id": 183,
       "name": "Pārvatī",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -8028,6 +8214,7 @@
     {
       "id": 184,
       "name": "Tomoe Gozen",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -8072,6 +8259,7 @@
     {
       "id": 185,
       "name": "Mochizuki Chiyome",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -8114,6 +8302,7 @@
     {
       "id": 186,
       "name": "Houzouin Inshun",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 3,
@@ -8155,6 +8344,7 @@
     {
       "id": 187,
       "name": "Yagyu Tajima-no-kami Munenori",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -8198,6 +8388,7 @@
     {
       "id": 188,
       "name": "Katou \"Black Kite\" Danzo",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -8240,6 +8431,7 @@
     {
       "id": 189,
       "name": "Osakabehime",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -8293,6 +8485,7 @@
     {
       "id": 190,
       "name": "Mecha Eli-chan",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 4,
@@ -8333,6 +8526,7 @@
     {
       "id": 191,
       "name": "Mecha Eli-chan Mk.II",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 4,
@@ -8373,6 +8567,7 @@
     {
       "id": 192,
       "name": "Circe",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -8417,6 +8612,7 @@
     {
       "id": 193,
       "name": "Nezha",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -8460,6 +8656,7 @@
     {
       "id": 194,
       "name": "Queen of Sheba",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -8500,6 +8697,7 @@
     {
       "id": 195,
       "name": "Abigail Williams",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -8544,6 +8742,7 @@
     {
       "id": 196,
       "name": "Ereshkigal",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -8594,6 +8793,7 @@
     {
       "id": 197,
       "name": "Attila the San(ta)",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -8636,6 +8836,7 @@
     {
       "id": 198,
       "name": "Katsushika Hokusai",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -8678,6 +8879,7 @@
     {
       "id": 199,
       "name": "Semiramis",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -8722,6 +8924,7 @@
     {
       "id": 200,
       "name": "Asagami Fujino",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -8761,6 +8964,7 @@
     {
       "id": 201,
       "name": "Anastasia",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -8800,6 +9004,7 @@
     {
       "id": 202,
       "name": "Atalante (Alter)",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -8843,6 +9048,7 @@
     {
       "id": 203,
       "name": "Avicebron",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 3,
@@ -8883,6 +9089,7 @@
     {
       "id": 204,
       "name": "Antonio Salieri",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 3,
@@ -8924,6 +9131,7 @@
     {
       "id": 205,
       "name": "Ivan the Terrible",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -8967,6 +9175,7 @@
     {
       "id": 206,
       "name": "Achilles",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -9019,6 +9228,7 @@
     {
       "id": 207,
       "name": "Chiron",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -9065,6 +9275,7 @@
     {
       "id": 208,
       "name": "Sieg",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -9105,6 +9316,10 @@
     {
       "id": 209,
       "name": "Okita Souji (Alter)",
+      "aliases": [
+        "Majin Okita Souji",
+        "Rengoku Alter"
+      ],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -9152,6 +9367,7 @@
     {
       "id": 210,
       "name": "Okada Izo",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 3,
@@ -9201,6 +9417,7 @@
     {
       "id": 211,
       "name": "Sakamoto Ryouma",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -9246,6 +9463,7 @@
     {
       "id": 212,
       "name": "Napoleon",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -9286,6 +9504,7 @@
     {
       "id": 213,
       "name": "Sigurd",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -9339,6 +9558,7 @@
     {
       "id": 214,
       "name": "Valkyrie",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -9385,6 +9605,7 @@
     {
       "id": 215,
       "name": "Scáthach-Skadi",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -9431,6 +9652,7 @@
     {
       "id": 216,
       "name": "Jeanne d'Arc (Archer)",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -9472,6 +9694,7 @@
     {
       "id": 217,
       "name": "Ibaraki-Douji (Lancer)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -9517,6 +9740,7 @@
     {
       "id": 218,
       "name": "Ushiwakamaru (Assassin)",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -9561,6 +9785,7 @@
     {
       "id": 219,
       "name": "Jeanne d'Arc Alter (Berserker)",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -9602,6 +9827,7 @@
     {
       "id": 220,
       "name": "BB",
+      "aliases": [],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 5,
@@ -9661,6 +9887,9 @@
     {
       "id": 221,
       "name": "Medb (Saber)",
+      "aliases": [
+        "Queen Medb"
+      ],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -9706,6 +9935,7 @@
     {
       "id": 222,
       "name": "Mysterious Heroine XX",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 4,
@@ -9752,6 +9982,7 @@
     {
       "id": 223,
       "name": "Diarmuid Ua Duibhne",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -9796,6 +10027,7 @@
     {
       "id": 224,
       "name": "Sitonai",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -9843,6 +10075,7 @@
     {
       "id": 225,
       "name": "Shuten-Douji (Caster)",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -9891,6 +10124,7 @@
     {
       "id": 226,
       "name": "Xiang Yu",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -9932,6 +10166,7 @@
     {
       "id": 227,
       "name": "Prince of Lan Ling",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -9980,6 +10215,7 @@
     {
       "id": 228,
       "name": "Qin Liangyu",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -10020,6 +10256,7 @@
     {
       "id": 229,
       "name": "Qin Shi Huang",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -10060,6 +10297,7 @@
     {
       "id": 230,
       "name": "Yu Mei-ren",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -10103,6 +10341,7 @@
     {
       "id": 231,
       "name": "Red Hare",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 3,
@@ -10147,6 +10386,7 @@
     {
       "id": 232,
       "name": "Bradamante",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -10189,6 +10429,7 @@
     {
       "id": 233,
       "name": "Quetzalcoatl (Samba/Santa)",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 4,
@@ -10246,6 +10487,7 @@
     {
       "id": 234,
       "name": "Beni-Enma",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -10291,6 +10533,7 @@
     {
       "id": 235,
       "name": "Li Shuwen",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -10340,6 +10583,7 @@
     {
       "id": 236,
       "name": "Miyu Edelfelt",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -10381,6 +10625,7 @@
     {
       "id": 237,
       "name": "Murasaki Shikibu",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -10420,6 +10665,7 @@
     {
       "id": 238,
       "name": "Kingprotea",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -10476,6 +10722,7 @@
     {
       "id": 239,
       "name": "Kama",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -10521,6 +10768,7 @@
     {
       "id": 241,
       "name": "Sima Yi (Reines)",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -10562,6 +10810,7 @@
     {
       "id": 242,
       "name": "Astraea",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 4,
@@ -10608,6 +10857,7 @@
     {
       "id": 243,
       "name": "Gray",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -10650,6 +10900,10 @@
     {
       "id": 244,
       "name": "Great Stone Statue God",
+      "aliases": [
+        "Jinako Carigiri",
+        "Ganesha"
+      ],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 5,
@@ -10696,6 +10950,7 @@
     {
       "id": 245,
       "name": "Lakshmi Bai",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -10741,6 +10996,7 @@
     {
       "id": 246,
       "name": "William Tell",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 3,
@@ -10783,6 +11039,7 @@
     {
       "id": 247,
       "name": "Arjuna (Alter)",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -10841,6 +11098,7 @@
     {
       "id": 248,
       "name": "Aśvatthāman",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -10887,6 +11145,7 @@
     {
       "id": 249,
       "name": "Asclepius",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 3,
@@ -10939,6 +11198,10 @@
     {
       "id": 250,
       "name": "Oda Nobunaga",
+      "aliases": [
+        "Demon King Nobunaga",
+        "Oda Kippoushi"
+      ],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -10982,6 +11245,7 @@
     {
       "id": 251,
       "name": "Mori Nagayoshi",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 3,
@@ -11021,6 +11285,7 @@
     {
       "id": 252,
       "name": "Nagao Kagetora",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -11069,6 +11334,7 @@
     {
       "id": 253,
       "name": "Leonardo da Vinci",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -11115,6 +11381,7 @@
     {
       "id": 254,
       "name": "Jason",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 1,
@@ -11161,6 +11428,7 @@
     {
       "id": 255,
       "name": "Paris",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 2,
@@ -11206,6 +11474,7 @@
     {
       "id": 256,
       "name": "Gareth",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 2,
@@ -11250,6 +11519,7 @@
     {
       "id": 257,
       "name": "Bartholomew Roberts",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 1,
@@ -11297,6 +11567,7 @@
     {
       "id": 258,
       "name": "Chen Gong",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 2,
@@ -11336,6 +11607,7 @@
     {
       "id": 259,
       "name": "Charlotte Corday",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 1,
@@ -11375,6 +11647,7 @@
     {
       "id": 260,
       "name": "Salome",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 2,
@@ -11417,6 +11690,7 @@
     {
       "id": 261,
       "name": "Miyamoto Musashi (Berserker)",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -11466,6 +11740,7 @@
     {
       "id": 262,
       "name": "Osakabehime (Archer)",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -11510,6 +11785,7 @@
     {
       "id": 263,
       "name": "Carmilla (Rider)",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -11552,6 +11828,7 @@
     {
       "id": 264,
       "name": "Katsushika Hokusai (Saber)",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -11596,6 +11873,7 @@
     {
       "id": 265,
       "name": "Altria Pendragon (Ruler)",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -11643,6 +11921,9 @@
     {
       "id": 266,
       "name": "Mysterious Alter Ego Λ",
+      "aliases": [
+        "Lambdaryllis"
+      ],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -11700,6 +11981,7 @@
     {
       "id": 267,
       "name": "Okita J. Souji",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -11744,6 +12026,11 @@
     {
       "id": 268,
       "name": "Space Ishtar",
+      "aliases": [
+        "Ashtart",
+        "Ishtar Ashtart",
+        "Ashtart Origin"
+      ],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -11791,6 +12078,7 @@
     {
       "id": 269,
       "name": "Calamity Jane",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -11832,6 +12120,7 @@
     {
       "id": 270,
       "name": "Astolfo (Saber)",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -11877,6 +12166,7 @@
     {
       "id": 271,
       "name": "Florence Nightingale (Santa)",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -11916,6 +12206,7 @@
     {
       "id": 272,
       "name": "Super Orion",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -11961,6 +12252,7 @@
     {
       "id": 273,
       "name": "Mandricardo",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 3,
@@ -12010,6 +12302,7 @@
     {
       "id": 274,
       "name": "Europa",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -12056,6 +12349,7 @@
     {
       "id": 275,
       "name": "Yang Guifei",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -12098,6 +12392,7 @@
     {
       "id": 276,
       "name": "Sei Shounagon",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -12137,6 +12432,7 @@
     {
       "id": 277,
       "name": "Odysseus",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -12196,6 +12492,7 @@
     {
       "id": 278,
       "name": "Dioscuri",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -12248,6 +12545,7 @@
     {
       "id": 279,
       "name": "Caenis",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -12296,6 +12594,7 @@
     {
       "id": 280,
       "name": "Romulus=Quirinus",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -12342,6 +12641,7 @@
     {
       "id": 281,
       "name": "Voyager",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -12383,6 +12683,7 @@
     {
       "id": 282,
       "name": "Kijyo Koyo",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -12426,6 +12727,7 @@
     {
       "id": 283,
       "name": "Utsumi Erice",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -12470,6 +12772,7 @@
     {
       "id": 284,
       "name": "Altria Caster",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -12510,6 +12813,7 @@
     {
       "id": 285,
       "name": "Sessyoin Kiara (Moon Cancer)",
+      "aliases": [],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 5,
@@ -12551,6 +12855,7 @@
     {
       "id": 286,
       "name": "Illyasviel von Einzbern (Archer)",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -12594,6 +12899,7 @@
     {
       "id": 287,
       "name": "Brynhild (Berserker)",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -12641,6 +12947,7 @@
     {
       "id": 288,
       "name": "Yu Mei-ren (Lancer)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -12685,6 +12992,7 @@
     {
       "id": 289,
       "name": "Abigail Williams (Summer)",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -12730,6 +13038,7 @@
     {
       "id": 290,
       "name": "Tomoe Gozen (Saber)",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -12777,6 +13086,7 @@
     {
       "id": 291,
       "name": "Murasaki Shikibu (Rider)",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -12818,6 +13128,7 @@
     {
       "id": 292,
       "name": "Himiko",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -12859,6 +13170,7 @@
     {
       "id": 293,
       "name": "Saito Hajime",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -12910,6 +13222,7 @@
     {
       "id": 294,
       "name": "Oda Nobukatsu",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 1,
@@ -12955,6 +13268,7 @@
     {
       "id": 295,
       "name": "Van Gogh",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -13000,6 +13314,7 @@
     {
       "id": 296,
       "name": "Nemo",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -13055,6 +13370,7 @@
     {
       "id": 297,
       "name": "Ashiya Douman",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -13104,6 +13420,7 @@
     {
       "id": 298,
       "name": "Watanabe-no-Tsuna",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -13153,6 +13470,7 @@
     {
       "id": 299,
       "name": "Ibuki-Douji",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -13213,6 +13531,7 @@
     {
       "id": 300,
       "name": "Vritra",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -13268,6 +13587,7 @@
     {
       "id": 301,
       "name": "Karna (Santa)",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -13313,6 +13633,7 @@
     {
       "id": 302,
       "name": "Senji Muramasa",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -13354,6 +13675,7 @@
     {
       "id": 303,
       "name": "Taira-no-Kagekiyo",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -13397,6 +13719,7 @@
     {
       "id": 304,
       "name": "Kiichi Hogen",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -13440,6 +13763,10 @@
     {
       "id": 305,
       "name": "Amor (Caren)",
+      "aliases": [
+        "God Caren",
+        "Devil Caren"
+      ],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -13491,6 +13818,7 @@
     {
       "id": 306,
       "name": "Galatea",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -13532,6 +13860,7 @@
     {
       "id": 307,
       "name": "Miss Crane",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -13573,6 +13902,7 @@
     {
       "id": 308,
       "name": "Mysterious Idol X (Alter)",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 4,
@@ -13618,6 +13948,7 @@
     {
       "id": 309,
       "name": "Morgan",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -13667,6 +13998,9 @@
     {
       "id": 310,
       "name": "Tam Lin Gawain",
+      "aliases": [
+        "Barghest"
+      ],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -13711,6 +14045,9 @@
     {
       "id": 311,
       "name": "Tam Lin Tristan",
+      "aliases": [
+        "Baobhan Sith"
+      ],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -13760,6 +14097,9 @@
     {
       "id": 312,
       "name": "Tam Lin Lancelot",
+      "aliases": [
+        "Mélusine"
+      ],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -13819,6 +14159,7 @@
     {
       "id": 313,
       "name": "Percival",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -13869,6 +14210,7 @@
     {
       "id": 314,
       "name": "Koyanskaya of Light",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -13919,6 +14261,7 @@
     {
       "id": 315,
       "name": "Habetrot",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -13965,6 +14308,7 @@
     {
       "id": 316,
       "name": "Oberon",
+      "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 5,
@@ -14018,6 +14362,9 @@
     {
       "id": 317,
       "name": "Okita Souji Alter (Saber)",
+      "aliases": [
+        "Majin Saber"
+      ],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -14062,6 +14409,7 @@
     {
       "id": 318,
       "name": "Anastasia & Viy",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -14102,6 +14450,7 @@
     {
       "id": 319,
       "name": "Charlotte Corday (Caster)",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -14142,6 +14491,7 @@
     {
       "id": 320,
       "name": "Leonardo da Vinci (Ruler)",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 4,
@@ -14182,6 +14532,7 @@
     {
       "id": 321,
       "name": "Kama (Avenger)",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -14228,6 +14579,7 @@
     {
       "id": 322,
       "name": "Caenis (Rider)",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -14278,6 +14630,7 @@
     {
       "id": 323,
       "name": "Sei Shounagon (Berserker)",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -14318,6 +14671,7 @@
     {
       "id": 324,
       "name": "Jacques de Molay",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -14362,6 +14716,7 @@
     {
       "id": 325,
       "name": "Zenobia",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -14404,6 +14759,7 @@
     {
       "id": 326,
       "name": "Elisabeth Báthory (Cinderella)",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -14446,6 +14802,7 @@
     {
       "id": 327,
       "name": "Izumo-no-Okuni",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -14486,6 +14843,7 @@
     {
       "id": 328,
       "name": "Mysterious Ranmaru X",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 4,
@@ -14527,6 +14885,7 @@
     {
       "id": 329,
       "name": "Sakamoto Ryouma (Lancer)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -14569,6 +14928,7 @@
     {
       "id": 330,
       "name": "Martha (Santa)",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -14609,6 +14969,7 @@
     {
       "id": 331,
       "name": "Taigong Wang",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -14653,6 +15014,7 @@
     {
       "id": 332,
       "name": "Dobrynya Nikitich",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -14698,6 +15060,7 @@
     {
       "id": 334,
       "name": "Koyanskaya of Dark",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -14741,6 +15104,7 @@
     {
       "id": 335,
       "name": "Hephaistíon",
+      "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 4,
@@ -14782,6 +15146,7 @@
     {
       "id": 336,
       "name": "Manannan mac Lir (Bazett)",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -14828,6 +15193,7 @@
     {
       "id": 337,
       "name": "Hai Bà Trưng",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -14874,6 +15240,7 @@
     {
       "id": 338,
       "name": "Taisui Xingjun",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 4,
@@ -14918,6 +15285,7 @@
     {
       "id": 339,
       "name": "Super Bunyan",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -14961,6 +15329,7 @@
     {
       "id": 340,
       "name": "Daikokuten",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -15009,6 +15378,7 @@
     {
       "id": 341,
       "name": "Mary Anning",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 1,
@@ -15048,6 +15418,7 @@
     {
       "id": 342,
       "name": "Kōnstantînos XI",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -15092,6 +15463,7 @@
     {
       "id": 343,
       "name": "Charlemagne",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -15141,6 +15513,7 @@
     {
       "id": 344,
       "name": "Roland",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -15185,6 +15558,7 @@
     {
       "id": 345,
       "name": "Kriemhild",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -15226,6 +15600,7 @@
     {
       "id": 346,
       "name": "James Moriarty",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -15271,6 +15646,7 @@
     {
       "id": 347,
       "name": "Don Quixote",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -15316,6 +15692,7 @@
     {
       "id": 348,
       "name": "Zhang Jue",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 3,
@@ -15356,6 +15733,7 @@
     {
       "id": 349,
       "name": "Kyokutei Bakin",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -15399,6 +15777,7 @@
     {
       "id": 350,
       "name": "Minamoto-no-Tametomo",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -15441,6 +15820,9 @@
     {
       "id": 351,
       "name": "Archetype: EARTH",
+      "aliases": [
+        "Arcueid Brunestud"
+      ],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 5,
@@ -15477,6 +15859,7 @@
     {
       "id": 352,
       "name": "Xu Fu",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 3,
@@ -15516,6 +15899,7 @@
     {
       "id": 353,
       "name": "Lady Avalon",
+      "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 5,
@@ -15558,6 +15942,7 @@
     {
       "id": 354,
       "name": "Gareth (Saber)",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -15604,6 +15989,7 @@
     {
       "id": 355,
       "name": "Ibuki-Douji (Berserker)",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -15664,6 +16050,7 @@
     {
       "id": 356,
       "name": "Utsumi Erice (Avenger)",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 4,
@@ -15708,6 +16095,7 @@
     {
       "id": 357,
       "name": "Scáthach-Skadi (Ruler)",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -15760,6 +16148,7 @@
     {
       "id": 358,
       "name": "Wu Zetian (Caster)",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -15801,6 +16190,9 @@
     {
       "id": 359,
       "name": "Thrúd",
+      "aliases": [
+        "Rindr"
+      ],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -15854,6 +16246,9 @@
     {
       "id": 360,
       "name": "Hildr",
+      "aliases": [
+        "Örun"
+      ],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -15907,6 +16302,9 @@
     {
       "id": 361,
       "name": "Ortlinde",
+      "aliases": [
+        "Ers"
+      ],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -15960,6 +16358,9 @@
     {
       "id": 362,
       "name": "Sen-no-Rikyu",
+      "aliases": [
+        "Komahime"
+      ],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -16000,6 +16401,7 @@
     {
       "id": 363,
       "name": "Yamanami Keisuke",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -16042,6 +16444,7 @@
     {
       "id": 364,
       "name": "Iyo",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 4,
@@ -16089,6 +16492,7 @@
     {
       "id": 365,
       "name": "Huyan Zhuo",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -16135,6 +16539,7 @@
     {
       "id": 366,
       "name": "Huang Feihu",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -16181,6 +16586,7 @@
     {
       "id": 367,
       "name": "Elisa the Nine-Tattooed Dragon",
+      "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 4,
@@ -16223,6 +16629,7 @@
     {
       "id": 368,
       "name": "Britomart",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -16264,6 +16671,10 @@
     {
       "id": 369,
       "name": "Grigori Rasputin",
+      "aliases": [
+        "Kotomine Kirei",
+        "Father Kotomine"
+      ],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -16307,6 +16718,7 @@
     {
       "id": 370,
       "name": "Nitocris (Alter)",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -16353,6 +16765,7 @@
     {
       "id": 371,
       "name": "Tezcatlipoca",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -16408,6 +16821,10 @@
     {
       "id": 372,
       "name": "Tlāloc",
+      "aliases": [
+        "Tenochtitlan",
+        "Huitzilopochtli"
+      ],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 4,
@@ -16450,6 +16867,7 @@
     {
       "id": 373,
       "name": "Kukulcan",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -16494,6 +16912,7 @@
     {
       "id": 374,
       "name": "Pope Johanna",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -16535,6 +16954,7 @@
     {
       "id": 375,
       "name": "Takasugi Shinsaku",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -16580,6 +17000,7 @@
     {
       "id": 376,
       "name": "Larva/Tiamat",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -16625,6 +17046,7 @@
     {
       "id": 377,
       "name": "Sodom's Beast/Draco",
+      "aliases": [],
       "className": "beast",
       "classGroup": "beast",
       "rarity": 5,
@@ -16667,6 +17089,7 @@
     {
       "id": 378,
       "name": "Locusta",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -16707,6 +17130,7 @@
     {
       "id": 379,
       "name": "Sétanta",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -16753,6 +17177,7 @@
     {
       "id": 380,
       "name": "Kashin Koji",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -16797,6 +17222,7 @@
     {
       "id": 381,
       "name": "Bhīma",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -16842,6 +17268,7 @@
     {
       "id": 382,
       "name": "Duryodhana",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -16884,6 +17311,9 @@
     {
       "id": 383,
       "name": "Durgā",
+      "aliases": [
+        "Kali"
+      ],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -16932,6 +17362,7 @@
     {
       "id": 384,
       "name": "Medusa",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -16978,6 +17409,10 @@
     {
       "id": 385,
       "name": "Aesc the Rain Witch",
+      "aliases": [
+        "Aesc the Savior",
+        "Beach Queen Morgan"
+      ],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -17020,6 +17455,7 @@
     {
       "id": 386,
       "name": "Altria Caster",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -17062,6 +17498,9 @@
     {
       "id": 387,
       "name": "Suzuka Gozen (Vacay)",
+      "aliases": [
+        "Suzuka Gozen (Summer Vacation)"
+      ],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -17109,6 +17548,7 @@
     {
       "id": 388,
       "name": "Chloe von Einzbern",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 4,
@@ -17156,6 +17596,7 @@
     {
       "id": 389,
       "name": "Cnoc na Riabh Yaraändoo",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 4,
@@ -17199,6 +17640,9 @@
     {
       "id": 390,
       "name": "Mélusine",
+      "aliases": [
+        "Mélusine Undine"
+      ],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -17246,6 +17690,9 @@
     {
       "id": 391,
       "name": "UDK-Barghest",
+      "aliases": [
+        "Tam Lin Barghest"
+      ],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -17292,6 +17739,11 @@
     {
       "id": 392,
       "name": "Cait Cú MikoCer",
+      "aliases": [
+        "Cait Cú Cerpriestess",
+        "Baobhan Sith",
+        "Tam Lin Tristan"
+      ],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 4,
@@ -17335,6 +17787,7 @@
     {
       "id": 393,
       "name": "Wandjina",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -17384,6 +17837,7 @@
     {
       "id": 394,
       "name": "Ptolemaîos",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -17425,6 +17879,7 @@
     {
       "id": 395,
       "name": "Sugitani Zenjubou",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 3,
@@ -17466,6 +17921,7 @@
     {
       "id": 396,
       "name": "Thēseus",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 3,
@@ -17514,6 +17970,9 @@
     {
       "id": 397,
       "name": "Takeda Harunobu",
+      "aliases": [
+        "Takeda Shingen"
+      ],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -17555,6 +18014,7 @@
     {
       "id": 398,
       "name": "Nagakura Shinpachi",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -17595,6 +18055,7 @@
     {
       "id": 399,
       "name": "Saika Magoichi",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -17634,6 +18095,7 @@
     {
       "id": 400,
       "name": "Uesugi Kenshin",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -17677,6 +18139,7 @@
     {
       "id": 401,
       "name": "Nemo (Santa)",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -17726,6 +18189,7 @@
     {
       "id": 402,
       "name": "Yamato Takeru",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -17774,6 +18238,7 @@
     {
       "id": 403,
       "name": "Minamoto-no-Raikou/Ushi Gozen",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -17819,6 +18284,7 @@
     {
       "id": 404,
       "name": "Yui Shousetsu",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -17858,6 +18324,7 @@
     {
       "id": 405,
       "name": "Miyamoto Iori",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -17900,6 +18367,7 @@
     {
       "id": 406,
       "name": "Andromeda",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -17942,6 +18410,7 @@
     {
       "id": 407,
       "name": "Marie Antoinette (Alter)",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -17982,6 +18451,7 @@
     {
       "id": 408,
       "name": "Hassan of the Shining Star",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -18027,6 +18497,9 @@
     {
       "id": 409,
       "name": "Monte Cristo",
+      "aliases": [
+        "The Count of Monte Cristo"
+      ],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -18067,6 +18540,9 @@
     {
       "id": 410,
       "name": "Alessandro di Cagliostro",
+      "aliases": [
+        "Count Cagliostro"
+      ],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 4,
@@ -18105,6 +18581,7 @@
     {
       "id": 413,
       "name": "Aozaki Aoko",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,
@@ -18146,6 +18623,9 @@
     {
       "id": 414,
       "name": "Sizuki Soujyuro",
+      "aliases": [
+        "Shizuki Soujuurou"
+      ],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -18186,6 +18666,7 @@
     {
       "id": 415,
       "name": "Kuonji Alice",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -18225,6 +18706,10 @@
     {
       "id": 416,
       "name": "Hibiki & Chikagi",
+      "aliases": [
+        "Azumi-no-Isora",
+        "Sirius"
+      ],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -18262,6 +18747,10 @@
     {
       "id": 417,
       "name": "Ereshkigal",
+      "aliases": [
+        "Anki Ereshkigal",
+        "Space Ereshkigal"
+      ],
       "className": "beastEresh",
       "classGroup": "beast",
       "rarity": 5,
@@ -18303,6 +18792,11 @@
     {
       "id": 418,
       "name": "Mysterious Executor C.I.E.L",
+      "aliases": [
+        "Teach Me! Miss Ciel",
+        "Star Ciel",
+        "Ciel"
+      ],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 5,
@@ -18356,6 +18850,7 @@
     {
       "id": 419,
       "name": "Dobrynya Nikitich (Lancer)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -18402,6 +18897,7 @@
     {
       "id": 420,
       "name": "Xu Fu (Avenger)",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 4,
@@ -18441,6 +18937,10 @@
     {
       "id": 421,
       "name": "BB Dubai",
+      "aliases": [
+        "BB Cosmos",
+        "Golden BB"
+      ],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 5,
@@ -18486,6 +18986,7 @@
     {
       "id": 422,
       "name": "Tenochtitlan (Moon Cancer)",
+      "aliases": [],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 4,
@@ -18529,6 +19030,7 @@
     {
       "id": 423,
       "name": "Mysterious Heroine XX (Alter)",
+      "aliases": [],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 4,
@@ -18574,6 +19076,7 @@
     {
       "id": 424,
       "name": "Kishinami Hakuno",
+      "aliases": [],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 4,
@@ -18614,6 +19117,7 @@
     {
       "id": 425,
       "name": "Kishinami Hakuno",
+      "aliases": [],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 4,
@@ -18654,6 +19158,9 @@
     {
       "id": 426,
       "name": "Kazuradrop",
+      "aliases": [
+        "Murian"
+      ],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -18702,6 +19209,7 @@
     {
       "id": 427,
       "name": "Tutankhamun",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -18751,6 +19259,7 @@
     {
       "id": 428,
       "name": "Van Gogh (Miner)",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -18799,6 +19308,7 @@
     {
       "id": 429,
       "name": "Louhi",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -18838,6 +19348,7 @@
     {
       "id": 430,
       "name": "Abigail Williams (Santa)",
+      "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 4,
@@ -18880,6 +19391,10 @@
     {
       "id": 431,
       "name": "Phantasmoon",
+      "aliases": [
+        "Space Phantasmoon V",
+        "Santa's Moon"
+      ],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 5,
@@ -18918,6 +19433,10 @@
     {
       "id": 432,
       "name": "Richard I",
+      "aliases": [
+        "Richard the Lionheart",
+        "Lionheart"
+      ],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -18961,6 +19480,9 @@
     {
       "id": 433,
       "name": "Biscione",
+      "aliases": [
+        "Biscione (Ouroboros Shift)"
+      ],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -19006,6 +19528,7 @@
     {
       "id": 434,
       "name": "Kurohime",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -19049,6 +19572,7 @@
     {
       "id": 435,
       "name": "Ono-no-Komachi",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -19092,6 +19616,7 @@
     {
       "id": 437,
       "name": "Dante Alighieri",
+      "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 5,
@@ -19136,6 +19661,7 @@
     {
       "id": 438,
       "name": "Metatron Jeanne",
+      "aliases": [],
       "className": "ruler",
       "classGroup": "ruler",
       "rarity": 5,
@@ -19184,6 +19710,7 @@
     {
       "id": 439,
       "name": "King Ashoka",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -19228,6 +19755,7 @@
     {
       "id": 440,
       "name": "Lilith",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -19278,6 +19806,7 @@
     {
       "id": 441,
       "name": "Typhon Ephemeros",
+      "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 5,
@@ -19334,6 +19863,7 @@
     {
       "id": 442,
       "name": "Indra",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -19382,6 +19912,9 @@
     {
       "id": 444,
       "name": "U-Olga Marie",
+      "aliases": [
+        "Olga Marie Animusphere"
+      ],
       "className": "unBeastOlgaMarie",
       "classGroup": "beast",
       "rarity": 5,
@@ -19424,6 +19957,7 @@
     {
       "id": 445,
       "name": "Passionlip",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -19472,6 +20006,7 @@
     {
       "id": 446,
       "name": "Kriemhild",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -19515,6 +20050,7 @@
     {
       "id": 447,
       "name": "Huyan Zhuo",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -19560,6 +20096,10 @@
     {
       "id": 448,
       "name": "Jade Rabbit",
+      "aliases": [
+        "Ryougi Shiki",
+        "Jade Rabbit Kaguya"
+      ],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 5,
@@ -19603,6 +20143,9 @@
     {
       "id": 449,
       "name": "Miyu Edelfelt",
+      "aliases": [
+        "Miyu Sakatsuki"
+      ],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -19644,6 +20187,7 @@
     {
       "id": 450,
       "name": "Larva/Tiamat",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -19691,6 +20235,7 @@
     {
       "id": 451,
       "name": "Jeunesse Crane",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 4,
@@ -19732,6 +20277,7 @@
     {
       "id": 452,
       "name": "Nemo/Noah",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -19775,6 +20321,7 @@
     {
       "id": 453,
       "name": "Kawakami Gensai",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -19820,6 +20367,7 @@
     {
       "id": 454,
       "name": "Tōdō Heisuke",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 4,
@@ -19859,6 +20407,7 @@
     {
       "id": 455,
       "name": "Harada Sanosuke",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -19905,6 +20454,7 @@
     {
       "id": 456,
       "name": "Kondo Isami",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -19954,6 +20504,7 @@
     {
       "id": 457,
       "name": "Elisabeth Báthory",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -19994,6 +20545,7 @@
     {
       "id": 458,
       "name": "Elisabeth of the End",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 4,
@@ -20035,6 +20587,7 @@
     {
       "id": 459,
       "name": "Solomon",
+      "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 5,
@@ -20076,6 +20629,7 @@
     {
       "id": 461,
       "name": "Lord Logres",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -20122,6 +20676,7 @@
     {
       "id": 462,
       "name": "Hanasaka-no-Okina",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -20165,6 +20720,7 @@
     {
       "id": 463,
       "name": "Hebi Nyōbō",
+      "aliases": [],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 4,
@@ -20212,6 +20768,7 @@
     {
       "id": 464,
       "name": "Flora",
+      "aliases": [],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 4,
@@ -20258,6 +20815,9 @@
     {
       "id": 465,
       "name": "Demeter",
+      "aliases": [
+        "Demeter Erinyes"
+      ],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 5,
@@ -20307,6 +20867,7 @@
     {
       "id": 466,
       "name": "Jacques de Molay",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 5,
@@ -20349,6 +20910,7 @@
     {
       "id": 467,
       "name": "François Prélati",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 5,
@@ -20393,6 +20955,7 @@
     {
       "id": 468,
       "name": "Hippolyta",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -20439,6 +21002,7 @@
     {
       "id": 469,
       "name": "John Lackland",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -20478,6 +21042,7 @@
     {
       "id": 470,
       "name": "Urðr",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 5,
@@ -20524,6 +21089,9 @@
     {
       "id": 471,
       "name": "Ascalaphus",
+      "aliases": [
+        "Ascalaphus-Acheron"
+      ],
       "className": "alterEgo",
       "classGroup": "alterEgo",
       "rarity": 5,
@@ -20570,6 +21138,7 @@
     {
       "id": 472,
       "name": "Gray Lily",
+      "aliases": [],
       "className": "saber",
       "classGroup": "saber",
       "rarity": 4,
@@ -20615,6 +21184,7 @@
     {
       "id": 473,
       "name": "Gray Lily",
+      "aliases": [],
       "className": "lancer",
       "classGroup": "lancer",
       "rarity": 4,
@@ -20658,6 +21228,11 @@
     {
       "id": 474,
       "name": "Hassan-i Sabbah",
+      "aliases": [
+        "Azrael",
+        "Sidra Azrael",
+        "Azrael the Pale"
+      ],
       "className": "assassin",
       "classGroup": "assassin",
       "rarity": 5,
@@ -20696,6 +21271,7 @@
     {
       "id": 475,
       "name": "Beni-Enma",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -20742,6 +21318,7 @@
     {
       "id": 476,
       "name": "Kingprotea",
+      "aliases": [],
       "className": "moonCancer",
       "classGroup": "moonCancer",
       "rarity": 5,
@@ -20789,6 +21366,7 @@
     {
       "id": 477,
       "name": "Biscione",
+      "aliases": [],
       "className": "caster",
       "classGroup": "caster",
       "rarity": 4,
@@ -20835,6 +21413,7 @@
     {
       "id": 478,
       "name": "Lilith",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -20887,6 +21466,7 @@
     {
       "id": 479,
       "name": "Kingprotea Alter",
+      "aliases": [],
       "className": "avenger",
       "classGroup": "avenger",
       "rarity": 5,
@@ -20937,6 +21517,7 @@
     {
       "id": 480,
       "name": "Ono-no-Komachi",
+      "aliases": [],
       "className": "archer",
       "classGroup": "archer",
       "rarity": 4,
@@ -20981,6 +21562,7 @@
     {
       "id": 481,
       "name": "Habetrot",
+      "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 4,
@@ -21032,6 +21614,7 @@
     {
       "id": 482,
       "name": "ダイダロス",
+      "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 5,
@@ -21075,6 +21658,7 @@
     {
       "id": 483,
       "name": "タマモアリア",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 5,
@@ -21119,6 +21703,7 @@
     {
       "id": 484,
       "name": "卑弥呼＆壱与",
+      "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
       "rarity": 5,
@@ -21162,6 +21747,7 @@
     {
       "id": 485,
       "name": "Saika Magoichi",
+      "aliases": [],
       "className": "rider",
       "classGroup": "rider",
       "rarity": 4,
@@ -21203,6 +21789,9 @@
     {
       "id": 486,
       "name": "松永久秀",
+      "aliases": [
+        "松永弾正"
+      ],
       "className": "berserker",
       "classGroup": "berserker",
       "rarity": 4,
@@ -21251,6 +21840,9 @@
     {
       "id": 487,
       "name": "ダイナマイト利休",
+      "aliases": [
+        "キューティ駒"
+      ],
       "className": "foreigner",
       "classGroup": "foreigner",
       "rarity": 5,

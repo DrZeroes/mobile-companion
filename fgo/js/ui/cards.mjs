@@ -25,6 +25,7 @@ export function servantCard(s, ctx) {
     s.npTarget ? h('span', { class: 'np-target', text: t(`npTargetShort.${s.npTarget}`) }) : null,
     s.obtain?.length ? h('span', { class: 'obtain', text: s.obtain.map((o) => t(`obtain.${o}`)).join(' · ') }) : null,
     h('span', { class: 'name', text: s.name }),
+    s.aliases?.length ? h('span', { class: 'alias', title: s.aliases.join(' · '), text: s.aliases.join(' · ') }) : null,
     h('div', { class: 'badges' },
       own ? h('span', { class: 'badge', text: `NP${own.npLevel}` }) : null,
       s.naAvailable ? null : h('span', { class: 'badge badge-jp', text: t('card.jpOnly') })),

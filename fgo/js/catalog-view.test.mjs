@@ -266,3 +266,9 @@ test('tri multiple : parseSorts, nextSort (clic / Maj+clic), départage par le 2
   assert.deepEqual(sortServants(list, 'level-desc,name-asc', units).map((s) => s.id), [2, 1, 3]);
   assert.deepEqual(sortServants(list, 'id-asc').map((s) => s.id), [1, 2, 3]);
 });
+test('filterServants : recherche par nom secondaire, mots dans le désordre', () => {
+  const L = [{ id: 312, name: 'Tam Lin Lancelot', aliases: ['Mélusine'], naAvailable: true }, { id: 67, name: 'Medea (Lily)', aliases: [], naAvailable: true }];
+  assert.deepEqual(filterServants(L, { query: 'melusine' }).map((s) => s.id), [312]);
+  assert.deepEqual(filterServants(L, { query: 'lily medea' }).map((s) => s.id), [67]);
+  assert.deepEqual(filterServants(L, { query: 'lancelot lily' }), []);
+});

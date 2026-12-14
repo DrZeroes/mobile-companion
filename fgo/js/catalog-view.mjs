@@ -1,5 +1,5 @@
 // fgo/js/catalog-view.mjs - facettes, libellés, filtres et tri du catalogue FGO. Pur, sans DOM.
-import { CLASS_ORDER, OBTAIN_ORDER } from '../scripts/lib/normalize.mjs';
+import { CLASS_ORDER, OBTAIN_ORDER, textMatches } from '../scripts/lib/normalize.mjs';
 import { ORIGIN_ORDER } from './origins.mjs';
 
 export const FACETS = ['classGroup', 'rarity', 'attribute', 'npCard', 'npTarget', 'gender', 'obtain', 'origin'];
@@ -58,12 +58,9 @@ export function facetOptions(list, facet) {
   return [...order.filter((v) => present.has(v)), ...extra];
 }
 
-const fold = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-
 export function matchesQuery(item, query, fields) {
-  const q = fold(query).trim();
-  if (!q) return true;
-  return fields.some((f) => fold(item[f]).includes(q));
+  if (!String(query ?? '').trim()) return true;
+  return fields.some((f) => [item[f]].flat().some((v) => textMatches(v, query)));
 }
 
 const statusOk = (id, status, owned, wanted) => {
@@ -86,7 +83,7 @@ export function filterServants(list, {
       if (vals.length && !vals.some((v) => own.includes(v))) return false;
     }
     if (!statusOk(String(s.id), status, owned, wanted)) return false;
-    return matchesQuery(s, query, ['name', 'illustrator', 'voice']);
+    return matchesQuery(s, query, ['name', 'aliases', 'illustrator', 'voice']);
   });
 }
 

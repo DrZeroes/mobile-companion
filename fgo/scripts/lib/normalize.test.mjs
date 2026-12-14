@@ -52,7 +52,7 @@ test('isCe : servantEquip avec collectionNo > 0', () => {
 test('normalizeServant : Mash (forme complète)', () => {
   const m = normalizeServant(byNo(1), naS);
   assert.deepEqual(Object.keys(m), [
-    'id', 'name', 'className', 'classGroup', 'rarity', 'attribute', 'deck', 'npCard', 'npTarget',
+    'id', 'name', 'aliases', 'className', 'classGroup', 'rarity', 'attribute', 'deck', 'npCard', 'npTarget',
     'alignments', 'gender', 'illustrator', 'voice', 'costumes', 'image', 'imageFull', 'naAvailable', 'obtain', 'releasedJP', 'svtId', 'traits',
   ]);
   assert.equal(m.id, 1);
@@ -212,4 +212,11 @@ test('buildCes : CE exclusives au NA ajoutées', async () => {
     [5, 'NA five', true, 'f5'],
     [402020, 'English Version 3rd Anniversary Celebration', true, 'fna'],
   ]);
+});
+test('aliasesOf : noms secondaires utiles, sans doublon du nom principal', async () => {
+  const { aliasesOf } = await import('./normalize.mjs');
+  const melusine = { name: 'Mélusine', battleName: 'Mélusine', ascensionAdd: { overWriteServantName: { ascension: { 0: 'Tam Lin Lancelot' }, costume: { 11: 'Tam Lin Lancelot' } } } };
+  assert.deepEqual(aliasesOf(melusine, 'Tam Lin Lancelot'), ['Mélusine']);
+  assert.deepEqual(aliasesOf({ name: 'Medea (Lily)', battleName: 'Medea Lily' }, 'Medea (Lily)'), []);
+  assert.deepEqual(aliasesOf({}, 'X'), []);
 });

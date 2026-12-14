@@ -59,7 +59,8 @@ function row(s, ctx, sortHead) {
   return h('div', { class: 'row chaldea-row' },
     h('button', { type: 'button', class: 'row-head', onclick: () => ctx.openDetail(s.id) },
       portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'),
-      h('span', { class: 'row-id' }, h('span', { class: 'row-name', text: s.name }), rowSub(s, t, ctx.state.tiers))),
+      h('span', { class: 'row-id' }, h('span', { class: 'row-name', text: s.name }),
+        s.aliases?.length ? h('span', { class: 'alias', title: s.aliases.join(' · '), text: s.aliases.join(' · ') }) : null, rowSub(s, t, ctx.state.tiers))),
     h('div', { class: 'fields compact' }, INLINE.map((f) => {
       const [min, max, step] = boundsOf(f);
       const input = numberInput(unit[f], { min, max, step, label: t(`field.${f}`) }, (v, el) => {
