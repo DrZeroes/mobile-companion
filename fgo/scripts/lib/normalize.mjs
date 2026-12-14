@@ -35,11 +35,34 @@ export function naNameMap(list) {
   return new Map((list || []).filter((x) => x.collectionNo > 0).map((x) => [x.collectionNo, x.name]));
 }
 
+// Recherche par mots : accents, casse et ponctuation ignorés, ordre libre (« medea lily » trouve « Medea (Lily) »).
+const words = (s) => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[\p{L}\p{N}\p{M}]+/gu) || [];
+export function textMatches(text, query) {
+  const hay = words(text).join(' ');
+  return words(query).every((w) => hay.includes(w));
+}
+
+// Noms secondaires d'un servant : nom d'origine, nom de combat et noms pris selon l'ascension ou le costume
+// (Tam Lin Lancelot → Mélusine). On écarte ceux que la recherche trouve déjà par le nom principal.
+export function aliasesOf(s, mainName) {
+  const over = ['overWriteServantName', 'overWriteServantBattleName']
+    .flatMap((k) => ['ascension', 'costume'].flatMap((c) => Object.values(s.ascensionAdd?.[k]?.[c] || {})));
+  const seen = new Set();
+  return [s.name, s.battleName, ...over].filter((n) => {
+    const key = words(n).join(' ');
+    if (!key || seen.has(key) || textMatches(mainName, n)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 export function normalizeServant(s, naNames, obtains = new Map(), released = new Map()) {
   const np = (s.noblePhantasms || [])[0] || {};
+  const name = naNames.get(s.collectionNo) ?? s.name;
   return {
     id: s.collectionNo,
-    name: naNames.get(s.collectionNo) ?? s.name,
+    name,
+    aliases: aliasesOf(s, name),
     className: s.className,
     classGroup: classGroup(s.className),
     rarity: s.rarity,

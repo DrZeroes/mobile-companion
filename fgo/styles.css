@@ -28,6 +28,7 @@
 .card .portrait, .card .fallback { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 10px; }
 .fallback { display: grid; place-items: center; background: var(--border); color: var(--muted); font-weight: 700; border-radius: 10px; }
 .card .name { display: block; margin-top: .35rem; font-weight: 600; font-size: .82rem; }
+.alias { display: block; font-size: .7rem; font-weight: 400; line-height: 1.25; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .card .meta { display: block; font-size: .72rem; color: var(--muted); }
 .card .badges { position: absolute; top: .4rem; right: .4rem; display: flex; flex-direction: column; gap: .2rem; align-items: flex-end; }
 .badge { font-size: .62rem; background: var(--accent); color: #fff; border-radius: 6px; padding: .05rem .35rem; }
