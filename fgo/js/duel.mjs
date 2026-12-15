@@ -75,18 +75,44 @@ export function ranking(rates, ids) {
 // Ordre mélangé mais stable, pour ne pas voir les classes à la suite.
 const shuffle = (id) => { let x = Math.imul(Number(id) + 1, 0x9E3779B1); x = Math.imul(x ^ (x >>> 15), 0x85EBCA6B); return (x ^ (x >>> 13)) >>> 0; };
 
-// Prochain duel : le servant le moins vu, contre celui de force la plus proche (parmi les moins vus), jamais deux fois
-// la même paire. null quand chacun a eu `rounds` duels.
-export function nextPair(duels, rates, ids, rounds = ROUNDS) {
+// État des duels pour une liste. jp : ids pas encore sortis sur NA ; chacun doit avoir affronté au moins BRIDGE
+// servants déjà sortis, sinon les deux groupes ne sont pas comparables entre eux.
+export const BRIDGE = 3;
+function standing(duels, rates, ids, jp) {
   const live = ids.map(String).filter((id) => !rates.get(id)?.out);
   const games = (id) => rates.get(id)?.games || 0;
-  const order = live.filter((id) => games(id) < rounds).sort((a, b) => games(a) - games(b) || shuffle(a) - shuffle(b));
+  const sorted = live.map(games).sort((a, b) => a - b);
+  const median = sorted.length ? sorted[sorted.length >> 1] : 0;
+  const cross = new Map();
+  for (const key of Object.keys(duels || {})) {
+    const [a, b] = key.split('-');
+    if (jp.has(a) !== jp.has(b)) { const id = jp.has(a) ? a : b; cross.set(id, (cross.get(id) || 0) + 1); }
+  }
+  const bridge = live.filter((id) => !jp.has(id)).length >= BRIDGE;
+  return {
+    live, games,
+    isNew: (id) => median - games(id) >= 2, // ajouté alors que les autres sont déjà classés
+    toBridge: (id) => (bridge && jp.has(id) ? Math.max(0, BRIDGE - (cross.get(id) || 0)) : 0),
+  };
+}
+
+// Prochain duel : le servant le moins vu, contre celui de force la plus proche, jamais deux fois la même paire.
+// Adversaire pris parmi les moins vus ; pour un nouveau venu, parmi les servants déjà classés (sinon les nouveaux
+// ne se battraient qu'entre eux). null quand chacun a eu `rounds` duels.
+export function nextPair(duels, rates, ids, rounds = ROUNDS, jp = new Set()) {
+  const { live, games, isNew, toBridge } = standing(duels, rates, ids, jp);
+  const force = (id) => Math.log(rates.get(id)?.p ?? 1);
+  const order = live.filter((id) => games(id) < rounds || toBridge(id)).sort((a, b) => games(a) - games(b) || shuffle(a) - shuffle(b));
   for (const a of order) {
-    const pa = Math.log(rates.get(a)?.p ?? 1);
+    const bridging = toBridge(a) > 0 && (games(a) >= rounds || isNew(a));
+    const known = bridging || isNew(a);
     let best = null;
     for (const b of live) {
-      if (b === a || duelKey(a, b) in (duels || {})) continue;
-      const cost = [Math.max(0, games(b) - games(a)), Math.abs(Math.log(rates.get(b)?.p ?? 1) - pa), shuffle(b)];
+      if (b === a || duelKey(a, b) in (duels || {}) || (bridging && jp.has(b))) continue;
+      const far = Math.abs(force(b) - force(a));
+      const cost = known
+        ? [isNew(b) ? 1 : 0, far + 0.15 * Math.max(0, games(b) - rounds), shuffle(b)] // varie les adversaires
+        : [Math.max(0, games(b) - games(a)), far, shuffle(b)];
       const d = best ? cost[0] - best.cost[0] || cost[1] - best.cost[1] || cost[2] - best.cost[2] : -1;
       if (d < 0) best = { b, cost };
     }
@@ -97,14 +123,23 @@ export function nextPair(duels, rates, ids, rounds = ROUNDS) {
 
 // Avancement : manche en cours, duels restants (environ) jusqu'à `rounds` duels par servant, et % fait
 // (les servants écartés comptent comme terminés ; 100 % seulement quand il ne reste rien).
-export function progress(rates, ids, rounds = ROUNDS) {
-  const live = ids.map(String).filter((id) => !rates.get(id)?.out);
-  const games = live.map((id) => rates.get(id)?.games || 0);
-  const left = Math.ceil(games.reduce((s, g) => s + Math.max(0, rounds - g), 0) / 2);
+// bridge : il ne reste que des duels entre servants JP et NA.
+export function progress(duels, rates, ids, rounds = ROUNDS, jp = new Set()) {
+  const { live, games, isNew, toBridge } = standing(duels, rates, ids, jp);
+  let half = 0; // duels qui en font avancer deux à la fois
+  let single = 0;
+  for (const id of live) {
+    const miss = Math.max(0, rounds - games(id));
+    if (isNew(id)) single += Math.max(miss, toBridge(id));
+    else { half += miss; single += Math.max(0, toBridge(id) - miss); }
+  }
+  const left = Math.ceil(half / 2 + single);
   const total = Math.ceil((ids.length * rounds) / 2);
+  const least = live.length ? Math.min(...live.map(games)) : rounds;
   return {
-    round: Math.min(rounds, (games.length ? Math.min(...games) : rounds) + 1),
+    round: Math.min(rounds, least + 1),
     left,
     pct: left && total ? Math.max(0, Math.floor((1 - left / total) * 100)) : 100,
+    bridge: left > 0 && least >= rounds,
   };
 }

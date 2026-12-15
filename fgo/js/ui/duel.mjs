@@ -30,6 +30,7 @@ export function renderDuel(root, ctx) {
   const scope = () => (SCOPES.includes(prefs.scope) && (prefs.scope !== 'gssr' || nextGssr.length) ? prefs.scope : SCOPES[0]);
   const inScope = (v) => scopeServants(state.servants, v, { naOnly: prefs.naOnly !== false, gssr: nextGssr });
   const ids = () => inScope(scope()).map((s) => String(s.id));
+  const jpIds = () => new Set(inScope(scope()).filter((s) => !s.naAvailable).map((s) => String(s.id)));
   const play = (winner) => {
     if (!pair) return;
     past.push(duelKey(...pair));
@@ -91,8 +92,9 @@ export function renderDuel(root, ctx) {
     const { duels } = state.collection;
     const rates = rateDuels(duels, list);
     const rounds = Math.max(ROUNDS, prefs.rounds | 0);
-    pair = forced || nextPair(duels, rates, list, rounds);
-    const { round, left, pct } = progress(rates, list, rounds);
+    const jp = jpIds();
+    pair = forced || nextPair(duels, rates, list, rounds, jp);
+    const { round, left, pct, bridge } = progress(duels, rates, list, rounds, jp);
     const change = (patch) => { Object.assign(prefs, patch, { rounds: ROUNDS }); ctx.savePrefs(); draw(); };
     const choices = SCOPES.filter((v) => v !== 'gssr' || nextGssr.length).map((v) => ({ value: v, label: t(`duel.scope.${v}`, { n: inScope(v).length }) }));
     const tools = [
@@ -126,7 +128,7 @@ export function renderDuel(root, ctx) {
           !showAll && in_.length > TOP ? h('span', { class: 'wish-more', text: `+${in_.length - TOP}` }) : null)))),
       showAll || rows.some((r) => r.list.length > TOP) ? h('button', { type: 'button', class: 'lang sim-open', text: t(showAll ? 'duel.less' : 'duel.more', { n: order.length }), onclick: () => { showAll = !showAll; draw(pair); } }) : null) : null;
     const game = pair ? [
-      h('p', { class: 'duel-head' }, h('strong', { text: t('duel.round', { a: round, b: rounds }) }), ` · ${t('duel.left', { n: left })}`),
+      h('p', { class: 'duel-head' }, h('strong', { text: bridge ? t('duel.bridge') : t('duel.round', { a: round, b: rounds }) }), ` · ${t('duel.left', { n: left })}`),
       h('div', { class: 'duel-progress' }, h('progress', { max: '100', value: String(pct), 'aria-label': t('duel.progress') }), h('b', { text: `${pct} %` })),
       h('div', { class: 'duel-pair' }, side(pair[0], () => play(pair[0])), side(pair[1], () => play(pair[1]))),
       h('div', { class: 'duel-actions' }, h('button', { type: 'button', class: 'lang', text: t('duel.none'), onclick: () => play(0) }), undoBtn),
