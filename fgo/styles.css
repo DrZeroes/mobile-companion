@@ -418,3 +418,4 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .svt-class { width: 2.3rem; height: 2.3rem; padding: .2rem; border: 1px solid var(--border); border-radius: 9px; background: var(--bg); color: var(--fg); cursor: pointer; }
 .svt-class img { width: 100%; height: 100%; object-fit: contain; }
 .svt-class[aria-pressed=true] { outline: 3px solid var(--owned); }
+.project-sum { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }

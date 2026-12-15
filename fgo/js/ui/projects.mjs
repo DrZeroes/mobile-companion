@@ -14,8 +14,25 @@ export function loadMats() {
   return matsP;
 }
 
+// Icônes du jeu : QP, braise 5★, graal.
+export const MAIN_ICONS = {
+  qp: 'https://static.atlasacademy.io/NA/Items/5.png',
+  embers: 'https://static.atlasacademy.io/NA/Faces/f_97705000.png',
+  grails: 'https://static.atlasacademy.io/NA/Items/7999.png',
+};
 export const fmt = (n) => n.toLocaleString('en-US');
 export const fmtQp = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(1).replace(/\.0$/, '')}M` : fmt(n));
+
+// QP, braises et graals : icône du jeu + quantité, en vert si l'inventaire suffit.
+function mainChips(cost, ctx) {
+  const { t } = ctx;
+  const stock = ctx.state.collection.items || {};
+  const parts = [['qp', fmtQp, fmt(cost.qp)], ['embers', fmt, t('project.embersHelp', { exp: fmt(cost.exp) })], ['grails', fmt, '']];
+  return parts.filter(([k]) => cost[k]).map(([k, f, help]) => h('span', {
+    class: `mat${(stock[k] || 0) >= cost[k] ? ' is-ok' : ''}`,
+    title: [t(`project.${k}`), help, stock[k] ? t('project.inStock', { n: f(stock[k]) }) : null].filter(Boolean).join(' · '),
+  }, h('img', { src: MAIN_ICONS[k], alt: t(`project.${k}`), loading: 'lazy' }), h('strong', { text: `${k === 'qp' ? '' : '×'}${f(cost[k])}` })));
+}
 
 function costView(cost, data, ctx) {
   const { t } = ctx;
@@ -23,15 +40,10 @@ function costView(cost, data, ctx) {
   const chip = (id, icon, n, label) => h('span', { class: `mat${(stock[id] || 0) >= n ? ' is-ok' : ''}`, title: `${label} × ${n}${stock[id] ? ` (${t('project.inStock', { n: stock[id] })})` : ''}` },
     icon ? h('img', { src: icon, alt: label, loading: 'lazy' }) : h('span', { class: 'mat-name', text: label }),
     h('strong', { text: `×${n}` }));
-  const line = [
-    [t('project.qp'), cost.qp && fmtQp(cost.qp), fmt(cost.qp)],
-    [t('project.embers'), cost.embers && fmt(cost.embers), t('project.embersHelp', { exp: fmt(cost.exp) })],
-    [t('project.grails'), cost.grails, ''],
-    [t('project.coins'), cost.coins, t('project.coinsHelp')],
-  ].filter(([, v]) => v);
+  const main = mainChips(cost, ctx);
   return h('div', { class: 'project-cost' },
-    h('p', { class: 'project-line' }, line.flatMap(([k, v, help], i) => [i ? ' · ' : null, h('span', { title: help }, `${k} : `, h('strong', { text: String(v) }))])),
-    h('div', { class: 'mats' }, itemList(data, cost.items).map((x) => chip(x.id, x.icon, x.n, x.name))));
+    cost.coins ? h('p', { class: 'project-line' }, h('span', { title: t('project.coinsHelp') }, `${t('project.coins')} : `, h('strong', { text: String(cost.coins) }))) : null,
+    h('div', { class: 'mats' }, main, itemList(data, cost.items).map((x) => chip(x.id, x.icon, x.n, x.name))));
 }
 
 // Objectifs modifiables + coût, recalculé sur place (le champ garde le focus).
@@ -101,11 +113,11 @@ export function render(root, ctx) {
   const list = Object.keys(col().projects || {}).map((id) => state.byId.get(id)).filter(Boolean);
   const grandIds = [...Object.values(col().grands || {}), ...Object.keys(col().grandIdeas || {})]
     .filter((id) => state.byId.has(id) && !col().projects?.[id]);
-  const total = h('p', { class: 'project-line' });
+  const total = h('p', { class: 'project-line project-sum' });
   const drawTotal = () => loadMats().then((data) => {
     const { list: left, sum } = projectTotals(ctx, data);
-    total.replaceChildren(h('strong', { text: `${t('project.total', { n: left.length })} : ` }),
-      [['qp', fmtQp], ['embers', fmt], ['grails', fmt]].filter(([k]) => sum[k]).map(([k, f]) => `${f(sum[k])} ${t(`project.${k}`)}`).join(' · ') || `✓ ${t('project.done')}`);
+    const chips = mainChips(sum, ctx);
+    total.replaceChildren(h('strong', { text: `${t('project.total', { n: left.length })} : ` }), ...(chips.length ? chips : [`✓ ${t('project.done')}`]));
   }, () => {}); // l'erreur est déjà affichée sur chaque projet
 
   root.append(h('section', { class: 'projects-head' },

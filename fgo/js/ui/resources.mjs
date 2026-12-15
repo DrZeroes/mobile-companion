@@ -2,7 +2,7 @@
 import { h } from './dom.mjs';
 import { itemList, commonItems, otherItems, parseAmount, resourceGroup, RESOURCE_GROUPS } from '../projects.mjs';
 import { setItem } from '../collection.mjs';
-import { loadMats, projectTotals, fmt, fmtQp } from './projects.mjs';
+import { loadMats, projectTotals, fmt, fmtQp, MAIN_ICONS } from './projects.mjs';
 
 const SHOWS = ['missing', 'needed', 'all'];
 
@@ -82,7 +82,7 @@ export function render(root, ctx) {
 
   loadMats().then((data) => {
     const { sum } = projectTotals(ctx, data);
-    const main = ['qp', 'embers', 'grails'].map((id) => ({ id, name: t(`project.${id}`), icon: null, n: sum[id] }));
+    const main = ['qp', 'embers', 'grails'].map((id) => ({ id, name: t(`project.${id}`), icon: MAIN_ICONS[id], n: sum[id] }));
     const needed = itemList(data, sum.items);
     const ids = new Set(needed.map((x) => x.id));
     const items = [...main, ...otherItems(), ...[...needed, ...commonItems(data).filter((x) => !ids.has(x.id))].sort((a, b) => a.order - b.order || a.id - b.id)];
