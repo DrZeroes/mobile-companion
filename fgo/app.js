@@ -42,6 +42,7 @@ const defaultPrefs = () => ({
   resources: { show: 'needed', folded: {} },
   banners: { interestingOnly: false, newOnly: false, tab: 'list' },
   gssr: { id: null, sort: 'score' },
+  sim: { id: null, pool: 0, target: null, sq: 300, tickets: 0 },
 });
 
 const state = {

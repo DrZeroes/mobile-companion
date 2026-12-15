@@ -360,3 +360,19 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
   .duel-panel h3 { font-size: .95rem; }
 }
 .tier-add input[type=search] { flex: 1 1 14rem; max-width: 24rem; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--fg); padding: .45rem .7rem; font: inherit; }
+/* Simulateur d'invocation */
+.sim-open { align-self: flex-start; }
+.sim-choices { display: flex; flex-wrap: wrap; gap: .6rem; }
+.sim-field { display: flex; flex-direction: column; gap: .2rem; min-width: 0; flex: 1 1 14rem; max-width: 28rem; }
+.sim-field select { width: 100%; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--fg); padding: .45rem .6rem; font: inherit; }
+.sim-warn { margin: 0; padding: .5rem .7rem; border: 1px solid #d9a520; border-radius: 10px; font-size: .85rem; }
+.rows .banner-card h3 { margin: 0; font-size: 1rem; }
+.sim-odds p { margin: .2rem 0; }
+.sim-np { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: .3rem 0; padding: 0; }
+.sim-np li { display: flex; flex-direction: column; align-items: center; min-width: 3.6rem; padding: .3rem .5rem; border: 1px solid var(--border); border-radius: 10px; font-size: .8rem; }
+.sim-card.is-svt { opacity: 1; }
+.sim-card.r4 { border-color: #b9a13a; }
+.sim-card.r5 { border-color: #e0a800; box-shadow: 0 0 0 1px #e0a800; }
+.sim-card.r5.is-svt { box-shadow: 0 0 10px 2px #e0a800; }
+.sim-card.is-target { outline: 3px solid var(--owned); }
+.sim-n { position: absolute; top: .15rem; left: .25rem; padding: 0 .25rem; border-radius: 5px; background: var(--fg); color: var(--card); font-size: .7rem; font-weight: 700; }

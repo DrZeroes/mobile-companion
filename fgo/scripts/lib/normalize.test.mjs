@@ -216,6 +216,18 @@ test('gssrList : 5★ par lot, Destiny Order et bannières normales écartés', 
   }]);
 });
 
+test('gachaRates : listes partagées, lots incomplets écartés', async () => {
+  const { gachaRates } = await import('./normalize.mjs');
+  const full = { title: 'x', probs: [{ isSvt: true, rarity: 5, weight: 1, display: true, ids: [7] }, { isSvt: false, rarity: 3, weight: 99, display: false, ids: [1, 2] }, { isSvt: true, rarity: 4, weight: 3, ids: [] }] };
+  const r = gachaRates([
+    { id: 'a', startTime: { JP: 2000 }, subSummons: [full, full] }, { id: 'b', startTime: { JP: 2000 }, subSummons: [{ title: 'y', probs: [full.probs[0]] }] },
+    { id: 'old', startTime: { JP: 10 }, subSummons: [full] }, { id: 'none', startTime: { JP: 2000 } },
+  ], 1000);
+  assert.deepEqual(r.lists, [[7], [1, 2]]);
+  assert.deepEqual(Object.keys(r.banners), ['a']);
+  assert.deepEqual(r.banners.a.pools[1], { title: 'x', groups: [[1, 5, 1, 1, 0], [0, 3, 99, 0, 1]] });
+});
+
 test('buildCes : CE exclusives au NA ajoutées', async () => {
   const { buildCes } = await import('./normalize.mjs');
   const jp = [{ type: 'servantEquip', collectionNo: 5, name: 'JP five', rarity: 3, flag: 'normal', face: 'f5' }];

@@ -26,7 +26,7 @@ export async function nextGssrServants(ctx) {
 
 const pct = (x) => `${Math.round(x * 100)} %`;
 
-export function renderGssr(root, ctx) {
+export function renderGssr(root, ctx, simulate) {
   const { t, state } = ctx;
   const prefs = state.prefs.gssr;
   const box = h('div', { class: 'rows' }, h('p', { class: 'grid-count', text: t('banners.loading') }));
@@ -50,7 +50,8 @@ export function renderGssr(root, ctx) {
         h('span', { class: 'badge', text: t('gssr.fresh', { p: pct(p.fresh) }) }),
         p.dupe ? h('span', { class: 'badge', text: t('gssr.dupe', { p: pct(p.dupe) }) }) : null,
         h('span', { class: 'banner-jp', text: t('gssr.score', { n: p.score.toLocaleString(state.lang, { maximumFractionDigits: 1 }) }) })),
-      h('div', { class: 'banner-svts' }, p.servants.map((x) => svtChip(x.id, ctx))));
+      h('div', { class: 'banner-svts' }, p.servants.map((x) => svtChip(x.id, ctx))),
+      simulate ? h('button', { type: 'button', class: 'lang sim-open', text: t('sim.open'), onclick: () => simulate(g.id, p.index) }) : null);
     const more = pools.length > TOP ? h('button', { type: 'button', class: 'more', text: t('gssr.more', { n: pools.length - TOP }) }) : null;
     more?.addEventListener('click', () => more.replaceWith(...pools.slice(TOP).map((p, i) => card(p, i + TOP))));
     const toWishlist = (view) => { state.prefs.wishlist.view = view; ctx.savePrefs(); location.hash = '#/wishlist'; };

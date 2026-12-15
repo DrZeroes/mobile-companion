@@ -2,6 +2,7 @@
 // servants mis en avant annotés (possédé, wishlist, nouveau en NA) pour repérer celles qui intéressent.
 import { h, portrait, formatDate, stars } from './dom.mjs';
 import { renderGssr } from './gssr.mjs';
+import { renderSimulator } from './simulator.mjs';
 import { upcomingBanners, upcomingEvents } from '../banners.mjs';
 
 // banners.json et roadmap.json ne sont chargés qu'à la première ouverture de l'onglet.
@@ -10,6 +11,21 @@ let cache = null;
 function loadData() {
   if (!cache) cache = Promise.all([getJson('data/banners.json'), getJson('data/roadmap.json')]);
   return cache;
+}
+// Bannières à venir pour le simulateur (liste vide si données absentes).
+async function upcoming(ctx) {
+  const { state } = ctx;
+  const [bj, roadmap] = await loadData();
+  const lag = Number.isFinite(roadmap?.lagDays) ? roadmap.lagDays : state.meta.naLagDays;
+  return upcomingBanners(bj?.banners || [], lag, new Date().toISOString(), state.collection, state.byId, roadmap?.events || []);
+}
+// Ouvre le simulateur sur une bannière (« b:id ») ou un lot de GSSR (« g:id »).
+export function openSimulator(ctx, id, pool = 0) {
+  ctx.state.prefs.banners.tab = 'sim';
+  Object.assign(ctx.state.prefs.sim, { id, pool, target: null });
+  ctx.savePrefs();
+  ctx.rerender();
+  window.scrollTo(0, 0);
 }
 const FOLD_KEY = 'fgo-roadmap-open';
 const readOpen = () => { try { return localStorage.getItem(FOLD_KEY) === '1'; } catch { return false; } };
@@ -57,12 +73,13 @@ function servantChip(x, ctx) {
 export function render(root, ctx) {
   const { t, state } = ctx;
   const prefs = state.prefs.banners;
-  const tab = prefs.tab === 'gssr' ? 'gssr' : 'list';
-  root.append(h('section', { class: 'controls' }, h('div', { class: 'segmented', role: 'group' }, ['list', 'gssr'].map((v) => h('button', {
+  const tab = ['gssr', 'sim'].includes(prefs.tab) ? prefs.tab : 'list';
+  root.append(h('section', { class: 'controls' }, h('div', { class: 'segmented', role: 'group' }, ['list', 'gssr', 'sim'].map((v) => h('button', {
     type: 'button', class: 'seg-btn', 'aria-pressed': String(tab === v), text: t(`banners.tab.${v}`),
     onclick: () => { prefs.tab = v; ctx.savePrefs(); ctx.rerender(); },
   })))));
-  if (tab === 'gssr') { renderGssr(root, ctx); return; }
+  if (tab === 'gssr') { renderGssr(root, ctx, (id, pool) => openSimulator(ctx, `g:${id}`, pool)); return; }
+  if (tab === 'sim') { renderSimulator(root, ctx, upcoming(ctx)); return; }
   const lag = state.meta.naLagDays;
   const intro = h('p', { class: 'about', text: t('banners.intro', { days: lag ?? '—', months: Number.isFinite(lag) ? Math.round(lag / 30.4) : '—' }) });
   const roadmapSlot = h('div');
@@ -111,6 +128,7 @@ export function render(root, ctx) {
         ` — ${t('banners.wikiEta', { month: formatDate(`${b.event.eta}-01`, state.lang, { month: 'long', year: 'numeric' }) })}`) : null,
       bannerImage(b),
       b.name ? h('p', { class: 'banner-name', lang: 'ja', text: b.name }) : null,
-      h('div', { class: 'banner-svts' }, b.servants.map((x) => servantChip(x, ctx))))));
+      h('div', { class: 'banner-svts' }, b.servants.map((x) => servantChip(x, ctx))),
+      b.servants.some((x) => x.s.rarity === 5) ? h('button', { type: 'button', class: 'lang sim-open', text: t('sim.open'), onclick: () => openSimulator(ctx, `b:${b.id}`) }) : null)));
   });
 }

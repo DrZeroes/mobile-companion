@@ -7,7 +7,7 @@ import { fetchExport } from './lib/atlas.mjs';
 import { fetchRoadmap, WIKI } from './lib/fandom.mjs';
 import { ceDetails, svtIdMap, eventAnchors, shopAnchors, dataTimes, releaseDates, mergeMin } from './lib/ce-details.mjs';
 import { fetchTierlists, mergeRanks, APPMEDIA_URL, GAMEPRESS_URL } from './lib/tierlists.mjs';
-import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, gssrList, statsMap, materialsData } from './lib/normalize.mjs';
+import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, gssrList, gachaRates, statsMap, materialsData } from './lib/normalize.mjs';
 
 export const EXPORTS = {
   servantsJP: 'JP/nice_servant_lore_lang_en.json',
@@ -203,6 +203,8 @@ export async function run({
     const since = Math.floor(Date.parse(generatedAt) / 1000) - BANNER_WINDOW_DAYS * 86400;
     const gssr = gssrList(summons, since);
     if (gssr.length) await writeFile(new URL('gssr.json', outDir), `${JSON.stringify({ generatedAt, source: SUMMONS_URL, count: gssr.length, gssr })}\n`, 'utf8');
+    const rates = gachaRates(summons, since);
+    if (Object.keys(rates.banners).length) await writeFile(new URL('gacha-rates.json', outDir), `${JSON.stringify({ generatedAt, source: SUMMONS_URL, ...rates })}\n`, 'utf8');
     const banners = bannerList(summons, since);
     await writeFile(new URL('banners.json', outDir), `${JSON.stringify({ generatedAt, source: SUMMONS_URL, count: banners.length, banners }, null, 2)}\n`, 'utf8');
   }
