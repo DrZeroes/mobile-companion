@@ -246,10 +246,11 @@ export function misplacedCeLevels(col, min) {
     return copies >= min && (level === null || (copies >= 6 && copies > level));
   });
 }
-// Les déplace dans le niveau (borné au max de la CE), exemplaires remis à 1. Les exemplaires plafonnaient à 99 : 99 = 100 saisi.
-export function moveCopiesToLevel(col, min, lvMaxOf = () => CE_MAX_LEVEL) {
+// Déplace les CE choisies dans le niveau (borné au max de la CE), exemplaires remis à 1. Les exemplaires plafonnaient à 99 : 99 = 100 saisi.
+export function moveCopiesToLevel(col, ids, lvMaxOf = () => CE_MAX_LEVEL) {
   const ces = { ...col.ces };
-  for (const id of misplacedCeLevels(col, min)) {
+  for (const id of ids) {
+    if (!ces[id]) continue;
     const n = ces[id].copies === 99 ? CE_MAX_LEVEL : ces[id].copies;
     ces[id] = normCe({ ...ces[id], level: Math.min(n, lvMaxOf(id) || CE_MAX_LEVEL), copies: 1 });
   }
