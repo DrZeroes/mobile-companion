@@ -272,3 +272,8 @@ test('filterServants : recherche par nom secondaire, mots dans le désordre', ()
   assert.deepEqual(filterServants(L, { query: 'lily medea' }).map((s) => s.id), [67]);
   assert.deepEqual(filterServants(L, { query: 'lancelot lily' }), []);
 });
+test('GRAND_SLOTS : chaque classe dans une seule case, Extra I / Extra II', async () => {
+  const { GRAND_SLOTS, extraSlotOf } = await import('./catalog-view.mjs');
+  assert.deepEqual(GRAND_SLOTS.flatMap((g) => g.classes).sort(), [...ORDERS.classGroup].sort());
+  assert.deepEqual(['ruler', 'shielder', 'beast', 'saber'].map(extraSlotOf), ['extra1', 'extra1', 'extra2', null]);
+});

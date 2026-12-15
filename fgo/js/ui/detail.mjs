@@ -3,7 +3,7 @@ import { h, portrait, selectEl, fieldInput, quickFill, boundsOf, stars, formatDa
 import {
   FATEGC_FIELDS, addServant, removeServant, setServantField, setGoal,
   setWanted, setWantedPriority, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel, isGrand, setGrand, isGrandIdea, setGrandIdea } from '../collection.mjs';
-import { costumeOptions, naRelease, traitLabel } from '../catalog-view.mjs';
+import { extraSlotOf, costumeOptions, naRelease, traitLabel } from '../catalog-view.mjs';
 import { servantCard } from './cards.mjs';
 
 let currentId = null;
@@ -119,6 +119,8 @@ function draw(ctx) {
 
   // Grand de la classe (un seul, possédé) ; sinon « envisagé » (autant qu'on veut, possédé ou non).
   const cls = t(`classGroup.${s.classGroup}`);
+  const extra = extraSlotOf(s.classGroup);
+  const cat = extra ? ` · ${t(`grand.${extra}`)}` : '';
   const grand = isGrand(col(), id, s.classGroup);
   if (own) {
     const holder = grand ? null : ctx.state.byId.get(col().grands?.[s.classGroup]);
@@ -132,13 +134,13 @@ function draw(ctx) {
           redraw(setGrand(col(), id, s.classGroup, e.target.checked));
         },
       }),
-      h('span', { text: `👑 ${t('grand.title', { cls })}` }),
+      h('span', { text: `👑 ${t('grand.title', { cls })}${cat}` }),
       holder ? ' ' : null, holder ? h('small', { class: 'grand-holder', text: t('grand.replaces', { name: holder.name }) }) : null));
   }
   if (!grand) {
     parts.push(' ', h('label', { class: 'toggle toggle-idea' },
       h('input', { type: 'checkbox', checked: isGrandIdea(col(), id), onchange: (e) => redraw(setGrandIdea(col(), id, e.target.checked)) }),
-      h('span', { text: `🤔 ${t('grand.idea', { cls })}` })));
+      h('span', { text: `🤔 ${t('grand.idea', { cls })}${cat}` })));
   }
 
   if (own) {

@@ -25,6 +25,15 @@ export const CHALDEA_SORTS = [...SORTS, 'date', 'tierAm', 'tierGp']; // + date d
 export const TIER_ORDER = ['SSS', 'SS', 'EX', 'EX-', 'S', 'A+', 'A', 'B+', 'B', 'C+', 'C', 'D+', 'D', 'E'];
 export const tierValue = (rank) => { const i = TIER_ORDER.indexOf(rank); return i < 0 ? null : i; };
 
+// Cases du bandeau « Mes Grands » : 7 classes de base + les deux catégories Extra du jeu.
+// Simple regroupement d'affichage : la classe du servant ne change pas, et le Grand reste un par classe.
+export const GRAND_SLOTS = [
+  ...['saber', 'archer', 'lancer', 'rider', 'caster', 'assassin', 'berserker'].map((c) => ({ key: c, classes: [c] })),
+  { key: 'extra1', classes: ['ruler', 'avenger', 'moonCancer', 'shielder'] },
+  { key: 'extra2', classes: ['alterEgo', 'foreigner', 'pretender', 'beast'] },
+];
+export const extraSlotOf = (classGroup) => GRAND_SLOTS.find((g) => g.classes.length > 1 && g.classes.includes(classGroup))?.key ?? null;
+
 export const labelKey = (facet, value) => `${facet}.${value}`;
 
 // Facettes affichées en boutons (sélection multiple) ; les autres restent en listes déroulantes.

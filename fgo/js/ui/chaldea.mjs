@@ -1,7 +1,7 @@
 // fgo/js/ui/chaldea.mjs - onglet Ma Chaldéa : servants possédés, édition rapide en ligne.
 import { h, portrait, numberInput, boundsOf, quickFill, stars, tierBadges } from './dom.mjs';
 import { filterBar } from './filters.mjs';
-import { ORDERS, filterServants, sortServants, nextSort, sortRank, CHALDEA_SORTS, classIconUrl, unitStats, filterFou, tierValue } from '../catalog-view.mjs';
+import { GRAND_SLOTS, filterServants, sortServants, nextSort, sortRank, CHALDEA_SORTS, classIconUrl, unitStats, filterFou, tierValue } from '../catalog-view.mjs';
 
 // Courbes ATK / PV (data/servant-stats.json, ~600 Ko), chargées à la première ouverture de l'onglet.
 let growthP = null;
@@ -21,35 +21,35 @@ function dateInput(value, label, onChange) {
   return i;
 }
 
-// « Mes Grands » : une case par classe de base, puis les classes Extra concernées ; les envisagés en petit dessous.
-const BASE_CLASSES = ['saber', 'archer', 'lancer', 'rider', 'caster', 'assassin', 'berserker'];
+// « Mes Grands » : une case par classe de base + Extra I et Extra II (un Grand par classe dedans) ; les envisagés en petit dessous.
 function grandStrip(ctx) {
   const { t } = ctx;
   const { grands = {}, grandIdeas = {} } = ctx.state.collection;
   const ideas = Object.keys(grandIdeas).map((id) => ctx.state.byId.get(id)).filter((s) => s && grands[s.classGroup] !== String(s.id));
-  const ideasOf = (c) => ideas.filter((s) => s.classGroup === c);
-  const classes = ORDERS.classGroup.filter((c) => BASE_CLASSES.includes(c) || grands[c] || ideasOf(c).length);
+  const clsOf = (s) => t(`classGroup.${s.classGroup}`);
+  const main = (s) => h('button', { type: 'button', class: 'grand-main', title: `${t('grand.title', { cls: clsOf(s) })} : ${s.name}`, onclick: () => ctx.openDetail(s.id) },
+    portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'), h('strong', { text: clsOf(s) }), h('span', { class: 'grand-name', text: s.name }));
+  const idea = (s) => {
+    const own = !!ctx.state.collection.servants[s.id];
+    const label = `${s.name} · ${clsOf(s)}${own ? '' : ` (${t('grand.notOwned')})`}`;
+    return h('button', { type: 'button', class: `grand-idea${own ? '' : ' not-owned'}`, title: label, 'aria-label': label, onclick: () => ctx.openDetail(s.id) },
+      portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'));
+  };
   return h('section', { class: 'grands' },
     h('h3', { text: `👑 ${t('grand.mine')}` }),
     Object.keys(grands).length || ideas.length ? null : h('p', { class: 'grid-count', text: t('grand.hint') }),
-    h('div', { class: 'grand-slots' }, classes.map((c) => {
-      const cls = t(`classGroup.${c}`);
-      const s = ctx.state.byId.get(grands[c]);
-      const icon = classIconUrl(c);
-      const list = ideasOf(c);
-      return h('div', { class: `grand-slot${s ? ' is-set' : ''}` },
-        s
-          ? h('button', { type: 'button', class: 'grand-main', title: `${t('grand.title', { cls })} : ${s.name}`, onclick: () => ctx.openDetail(s.id) },
-            portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'), h('strong', { text: cls }), h('span', { class: 'grand-name', text: s.name }))
-          : h('div', { class: 'grand-main', title: t('grand.title', { cls }) },
-            icon ? h('img', { class: 'grand-empty', src: icon, alt: '', loading: 'lazy' }) : null, h('strong', { text: cls }), h('span', { class: 'grand-name', text: '—' })),
-        list.length ? h('div', { class: 'grand-ideas' }, h('span', { class: 'grand-plan', text: t('grand.ideas') }),
-          ...list.map((x) => {
-            const own = !!ctx.state.collection.servants[x.id];
-            const label = own ? x.name : `${x.name} (${t('grand.notOwned')})`;
-            return h('button', { type: 'button', class: `grand-idea${own ? '' : ' not-owned'}`, title: label, 'aria-label': label, onclick: () => ctx.openDetail(x.id) },
-              portrait(x.image, x.name, x.name.slice(0, 2), 'thumb'));
-          })) : null);
+    h('div', { class: 'grand-slots' }, GRAND_SLOTS.map(({ key, classes }) => {
+      const extra = classes.length > 1;
+      const set = classes.map((c) => ctx.state.byId.get(grands[c])).filter(Boolean);
+      const list = ideas.filter((s) => classes.includes(s.classGroup));
+      const name = t(extra ? `grand.${key}` : `classGroup.${key}`);
+      const names = classes.map((c) => t(`classGroup.${c}`)).join(' / ');
+      return h('div', { class: `grand-slot${set.length ? ' is-set' : ''}${extra ? ' is-extra' : ''}` },
+        extra ? h('div', { class: 'grand-cat', title: names }, h('strong', { text: name }), h('span', { class: 'grand-classes', text: names })) : null,
+        h('div', { class: 'grand-row' }, set.length ? set.map(main) : h('div', { class: 'grand-main' },
+          h('span', { class: 'grand-icons' }, classes.map((c) => h('img', { class: 'grand-empty', src: classIconUrl(c), alt: '', title: t(`classGroup.${c}`), loading: 'lazy' }))),
+          extra ? null : h('strong', { text: name }), h('span', { class: 'grand-name', text: '—' }))),
+        list.length ? h('div', { class: 'grand-ideas' }, h('span', { class: 'grand-plan', text: t('grand.ideas') }), list.map(idea)) : null);
     })));
 }
 
