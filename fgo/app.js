@@ -38,10 +38,11 @@ const defaultPrefs = () => ({
   catalogue: listPrefs(),
   chaldea: listPrefs('owned'),
   ces: { query: '', rarity: null, ceType: null, status: 'all', naOnly: true, effects: [], obtain: null, effectsOpen: false },
-  wishlist: { missingOnly: false, view: 'tiers', withOwned: false, skipped: {} },
+  wishlist: { missingOnly: false, view: 'tiers', withOwned: false },
   resources: { show: 'needed', folded: {} },
   banners: { interestingOnly: false, newOnly: false, tab: 'list' },
   gssr: { id: null, sort: 'score' },
+  duel: { scope: 'all', rounds: 7 },
   sim: { id: null, pool: 0, target: null, sq: 300, tickets: 0 },
 });
 

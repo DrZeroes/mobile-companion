@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { upcomingGssr, rankPools, poolName, gssrKind } from './gssr.mjs';
-import { rankedIds, newDuel, nextDuel, isDone, opponentIndex, maxRounds, placeAt } from './duel.mjs';
-import { emptyCollection, migrateFgoCollection, setWantedTier } from './collection.mjs';
+import { setDuel, undoDuel, duelKey, rateDuels, duelPoints, ranking, nextPair, progress, rankOf, ROUNDS } from './duel.mjs';
+import { emptyCollection, migrateFgoCollection } from './collection.mjs';
 
 test('upcomingGssr : décalage NA, passés retirés, triés', () => {
   const g = [
@@ -42,25 +42,55 @@ test('poolName : titres JP traduits, inconnus gardés', () => {
   assert.equal(poolName('謎', 'fr'), '謎');
 });
 
-test('duels : insertion par comparaisons, palier repris, ordre gardé à la lecture', () => {
+test('rankPools : selon les duels, sans tenir compte de la wishlist', () => {
+  const col = { servants: { 3: {} }, wanted: { 1: { priority: 'high' } }, duels: { '1-2': 2, '2-3': 2, '1-4': 4, '5-6': 0 } };
+  const r = rankPools([{ title: 'un', servants: [1] }, { title: 'deux', servants: [2] }, { title: 'écartés', servants: [5, 6] }, { title: 'inconnu', servants: [9] }], col, 'duel');
+  assert.deepEqual(r.map((p) => p.title), ['deux', 'inconnu', 'un', 'écartés']);
+  assert.deepEqual([r[1].score, r[3].score], [5, 0]);
+});
+
+test('duels : enregistrement, annulation, lecture nettoyée', () => {
+  let c = setDuel(emptyCollection(), 30, 4, 30);
+  assert.deepEqual(c.duels, { '4-30': 30 });
+  c = setDuel(c, 4, 5, 0);
+  assert.deepEqual(undoDuel(c, duelKey(5, 4)).duels, { '4-30': 30 });
+  const back = migrateFgoCollection(JSON.parse(JSON.stringify({ ...c, duels: { ...c.duels, '9-2': 9, x: 1, '1-2': 7 } })));
+  assert.deepEqual(back.duels, { '4-30': 30, '4-5': 0 });
+  const r = rateDuels(c.duels, [30, 4, 5, 6]);
+  assert.deepEqual([r.get('5').out, r.get('30').out, duelPoints(r.get('6')) === 5 || duelPoints(r.get('6')) > 4.5], [true, false, true]);
+});
+
+test('duels : un tournoi complet retrouve les préférences, sans paire répétée', () => {
+  const ids = Array.from({ length: 60 }, (_, i) => i + 1); // préférence réelle : petit numéro
   let c = emptyCollection();
-  for (const [id, tier] of [[10, 'high'], [20, 'a'], [30, 'b']]) c = setWantedTier(c, id, tier);
-  // Le servant 25 est préféré à 30 mais pas à 20 ni à 10.
-  const better = (opp) => 25 < Number(opp);
-  const ranked = rankedIds(c.wanted);
-  let d = newDuel(ranked);
-  assert.equal(maxRounds(d), 2);
-  let played = 0;
-  while (!isDone(d)) { d = nextDuel(d, better(ranked[opponentIndex(d)])); played += 1; }
-  assert.ok(played <= 2);
-  c = placeAt(c, 25, d.lo, ranked);
-  assert.deepEqual(rankedIds(c.wanted), ['10', '20', '25', '30']);
-  assert.equal(c.wanted['25'].priority, 'b');
-  c = placeAt(c, 99, 4, rankedIds(c.wanted)); // tout en bas : palier du dernier
-  c = placeAt(c, 5, 0, rankedIds(c.wanted)); // tout en haut : S
-  assert.equal(c.wanted['5'].priority, 'high');
-  const back = migrateFgoCollection(JSON.parse(JSON.stringify(c)));
-  assert.deepEqual(rankedIds(back.wanted), ['5', '10', '20', '25', '30', '99']);
-  assert.equal('order' in setWantedTier(back, 25, 'a').wanted['25'], false, 'changé de palier à la main : en fin de palier');
-  assert.equal(placeAt(emptyCollection(), 1, 0, []).wanted['1'], undefined);
+  let n = 0;
+  for (;;) {
+    const rates = rateDuels(c.duels, ids);
+    const pair = nextPair(c.duels, rates, ids);
+    if (!pair) break;
+    assert.equal(duelKey(...pair) in c.duels, false);
+    c = setDuel(c, ...pair, Math.min(...pair.map(Number)));
+    n += 1;
+    assert.ok(n < 300);
+  }
+  assert.equal(n, (60 * ROUNDS) / 2);
+  const rates = rateDuels(c.duels, ids);
+  assert.equal(progress(rates, ids).left, 0);
+  const order = ranking(rates, ids).map(Number);
+  assert.equal(order.length, 60);
+  const gap = order.reduce((s, id, i) => s + Math.abs(id - 1 - i), 0) / 60;
+  assert.ok(gap < 5, `écart moyen de ${gap} places`);
+  assert.ok(order.indexOf(1) < 4 && order.indexOf(60) > 55);
+  assert.deepEqual([rankOf(10), rankOf(6.3), rankOf(5), rankOf(3.7), rankOf(0)], ['S', 'A', 'B', 'C', 'D']);
+  const tiers = new Set(order.map((id) => rankOf(duelPoints(rates.get(String(id))))));
+  assert.equal(tiers.size, 5, 'tous les rangs sont utilisés');
+  assert.deepEqual(c.wanted, {}, 'wishlist intacte');
+});
+
+test('duels : « aucun des deux » écarte les servants de la suite', () => {
+  const ids = [1, 2, 3, 4];
+  const c = setDuel(emptyCollection(), 1, 2, 0);
+  const rates = rateDuels(c.duels, ids);
+  assert.deepEqual(nextPair(c.duels, rates, ids).sort(), ['3', '4']);
+  assert.deepEqual(progress(rates, ids, 1), { round: 1, left: 1 });
 });

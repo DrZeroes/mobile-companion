@@ -1,6 +1,6 @@
 // fgo/js/gssr.mjs - GSSR (福袋) : lots estimés pour le NA et classement selon la collection et la wishlist par paliers.
 import { addDays } from './banners.mjs';
-import { rankedIds } from './duel.mjs';
+import { rankedIds, rateDuels, duelPoints } from './duel.mjs';
 
 // Points d'un servant tiré. « normal » = dans la wishlist mais pas encore classé.
 export const TIER_POINTS = { high: 10, a: 6, b: 3, c: 1, normal: 3 };
@@ -23,15 +23,16 @@ export function upcomingGssr(list, lagDays, todayIso) {
 }
 
 // Chaque 5★ d'un lot a la même chance : les parts sont des moyennes simples.
-// score = points moyens du 5★ garanti ; sort : 'score' (wishlist) ou 'fresh' (nouveaux d'abord).
+// score = points moyens du 5★ garanti ; sort : 'score' (wishlist), 'duel' (classement des duels) ou 'fresh' (nouveaux d'abord).
 // À égalité, le lot qui contient le servant le mieux classé (duels) passe devant.
 export function rankPools(pools, col, sort = 'score') {
   const place = new Map(rankedIds(col.wanted).map((id, i) => [id, i]));
+  const rates = sort === 'duel' ? rateDuels(col.duels) : null;
   const rows = (pools || []).filter((p) => p.servants.length).map((p, index) => {
     const servants = p.servants.map((id) => {
       const own = col.servants[String(id)];
       const tier = col.wanted[String(id)]?.priority ?? null;
-      const points = tier ? (TIER_POINTS[tier] ?? TIER_POINTS.normal) : own ? 0 : NEW_POINTS;
+      const points = rates ? duelPoints(rates.get(String(id))) : tier ? (TIER_POINTS[tier] ?? TIER_POINTS.normal) : own ? 0 : NEW_POINTS;
       return { id, owned: !!own, tier, points, place: place.get(String(id)) ?? 9999 };
     }).sort((a, b) => b.points - a.points || a.place - b.place);
     const n = servants.length;

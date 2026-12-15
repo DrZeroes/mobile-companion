@@ -29,7 +29,7 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
 const key = (id) => String(id);
 
 export function emptyCollection(today = todayIso()) {
-  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, fategc: null };
+  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, fategc: null };
 }
 
 export function clampField(field, value) {
@@ -131,6 +131,15 @@ function normIdeas(ideas) {
   return Object.fromEntries(Object.keys(o).filter((id) => o[id] && /^[1-9]\d*$/.test(id)).map((id) => [id, true]));
 }
 
+// Résultats des duels : { 'a-b': a, b ou 0 }, a < b.
+function normDuels(duels) {
+  const o = duels && typeof duels === 'object' && !Array.isArray(duels) ? duels : {};
+  return Object.fromEntries(Object.entries(o).filter(([k, v]) => {
+    const m = /^([1-9]\d*)-([1-9]\d*)$/.exec(k);
+    return m && Number(m[1]) < Number(m[2]) && [0, Number(m[1]), Number(m[2])].includes(v);
+  }));
+}
+
 export function migrateFgoCollection(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
   const servants = mapValues(r.servants, normServant);
@@ -144,6 +153,7 @@ export function migrateFgoCollection(raw) {
     grandIdeas: normIdeas(r.grandIdeas),
     projects: mapValues(r.projects, normProject),
     items: normItems(r.items),
+    duels: normDuels(r.duels),
     fategc: r.fategc && typeof r.fategc === 'object' ? r.fategc : null,
   };
 }

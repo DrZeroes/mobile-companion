@@ -60,11 +60,11 @@ export function renderGssr(root, ctx, simulate) {
       h('p', { class: 'gssr-intro' }, h('strong', { text: `≈ ${formatDate(g.naStart, state.lang)} → ${formatDate(g.naEnd, state.lang)}` }), ` · ${t('gssr.pools', { n: pools.length })}`),
       h('p', { class: 'banner-name', text: t('gssr.intro') }),
       h('div', { class: 'gssr-tools' },
-        seg([['score', t('gssr.byWish')], ['fresh', t('gssr.byNew')]], prefs.sort, (v) => { prefs.sort = v; }, t('gssr.sort')),
+        seg([['score', t('gssr.byWish')], ['duel', t('gssr.byDuel')], ['fresh', t('gssr.byNew')]], prefs.sort, (v) => { prefs.sort = v; }, t('gssr.sort')),
         h('button', { type: 'button', class: 'lang', text: unranked ? t('gssr.rankN', { n: unranked }) : t('gssr.rank'), onclick: () => toWishlist('tiers') }),
         h('button', { type: 'button', class: 'lang', text: t('gssr.duel'), onclick: () => toWishlist('duel') })),
       ...pools.slice(0, TOP).map(card), more,
-      h('p', { class: 'banner-name', text: t('gssr.points') }),
+      h('p', { class: 'banner-name', text: t(prefs.sort === 'duel' ? 'gssr.duelPoints' : 'gssr.points') }),
     ].filter(Boolean));
   }).catch((err) => { console.error(err); none(); });
 }
