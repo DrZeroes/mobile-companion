@@ -79,7 +79,7 @@ const NICKNAMES = {
 };
 // Textes où chercher un servant par son nom ; « Artoria » marche aussi pour « Altria ».
 export function searchNames(s) {
-  const names = [s.name, ...(s.aliases || []), NICKNAMES[s.id]].filter(Boolean);
+  const names = [s.name, s.nameJP, ...(s.aliases || []), NICKNAMES[s.id]].filter(Boolean);
   return [...names, ...names.filter((n) => n.includes('Altria')).map((n) => n.replaceAll('Altria', 'Artoria'))];
 }
 export const matchesServant = (s, query) => !String(query ?? '').trim() || searchNames(s).some((v) => textMatches(v, query));
@@ -218,7 +218,7 @@ export function filterCes(list, {
     if (need.length && !need.every((e) => (c.effects || []).includes(e))) return false;
     if (/^\d+$/.test(q)) return String(c.id) === q && statusOk(String(c.id), status, owned, new Set());
     if (!statusOk(String(c.id), status, owned, new Set())) return false;
-    return matchesQuery(c, query, ['name', 'drop']);
+    return matchesQuery(c, query, ['name', 'nameJP', 'drop']);
   });
 }
 

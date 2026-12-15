@@ -7,14 +7,17 @@ import { jpReleaseText, naReleaseText } from './release.mjs';
 import { extraSlotOf, costumeOptions, traitLabel } from '../catalog-view.mjs';
 import { servantCard } from './cards.mjs';
 import { projectBox } from './projects.mjs';
+import { kitBlock } from './svt-kit.mjs';
 
 let currentId = null;
 let dirty = false;
+let wide = false; // « Plus de détails » : fiche agrandie avec compétences et NP
 let touched = new Set(); // cartes à redessiner à la fermeture (fiches ouvertes + ancien Grand remplacé)
 
 export function openDetail(id, ctx) {
   currentId = String(id);
   dirty = false;
+  wide = false;
   touched = new Set([currentId]);
   draw(ctx);
   document.getElementById('detail').hidden = false;
@@ -27,6 +30,8 @@ export function refreshDetail(ctx, id) {
 
 export function closeDetail(ctx) {
   const id = currentId;
+  wide = false;
+  document.getElementById('detail').classList.remove('wide');
   document.getElementById('detail').hidden = true;
   currentId = null;
   if (!dirty) return;
@@ -84,11 +89,17 @@ function draw(ctx) {
   };
   const deckLabel = (c) => (c ? t(`npCard.${c}`) : '?');
 
+  const moreBtn = h('button', {
+    type: 'button', class: 'kit-toggle', 'aria-expanded': String(wide), text: t(wide ? 'kit.less' : 'kit.more'),
+    onclick: () => { wide = !wide; draw(ctx); document.getElementById('detail-body').querySelector('.kit-toggle')?.focus({ preventScroll: true }); },
+  });
   const parts = [
     h('h2', { text: s.name }),
     h('p', { class: 'sub', text: `#${s.id}${s.naAvailable ? '' : ` · ${t('card.jpOnly')}`}` }),
     portrait(s.imageFull || s.image, s.name, s.name.slice(0, 2), 'big'),
+    moreBtn,
     h('dl', { class: 'info' },
+      ...(s.nameJP ? [h('dt', { text: t('detail.nameJp') }), h('dd', { text: `${s.nameJP} · ${t('detail.nameProvisional')}` })] : []),
       ...(s.aliases?.length ? [h('dt', { text: t('detail.aliases') }), h('dd', { text: s.aliases.join(' · ') })] : []),
       h('dt', { text: t('detail.number') }), h('dd', { text: `#${s.id}` }),
       h('dt', { text: t('detail.svtId') }), h('dd', { text: s.svtId != null ? String(s.svtId) : '—' }),
@@ -234,6 +245,11 @@ function draw(ctx) {
         textInput('text', want.note, (v) => save(setWantedNote(col(), id, v)))),
     );
   }
-  body.replaceChildren(...parts);
+  // Téléphone : nom, image, bouton, compétences, puis le reste. PC : compétences dans une colonne à droite.
+  const cut = parts.indexOf(moreBtn) + 1;
+  document.getElementById('detail').classList.toggle('wide', wide);
+  body.replaceChildren(...(wide
+    ? [h('div', { class: 'detail-top' }, parts.slice(0, cut)), kitBlock(s, ctx), h('div', { class: 'detail-rest' }, parts.slice(cut))]
+    : parts));
 }
 
