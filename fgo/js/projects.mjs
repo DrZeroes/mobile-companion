@@ -58,6 +58,17 @@ export function sumCosts(costs) {
   return out;
 }
 
+// Saisie d'une quantité : « 120M », « 1,5M », « 300k », « 1 200 000 » → nombre (0 si vide ou illisible).
+export function parseAmount(text) {
+  const m = String(text ?? '').trim().replace(/[\s\u00a0\u202f]/g, '').match(/^(\d[\d.,]*)([kmg])?$/i);
+  if (!m) return 0;
+  const n = m[2] ? Number(m[1].replace(',', '.')) : Number(m[1].replace(/[.,]/g, ''));
+  return Number.isFinite(n) ? Math.round(n * ({ k: 1e3, m: 1e6, g: 1e9 }[m[2]?.toLowerCase()] ?? 1)) : 0;
+}
+
+// Tout l'inventaire : objets communs à plusieurs servants (sans les objets d'ascension des événements).
+export const commonItems = (data) => itemList(data, Object.fromEntries(Object.keys(data.items).map((id) => [id, 0]))).filter((x) => x.order < 2e5);
+
 // { id: quantité } → [{ id, name, icon, n }] dans l'ordre du jeu (bronze, argent, or, pièces…).
 export function itemList(data, items) {
   return Object.entries(items)
