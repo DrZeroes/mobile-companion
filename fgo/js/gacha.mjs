@@ -36,11 +36,14 @@ export function pullOne(groups, rng, keep = () => true) {
   return { svt: g.svt, r: g.r, pu: g.pu, id: g.ids[Math.floor(rng() * g.ids.length)] };
 }
 
-// Tirage de 11 : au moins une carte 4★+ et au moins un servant. Si l'un manque, une carte 3★ est remplacée.
+// Tirage de 11 : au moins une carte 4★+ et au moins un servant. Si l'un manque, une carte 3★ est remplacée
+// par une CE 4★ ou un servant 3★ : les taux des servants 4★ et 5★ ne sont donc pas gonflés par ces garanties.
 export function pullEleven(groups, rng) {
   const out = Array.from({ length: 11 }, () => pullOne(groups, rng));
-  if (!out.some((x) => x.r >= 4)) out[10] = pullOne(groups, rng, (g) => g.r >= 4);
-  if (!out.some((x) => x.svt)) out[out.findIndex((x) => x.r < 4)] = pullOne(groups, rng, (g) => g.svt);
+  const first = (...tests) => tests.reduce((x, keep) => x || pullOne(groups, rng, keep), null);
+  if (!out.some((x) => x.r >= 4)) out[10] = first((g) => !g.svt && g.r === 4, (g) => g.r === 4, (g) => g.r >= 4) || out[10];
+  const i = out.findIndex((x) => x.r < 4);
+  if (i >= 0 && !out.some((x) => x.svt)) out[i] = first((g) => g.svt && g.r === 3, (g) => g.svt) || out[i];
   return out;
 }
 
