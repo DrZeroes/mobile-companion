@@ -300,3 +300,13 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 .card.ce .ce-field .num-in { width: 3.1rem; box-sizing: border-box; padding-inline: .25rem; }
 .ce-fix { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .6rem 1rem 0; padding: .6rem .8rem; border: 1px solid #d9a520; border-radius: 12px; background: var(--card); }
 .ce-fix p { flex: 1 1 100%; margin: 0; }
+.ce-fix-detail { flex: 1 1 100%; }
+.ce-fix-detail summary { cursor: pointer; font-weight: 600; }
+.ce-fix-group h3 { margin: .7rem 0 .3rem; font-size: .85rem; }
+.ce-fix-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: .2rem .8rem; max-height: 50vh; overflow-y: auto; }
+.ce-fix-row { display: grid; grid-template-columns: auto 36px 1fr; align-items: center; column-gap: .5rem; padding: .25rem 0; font-size: .85rem; cursor: pointer; }
+.ce-fix-row img { grid-row: span 2; border-radius: 6px; }
+.ce-fix-row input { grid-row: span 2; }
+.ce-fix-change { grid-column: 3; color: var(--muted); }
+.ce-fix-change b { color: var(--fg); }
+.ce-fix-name { grid-column: 3; }

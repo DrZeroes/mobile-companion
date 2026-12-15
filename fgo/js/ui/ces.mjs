@@ -34,21 +34,46 @@ function effectPanel(ctx, prefs, pool, onChange) {
 }
 
 // Plus de 5 exemplaires et pas de niveau (ou un plus petit) : sans doute un niveau tapé dans la mauvaise case. On propose, sans rien changer d'office.
+// Liste avant → après, une case par CE : les 6 et plus sont cochées ; les 2 à 5 et les CE sans niveau à monter
+// (cartes EXP), peut-être de vrais doubles, ne le sont pas.
 function levelFix(ctx, prefs) {
   const { t } = ctx;
-  const sure = misplacedCeLevels(ctx.state.collection, 6).length;
-  if (!sure || prefs.copiesOk) return null;
-  const all = misplacedCeLevels(ctx.state.collection, 2).length;
-  const move = (min, n) => h('button', {
-    type: 'button', class: 'lang', text: t(min === 2 ? 'ceFix.all' : 'ceFix.sure', { n }),
+  const { collection: col, ceById } = ctx.state;
+  const lvMaxOf = (id) => ceById.get(id)?.lvMax;
+  const sure = misplacedCeLevels(col, 6).filter((id) => lvMaxOf(id) !== 1);
+  if (!sure.length || prefs.copiesOk) return null;
+  const maybe = misplacedCeLevels(col, 2).filter((id) => !sure.includes(id));
+  const after = moveCopiesToLevel(col, [...sure, ...maybe], lvMaxOf).ces;
+  const picked = new Set(sure);
+  const state = (own) => `${t('short.level')} ${own.level ?? '–'} · ${t('ces.copiesShort')} ${own.copies}`;
+  const row = (id) => {
+    const c = ceById.get(id);
+    const was = col.ces[id];
+    const now = after[id];
+    const why = now.level === was.copies ? '' : t(now.level < was.copies ? 'ceFix.capped' : 'ceFix.was99');
+    const box = h('input', { type: 'checkbox' });
+    box.checked = picked.has(id);
+    box.addEventListener('change', () => { if (box.checked) picked.add(id); else picked.delete(id); sync(); });
+    return h('label', { class: 'ce-fix-row', dataset: { id } }, box,
+      c?.image ? h('img', { src: c.image, alt: '', loading: 'lazy', width: 36, height: 36 }) : null,
+      h('span', { class: 'ce-fix-name', text: `${c?.name || `#${id}`} (${was.lb === 4 ? t('ces.lbMax') : t('ces.lbN', { n: was.lb })})` }),
+      h('span', { class: 'ce-fix-change' }, h('span', { text: state(was) }), ' → ', h('b', { text: state(now) }), why ? h('small', { text: ` ${why}` }) : null));
+  };
+  const byCopies = (a, b) => col.ces[b].copies - col.ces[a].copies || Number(a) - Number(b);
+  const group = (key, ids) => (ids.length ? h('div', { class: 'ce-fix-group' }, h('h3', { text: t(key, { n: ids.length }) }), h('div', { class: 'ce-fix-list' }, ids.sort(byCopies).map(row))) : null);
+  const go = h('button', {
+    type: 'button', class: 'lang',
     onclick: () => {
-      if (!window.confirm(t('ceFix.confirm', { n }))) return;
-      ctx.save(moveCopiesToLevel(ctx.state.collection, min, (id) => ctx.state.ceById.get(id)?.lvMax));
+      if (!window.confirm(t('ceFix.confirm', { n: picked.size }))) return;
+      ctx.save(moveCopiesToLevel(ctx.state.collection, [...picked], lvMaxOf));
       ctx.rerender();
     },
   });
-  return h('section', { class: 'ce-fix' }, h('p', { text: t('ceFix.text', { n: sure }) }),
-    move(6, sure), all > sure ? move(2, all) : null,
+  const sync = () => { go.textContent = t('ceFix.move', { n: picked.size }); go.disabled = !picked.size; };
+  sync();
+  return h('section', { class: 'ce-fix' }, h('p', { text: t('ceFix.text', { n: sure.length }) }),
+    h('details', { class: 'ce-fix-detail', open: true }, h('summary', { text: t('ceFix.detail') }), group('ceFix.sure', sure), group('ceFix.maybe', maybe)),
+    go,
     h('button', { type: 'button', class: 'lang', text: t('ceFix.no'), onclick: () => { prefs.copiesOk = true; ctx.savePrefs(); ctx.rerender(); } }));
 }
 
