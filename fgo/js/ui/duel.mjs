@@ -111,7 +111,7 @@ export function renderDuel(root, ctx) {
       h('div', { class: `duel-pair${opp ? '' : ' is-single'}` }, side(id, 'candidate', opp ? () => answer(true) : null), opp ? side(opp, 'ranked', () => answer(false)) : null),
       h('div', { class: 'duel-actions' },
         h('span', { text: t('duel.direct', { name: state.byId.get(id).name }) }),
-        TIERS.filter((x) => x !== 'normal').map((tier) => h('button', { type: 'button', class: `tier-pick tier-${tier}`, title: t(`tierHint.${tier}`), dataset: { tier }, text: t(`tier.${tier}`), onclick: () => direct(tier) })),
+        TIERS.filter((x) => x !== 'normal').map((tier) => h('button', { type: 'button', class: `tier-pick wt-${tier}`, title: t(`tierHint.${tier}`), dataset: { tier }, text: t(`tier.${tier}`), onclick: () => direct(tier) })),
         h('button', { type: 'button', class: 'lang', text: t('duel.later'), onclick: () => { remember(); later.add(id); advance(); } }),
         state.collection.wanted[id] ? null : h('button', { type: 'button', class: 'lang', text: t('duel.no'), onclick: () => { remember(); prefs.skipped = { ...prefs.skipped, [id]: true }; ctx.savePrefs(); advance(); } }),
         undoBtn),

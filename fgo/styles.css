@@ -311,9 +311,9 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 .ce-fix-change b { color: var(--fg); }
 .ce-fix-name { grid-column: 3; }
 /* Wishlist par paliers, duels et GSSR */
-.tier-high { --tier: #c93c3c; } .tier-a { --tier: #b85c0c; } .tier-b { --tier: #8a6d00; } .tier-c { --tier: #23764a; } .tier-normal { --tier: #5b6472; }
-.tier-badge { display: inline-block; min-width: 1.1rem; padding: 0 .2rem; border-radius: 5px; background: var(--tier); color: #fff; font-size: .7rem; font-weight: 700; text-align: center; }
-.svt-chip .tier-badge { position: absolute; top: .15rem; right: .15rem; }
+.wt-high { --tier: #c93c3c; } .wt-a { --tier: #b85c0c; } .wt-b { --tier: #8a6d00; } .wt-c { --tier: #23764a; } .wt-normal { --tier: #5b6472; }
+.wish-badge { display: inline-block; min-width: 1.1rem; padding: 0 .2rem; border-radius: 5px; background: var(--tier); color: #fff; font-size: .7rem; font-weight: 700; text-align: center; }
+.svt-chip .wish-badge { position: absolute; top: .15rem; right: .15rem; }
 .svt-own { font-size: .66rem; color: var(--muted); }
 .svt-own.has { color: var(--owned); font-weight: 700; }
 .svt-ranks { font-size: .62rem; color: var(--muted); text-align: center; }

@@ -2,10 +2,10 @@
 // palier de la wishlist, possédé + NP actuel, rangs des tier lists.
 import { h, portrait } from './dom.mjs';
 
-export const tierBadge = (tier, t) => h('span', { class: `tier-badge tier-${tier}`, title: t(`priority.${tier}`), text: t(`tier.${tier}`) });
+export const tierBadge = (tier, t) => h('span', { class: `wish-badge wt-${tier}`, title: t(`priority.${tier}`), text: t(`tier.${tier}`) });
 export const ownText = (own, t) => (own ? `✓ NP${own.npLevel}` : t('gssr.isNew'));
-export function ranksText(r) {
-  return [r?.am ? `AM ${r.am}` : null, r?.gp ? `GP ${r.gp}` : null].filter(Boolean).join(' · ');
+export function ranksText(r, t) {
+  return [r?.am ? `${t('tier.am')} ${r.am}` : null, r?.gp ? `${t('tier.gp')} ${r.gp}` : null].filter(Boolean).join(' · ');
 }
 
 export function svtChip(id, ctx, { onclick, cls = '', badge = true, attrs = {} } = {}) {
@@ -15,7 +15,7 @@ export function svtChip(id, ctx, { onclick, cls = '', badge = true, attrs = {} }
   const name = s?.name || `#${key}`;
   const own = state.collection.servants[key];
   const tier = state.collection.wanted[key]?.priority;
-  const ranks = ranksText(state.tiers?.[key]);
+  const ranks = ranksText(state.tiers?.[key], t);
   return h('button', {
     type: 'button', class: `banner-svt svt-chip${own && !tier ? ' is-owned' : ''}${tier ? ' is-wanted' : ''}${cls ? ` ${cls}` : ''}`,
     title: [name, ownText(own, t), tier ? `${t('banners.wanted')} ${t(`priority.${tier}`)}` : null, ranks].filter(Boolean).join(' — '),
@@ -25,5 +25,5 @@ export function svtChip(id, ctx, { onclick, cls = '', badge = true, attrs = {} }
   badge && tier ? tierBadge(tier, t) : null,
   h('span', { class: 'banner-svt-name', text: name }),
   h('span', { class: `svt-own${own ? ' has' : ''}`, text: ownText(own, t) }),
-  ranks ? h('span', { class: 'svt-ranks', title: 'AM = AppMedia · GP = GamePress', text: ranks }) : null);
+  ranks ? h('span', { class: 'svt-ranks', title: 'JP = AppMedia · EN = GamePress', text: ranks }) : null);
 }

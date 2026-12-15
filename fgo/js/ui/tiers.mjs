@@ -36,7 +36,7 @@ export function renderTiers(root, ctx) {
   };
   const row = (tier, ids) => {
     const el = h('section', { class: 'tier-row', dataset: { tier } },
-      h('div', { class: `tier-label tier-${tier}` }, h('strong', { text: t(`tier.${tier}`) }), h('small', { text: t(`tierHint.${tier}`) })),
+      h('div', { class: `tier-label wt-${tier}` }, h('strong', { text: t(`tier.${tier}`) }), h('small', { text: t(`tierHint.${tier}`) })),
       h('div', { class: 'banner-svts' }, ids.length ? ids.map((id) => chip(id)) : h('p', { class: 'banner-name', text: t('tiers.emptyRow') })));
     el.addEventListener('dragover', (e) => { e.preventDefault(); el.classList.add('is-over'); });
     el.addEventListener('dragleave', (e) => { if (!el.contains(e.relatedTarget)) el.classList.remove('is-over'); });
@@ -68,7 +68,7 @@ export function renderTiers(root, ctx) {
     bar.replaceChildren(...[
       h('strong', { text: s.name }),
       ...TIERS.map((tier) => h('button', {
-        type: 'button', class: `tier-pick tier-${tier}`, title: t(`tierHint.${tier}`), dataset: { tier }, text: t(`tier.${tier}`), onclick: () => place(selected, tier),
+        type: 'button', class: `tier-pick wt-${tier}`, title: t(`tierHint.${tier}`), dataset: { tier }, text: t(`tier.${tier}`), onclick: () => place(selected, tier),
       })),
       wanted[selected] ? h('button', { type: 'button', class: 'lang danger', text: t('wishlist.remove'), onclick: () => place(selected, null) }) : null,
       h('button', { type: 'button', class: 'lang', text: t('tiers.card'), onclick: () => ctx.openDetail(s.id) }),
