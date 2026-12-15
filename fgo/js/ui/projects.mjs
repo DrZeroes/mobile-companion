@@ -2,7 +2,7 @@
 import { h, portrait, numberInput, stars } from './dom.mjs';
 import { classIconUrl } from '../catalog-view.mjs';
 import { projectCost, sumCosts, itemList } from '../projects.mjs';
-import { PROJECT_FIELDS, PROJECT_BOUNDS, setProject, setProjectField } from '../collection.mjs';
+import { PROJECT_FIELDS, PROJECT_BOUNDS, setProject, setProjectField, projectTarget, restoreProject } from '../collection.mjs';
 
 // Matériaux (data/servant-mats.json), chargés à la première utilisation.
 let matsP = null;
@@ -47,17 +47,18 @@ export function projectBox(s, ctx, save, onChange = () => {}) {
     out.replaceChildren(!cost ? h('p', { class: 'empty', text: t('project.noData') })
       : cost.done ? h('p', { class: 'project-done', text: `✓ ${t('project.done')}` }) : costView(cost, data, ctx));
   }, () => out.replaceChildren(h('p', { class: 'empty', text: t('project.error') })));
-  const p = live();
+  const p = projectTarget(ctx.state.collection, id);
   const inputs = {};
   const set = (f, v) => {
     if (!live()) return;
     const next = setProjectField(ctx.state.collection, id, f, v);
     save(next);
-    inputs[f].value = next.projects[id][f];
+    inputs[f].value = projectTarget(next, id)[f];
   };
+  const minOf = (f) => Math.max(PROJECT_BOUNDS[f][0], ctx.state.collection.servants[id]?.[f] ?? 0);
   const fields = PROJECT_FIELDS.map((f) => {
-    const [min, max] = PROJECT_BOUNDS[f];
-    inputs[f] = numberInput(p[f], { min, max, label: t(`field.${f}`) }, (v) => { set(f, v); draw(); onChange(); });
+    const max = PROJECT_BOUNDS[f][1];
+    inputs[f] = numberInput(p[f], { min: minOf(f), max, label: t(`field.${f}`) }, (v) => { set(f, v); draw(); onChange(); });
     return h('label', { class: 'field', title: t(`field.${f}`) }, h('span', { text: t(`short.${f}`) }), inputs[f]);
   });
   draw();
@@ -68,14 +69,21 @@ export function projectBox(s, ctx, save, onChange = () => {}) {
         onclick: () => { for (const f of ['append1', 'append2', 'append3']) set(f, 10); draw(); onChange(); },
       })),
     out);
-  box.refresh = draw; // l'état actuel du servant a changé (fiche)
+  // L'état actuel du servant a changé (fiche) : l'objectif ne peut pas rester en dessous.
+  box.refresh = () => {
+    const goal = projectTarget(ctx.state.collection, id);
+    if (goal) for (const f of PROJECT_FIELDS) { inputs[f].min = minOf(f); inputs[f].value = goal[f]; }
+    draw();
+  };
   return box;
 }
 
 function current(s, ctx) {
   const u = ctx.state.collection.servants[s.id];
   if (!u) return ctx.t('project.notOwned');
-  return ctx.t('project.current', { level: u.level, skills: [u.skill1, u.skill2, u.skill3].join('/') });
+  const appends = [u.append1, u.append2, u.append3, u.append4, u.append5].map((n) => n || 0);
+  return ctx.t('project.current', { level: u.level, skills: [u.skill1, u.skill2, u.skill3].join('/') })
+    + (appends.some(Boolean) ? ` · ${ctx.t('project.currentAppends', { list: appends.join('/') })}` : '');
 }
 
 // Besoins additionnés de tous les projets : { list, costs, sum }.
@@ -95,8 +103,8 @@ export function render(root, ctx) {
     .filter((id) => state.byId.has(id) && !col().projects?.[id]);
   const total = h('p', { class: 'project-line' });
   const drawTotal = () => loadMats().then((data) => {
-    const { sum } = projectTotals(ctx, data);
-    total.replaceChildren(h('strong', { text: `${t('project.total', { n: list.length })} : ` }),
+    const { list: left, sum } = projectTotals(ctx, data);
+    total.replaceChildren(h('strong', { text: `${t('project.total', { n: left.length })} : ` }),
       [['qp', fmtQp], ['embers', fmt], ['grails', fmt]].filter(([k]) => sum[k]).map(([k, f]) => `${f(sum[k])} ${t(`project.${k}`)}`).join(' · ') || `✓ ${t('project.done')}`);
   }, () => {}); // l'erreur est déjà affichée sur chaque projet
 
@@ -107,19 +115,38 @@ export function render(root, ctx) {
       onclick: () => { ctx.save(grandIds.reduce((c, id) => setProject(c, id, true), col())); ctx.rerender(); },
     }) : null));
   if (!list.length) { root.append(h('p', { class: 'empty', text: t('project.empty') })); return; }
+  // « Retirer » se rattrape : la ligne reste, avec « Annuler », jusqu'à ce qu'on quitte l'onglet.
+  const removedRow = (s, saved) => {
+    const el = h('div', { class: 'row project-removed' }, h('span', { text: t('project.removed', { name: s.name }) }),
+      h('button', {
+        type: 'button', class: 'lang', text: `↩ ${t('project.undo')}`,
+        onclick: () => { ctx.save(restoreProject(col(), s.id, saved)); el.replaceWith(projectRow(s)); drawTotal(); },
+      }));
+    return el;
+  };
+  const projectRow = (s) => {
+    const el = h('div', { class: 'row project-row' },
+      h('button', { type: 'button', class: 'row-head', onclick: () => ctx.openDetail(s.id) },
+        portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'),
+        h('span', { class: 'row-id' }, h('span', { class: 'row-name', text: s.name }),
+          h('span', { class: 'row-sub' }, classIconUrl(s.classGroup) ? h('img', { class: 'row-class-icon', src: classIconUrl(s.classGroup), alt: '', loading: 'lazy' }) : null,
+            h('span', { text: t(`classGroup.${s.classGroup}`) }), h('span', { class: 'row-stars', text: stars(s.rarity) })),
+          h('span', { class: 'row-sub', text: current(s, ctx) }))),
+      projectBox(s, ctx, (next) => ctx.save(next), drawTotal),
+      h('button', {
+        type: 'button', class: 'lang danger', text: t('project.remove'),
+        onclick: () => {
+          const saved = col().projects?.[s.id];
+          if (!saved) { ctx.rerender(); return; }
+          ctx.save(setProject(col(), s.id, false));
+          el.replaceWith(removedRow(s, saved));
+          drawTotal();
+        },
+      }));
+    return el;
+  };
   drawTotal();
   root.append(h('section', { class: 'project-total' }, total,
     h('button', { type: 'button', class: 'lang', text: `🎒 ${t('project.seeResources')}`, onclick: () => document.querySelector('.tab[data-view="resources"]').click() })),
-  h('div', { class: 'rows' }, list.map((s) => h('div', { class: 'row project-row' },
-    h('button', { type: 'button', class: 'row-head', onclick: () => ctx.openDetail(s.id) },
-      portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'),
-      h('span', { class: 'row-id' }, h('span', { class: 'row-name', text: s.name }),
-        h('span', { class: 'row-sub' }, classIconUrl(s.classGroup) ? h('img', { class: 'row-class-icon', src: classIconUrl(s.classGroup), alt: '', loading: 'lazy' }) : null,
-          h('span', { text: t(`classGroup.${s.classGroup}`) }), h('span', { class: 'row-stars', text: stars(s.rarity) })),
-        h('span', { class: 'row-sub', text: current(s, ctx) }))),
-    projectBox(s, ctx, (next) => ctx.save(next), drawTotal),
-    h('button', {
-      type: 'button', class: 'lang danger', text: t('project.remove'),
-      onclick: () => { ctx.save(setProject(col(), s.id, false)); ctx.rerender(); },
-    })))));
+  h('div', { class: 'rows' }, list.map(projectRow)));
 }

@@ -380,3 +380,4 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .wt-s { --tier: #c93c3c; } .wt-d { --tier: #5b6472; }
 .wish-board { padding: 0; }
 .wish-more { align-self: center; color: var(--muted); font-weight: 700; padding: 0 .4rem; }
+.project-removed { justify-content: space-between; border-style: dashed; color: var(--muted); }
