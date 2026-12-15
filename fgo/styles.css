@@ -398,3 +398,12 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
   .duel-img { max-height: 75vh; }
   .duel-panel { flex: 1; min-width: 0; }
 }
+/* Filtre « avec ces servants » (bannières et GSSR) */
+.svt-filter { display: flex; flex-direction: column; gap: .5rem; margin: .5rem 1rem; padding: .6rem .7rem; background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
+.rows > .svt-filter { margin: 0; }
+.svt-filter input[type=search] { max-width: 24rem; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--fg); padding: .45rem .7rem; font: inherit; }
+.svt-filter [hidden] { display: none; }
+.svt-filter p { margin: 0; }
+.svt-remove { position: absolute; top: .1rem; right: .3rem; font-size: .8rem; color: var(--muted); }
+.banner-svt.is-picked { outline: 3px solid var(--owned); }
+.rows > .rows { padding: 0; }

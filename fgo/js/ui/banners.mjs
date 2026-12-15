@@ -3,7 +3,8 @@
 import { h, portrait, formatDate, stars } from './dom.mjs';
 import { renderGssr } from './gssr.mjs';
 import { renderSimulator } from './simulator.mjs';
-import { upcomingBanners, upcomingEvents } from '../banners.mjs';
+import { svtFilter } from './svt-filter.mjs';
+import { upcomingBanners, upcomingEvents, hasServants } from '../banners.mjs';
 
 // banners.json et roadmap.json ne sont chargés qu'à la première ouverture de l'onglet.
 const getJson = (url) => fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
@@ -57,7 +58,8 @@ function bannerImage(b) {
 
 function servantChip(x, ctx) {
   const { t } = ctx;
-  const cls = `banner-svt${x.owned ? ' is-owned' : ''}${x.wanted ? ' is-wanted' : ''}`;
+  const picked = ctx.state.prefs.banners.svts.includes(String(x.s.id));
+  const cls = `banner-svt${picked ? ' is-picked' : ''}${x.owned ? ' is-owned' : ''}${x.wanted ? ' is-wanted' : ''}`;
   const marks = [x.owned ? '✓' : '', x.wanted ? '★' : ''].join('');
   return h('button', {
     type: 'button', class: cls, onclick: () => ctx.openDetail(x.s.id),
@@ -83,10 +85,8 @@ export function render(root, ctx) {
   const lag = state.meta.naLagDays;
   const intro = h('p', { class: 'about', text: t('banners.intro', { days: lag ?? '—', months: Number.isFinite(lag) ? Math.round(lag / 30.4) : '—' }) });
   const roadmapSlot = h('div');
-  root.append(
-    intro,
-    roadmapSlot,
-    h('section', { class: 'controls' }, h('label', { class: 'toggle' },
+  const filterSlot = h('div');
+  const toggles = h('section', { class: 'controls' }, h('label', { class: 'toggle' },
       h('input', {
         type: 'checkbox', checked: prefs.interestingOnly,
         onchange: (e) => { prefs.interestingOnly = e.target.checked; ctx.savePrefs(); ctx.rerender(); },
@@ -97,8 +97,8 @@ export function render(root, ctx) {
         type: 'checkbox', checked: prefs.newOnly,
         onchange: (e) => { prefs.newOnly = e.target.checked; ctx.savePrefs(); ctx.rerender(); },
       }),
-      h('span', { text: t('banners.newOnly') }))),
-  );
+      h('span', { text: t('banners.newOnly') })));
+  root.append(intro, roadmapSlot, filterSlot, toggles);
   const list = h('div', { class: 'rows' }, h('p', { class: 'grid-count', text: t('banners.loading') }));
   root.append(list);
 
@@ -114,21 +114,29 @@ export function render(root, ctx) {
     const next = upcomingEvents(events, now);
     if (next.length) roadmapSlot.replaceChildren(roadmapSection(next, ctx));
     const all = upcomingBanners(banners, lagDays, now, state.collection, state.byId, events);
-    const shown = all.filter((b) => (!prefs.interestingOnly || b.interesting) && (!prefs.newOnly || b.debut));
     const fmt = (iso) => formatDate(iso, state.lang);
-    list.replaceChildren(h('p', { class: 'grid-count', text: t('banners.count', { n: shown.length }) }));
-    if (!shown.length) { list.append(h('p', { class: 'empty', text: t('banners.empty') })); return; }
-    list.append(...shown.map((b) => h('article', { class: `banner-card${b.wanted ? ' is-wanted' : ''}${b.interesting ? '' : ' is-dull'}` },
-      h('div', { class: 'banner-head' },
-        h('strong', { class: 'banner-date', text: `≈ ${fmt(b.naStart)} → ${fmt(b.naEnd)}` }),
-        b.live ? h('span', { class: 'badge', text: t('banners.live') }) : null,
-        b.wanted ? h('span', { class: 'badge ok', text: `★ ${t('banners.wanted')}` }) : null,
-        h('span', { class: 'banner-jp', text: t('banners.jpDates', { start: fmt(b.startJP), end: fmt(b.endJP) }) })),
-      b.event ? h('p', { class: 'banner-event' }, h('span', { class: 'badge', text: t('banners.event') }), ' ', h('strong', { text: b.event.name }),
-        ` — ${t('banners.wikiEta', { month: formatDate(`${b.event.eta}-01`, state.lang, { month: 'long', year: 'numeric' }) })}`) : null,
-      bannerImage(b),
-      b.name ? h('p', { class: 'banner-name', lang: 'ja', text: b.name }) : null,
-      h('div', { class: 'banner-svts' }, b.servants.map((x) => servantChip(x, ctx))),
-      b.servants.some((x) => x.s.rarity === 5) ? h('button', { type: 'button', class: 'lang sim-open', text: t('sim.open'), onclick: () => openSimulator(ctx, `b:${b.id}`) }) : null)));
-  });
+    const idsOf = (b) => b.servants.map((x) => x.s.id);
+    const draw = () => {
+      // Des servants choisis : on montre toutes leurs bannières, les cases à cocher ne comptent plus.
+      const byServant = prefs.svts.length > 0;
+      toggles.hidden = byServant;
+      const shown = all.filter((b) => (byServant ? hasServants(idsOf(b), prefs.svts, prefs.svtsAll) : (!prefs.interestingOnly || b.interesting) && (!prefs.newOnly || b.debut)));
+      list.replaceChildren(h('p', { class: 'grid-count', text: t('banners.count', { n: shown.length }) }));
+      if (!shown.length) { list.append(h('p', { class: 'empty', text: t(byServant ? 'svtFilter.noBanner' : 'banners.empty') })); return; }
+      list.append(...shown.map((b) => h('article', { class: `banner-card${b.wanted ? ' is-wanted' : ''}${b.interesting ? '' : ' is-dull'}` },
+        h('div', { class: 'banner-head' },
+          h('strong', { class: 'banner-date', text: `≈ ${fmt(b.naStart)} → ${fmt(b.naEnd)}` }),
+          b.live ? h('span', { class: 'badge', text: t('banners.live') }) : null,
+          b.wanted ? h('span', { class: 'badge ok', text: `★ ${t('banners.wanted')}` }) : null,
+          h('span', { class: 'banner-jp', text: t('banners.jpDates', { start: fmt(b.startJP), end: fmt(b.endJP) }) })),
+        b.event ? h('p', { class: 'banner-event' }, h('span', { class: 'badge', text: t('banners.event') }), ' ', h('strong', { text: b.event.name }),
+          ` — ${t('banners.wikiEta', { month: formatDate(`${b.event.eta}-01`, state.lang, { month: 'long', year: 'numeric' }) })}`) : null,
+        bannerImage(b),
+        b.name ? h('p', { class: 'banner-name', lang: 'ja', text: b.name }) : null,
+        h('div', { class: 'banner-svts' }, b.servants.map((x) => servantChip(x, ctx))),
+        b.servants.some((x) => x.s.rarity === 5) ? h('button', { type: 'button', class: 'lang sim-open', text: t('sim.open'), onclick: () => openSimulator(ctx, `b:${b.id}`) }) : null)));
+    };
+    filterSlot.replaceChildren(svtFilter(ctx, all.map(idsOf), draw));
+    draw();
+  }).catch((err) => { console.error(err); list.replaceChildren(h('p', { class: 'empty', text: t('error.view') })); });
 }

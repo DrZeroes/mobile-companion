@@ -87,3 +87,9 @@ test('upcomingBanners : lancement repéré par la date de sortie JP, rediffusion
   ], 700, '2026-12-05', { servants: {}, wanted: {} }, ids);
   assert.deepEqual(list.map((b) => [b.id, b.debut]), [['debut', true], ['rerun', false]]);
 });
+
+test('filtre par servants : au moins un, tous ensemble, compte par servant', async () => {
+  const { hasServants, countServants } = await import('./banners.mjs');
+  assert.deepEqual([hasServants([1, 2], []), hasServants([1, 2], ['2', '3']), hasServants([1, 2], ['3']), hasServants([1, 2], ['2', '3'], true), hasServants([1, 2, 3], ['2', '3'], true)], [true, true, false, false, true]);
+  assert.deepEqual([...countServants([[1, 2], [2, 2]])], [['1', 1], ['2', 2]]);
+});
