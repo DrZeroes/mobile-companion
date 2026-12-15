@@ -381,3 +381,5 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .wish-board { padding: 0; }
 .wish-more { align-self: center; color: var(--muted); font-weight: 700; padding: 0 .4rem; }
 .project-removed { justify-content: space-between; border-style: dashed; color: var(--muted); }
+.duel-tools { align-items: flex-end; }
+.duel-tools .sim-field { flex: 0 1 18rem; }

@@ -7,6 +7,7 @@ import { fetchExport } from './lib/atlas.mjs';
 import { fetchRoadmap, WIKI } from './lib/fandom.mjs';
 import { ceDetails, svtIdMap, eventAnchors, shopAnchors, dataTimes, releaseDates, mergeMin } from './lib/ce-details.mjs';
 import { fetchTierlists, mergeRanks, APPMEDIA_URL, GAMEPRESS_URL } from './lib/tierlists.mjs';
+import { servantDates } from './lib/servant-dates.mjs';
 import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, gssrList, gachaRates, statsMap, materialsData } from './lib/normalize.mjs';
 
 export const EXPORTS = {
@@ -75,6 +76,15 @@ export const CE_DETAIL_EXPORTS = {
 };
 export const CE_OBTAIN_URL = 'https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/craftEssences.json';
 export const CE_RELEASE_URL = 'https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/svt_release_time.json';
+// Dates de sortie des servants : mêmes événements / invocations en JP et en NA. Facultatif.
+export const GACHA_EXPORTS = { jpGachas: 'JP/nice_gacha.json', naGachas: 'NA/nice_gacha.json' };
+const SVT_DATE_FIELDS = ['releasedJP', 'releasedJPApprox', 'releasedNA'];
+async function fetchServantDates(servants, opts) {
+  const x = {};
+  for (const [k, path] of Object.entries({ jpEvents: CE_DETAIL_EXPORTS.jpEvents, naEvents: CE_DETAIL_EXPORTS.naEvents, ...GACHA_EXPORTS })) x[k] = await fetchExport(path, opts);
+  const times = await fetchExport(CE_RELEASE_URL, opts).catch(() => []);
+  return servantDates({ servants, times, ...x });
+}
 async function fetchCeDetails(opts) {
   const x = {};
   for (const [k, path] of Object.entries(CE_DETAIL_EXPORTS)) x[k] = await fetchExport(path, opts);
@@ -109,7 +119,7 @@ async function loadChaldea(opts, servantsUrl, warn) {
     const prev = (await readFile(servantsUrl, 'utf8').then(JSON.parse, () => null))?.servants || [];
     return {
       obtains: new Map(prev.filter((s) => Array.isArray(s.obtain)).map((s) => [s.id, s.obtain])),
-      released: new Map(prev.filter((s) => s.releasedJP).map((s) => [s.id, s.releasedJP])),
+      released: new Map(prev.filter((s) => s.releasedJP && !s.releasedJPApprox).map((s) => [s.id, s.releasedJP])),
       summons: null,
     };
   }
@@ -128,6 +138,7 @@ export async function run({
   warn = (msg) => console.warn(msg),
   loadRoadmap = () => fetchRoadmap({ fetchImpl, now: now() }),
   loadCeDetails = null,
+  loadServantDates = null,
   loadTierlists = null,
 } = {}) {
   const opts = { fetchImpl };
@@ -144,6 +155,14 @@ export async function run({
 
   const overrides = await readJsonOr(overridesPath, {});
   const servants = buildServants(raw.servantsJP, raw.servantsNA, overrides, obtains, released);
+  // En cas d'échec, dates du catalogue précédent.
+  let dates = null;
+  try { dates = await (loadServantDates || ((list) => fetchServantDates(list, opts)))(servants); } catch (err) {
+    warn(`[fetch-fgo] dates de sortie des servants indisponibles (${err.message}) — reprise du catalogue précédent`);
+    const prev = (await readFile(servantsUrl, 'utf8').then(JSON.parse).catch(() => null))?.servants || [];
+    dates = new Map(prev.filter((s) => s.releasedNA || s.releasedJPApprox).map((s) => [s.id, s]));
+  }
+  for (const s of servants) { const d = dates.get(s.id); if (d) for (const f of SVT_DATE_FIELDS) if (d[f] != null) s[f] = d[f]; }
   const ces = buildCes(raw.cesJP, raw.cesNA);
   // Détails CE : en cas d'échec, on reprend ceux du catalogue précédent (et on garde ce-details.json).
   let details = null;

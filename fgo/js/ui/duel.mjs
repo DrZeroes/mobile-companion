@@ -1,8 +1,9 @@
-// fgo/js/ui/duel.mjs - mode duel : deux 5★ côte à côte, on touche celui qu'on préfère. La « tier list d'envie » en est déduite ;
+// fgo/js/ui/duel.mjs - mode duel : deux servants côte à côte, on touche celui qu'on préfère. La « tier list d'envie » en est déduite ;
 // la wishlist n'est ni lue pour choisir les servants, ni modifiée.
-import { h, portrait, stars } from './dom.mjs';
+import { h, portrait, stars, selectEl } from './dom.mjs';
+import { jpReleaseText, naReleaseText } from './release.mjs';
 import { tierBadge, svtChip } from './svt-chip.mjs';
-import { setDuel, undoDuel, duelKey, rateDuels, duelPoints, ranking, nextPair, progress, rankOf, WISH_RANKS, ROUNDS } from '../duel.mjs';
+import { setDuel, undoDuel, duelKey, rateDuels, duelPoints, ranking, nextPair, progress, rankOf, scopeServants, SCOPES, WISH_RANKS, ROUNDS } from '../duel.mjs';
 import { classIconUrl } from '../catalog-view.mjs';
 import { nextGssrServants } from './gssr.mjs';
 
@@ -26,7 +27,9 @@ export function renderDuel(root, ctx) {
   const box = h('section', { class: 'duel' }, h('p', { class: 'grid-count', text: t('banners.loading') }));
   root.append(box);
 
-  const ids = () => (prefs.scope === 'gssr' && nextGssr.length ? nextGssr : state.servants.filter((s) => s.rarity === 5)).map((s) => String(s.id));
+  const scope = () => (SCOPES.includes(prefs.scope) && (prefs.scope !== 'gssr' || nextGssr.length) ? prefs.scope : SCOPES[0]);
+  const inScope = (v) => scopeServants(state.servants, v, { naOnly: prefs.naOnly !== false, gssr: nextGssr });
+  const ids = () => inScope(scope()).map((s) => String(s.id));
   const play = (winner) => {
     if (!pair) return;
     past.push(duelKey(...pair));
@@ -69,7 +72,9 @@ export function renderDuel(root, ctx) {
         h('dt', { text: t('duel.np') }), h('dd', { text: s.npCard ? [t(`npCard.${s.npCard}`), s.npTarget ? t(`npTarget.${s.npTarget}`) : null].filter(Boolean).join(' · ') : '—' }),
         h('dt', { text: t('detail.deck') }), h('dd', {}, s.deck.map((c) => h('span', { class: `chip np-${c ?? 'none'}`, text: c ? t(`npCard.${c}`).slice(0, 1) : '?' }))),
         h('dt', { text: t('duel.stats', { lv }) }), h('dd', { text: g ? `${num(g.hp?.[lv - 1])} ${t('duel.hp')} · ${num(g.atk?.[lv - 1])} ATK` : '—' }),
-        h('dt', { text: t('detail.attribute') }), h('dd', { text: t(`attribute.${s.attribute}`) })),
+        h('dt', { text: t('detail.attribute') }), h('dd', { text: t(`attribute.${s.attribute}`) }),
+        h('dt', { text: t('detail.releaseJp') }), h('dd', { text: jpReleaseText(s, ctx) }),
+        h('dt', { text: t('detail.releaseNa') }), h('dd', { text: naReleaseText(s, ctx) })),
     ];
     return h('article', { class: 'duel-side', dataset: { id } },
       h('button', { type: 'button', class: 'duel-art', 'aria-label': t('duel.prefer', { name: s.name }), onclick: onPick },
@@ -89,9 +94,14 @@ export function renderDuel(root, ctx) {
     const rounds = Math.max(ROUNDS, prefs.rounds | 0);
     pair = forced || nextPair(duels, rates, list, rounds);
     const { round, left } = progress(rates, list, rounds);
-    const seg = h('div', { class: 'segmented', role: 'group' }, [['all', t('duel.all', { n: state.servants.filter((s) => s.rarity === 5).length })], ['gssr', t('duel.gssr', { n: nextGssr.length })]].map(([v, text]) => h('button', {
-      type: 'button', class: 'seg-btn', 'aria-pressed': String(prefs.scope === v), text, onclick: () => { prefs.scope = v; ctx.savePrefs(); draw(); },
-    })));
+    const change = (patch) => { Object.assign(prefs, patch, { rounds: ROUNDS }); ctx.savePrefs(); draw(); };
+    const choices = SCOPES.filter((v) => v !== 'gssr' || nextGssr.length).map((v) => ({ value: v, label: t(`duel.scope.${v}`, { n: inScope(v).length }) }));
+    const tools = [
+      h('label', { class: 'field sim-field' }, h('span', { text: t('duel.scope') }), selectEl(choices, scope(), (v) => change({ scope: v }))),
+      scope() === 'gssr' ? null : h('label', { class: 'toggle' },
+        h('input', { type: 'checkbox', checked: prefs.naOnly !== false, onchange: (e) => change({ naOnly: e.target.checked }) }),
+        h('span', { text: t('duel.naOnly') })),
+    ];
     const undoBtn = past.length ? h('button', { type: 'button', class: 'lang', text: t('duel.undo'), onclick: undo }) : null;
     const order = ranking(rates, list);
     const rankChip = (id, i) => {
@@ -125,7 +135,7 @@ export function renderDuel(root, ctx) {
       h('p', { class: 'empty', text: t('duel.done') }),
       h('div', { class: 'duel-actions' }, h('button', { type: 'button', class: 'lang', text: t('duel.again'), onclick: () => { prefs.rounds = rounds + 1; ctx.savePrefs(); draw(); } }), undoBtn),
     ];
-    box.replaceChildren(...[h('div', { class: 'gssr-tools' }, seg), ...game, result].filter(Boolean));
+    box.replaceChildren(...[h('div', { class: 'gssr-tools duel-tools' }, tools), ...game, result].filter(Boolean));
   }
 
   Promise.all([nextGssrServants(ctx).catch(() => []), loadStats()]).then(([list, st]) => {

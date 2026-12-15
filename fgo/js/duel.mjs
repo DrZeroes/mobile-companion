@@ -12,6 +12,17 @@ export function rankedIds(wanted) {
     .map(([id]) => id);
 }
 
+// Listes proposées. « Limité » = invocable seulement pendant certaines bannières.
+export const SCOPES = ['ssr', 'ssrLimited', 'limited', 'all', 'gssr'];
+const isLimited = (s) => (s.obtain || []).includes('limited');
+// naOnly : seulement ceux déjà sortis sur NA (sans effet sur le GSSR, dont la liste est déjà fixée).
+export function scopeServants(servants, scope, { naOnly = true, gssr = [] } = {}) {
+  if (scope === 'gssr') return gssr;
+  return servants.filter((s) => (!naOnly || s.naAvailable)
+    && (!scope.startsWith('ssr') || s.rarity === 5)
+    && (!scope.toLowerCase().endsWith('limited') || isLimited(s)));
+}
+
 export const duelKey = (a, b) => (Number(a) < Number(b) ? `${a}-${b}` : `${b}-${a}`);
 export const setDuel = (col, a, b, winner) => ({ ...col, duels: { ...col.duels, [duelKey(a, b)]: Number(winner) || 0 } });
 export function undoDuel(col, key) {
