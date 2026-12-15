@@ -5,7 +5,7 @@ import { svtChip } from './svt-chip.mjs';
 import { loadGssr } from './gssr.mjs';
 import { poolName, gssrKind } from '../gssr.mjs';
 import {
-  readGroups, standardGroups, newRun, runOne, runEleven, runGssr, runUntil, rateOf, pullsFor, chance, PITY,
+  readGroups, standardGroups, newRun, runOne, runEleven, runGssr, runUntil, runBudget, budgetLeft, ownedBudget, SQ_ONE, SQ_TEN, rateOf, pullsFor, chance, PITY,
 } from '../gacha.mjs';
 
 let ratesP = null;
@@ -88,21 +88,40 @@ export function renderSimulator(root, ctx, bannersP) {
         h('ul', { class: 'sim-np' }, [1, 2, 3, 4, 5].map((k) => h('li', {}, h('span', { text: k === 1 ? 'NP1' : `NP${k}` }), h('b', { text: pct(chance(p, n, k, pity)) })))),
         h('p', { class: 'banner-name', text: `${t('sim.rate', { p: pct(p) })} ${pity ? t('sim.pityOn', { n: PITY, sq: (PITY / 11) * 30 }) : t('sim.pityOff')}` }));
     }
+    const num = (n) => n.toLocaleString(state.lang);
+    const own = ownedBudget(state.collection.items);
+    const inputs = {};
+    const setBudget = (patch) => {
+      Object.assign(prefs, patch);
+      for (const k of Object.keys(inputs)) inputs[k].value = prefs[k];
+      ctx.savePrefs();
+      drawOdds();
+      drawRun();
+    };
     const budget = h('section', { class: 'banner-card' }, h('h3', { text: t('sim.budget') }),
       cur.g ? null : h('div', { class: 'gssr-tools' },
         ...[['sq', 'sim.sq', 99999], ['tickets', 'sim.tickets', 9999]].map(([k, key, max]) => h('label', { class: 'ce-field' }, h('span', { text: t(key) }),
-          numberInput(prefs[k], { min: 0, max, label: t(key) }, (v, input) => {
-            prefs[k] = Math.min(max, Math.max(0, Math.round(Number(v)) || 0));
-            input.value = prefs[k];
-            ctx.savePrefs();
-            drawOdds();
-          })))),
+          inputs[k] = numberInput(prefs[k], { min: 0, max, label: t(key) }, (v) => setBudget({ [k]: Math.min(max, Math.max(0, Math.round(Number(v)) || 0)) })))),
+        own.sq || own.tickets
+          ? h('button', { type: 'button', class: 'lang sim-own', text: t('sim.useOwn'), onclick: () => setBudget({ sq: own.sq, tickets: own.tickets }) })
+          : h('button', { type: 'button', class: 'lang', text: t('sim.fillOwn'), onclick: () => { state.prefs.resources.show = 'all'; ctx.savePrefs(); location.hash = '#/resources'; } })),
+      cur.g || !(own.sq || own.tickets) ? null : h('p', { class: 'banner-name', text: t('sim.ownDetail', { sq: num(own.free), frag: num(own.fragments), conv: num(own.fromFragments), tickets: num(own.tickets) }) }),
+      cur.g ? null : h('label', { class: 'toggle' },
+        h('input', { type: 'checkbox', checked: prefs.limit !== false, onchange: (e) => setBudget({ limit: e.target.checked }) }),
+        h('span', { text: t('sim.limit') })),
       oddsBox);
 
     // --- Tirages ---
     const lastBox = h('div', { class: 'banner-svts sim-last' });
     const sumBox = h('div');
+    const leftBox = h('p', { class: 'sim-left' });
+    const limited = () => !cur.g && prefs.limit !== false;
+    const canPay = []; // [bouton, condition sur le budget restant]
     function drawRun() {
+      const left = limited() ? budgetLeft(run, prefs) : null;
+      for (const [el, ok] of canPay) el.disabled = !!left && !ok(left);
+      leftBox.hidden = !left;
+      if (left) leftBox.replaceChildren(h('strong', { text: t('sim.left', { sq: num(left.sq), tickets: num(left.tickets) }) }), left.sq < SQ_ONE && !left.tickets ? ` · ${t('sim.empty')}` : '');
       lastBox.replaceChildren(...run.last.map(card));
       if (!run.pulls) { sumBox.replaceChildren(h('p', { class: 'banner-name', text: t('sim.start') })); return; }
       const got = Object.values(run.got);
@@ -110,21 +129,28 @@ export function renderSimulator(root, ctx, bannersP) {
       const count = (f) => got.filter(f).reduce((s, x) => s + x.n, 0);
       const n = target == null ? 0 : run.got[`s${target}`]?.n || 0;
       sumBox.replaceChildren(...[
-        h('p', {}, h('strong', { text: t(cur.g ? 'sim.totalPaid' : 'sim.total', { pulls: run.pulls, sq: run.sq.toLocaleString(state.lang) }) }),
+        h('p', {}, h('strong', { text: t(cur.g ? 'sim.totalPaid' : run.tickets ? 'sim.totalTickets' : 'sim.total', { pulls: run.pulls, sq: num(run.sq), tickets: num(run.tickets) }) }),
           ` · ${t('sim.counts', { a: count((x) => x.svt && x.r === 5), b: count((x) => x.svt && x.r === 4), c: count((x) => !x.svt && x.r === 5) })}`),
         target == null ? null : h('p', { text: n ? t('sim.gotIt', { name: name(target), n }) : t('sim.notYet', { name: name(target) }) }),
         best.length ? h('h3', { text: t('sim.best') }) : null,
         best.length ? h('div', { class: 'banner-svts' }, best.map(card)) : null,
       ].filter(Boolean));
     }
-    const go = (text, fn, cls = 'lang') => h('button', { type: 'button', class: cls, text, onclick: () => { run = fn(run); drawRun(); } });
+    const go = (text, fn, cls = 'lang', ok = null) => {
+      const el = h('button', { type: 'button', class: cls, text, onclick: () => { run = fn(run); drawRun(); } });
+      if (ok) canPay.push([el, ok]);
+      return el;
+    };
+    const any = (left) => left.tickets > 0 || left.sq >= SQ_ONE;
     const buttons = h('div', { class: 'gssr-tools' },
       cur.g
         ? go(t('sim.gssr'), () => runGssr(newRun(), groups, rng, groups.some((g) => g.svt && g.r === 4)), 'duel-choose')
         : [
-          go(t('sim.eleven'), (r) => runEleven(r, groups, rng), 'duel-choose'),
-          go(t('sim.one'), (r) => runOne(r, groups, rng)),
-          target == null ? null : go(t('sim.until', { name: name(target) }), (r) => runUntil(r, groups, rng, target)),
+          go(t('sim.eleven'), (r) => runEleven(r, groups, rng), 'duel-choose', (left) => left.sq >= SQ_TEN),
+          go(t('sim.one'), (r) => runOne(r, groups, rng), 'lang', (left) => left.sq >= SQ_ONE),
+          go(t('sim.ticket'), (r) => runOne(r, groups, rng, true), 'lang', (left) => left.tickets > 0),
+          target == null ? null : go(t('sim.until', { name: name(target) }), (r) => (limited() ? runBudget(r, prefs, groups, rng, target) : runUntil(r, groups, rng, target)), 'lang', any),
+          go(t('sim.spend'), (r) => runBudget(r, prefs, groups, rng), 'lang', any),
         ],
       go(t('sim.reset'), () => newRun()));
 
@@ -137,7 +163,7 @@ export function renderSimulator(root, ctx, bannersP) {
         targets.length > 1 ? field('sim.target', selectEl(targets.map((id) => ({ value: String(id), label: name(id) })), String(target), (v) => set({ target: Number(v) }))) : ''),
       pools ? '' : h('p', { class: 'sim-warn', text: t('sim.standard') }),
       budget,
-      h('section', { class: 'banner-card' }, h('h3', { text: t('sim.pulls') }), buttons, lastBox, sumBox));
+      h('section', { class: 'banner-card' }, h('h3', { text: t('sim.pulls') }), leftBox, buttons, lastBox, sumBox));
     drawOdds();
     drawRun();
   }).catch((err) => { console.error(err); box.replaceChildren(h('p', { class: 'empty', text: t('banners.unavailable') })); });

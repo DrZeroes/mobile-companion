@@ -68,6 +68,19 @@ export function upcomingBanners(banners, lagDays, todayIso, col, byId, events = 
   return out.sort((a, b) => a.naStart.localeCompare(b.naStart) || a.id.localeCompare(b.id));
 }
 
+// Filtre « avec ces servants » : au moins un des choisis, ou tous ensemble. Sans choix, tout passe.
+export function hasServants(ids, picked, all = false) {
+  if (!picked?.length) return true;
+  const set = new Set(ids.map(String));
+  return all ? picked.every((id) => set.has(String(id))) : picked.some((id) => set.has(String(id)));
+}
+// id → nombre de listes où il figure.
+export function countServants(lists) {
+  const m = new Map();
+  for (const ids of lists) for (const id of new Set(ids.map(String))) m.set(id, (m.get(id) || 0) + 1);
+  return m;
+}
+
 // Événements de la feuille de route dont le mois annoncé n'est pas passé, dans l'ordre.
 export function upcomingEvents(events, todayIso) {
   const month = todayIso.slice(0, 7);

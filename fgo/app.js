@@ -40,10 +40,10 @@ const defaultPrefs = () => ({
   ces: { query: '', rarity: null, ceType: null, status: 'all', naOnly: true, effects: [], obtain: null, effectsOpen: false },
   wishlist: { missingOnly: false, view: 'tiers', withOwned: false },
   resources: { show: 'needed', folded: {} },
-  banners: { interestingOnly: false, newOnly: false, tab: 'list' },
+  banners: { interestingOnly: false, newOnly: false, tab: 'list', svts: [], svtsAll: false },
   gssr: { id: null, sort: 'duel' },
   duel: { scope: 'ssr', naOnly: true, rounds: 7 },
-  sim: { id: null, pool: 0, target: null, sq: 300, tickets: 0 },
+  sim: { id: null, pool: 0, target: null, sq: 300, tickets: 0, limit: true },
 });
 
 const state = {
@@ -74,6 +74,7 @@ function loadPrefs() {
     for (const k of Object.keys(p)) if (saved[k] && typeof saved[k] === 'object') Object.assign(p[k], saved[k]);
   } catch { /* préférences par défaut */ }
   if (!Array.isArray(p.ces.effects)) p.ces.effects = [];
+  p.banners.svts = Array.isArray(p.banners.svts) ? p.banners.svts.map(String) : [];
   if (p.gssr.sort !== 'fresh') p.gssr.sort = 'duel'; // l'ancien tri « selon ma wishlist » est retiré
   if (p.duel.v !== 2) { if (p.duel.scope === 'all') p.duel.scope = 'ssr'; p.duel.v = 2; } // « all » voulait dire « tous les 5★ »
   for (const k of ['catalogue', 'chaldea']) {
