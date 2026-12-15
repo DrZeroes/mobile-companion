@@ -1,6 +1,6 @@
 // fgo/js/ui/cards.mjs - carte servant (catalogue) et carte Craft Essence.
 import { h, portrait, stars, numberInput, lbSelect, tierBadges } from './dom.mjs';
-import { addServant, removeServant, setWanted, setCe, addCe, removeCe } from '../collection.mjs';
+import { isGrand, addServant, removeServant, setWanted, setCe, addCe, removeCe } from '../collection.mjs';
 import { classIconUrl } from '../catalog-view.mjs';
 
 export function servantCard(s, ctx) {
@@ -9,8 +9,9 @@ export function servantCard(s, ctx) {
   const own = ctx.state.collection.servants[id];
   const wanted = !!ctx.state.collection.wanted[id];
   const cls = t(`classGroup.${s.classGroup}`);
+  const grand = isGrand(ctx.state.collection, id, s.classGroup);
   const el = h('article', {
-    class: `card np-${s.npCard ?? 'none'}${own ? ' is-owned' : ''}${wanted ? ' is-wanted' : ''}`,
+    class: `card np-${s.npCard ?? 'none'}${own ? ' is-owned' : ''}${wanted ? ' is-wanted' : ''}${grand ? ' is-grand' : ''}`,
     tabindex: 0, dataset: { id },
   });
   const refresh = () => { el.replaceWith(servantCard(s, ctx)); ctx.refreshDetail?.(id); };
@@ -28,6 +29,7 @@ export function servantCard(s, ctx) {
     h('span', { class: 'name', text: s.name }),
     s.aliases?.length ? h('span', { class: 'alias', title: s.aliases.join(' · '), text: s.aliases.join(' · ') }) : null,
     h('div', { class: 'badges' },
+      grand ? h('span', { class: 'badge badge-grand', title: t('grand.title', { cls }), text: t('grand.badge') }) : null,
       own ? h('span', { class: 'badge', text: `NP${own.npLevel}` }) : null,
       s.naAvailable ? null : h('span', { class: 'badge badge-jp', text: t('card.jpOnly') })),
     h('div', { class: 'card-actions' },

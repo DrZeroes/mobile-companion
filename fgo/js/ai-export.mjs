@@ -38,7 +38,7 @@ export function toAiMarkdown(collection, servants, ces, { details = {}, today = 
     '',
     'Exported from my collection tracker. Use it to suggest team compositions for quests: only use the Servants and Craft Essences listed below (plus a friend support, which you can name).',
     '',
-    'Columns: NP = Noble Phantasm level (NP1-NP5). Skills = active skill levels S1/S2/S3 (max 10). Appends = append skill levels A1-A5 (0 = locked; A2 = NP charge at battle start: Lv10 = 20%). Lv = Servant level. Deck = command cards (Q/A/B).',
+    'Columns: NP = Noble Phantasm level (NP1-NP5). Skills = active skill levels S1/S2/S3 (max 10). Appends = append skill levels A1-A5 (0 = locked; A2 = NP charge at battle start: Lv10 = 20%). Lv = Servant level. Deck = command cards (Q/A/B). (GRAND) = my Grand Servant for that class.',
     '',
     `## Servants (${sv.length})`,
     '',
@@ -47,7 +47,7 @@ export function toAiMarkdown(collection, servants, ces, { details = {}, today = 
   ];
   for (const { s, u, id } of sv) {
     out.push(row([
-      s.name, CLASS[s.classGroup] || cap(s.classGroup), s.rarity, cap(s.npCard), TARGET[s.npTarget] || s.npTarget || '?',
+      collection.grands?.[s.classGroup] === id ? `${s.name} (GRAND)` : s.name, CLASS[s.classGroup] || cap(s.classGroup), s.rarity, cap(s.npCard), TARGET[s.npTarget] || s.npTarget || '?',
       deckStr(s.deck), `NP${u.npLevel ?? 1}`, u.level ?? 1,
       `${u.skill1 ?? 1}/${u.skill2 ?? 1}/${u.skill3 ?? 1}`,
       [1, 2, 3, 4, 5].map((i) => u[`append${i}`] ?? 0).join('/'), u.bond ?? 0, id,

@@ -14,7 +14,7 @@ test('FATEGC_FIELDS : 18 champs dans l\'ordre fategc', () => {
 });
 test('emptyCollection', () => {
   assert.deepEqual(emptyCollection('2026-12-01'), {
-    version: 1, updated: '2026-12-01', servants: {}, wanted: {}, ces: {}, fategc: null,
+    version: 1, updated: '2026-12-01', servants: {}, wanted: {}, ces: {}, grands: {}, fategc: null,
   });
 });
 test('clampField : bornes, défauts, pas de 20 pour les cartes', () => {
@@ -51,7 +51,7 @@ test('normServant : défauts + champs propres', () => {
 });
 test('migrateFgoCollection : tolère null et formes partielles', () => {
   const empty = migrateFgoCollection(null);
-  assert.deepEqual(Object.keys(empty), ['version', 'updated', 'servants', 'wanted', 'ces', 'fategc']);
+  assert.deepEqual(Object.keys(empty), ['version', 'updated', 'servants', 'wanted', 'ces', 'grands', 'fategc']);
   const m = migrateFgoCollection({
     servants: { 413: { npLevel: 3, skill1: 12 } },
     wanted: { 444: { priority: 'urgent', note: 5 }, 10: true },
@@ -161,4 +161,18 @@ test('CE : limit break, niveau, date bornés ; addCe datée ; ancien « mlb » c
   assert.equal(setCe(c, 34, { mlb: false }).ces['34'].lb, 2, 'décocher MLB garde un LB partiel');
   assert.equal(setCe(c, 34, { level: '' }).ces['34'].level, null);
   assert.equal(migrateFgoCollection({ ces: { 5: { mlb: true } } }).ces['5'].lb, 4);
+});
+test('Grands : un seul par classe, réservé aux servants possédés', async () => {
+  const { setGrand, isGrand } = await import('./collection.mjs');
+  let c = addServant(addServant(emptyCollection(), 2), 8);
+  assert.equal(setGrand(c, 99, 'saber', true), c, 'non possédé → refusé');
+  c = setGrand(c, 2, 'saber', true);
+  assert.equal(isGrand(c, 2, 'saber'), true);
+  c = setGrand(c, 8, 'saber', true);
+  assert.deepEqual(c.grands, { saber: '8' }, 'remplace le précédent');
+  assert.equal(setGrand(c, 2, 'saber', false), c, 'décocher un autre ne change rien');
+  assert.deepEqual(migrateFgoCollection(JSON.parse(JSON.stringify(c))).grands, { saber: '8' });
+  assert.deepEqual(setGrand(c, 8, 'saber', false).grands, {});
+  assert.deepEqual(removeServant(c, 8).grands, {}, 'servant retiré → titre retiré');
+  assert.deepEqual(migrateFgoCollection({ servants: { 2: {} } }).grands, {}, 'ancienne sauvegarde');
 });

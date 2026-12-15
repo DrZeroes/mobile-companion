@@ -1,7 +1,7 @@
 // fgo/js/ui/chaldea.mjs - onglet Ma Chaldéa : servants possédés, édition rapide en ligne.
 import { h, portrait, numberInput, boundsOf, quickFill, stars, tierBadges } from './dom.mjs';
 import { filterBar } from './filters.mjs';
-import { filterServants, sortServants, nextSort, sortRank, CHALDEA_SORTS, classIconUrl, unitStats, filterFou, tierValue } from '../catalog-view.mjs';
+import { ORDERS, filterServants, sortServants, nextSort, sortRank, CHALDEA_SORTS, classIconUrl, unitStats, filterFou, tierValue } from '../catalog-view.mjs';
 
 // Courbes ATK / PV (data/servant-stats.json, ~600 Ko), chargées à la première ouverture de l'onglet.
 let growthP = null;
@@ -13,12 +13,33 @@ function loadGrowth() {
 const fmt = (n) => (n == null ? '—' : n.toLocaleString('en-US'));
 // Points de lien compacts : 320k, 1.03M.
 const fmtPts = (n) => (n == null ? '✓' : n >= 1e6 ? `${(n / 1e6).toFixed(2).replace(/\.?0+$/, '')}M` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : String(n));
-import { setServantField, removeServant, maxLevel } from '../collection.mjs';
+import { isGrand, setServantField, removeServant, maxLevel } from '../collection.mjs';
 
 function dateInput(value, label, onChange) {
   const i = h('input', { type: 'date', class: 'date-in', value: value ?? '', 'aria-label': label });
   i.addEventListener('change', () => onChange(i.value));
   return i;
+}
+
+// « Mes Grands » : une case par classe de base, puis les classes Extra qui ont un Grand.
+const BASE_CLASSES = ['saber', 'archer', 'lancer', 'rider', 'caster', 'assassin', 'berserker'];
+function grandStrip(ctx) {
+  const { t } = ctx;
+  const grands = ctx.state.collection.grands || {};
+  const classes = ORDERS.classGroup.filter((c) => BASE_CLASSES.includes(c) || grands[c]);
+  return h('section', { class: 'grands' },
+    h('h3', { text: `👑 ${t('grand.mine')}` }),
+    Object.keys(grands).length ? null : h('p', { class: 'grid-count', text: t('grand.hint') }),
+    h('div', { class: 'grand-slots' }, classes.map((c) => {
+      const cls = t(`classGroup.${c}`);
+      const s = ctx.state.byId.get(grands[c]);
+      const icon = classIconUrl(c);
+      return s
+        ? h('button', { type: 'button', class: 'grand-slot is-set', title: `${t('grand.title', { cls })} : ${s.name}`, onclick: () => ctx.openDetail(s.id) },
+          portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'), h('strong', { text: cls }), h('span', { class: 'grand-name', text: s.name }))
+        : h('div', { class: 'grand-slot', title: t('grand.title', { cls }) },
+          icon ? h('img', { class: 'grand-empty', src: icon, alt: '', loading: 'lazy' }) : null, h('strong', { text: cls }), h('span', { class: 'grand-name', text: '—' }));
+    })));
 }
 
 // Classe (icône + nom) et rareté sous le nom du servant.
@@ -59,7 +80,7 @@ function row(s, ctx, sortHead) {
   return h('div', { class: 'row chaldea-row' },
     h('button', { type: 'button', class: 'row-head', onclick: () => ctx.openDetail(s.id) },
       portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'),
-      h('span', { class: 'row-id' }, h('span', { class: 'row-name', text: s.name }),
+      h('span', { class: 'row-id' }, h('span', { class: 'row-name', text: `${isGrand(ctx.state.collection, id, s.classGroup) ? '👑 ' : ''}${s.name}` }),
         s.aliases?.length ? h('span', { class: 'alias', title: s.aliases.join(' · '), text: s.aliases.join(' · ') }) : null, rowSub(s, t, ctx.state.tiers))),
     h('div', { class: 'fields compact' }, INLINE.map((f) => {
       const [min, max, step] = boundsOf(f);
@@ -131,7 +152,7 @@ export function render(root, ctx) {
       },
     }, label, r ? ` ${r.multi ? r.pos : ''}${r.dir === 'asc' ? '↑' : '↓'}` : '');
   };
-  root.append(filterBar(ctx, prefs, ctx.state.servants, { showStatus: false, sorts: CHALDEA_SORTS, fouRange: true }, onChange), results);
+  root.append(grandStrip(ctx), filterBar(ctx, prefs, ctx.state.servants, { showStatus: false, sorts: CHALDEA_SORTS, fouRange: true }, onChange), results);
   draw();
   if (!growth) loadGrowth().then(() => { if (results.isConnected) draw(); });
 }

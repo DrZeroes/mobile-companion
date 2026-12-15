@@ -234,3 +234,15 @@
 .tier-Bp, .tier-B { background: #3f9a5a; }
 .tier-Cp, .tier-C, .tier-Dp, .tier-D, .tier-E { background: #8a8f98; }
 .tier-src { font-size: .8rem; }
+
+/* Grands : un servant par classe */
+.badge-grand { background: #b8860b; }
+.card.is-grand { box-shadow: 0 0 0 2px #d9a520; }
+.grand-holder { font-weight: 400; color: var(--muted); }
+.grands h3 { margin: .6rem 0 .3rem; font-size: .95rem; }
+.grand-slots { display: flex; gap: .4rem; overflow-x: auto; padding-bottom: .4rem; }
+.grand-slot { flex: 0 0 6rem; width: 6rem; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .4rem .25rem;
+  border: 1px dashed var(--border); border-radius: 10px; background: var(--card); color: var(--muted); font: inherit; font-size: .72rem; text-align: center; }
+.grand-slot.is-set { border: 1px solid #d9a520; color: var(--fg); cursor: pointer; }
+.grand-empty { width: 2.75rem; height: 2.75rem; object-fit: contain; opacity: .45; }
+.grand-name { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

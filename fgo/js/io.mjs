@@ -23,7 +23,7 @@ export function planImport(json, current, { merge = false, servantIds = new Set(
   } else {
     const inc = migrateFgoCollection(json);
     next = merge
-      ? { ...mergeSections(cur, inc, ['servants', 'wanted', 'ces']), fategc: inc.fategc ?? cur.fategc }
+      ? { ...mergeSections(cur, inc, ['servants', 'wanted', 'ces', 'grands']), fategc: inc.fategc ?? cur.fategc }
       : inc;
   }
   next = migrateFgoCollection(next);
