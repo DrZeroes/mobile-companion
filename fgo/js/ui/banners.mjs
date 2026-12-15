@@ -1,6 +1,7 @@
 // fgo/js/ui/banners.mjs - onglet Bannières à venir : bannières JP décalées à la date NA estimée,
 // servants mis en avant annotés (possédé, wishlist, nouveau en NA) pour repérer celles qui intéressent.
 import { h, portrait, formatDate, stars } from './dom.mjs';
+import { renderGssr } from './gssr.mjs';
 import { upcomingBanners, upcomingEvents } from '../banners.mjs';
 
 // banners.json et roadmap.json ne sont chargés qu'à la première ouverture de l'onglet.
@@ -56,6 +57,12 @@ function servantChip(x, ctx) {
 export function render(root, ctx) {
   const { t, state } = ctx;
   const prefs = state.prefs.banners;
+  const tab = prefs.tab === 'gssr' ? 'gssr' : 'list';
+  root.append(h('section', { class: 'controls' }, h('div', { class: 'segmented', role: 'group' }, ['list', 'gssr'].map((v) => h('button', {
+    type: 'button', class: 'seg-btn', 'aria-pressed': String(tab === v), text: t(`banners.tab.${v}`),
+    onclick: () => { prefs.tab = v; ctx.savePrefs(); ctx.rerender(); },
+  })))));
+  if (tab === 'gssr') { renderGssr(root, ctx); return; }
   const lag = state.meta.naLagDays;
   const intro = h('p', { class: 'about', text: t('banners.intro', { days: lag ?? '—', months: Number.isFinite(lag) ? Math.round(lag / 30.4) : '—' }) });
   const roadmapSlot = h('div');

@@ -199,6 +199,26 @@ export function bannerList(summons, sinceSec) {
   return out.sort((a, b) => a.startJP.localeCompare(b.startJP) || a.id.localeCompare(b.id));
 }
 
+// GSSR JP récents (Chaldea summons) : 5★ de chaque lot. Les « Destiny Order » (un seul lot, au choix) sont écartés.
+export function gssrList(summons, sinceSec) {
+  const out = [];
+  for (const b of summons || []) {
+    const start = b?.startTime?.JP;
+    const end = b?.endTime?.JP;
+    if (!/^gssr/.test(b?.type || '') || !Number.isFinite(start) || start < sinceSec) continue;
+    const pools = (b.subSummons || []).map((p) => ({
+      title: String(p.title || ''),
+      servants: [...new Set((p.probs || []).filter((x) => x.isSvt && x.rarity === 5).flatMap((x) => x.ids || []))],
+    })).filter((p) => p.servants.length);
+    if (pools.length < 2) continue;
+    out.push({
+      id: String(b.id ?? start), name: b.name || '', startJP: jstDate(start), endJP: jstDate(Number.isFinite(end) && end > start ? end : start),
+      link: b.noticeLink?.JP || null, pools,
+    });
+  }
+  return out.sort((a, b) => a.startJP.localeCompare(b.startJP));
+}
+
 // Courbes ATK / PV par niveau (Atlas atkGrowth / hpGrowth, index = niveau - 1, jusqu'au Nv 120)
 // et points de lien cumulés (bondGrowth : bond[i] = total pour atteindre le lien i + 1, jusqu'au lien 15).
 // Fichier à part (servant-stats.json), chargé seulement par Ma Chaldéa.

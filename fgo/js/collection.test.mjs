@@ -187,6 +187,14 @@ test('Grands envisagés : plusieurs par classe, possédés ou non ; choisi → p
   assert.deepEqual(setGrandIdea(c, 312, false).grandIdeas, { 128: true });
   assert.deepEqual(migrateFgoCollection({ grandIdeas: { x: true, 5: false } }).grandIdeas, {});
 });
+test('wishlist par paliers : ajout direct, valeurs gardées à la lecture', async () => {
+  const { setWantedTier } = await import('./collection.mjs');
+  let c = setWantedTier(emptyCollection(), 12, 'a');
+  assert.equal(c.wanted['12'].priority, 'a');
+  c = setWantedTier(c, 12, 'c');
+  assert.equal(migrateFgoCollection(JSON.parse(JSON.stringify(c))).wanted['12'].priority, 'c');
+  assert.equal(setWantedTier(c, 13, 'zzz'), c);
+});
 test('moveCopiesToLevel : niveaux tapés dans Exemplaires', async () => {
   const { misplacedCeLevels, moveCopiesToLevel } = await import('./collection.mjs');
   const c = migrateFgoCollection({ ces: {

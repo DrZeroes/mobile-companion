@@ -201,6 +201,21 @@ test('bannerList : filtre par date, sans servant ignoré, dates JST, image offic
   assert.equal(list[0].imageAlt, null);
 });
 
+test('gssrList : 5★ par lot, Destiny Order et bannières normales écartés', async () => {
+  const { gssrList } = await import('./normalize.mjs');
+  const pool = (title, ids) => ({ title, probs: [{ isSvt: true, rarity: 5, ids }, { isSvt: true, rarity: 4, ids: [99] }, { isSvt: false, rarity: 5, ids: [34] }] });
+  const t = { startTime: { JP: 1735657200 }, endTime: { JP: 1736913540 } };
+  const r = gssrList([
+    { id: 'ny', name: 'NY', type: 'gssrsr', ...t, subSummons: [pool('x', [1, 2, 2]), pool('y', [3])] },
+    { id: 'destiny', type: 'gssr', ...t, subSummons: [pool('z', [1])] },
+    { id: 'pu', type: 'limited', ...t, subSummons: [pool('z', [1]), pool('w', [1])] },
+  ], 1000);
+  assert.deepEqual(r, [{
+    id: 'ny', name: 'NY', startJP: '2025-01-01', endJP: '2025-01-15', link: null,
+    pools: [{ title: 'x', servants: [1, 2] }, { title: 'y', servants: [3] }],
+  }]);
+});
+
 test('buildCes : CE exclusives au NA ajoutées', async () => {
   const { buildCes } = await import('./normalize.mjs');
   const jp = [{ type: 'servantEquip', collectionNo: 5, name: 'JP five', rarity: 3, flag: 'normal', face: 'f5' }];
