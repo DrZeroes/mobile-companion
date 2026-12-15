@@ -102,6 +102,8 @@
   "grand.hint": "Un Grand par classe : ouvre la fiche d'un servant et coche « Grand ». Tu hésites ? Coche « envisagé » sur autant de servants que tu veux, même ceux que tu n'as pas.",
   "grand.idea": "Grand {cls} envisagé",
   "grand.badgeIdea": "Grand ?",
+  "grand.extra1": "Extra I",
+  "grand.extra2": "Extra II",
   "grand.ideas": "envisagés",
   "grand.notOwned": "pas encore possédé",
   "grand.replaces": "(remplace {name})",

@@ -102,6 +102,8 @@
   "grand.hint": "One Grand per class: open a servant and tick \"Grand\". Not sure yet? Tick \"Considering\" on as many servants as you like, even ones you don't own.",
   "grand.idea": "Considering as Grand {cls}",
   "grand.badgeIdea": "Grand?",
+  "grand.extra1": "Extra I",
+  "grand.extra2": "Extra II",
   "grand.ideas": "considering",
   "grand.notOwned": "not owned yet",
   "grand.replaces": "(replaces {name})",
