@@ -347,7 +347,8 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 .duel-art { display: block; width: 100%; padding: 0; border: 0; background: none; }
 button.duel-art { cursor: pointer; }
 button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--owned); outline-offset: -3px; }
-.duel-img { display: block; width: 100%; height: min(40vh, 28rem); object-fit: cover; object-position: 50% 12%; }
+/* Illustration entière (512 × 724), jamais recadrée. */
+.duel-img { display: block; width: 100%; height: auto; aspect-ratio: 512 / 724; max-height: 45vh; object-fit: contain; }
 .duel-panel { display: flex; flex-direction: column; gap: .5rem; padding: .6rem .7rem .7rem; }
 .duel-panel h3 { margin: 0; font-size: 1.1rem; overflow-wrap: anywhere; }
 .duel-tags { display: flex; flex-wrap: wrap; gap: .3rem; }
@@ -360,10 +361,9 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
   .tier-row { grid-template-columns: 3.6rem 1fr; }
   .tier-label small { font-size: .62rem; }
   .duel-pair { gap: .4rem; }
-  .duel-img { height: 32vh; }
   .duel-info { grid-template-columns: 1fr; gap: 0; font-size: .78rem; }
   .duel-info dd { margin-bottom: .25rem; }
-  .duel-info .duel-ranks { white-space: normal; font-size: .7rem; letter-spacing: -.01em; }
+  .duel-info .duel-ranks { white-space: normal; font-size: .66rem; letter-spacing: -.01em; }
   .duel-panel h3 { font-size: .95rem; }
 }
 .tier-add input[type=search] { flex: 1 1 14rem; max-width: 24rem; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--fg); padding: .45rem .7rem; font: inherit; }
@@ -390,3 +390,11 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .project-removed { justify-content: space-between; border-style: dashed; color: var(--muted); }
 .duel-tools { align-items: flex-end; }
 .duel-tools .sim-field { flex: 0 1 18rem; }
+/* Écran large : illustration à gauche, infos à droite. */
+@media (min-width: 1100px) {
+  .duel-pair { max-width: 84rem; }
+  .duel-side { flex-direction: row; align-items: flex-start; }
+  .duel-art { flex: 0 0 46%; }
+  .duel-img { max-height: 75vh; }
+  .duel-panel { flex: 1; min-width: 0; }
+}
