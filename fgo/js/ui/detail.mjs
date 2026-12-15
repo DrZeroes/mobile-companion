@@ -3,7 +3,8 @@ import { h, portrait, selectEl, fieldInput, quickFill, boundsOf, stars, formatDa
 import {
   FATEGC_FIELDS, addServant, removeServant, setServantField, setGoal,
   setWanted, setWantedPriority, TIERS, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel, isGrand, setGrand, isGrandIdea, setGrandIdea, setProject } from '../collection.mjs';
-import { extraSlotOf, costumeOptions, naRelease, traitLabel } from '../catalog-view.mjs';
+import { jpReleaseText, naReleaseText } from './release.mjs';
+import { extraSlotOf, costumeOptions, traitLabel } from '../catalog-view.mjs';
 import { servantCard } from './cards.mjs';
 import { projectBox } from './projects.mjs';
 
@@ -103,8 +104,8 @@ function draw(ctx) {
       h('dt', { text: t('detail.deck') }), h('dd', {}, s.deck.map((c) => h('span', { class: `chip np-${c ?? 'none'}`, text: deckLabel(c).slice(0, 1) }))),
       h('dt', { text: t('detail.origin') }), h('dd', { text: t(`origin.${s.origin || 'fgo'}`) }),
       h('dt', { text: t('detail.obtain') }), h('dd', { text: (s.obtain || []).map((o) => t(`obtain.${o}`)).join(' · ') || '—' }),
-      h('dt', { text: t('detail.releaseJp') }), h('dd', { text: s.releasedJP ? formatDate(s.releasedJP, ctx.state.lang) : '—' }),
-      h('dt', { text: t('detail.releaseNa') }), h('dd', { text: naText(s, ctx) }),
+      h('dt', { text: t('detail.releaseJp') }), h('dd', { text: jpReleaseText(s, ctx) }),
+      h('dt', { text: t('detail.releaseNa') }), h('dd', { text: naReleaseText(s, ctx) }),
       h('dt', { text: t('detail.illustrator') }), h('dd', { text: s.illustrator || '—' }),
       h('dt', { text: t('detail.voice') }), h('dd', { text: s.voice || '—' }),
       h('dt', { text: t('detail.traits') }), h('dd', { class: 'traits', text: (s.traits || []).map(traitLabel).join(' · ') || '—' })),
@@ -236,11 +237,3 @@ function draw(ctx) {
   body.replaceChildren(...parts);
 }
 
-function naText(s, ctx) {
-  const { t, state } = ctx;
-  const r = naRelease(s, state.meta.naLagDays, new Date().toISOString());
-  if (r.status === 'out') return t('release.out');
-  if (r.status === 'unknown') return t('release.unknown');
-  const date = formatDate(r.date, state.lang, { month: 'long', year: 'numeric' });
-  return r.status === 'soon' ? t('release.soon', { date }) : t('release.estimate', { date });
-}

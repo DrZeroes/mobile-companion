@@ -72,7 +72,7 @@
       "obtain": [
         "heroine"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 800100,
       "traits": [
         "hasCostume",
@@ -80,7 +80,9 @@
         "humanoid",
         "livingHuman",
         "riding"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 2,
@@ -118,7 +120,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-09-09",
+      "releasedJP": "2015-07-30",
       "svtId": 100100,
       "traits": [
         "FSNServant",
@@ -136,7 +138,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 3,
@@ -176,7 +180,7 @@
       "obtain": [
         "story"
       ],
-      "releasedJP": "2015-09-30",
+      "releasedJP": "2015-07-30",
       "svtId": 100200,
       "traits": [
         "FSNServant",
@@ -191,7 +195,9 @@
         "saberface",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 4,
@@ -227,7 +233,7 @@
         "friendPoint",
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 100300,
       "traits": [
         "arthur",
@@ -242,7 +248,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 5,
@@ -288,7 +296,7 @@
       "obtain": [
         "story"
       ],
-      "releasedJP": "2015-09-16",
+      "releasedJP": "2015-07-30",
       "svtId": 100500,
       "traits": [
         "hasCostume",
@@ -301,7 +309,9 @@
         "saberface",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 6,
@@ -339,7 +349,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-10-14",
+      "releasedJP": "2015-07-30",
       "svtId": 100800,
       "traits": [
         "brynhildsBeloved",
@@ -355,7 +365,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 7,
@@ -389,7 +401,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-09-16",
+      "releasedJP": "2015-07-30",
       "svtId": 101300,
       "traits": [
         "brynhildsBeloved",
@@ -403,7 +415,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 8,
@@ -441,7 +455,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-09-16",
+      "releasedJP": "2015-07-30",
       "svtId": 101800,
       "traits": [
         "divine",
@@ -454,7 +468,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 9,
@@ -488,7 +504,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-10-14",
+      "releasedJP": "2015-07-30",
       "svtId": 102200,
       "traits": [
         "brynhildsBeloved",
@@ -498,7 +514,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 10,
@@ -531,7 +549,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-10-14",
+      "releasedJP": "2015-07-30",
       "svtId": 102600,
       "traits": [
         "feminineLookingServant",
@@ -541,7 +559,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 11,
@@ -579,7 +599,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-09-09",
+      "releasedJP": "2015-07-30",
       "svtId": 200100,
       "traits": [
         "FSNServant",
@@ -589,7 +609,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 12,
@@ -622,7 +644,7 @@
       "obtain": [
         "limited"
       ],
-      "releasedJP": "2015-08-31",
+      "releasedJP": "2015-07-30",
       "svtId": 200200,
       "traits": [
         "FSNServant",
@@ -636,7 +658,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 13,
@@ -675,7 +699,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-09-30",
+      "releasedJP": "2015-07-30",
       "svtId": 200300,
       "traits": [
         "brynhildsBeloved",
@@ -685,7 +709,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 14,
@@ -718,7 +744,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-08-31",
+      "releasedJP": "2015-07-30",
       "svtId": 200500,
       "traits": [
         "associatedToTheArgo",
@@ -729,7 +755,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 15,
@@ -768,7 +796,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-11-05",
+      "releasedJP": "2015-07-30",
       "svtId": 201200,
       "traits": [
         "divine",
@@ -783,7 +811,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 16,
@@ -816,7 +846,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 201300,
       "traits": [
         "brynhildsBeloved",
@@ -826,7 +856,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 17,
@@ -860,7 +892,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-09-09",
+      "releasedJP": "2015-07-30",
       "svtId": 300100,
       "traits": [
         "FSNServant",
@@ -874,7 +906,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 18,
@@ -907,7 +941,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2016-09-21",
+      "releasedJP": "2015-07-30",
       "svtId": 300500,
       "traits": [
         "dragon",
@@ -915,7 +949,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 19,
@@ -948,7 +984,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 300600,
       "traits": [
         "brynhildsBeloved",
@@ -959,7 +995,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 20,
@@ -993,7 +1031,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-08-31",
+      "releasedJP": "2015-07-30",
       "svtId": 300700,
       "traits": [
         "divine",
@@ -1005,7 +1043,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 21,
@@ -1038,7 +1078,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 300900,
       "traits": [
         "defender",
@@ -1047,7 +1087,9 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 22,
@@ -1081,7 +1123,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-09-16",
+      "releasedJP": "2015-07-30",
       "svtId": 301000,
       "traits": [
         "hominidaeServant",
@@ -1090,7 +1132,9 @@
         "king",
         "roman",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 23,
@@ -1129,7 +1173,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-09-09",
+      "releasedJP": "2015-07-30",
       "svtId": 400100,
       "traits": [
         "FSNServant",
@@ -1144,7 +1188,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 24,
@@ -1177,7 +1223,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 400600,
       "traits": [
         "brynhildsBeloved",
@@ -1187,7 +1233,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 25,
@@ -1225,7 +1273,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 400800,
       "traits": [
         "hasCostume",
@@ -1233,7 +1281,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 26,
@@ -1268,7 +1318,7 @@
         "friendPoint",
         "clearReward"
       ],
-      "releasedJP": "2015-09-30",
+      "releasedJP": "2015-07-30",
       "svtId": 401100,
       "traits": [
         "hominidaeServant",
@@ -1277,7 +1327,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 27,
@@ -1316,7 +1368,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-09-25",
+      "releasedJP": "2015-07-30",
       "svtId": 401400,
       "traits": [
         "brynhildsBeloved",
@@ -1328,7 +1380,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 28,
@@ -1362,7 +1416,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-11-18",
+      "releasedJP": "2015-07-30",
       "svtId": 401500,
       "traits": [
         "childServant",
@@ -1375,7 +1429,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 29,
@@ -1408,7 +1464,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-09-25",
+      "releasedJP": "2015-07-30",
       "svtId": 401700,
       "traits": [
         "hominidaeServant",
@@ -1416,7 +1472,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 30,
@@ -1449,7 +1507,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-09-30",
+      "releasedJP": "2015-07-30",
       "svtId": 401900,
       "traits": [
         "divine",
@@ -1459,7 +1517,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 31,
@@ -1493,7 +1553,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-08-31",
+      "releasedJP": "2015-07-30",
       "svtId": 500100,
       "traits": [
         "FSNServant",
@@ -1504,7 +1564,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 32,
@@ -1537,14 +1599,16 @@
       "obtain": [
         "story"
       ],
-      "releasedJP": "2016-04-21",
+      "releasedJP": "2015-07-30",
       "svtId": 500200,
       "traits": [
         "hominidaeServant",
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 33,
@@ -1577,7 +1641,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 500500,
       "traits": [
         "childServant",
@@ -1585,7 +1649,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 34,
@@ -1618,14 +1684,16 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 500700,
       "traits": [
         "hominidaeServant",
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 35,
@@ -1659,7 +1727,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-10-21",
+      "releasedJP": "2015-07-30",
       "svtId": 501400,
       "traits": [
         "hominidaeServant",
@@ -1668,7 +1736,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 36,
@@ -1701,14 +1771,16 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 501500,
       "traits": [
         "brynhildsBeloved",
         "hominidaeServant",
         "humanoid",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 37,
@@ -1750,7 +1822,9 @@
         "livingHuman",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-11-01"
     },
     {
       "id": 38,
@@ -1789,7 +1863,7 @@
         "story",
         "clearReward"
       ],
-      "releasedJP": "2016-07-30",
+      "releasedJP": "2015-07-30",
       "svtId": 502100,
       "traits": [
         "brynhildsBeloved",
@@ -1803,7 +1877,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 39,
@@ -1836,7 +1912,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 600100,
       "traits": [
         "FSNServant",
@@ -1844,7 +1920,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 40,
@@ -1877,7 +1955,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 600200,
       "traits": [
         "FSNServant",
@@ -1885,7 +1963,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 41,
@@ -1918,7 +1998,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-09-25",
+      "releasedJP": "2015-07-30",
       "svtId": 601000,
       "traits": [
         "divine",
@@ -1932,7 +2012,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 42,
@@ -1966,14 +2048,16 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-09-25",
+      "releasedJP": "2015-07-30",
       "svtId": 601100,
       "traits": [
         "hominidaeServant",
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 43,
@@ -2011,7 +2095,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 601200,
       "traits": [
         "hasCostume",
@@ -2019,7 +2103,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 44,
@@ -2052,7 +2138,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 601300,
       "traits": [
         "hominidaeServant",
@@ -2061,7 +2147,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 45,
@@ -2094,14 +2182,16 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 601400,
       "traits": [
         "hominidaeServant",
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 46,
@@ -2134,7 +2224,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-10-21",
+      "releasedJP": "2015-07-30",
       "svtId": 601700,
       "traits": [
         "hominidaeServant",
@@ -2143,7 +2233,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 47,
@@ -2176,7 +2268,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-09-09",
+      "releasedJP": "2015-07-30",
       "svtId": 700100,
       "traits": [
         "FSNServant",
@@ -2191,7 +2283,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 48,
@@ -2224,7 +2318,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-08-31",
+      "releasedJP": "2015-07-30",
       "svtId": 700200,
       "traits": [
         "hominidaeServant",
@@ -2234,7 +2328,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 49,
@@ -2268,7 +2364,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2016-06-15",
+      "releasedJP": "2015-07-30",
       "svtId": 700300,
       "traits": [
         "hominidaeServant",
@@ -2276,7 +2372,9 @@
         "mechanical",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 50,
@@ -2309,7 +2407,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 700500,
       "traits": [
         "hominidaeServant",
@@ -2317,7 +2415,9 @@
         "roman",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 51,
@@ -2355,7 +2455,7 @@
       "obtain": [
         "limited"
       ],
-      "releasedJP": "2015-09-30",
+      "releasedJP": "2015-07-30",
       "svtId": 700600,
       "traits": [
         "brynhildsBeloved",
@@ -2368,7 +2468,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 52,
@@ -2401,7 +2503,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2016-03-09",
+      "releasedJP": "2015-07-30",
       "svtId": 700700,
       "traits": [
         "brynhildsBeloved",
@@ -2413,7 +2515,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 53,
@@ -2446,7 +2550,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 700900,
       "traits": [
         "childServant",
@@ -2458,7 +2562,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 54,
@@ -2491,7 +2597,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 701000,
       "traits": [
         "hominidaeServant",
@@ -2500,7 +2606,9 @@
         "roman",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 55,
@@ -2534,7 +2642,7 @@
         "permanent",
         "friendPoint"
       ],
-      "releasedJP": "2015-10-21",
+      "releasedJP": "2015-07-30",
       "svtId": 701100,
       "traits": [
         "giant",
@@ -2543,7 +2651,9 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 56,
@@ -2583,7 +2693,7 @@
         "friendPoint",
         "clearReward"
       ],
-      "releasedJP": "2015-10-14",
+      "releasedJP": "2015-07-30",
       "svtId": 701300,
       "traits": [
         "childServant",
@@ -2596,7 +2706,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 57,
@@ -2629,7 +2741,7 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-07-30",
       "svtId": 701500,
       "traits": [
         "hominidaeServant",
@@ -2637,7 +2749,9 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 58,
@@ -2675,7 +2789,7 @@
       "obtain": [
         "permanent"
       ],
-      "releasedJP": "2015-10-21",
+      "releasedJP": "2015-07-30",
       "svtId": 701600,
       "traits": [
         "demonicBeastServant",
@@ -2686,7 +2800,9 @@
         "standardClassServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-06-25"
     },
     {
       "id": 59,
@@ -2732,7 +2848,9 @@
         "humanoid",
         "saberface",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-09-27"
     },
     {
       "id": 60,
@@ -2778,7 +2896,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-08-16"
     },
     {
       "id": 61,
@@ -2811,7 +2931,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-10-21",
       "svtId": 502600,
       "traits": [
         "dragon",
@@ -2820,7 +2940,9 @@
         "levitating",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-10-16"
     },
     {
       "id": 62,
@@ -2867,7 +2989,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-10-16"
     },
     {
       "id": 63,
@@ -2913,7 +3037,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-10-19"
     },
     {
       "id": 64,
@@ -2956,7 +3082,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-10-19"
     },
     {
       "id": 65,
@@ -2996,7 +3124,9 @@
         "humanoid",
         "riding",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-10-19"
     },
     {
       "id": 66,
@@ -3037,7 +3167,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-10-19"
     },
     {
       "id": 67,
@@ -3080,7 +3212,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-11-21"
     },
     {
       "id": 68,
@@ -3130,7 +3264,9 @@
         "shinsengumiServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-11-07"
     },
     {
       "id": 69,
@@ -3163,7 +3299,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-12-09",
       "svtId": 202400,
       "traits": [
         "hominidaeServant",
@@ -3172,7 +3308,9 @@
         "nobunaga",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-11-21"
     },
     {
       "id": 70,
@@ -3219,7 +3357,9 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-11-21"
     },
     {
       "id": 71,
@@ -3263,7 +3403,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-11-21"
     },
     {
       "id": 72,
@@ -3310,7 +3452,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-11-21"
     },
     {
       "id": 73,
@@ -3343,7 +3487,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2015-12-16",
       "svtId": 402200,
       "traits": [
         "arthur",
@@ -3356,7 +3500,9 @@
         "saberface",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2017-12-01"
     },
     {
       "id": 74,
@@ -3396,7 +3542,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-01"
     },
     {
       "id": 75,
@@ -3445,7 +3593,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-01"
     },
     {
       "id": 76,
@@ -3502,7 +3652,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-11"
     },
     {
       "id": 77,
@@ -3542,7 +3694,9 @@
         "hominidaeServant",
         "humanoid",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-27"
     },
     {
       "id": 78,
@@ -3591,7 +3745,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-27"
     },
     {
       "id": 79,
@@ -3639,7 +3795,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-11"
     },
     {
       "id": 80,
@@ -3682,7 +3840,9 @@
         "mechanical",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-11"
     },
     {
       "id": 81,
@@ -3733,7 +3893,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-11"
     },
     {
       "id": 82,
@@ -3776,7 +3938,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-11"
     },
     {
       "id": 84,
@@ -3827,7 +3991,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-28"
     },
     {
       "id": 85,
@@ -3888,7 +4054,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2017-12-28"
     },
     {
       "id": 86,
@@ -3939,7 +4107,9 @@
         "riding",
         "saberface",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-01-03"
     },
     {
       "id": 87,
@@ -3984,7 +4154,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-01-17"
     },
     {
       "id": 88,
@@ -4032,7 +4204,9 @@
         "standardClassServant",
         "valkyrie",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-01-17"
     },
     {
       "id": 89,
@@ -4076,7 +4250,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-01-17"
     },
     {
       "id": 90,
@@ -4120,7 +4296,9 @@
         "saberface",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-01-24"
     },
     {
       "id": 91,
@@ -4175,7 +4353,9 @@
         "immuneToPigify",
         "saberClassServant",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-02-08"
     },
     {
       "id": 92,
@@ -4208,14 +4388,16 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2016-03-09",
       "svtId": 602300,
       "traits": [
         "hominidaeServant",
         "humanoid",
         "livingHuman",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2018-02-21"
     },
     {
       "id": 93,
@@ -4260,7 +4442,9 @@
         "hominidaeServant",
         "humanoid",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-02-21"
     },
     {
       "id": 94,
@@ -4310,7 +4494,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-02-21"
     },
     {
       "id": 95,
@@ -4358,7 +4544,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-02-21"
     },
     {
       "id": 96,
@@ -4403,7 +4591,9 @@
         "hominidaeServant",
         "humanoid",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-02-28"
     },
     {
       "id": 97,
@@ -4443,7 +4633,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-03-14"
     },
     {
       "id": 98,
@@ -4494,7 +4686,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-05-02"
     },
     {
       "id": 99,
@@ -4548,7 +4742,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-04-25"
     },
     {
       "id": 100,
@@ -4594,7 +4790,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-03-14"
     },
     {
       "id": 101,
@@ -4643,7 +4841,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-03-14"
     },
     {
       "id": 102,
@@ -4683,7 +4883,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-05-30"
     },
     {
       "id": 103,
@@ -4723,7 +4925,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-05-02"
     },
     {
       "id": 104,
@@ -4766,7 +4970,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-03-14"
     },
     {
       "id": 105,
@@ -4808,7 +5014,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-03-14"
     },
     {
       "id": 106,
@@ -4854,7 +5062,9 @@
         "humanoid",
         "saberface",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-04-03"
     },
     {
       "id": 107,
@@ -4887,13 +5097,15 @@
       "obtain": [
         "friendPoint"
       ],
-      "releasedJP": null,
+      "releasedJP": "2016-04-27",
       "svtId": 1100100,
       "traits": [
         "hominidaeServant",
         "humanoid",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2018-04-18"
     },
     {
       "id": 108,
@@ -4939,7 +5151,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-04-18"
     },
     {
       "id": 109,
@@ -4980,7 +5194,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-04-18"
     },
     {
       "id": 110,
@@ -5021,7 +5237,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-04-18"
     },
     {
       "id": 111,
@@ -5054,7 +5272,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2016-05-31",
       "svtId": 502000,
       "traits": [
         "divine",
@@ -5066,7 +5284,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2018-05-16"
     },
     {
       "id": 112,
@@ -5121,7 +5341,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-05-16"
     },
     {
       "id": 113,
@@ -5163,7 +5385,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-05-30"
     },
     {
       "id": 114,
@@ -5210,7 +5434,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-06-13"
     },
     {
       "id": 115,
@@ -5243,7 +5469,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2016-07-11",
       "svtId": 402300,
       "traits": [
         "brynhildsBeloved",
@@ -5257,7 +5483,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2018-06-13"
     },
     {
       "id": 116,
@@ -5302,7 +5530,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-06-13"
     },
     {
       "id": 117,
@@ -5349,7 +5579,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-06-13"
     },
     {
       "id": 118,
@@ -5397,7 +5629,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-07-08"
     },
     {
       "id": 119,
@@ -5446,7 +5680,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-08-15"
     },
     {
       "id": 120,
@@ -5498,7 +5734,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-07-08"
     },
     {
       "id": 121,
@@ -5550,7 +5788,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-07-08"
     },
     {
       "id": 122,
@@ -5599,7 +5839,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-08-15"
     },
     {
       "id": 123,
@@ -5655,7 +5897,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-08-15"
     },
     {
       "id": 124,
@@ -5702,7 +5946,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-07-08"
     },
     {
       "id": 125,
@@ -5744,7 +5990,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-07-08"
     },
     {
       "id": 126,
@@ -5799,7 +6047,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-09-12"
     },
     {
       "id": 127,
@@ -5839,7 +6089,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-07-13"
     },
     {
       "id": 128,
@@ -5890,7 +6142,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-07-25"
     },
     {
       "id": 129,
@@ -5938,7 +6192,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-08-05"
     },
     {
       "id": 130,
@@ -5979,7 +6235,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-08-05"
     },
     {
       "id": 131,
@@ -6021,7 +6279,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-07-25"
     },
     {
       "id": 132,
@@ -6067,7 +6327,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-07-25"
     },
     {
       "id": 133,
@@ -6100,7 +6362,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2016-08-11",
       "svtId": 602400,
       "traits": [
         "hominidaeServant",
@@ -6109,7 +6371,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2018-07-25"
     },
     {
       "id": 134,
@@ -6155,7 +6419,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-07-25"
     },
     {
       "id": 135,
@@ -6195,7 +6461,9 @@
         "humanoid",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-08-05"
     },
     {
       "id": 136,
@@ -6244,7 +6512,9 @@
         "livingHuman",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-08-22"
     },
     {
       "id": 137,
@@ -6277,7 +6547,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2016-10-19",
       "svtId": 202700,
       "traits": [
         "childServant",
@@ -6289,7 +6559,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2018-10-24"
     },
     {
       "id": 138,
@@ -6322,7 +6594,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2016-10-19",
       "svtId": 101000,
       "traits": [
         "dragon",
@@ -6333,7 +6605,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2018-10-24"
     },
     {
       "id": 139,
@@ -6378,7 +6652,9 @@
         "levitating",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-10-24"
     },
     {
       "id": 140,
@@ -6421,7 +6697,9 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-10-24"
     },
     {
       "id": 141,
@@ -6454,7 +6732,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2016-11-28",
       "svtId": 302600,
       "traits": [
         "childServant",
@@ -6463,7 +6741,9 @@
         "saberface",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2018-11-26"
     },
     {
       "id": 142,
@@ -6511,7 +6791,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-11-26"
     },
     {
       "id": 143,
@@ -6560,7 +6842,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-12-05"
     },
     {
       "id": 144,
@@ -6610,7 +6894,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-12-12"
     },
     {
       "id": 145,
@@ -6660,7 +6946,9 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-12-05"
     },
     {
       "id": 146,
@@ -6706,7 +6994,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-12-05"
     },
     {
       "id": 147,
@@ -6749,7 +7039,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-12-12"
     },
     {
       "id": 148,
@@ -6795,7 +7087,9 @@
         "standardClassServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-12-12"
     },
     {
       "id": 150,
@@ -6848,7 +7142,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2018-12-20"
     },
     {
       "id": 153,
@@ -6889,7 +7185,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-01-01"
     },
     {
       "id": 154,
@@ -6930,7 +7228,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-01-09"
     },
     {
       "id": 155,
@@ -6975,7 +7275,9 @@
         "knightsOfTheRound",
         "saberface",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-02-06"
     },
     {
       "id": 156,
@@ -7021,7 +7323,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-02-24"
     },
     {
       "id": 157,
@@ -7061,7 +7365,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-03-03"
     },
     {
       "id": 158,
@@ -7104,7 +7410,9 @@
         "skyOrEarthServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-02-24"
     },
     {
       "id": 159,
@@ -7152,7 +7460,9 @@
         "ryozanpaku",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-02-24"
     },
     {
       "id": 160,
@@ -7207,7 +7517,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-03-06"
     },
     {
       "id": 161,
@@ -7254,7 +7566,9 @@
         "shinsengumiServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-03-27"
     },
     {
       "id": 162,
@@ -7287,7 +7601,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2017-05-01",
       "svtId": 702600,
       "traits": [
         "childServant",
@@ -7295,7 +7609,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2019-04-20"
     },
     {
       "id": 163,
@@ -7342,7 +7658,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-04-20"
     },
     {
       "id": 164,
@@ -7394,7 +7712,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-04-20"
     },
     {
       "id": 165,
@@ -7442,7 +7762,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-04-20"
     },
     {
       "id": 166,
@@ -7475,7 +7797,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2017-05-10",
       "svtId": 2300100,
       "traits": [
         "hasGoddessMetamorphosis",
@@ -7485,7 +7807,9 @@
         "mechanical",
         "sakuraSeries",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2019-05-01"
     },
     {
       "id": 167,
@@ -7525,7 +7849,9 @@
         "hominidaeServant",
         "humanoid",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-05-01"
     },
     {
       "id": 169,
@@ -7565,7 +7891,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-06-20"
     },
     {
       "id": 170,
@@ -7607,7 +7935,9 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-06-20"
     },
     {
       "id": 171,
@@ -7658,7 +7988,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-06-20"
     },
     {
       "id": 172,
@@ -7699,7 +8031,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-07-06"
     },
     {
       "id": 173,
@@ -7737,7 +8071,9 @@
       "traits": [
         "hominidaeServant",
         "humanoid"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-07-06"
     },
     {
       "id": 174,
@@ -7775,7 +8111,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2017-08-09",
       "svtId": 702800,
       "traits": [
         "childServant",
@@ -7788,7 +8124,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2019-07-28"
     },
     {
       "id": 175,
@@ -7833,7 +8171,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-07-28"
     },
     {
       "id": 176,
@@ -7879,7 +8219,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-07-28"
     },
     {
       "id": 177,
@@ -7927,7 +8269,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-07-28"
     },
     {
       "id": 178,
@@ -7970,7 +8314,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-07-28"
     },
     {
       "id": 179,
@@ -8019,7 +8365,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-08-06"
     },
     {
       "id": 180,
@@ -8060,7 +8408,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-08-06"
     },
     {
       "id": 181,
@@ -8108,7 +8458,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-08-06"
     },
     {
       "id": 182,
@@ -8141,7 +8493,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2017-10-08",
       "svtId": 402600,
       "traits": [
         "divine",
@@ -8157,7 +8509,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2019-10-02"
     },
     {
       "id": 183,
@@ -8209,7 +8563,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-10-02"
     },
     {
       "id": 184,
@@ -8254,7 +8610,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-10-09"
     },
     {
       "id": 185,
@@ -8297,7 +8655,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-10-09"
     },
     {
       "id": 186,
@@ -8339,7 +8699,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-10-09"
     },
     {
       "id": 187,
@@ -8383,7 +8745,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-10-16"
     },
     {
       "id": 188,
@@ -8426,7 +8790,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-10-16"
     },
     {
       "id": 189,
@@ -8480,7 +8846,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-10-22"
     },
     {
       "id": 190,
@@ -8513,7 +8881,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2017-11-29",
       "svtId": 1000400,
       "traits": [
         "humanoid",
@@ -8521,7 +8889,9 @@
         "mechanical",
         "threatToHumanity",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2019-12-01"
     },
     {
       "id": 191,
@@ -8554,7 +8924,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2017-11-29",
       "svtId": 1000500,
       "traits": [
         "humanoid",
@@ -8562,7 +8932,9 @@
         "mechanical",
         "threatToHumanity",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2019-12-01"
     },
     {
       "id": 192,
@@ -8607,7 +8979,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-12-01"
     },
     {
       "id": 193,
@@ -8651,7 +9025,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-12-01"
     },
     {
       "id": 194,
@@ -8692,7 +9068,9 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-12-08"
     },
     {
       "id": 195,
@@ -8737,7 +9115,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "threatToHumanity"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-12-08"
     },
     {
       "id": 196,
@@ -8788,7 +9168,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2019-12-15"
     },
     {
       "id": 197,
@@ -8821,7 +9203,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2018-01-01",
       "svtId": 202200,
       "traits": [
         "divine",
@@ -8831,7 +9213,9 @@
         "king",
         "riding",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2020-01-01"
     },
     {
       "id": 198,
@@ -8874,7 +9258,9 @@
         "humanoid",
         "threatToHumanity",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-01-01"
     },
     {
       "id": 199,
@@ -8919,7 +9305,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-02-03"
     },
     {
       "id": 200,
@@ -8959,7 +9347,9 @@
         "humanoid",
         "livingHuman",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-02-17"
     },
     {
       "id": 201,
@@ -8999,7 +9389,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-03-26"
     },
     {
       "id": 202,
@@ -9043,7 +9435,9 @@
         "standardClassServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-03-26"
     },
     {
       "id": 203,
@@ -9084,7 +9478,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-03-26"
     },
     {
       "id": 204,
@@ -9126,7 +9522,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-04-02"
     },
     {
       "id": 205,
@@ -9170,7 +9568,9 @@
         "standardClassServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-04-02"
     },
     {
       "id": 206,
@@ -9223,7 +9623,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-04-24"
     },
     {
       "id": 207,
@@ -9270,7 +9672,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-04-24"
     },
     {
       "id": 208,
@@ -9311,7 +9715,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-04-24"
     },
     {
       "id": 209,
@@ -9362,7 +9768,9 @@
         "saberface",
         "shinsengumiServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-06-03"
     },
     {
       "id": 210,
@@ -9412,7 +9820,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-06-03"
     },
     {
       "id": 211,
@@ -9458,7 +9868,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-06-03"
     },
     {
       "id": 212,
@@ -9499,7 +9911,9 @@
         "humanoid",
         "king",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-08-01"
     },
     {
       "id": 213,
@@ -9553,7 +9967,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-06-22"
     },
     {
       "id": 214,
@@ -9600,7 +10016,9 @@
         "standardClassServant",
         "valkyrie",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-06-22"
     },
     {
       "id": 215,
@@ -9647,7 +10065,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-07-06"
     },
     {
       "id": 216,
@@ -9689,7 +10109,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-08-02"
     },
     {
       "id": 217,
@@ -9735,7 +10157,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-08-02"
     },
     {
       "id": 218,
@@ -9780,7 +10204,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-08-02"
     },
     {
       "id": 219,
@@ -9822,7 +10248,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-08-02"
     },
     {
       "id": 220,
@@ -9882,7 +10310,9 @@
         "summerModeServant",
         "superGiant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-08-09"
     },
     {
       "id": 221,
@@ -9930,7 +10360,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-08-09"
     },
     {
       "id": 222,
@@ -9977,7 +10409,9 @@
         "riding",
         "saberface",
         "summerModeServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-08-09"
     },
     {
       "id": 223,
@@ -10022,7 +10456,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-08-30"
     },
     {
       "id": 224,
@@ -10070,7 +10506,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-10-25"
     },
     {
       "id": 225,
@@ -10119,7 +10557,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-10-25"
     },
     {
       "id": 226,
@@ -10161,7 +10601,9 @@
         "mechanical",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-11-25"
     },
     {
       "id": 227,
@@ -10210,7 +10652,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-11-25"
     },
     {
       "id": 228,
@@ -10251,7 +10695,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-11-25"
     },
     {
       "id": 229,
@@ -10292,7 +10738,9 @@
         "immuneToPigify",
         "king",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-12-02"
     },
     {
       "id": 230,
@@ -10336,7 +10784,9 @@
         "standardClassServant",
         "weakToEnumaElish",
         "yuMeiren"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-12-02"
     },
     {
       "id": 231,
@@ -10381,7 +10831,9 @@
         "standardClassServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-12-02"
     },
     {
       "id": 232,
@@ -10424,7 +10876,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-12-12"
     },
     {
       "id": 233,
@@ -10482,7 +10936,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2020-12-12"
     },
     {
       "id": 234,
@@ -10528,7 +10984,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-01-01"
     },
     {
       "id": 235,
@@ -10578,7 +11036,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-01-08"
     },
     {
       "id": 236,
@@ -10620,7 +11080,9 @@
         "livingHuman",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-01-19"
     },
     {
       "id": 237,
@@ -10660,7 +11122,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-02-02"
     },
     {
       "id": 238,
@@ -10717,7 +11181,9 @@
         "skyOrEarthServant",
         "superGiant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-02-23"
     },
     {
       "id": 239,
@@ -10763,7 +11229,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-03-22"
     },
     {
       "id": 241,
@@ -10805,7 +11273,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-04-29"
     },
     {
       "id": 242,
@@ -10852,7 +11322,9 @@
         "servantsWithSkyAttribute",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-04-29"
     },
     {
       "id": 243,
@@ -10895,7 +11367,9 @@
         "saberface",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-04-29"
     },
     {
       "id": 244,
@@ -10945,7 +11419,9 @@
         "servantsWithSkyAttribute",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-06-06"
     },
     {
       "id": 245,
@@ -10991,7 +11467,9 @@
         "saberface",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-06-06"
     },
     {
       "id": 246,
@@ -11034,7 +11512,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-06-06"
     },
     {
       "id": 247,
@@ -11093,7 +11573,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-06-15"
     },
     {
       "id": 248,
@@ -11140,7 +11622,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-06-15"
     },
     {
       "id": 249,
@@ -11193,7 +11677,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-06-15"
     },
     {
       "id": 250,
@@ -11240,7 +11726,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-06-19"
     },
     {
       "id": 251,
@@ -11280,7 +11768,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-06-19"
     },
     {
       "id": 252,
@@ -11329,7 +11819,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-06-19"
     },
     {
       "id": 253,
@@ -11376,7 +11868,9 @@
         "humanoid",
         "riding",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-03"
     },
     {
       "id": 254,
@@ -11423,7 +11917,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-03"
     },
     {
       "id": 255,
@@ -11469,7 +11965,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-03"
     },
     {
       "id": 256,
@@ -11514,7 +12012,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-03"
     },
     {
       "id": 257,
@@ -11562,7 +12062,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-03"
     },
     {
       "id": 258,
@@ -11602,7 +12104,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-03"
     },
     {
       "id": 259,
@@ -11642,7 +12146,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-03"
     },
     {
       "id": 260,
@@ -11685,7 +12191,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-03"
     },
     {
       "id": 261,
@@ -11735,7 +12243,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-28"
     },
     {
       "id": 262,
@@ -11780,7 +12290,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-28"
     },
     {
       "id": 263,
@@ -11823,7 +12335,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-28"
     },
     {
       "id": 264,
@@ -11868,7 +12382,9 @@
         "summerModeServant",
         "threatToHumanity",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-07-28"
     },
     {
       "id": 265,
@@ -11916,7 +12432,9 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-08-05"
     },
     {
       "id": 266,
@@ -11976,7 +12494,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-08-05"
     },
     {
       "id": 267,
@@ -12021,7 +12541,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-08-05"
     },
     {
       "id": 268,
@@ -12073,7 +12595,9 @@
         "hasCostume",
         "humanoid",
         "immuneToPigify"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-10-17"
     },
     {
       "id": 269,
@@ -12115,7 +12639,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-10-17"
     },
     {
       "id": 270,
@@ -12161,7 +12687,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-12-13"
     },
     {
       "id": 271,
@@ -12201,7 +12729,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-12-13"
     },
     {
       "id": 272,
@@ -12247,7 +12777,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-11-22"
     },
     {
       "id": 273,
@@ -12297,7 +12829,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-11-22"
     },
     {
       "id": 274,
@@ -12344,7 +12878,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2021-11-22"
     },
     {
       "id": 275,
@@ -12387,7 +12923,9 @@
         "humanoid",
         "threatToHumanity",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-01-01"
     },
     {
       "id": 276,
@@ -12427,7 +12965,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-02-02"
     },
     {
       "id": 277,
@@ -12487,7 +13027,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-02-27"
     },
     {
       "id": 278,
@@ -12540,7 +13082,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-03-23"
     },
     {
       "id": 279,
@@ -12589,7 +13133,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-03-23"
     },
     {
       "id": 280,
@@ -12636,7 +13182,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-03-30"
     },
     {
       "id": 281,
@@ -12678,7 +13226,9 @@
         "fairyTaleServant",
         "humanoid",
         "levitating"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-05-09"
     },
     {
       "id": 282,
@@ -12722,7 +13272,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-05-09"
     },
     {
       "id": 283,
@@ -12767,7 +13319,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-05-09"
     },
     {
       "id": 284,
@@ -12808,7 +13362,9 @@
         "knightsOfTheRound",
         "saberface",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-07-03"
     },
     {
       "id": 285,
@@ -12850,7 +13406,9 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-07-11"
     },
     {
       "id": 286,
@@ -12894,7 +13452,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-07-11"
     },
     {
       "id": 287,
@@ -12942,7 +13502,9 @@
         "summerModeServant",
         "valkyrie",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-07-11"
     },
     {
       "id": 288,
@@ -12987,7 +13549,9 @@
         "summerModeServant",
         "weakToEnumaElish",
         "yuMeiren"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-07-11"
     },
     {
       "id": 289,
@@ -13033,7 +13597,9 @@
         "skyOrEarthServant",
         "summerModeServant",
         "threatToHumanity"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-07-18"
     },
     {
       "id": 290,
@@ -13081,7 +13647,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-07-18"
     },
     {
       "id": 291,
@@ -13123,7 +13691,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-07-18"
     },
     {
       "id": 292,
@@ -13165,7 +13735,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-09-13"
     },
     {
       "id": 293,
@@ -13217,7 +13789,9 @@
         "shinsengumiServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-09-13"
     },
     {
       "id": 294,
@@ -13263,7 +13837,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-09-13"
     },
     {
       "id": 295,
@@ -13309,7 +13885,9 @@
         "skyOrEarthServant",
         "threatToHumanity",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-10-31"
     },
     {
       "id": 296,
@@ -13365,7 +13943,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-10-31"
     },
     {
       "id": 297,
@@ -13415,7 +13995,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-11-13"
     },
     {
       "id": 298,
@@ -13465,7 +14047,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-11-13"
     },
     {
       "id": 299,
@@ -13526,7 +14110,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-11-27"
     },
     {
       "id": 300,
@@ -13582,7 +14168,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-12-11"
     },
     {
       "id": 301,
@@ -13628,7 +14216,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2022-12-11"
     },
     {
       "id": 302,
@@ -13670,7 +14260,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-01-01"
     },
     {
       "id": 303,
@@ -13714,7 +14306,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-01-19"
     },
     {
       "id": 304,
@@ -13758,7 +14352,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-01-19"
     },
     {
       "id": 305,
@@ -13813,7 +14409,9 @@
         "servantsWithSkyAttribute",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-02-13"
     },
     {
       "id": 306,
@@ -13855,7 +14453,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-03-21"
     },
     {
       "id": 307,
@@ -13897,7 +14497,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-04-16"
     },
     {
       "id": 308,
@@ -13943,7 +14545,9 @@
         "king",
         "knightsOfTheRound",
         "saberface"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-04-17"
     },
     {
       "id": 309,
@@ -13993,7 +14597,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-06-05"
     },
     {
       "id": 310,
@@ -14040,7 +14646,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-06-05"
     },
     {
       "id": 311,
@@ -14092,7 +14700,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-06-05"
     },
     {
       "id": 312,
@@ -14154,7 +14764,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-06-15"
     },
     {
       "id": 313,
@@ -14205,7 +14817,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-06-15"
     },
     {
       "id": 314,
@@ -14256,7 +14870,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-07-02"
     },
     {
       "id": 315,
@@ -14290,7 +14906,7 @@
         "friendPoint",
         "clearReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2021-08-04",
       "svtId": 404200,
       "traits": [
         "brynhildsBeloved",
@@ -14303,7 +14919,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2023-07-05"
     },
     {
       "id": 316,
@@ -14357,7 +14975,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "threatToHumanity"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-07-12"
     },
     {
       "id": 317,
@@ -14404,7 +15024,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-09-22"
     },
     {
       "id": 318,
@@ -14445,7 +15067,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-09-22"
     },
     {
       "id": 319,
@@ -14486,7 +15110,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-09-22"
     },
     {
       "id": 320,
@@ -14527,7 +15153,9 @@
         "humanoid",
         "riding",
         "summerModeServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-09-22"
     },
     {
       "id": 321,
@@ -14574,7 +15202,9 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-09-12"
     },
     {
       "id": 322,
@@ -14625,7 +15255,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-09-12"
     },
     {
       "id": 323,
@@ -14666,7 +15298,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-09-12"
     },
     {
       "id": 324,
@@ -14711,7 +15345,9 @@
         "skyOrEarthServant",
         "threatToHumanity",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-10-10"
     },
     {
       "id": 325,
@@ -14754,7 +15390,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-10-10"
     },
     {
       "id": 326,
@@ -14797,7 +15435,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-10-10"
     },
     {
       "id": 327,
@@ -14838,7 +15478,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-11-12"
     },
     {
       "id": 328,
@@ -14880,7 +15522,9 @@
         "hominidaeServant",
         "humanoid",
         "levitating"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-11-12"
     },
     {
       "id": 329,
@@ -14923,7 +15567,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-11-17"
     },
     {
       "id": 330,
@@ -14964,7 +15610,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-12-06"
     },
     {
       "id": 331,
@@ -15009,7 +15657,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-12-21"
     },
     {
       "id": 332,
@@ -15055,7 +15705,9 @@
         "standardClassServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2023-12-21"
     },
     {
       "id": 334,
@@ -15099,7 +15751,9 @@
         "humanoid",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-01-01"
     },
     {
       "id": 335,
@@ -15141,7 +15795,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-01-09"
     },
     {
       "id": 336,
@@ -15188,7 +15844,9 @@
         "servantsWithSkyAttribute",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-01-31"
     },
     {
       "id": 337,
@@ -15235,7 +15893,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-03-28"
     },
     {
       "id": 338,
@@ -15280,7 +15940,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-03-28"
     },
     {
       "id": 339,
@@ -15324,7 +15986,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-04-18"
     },
     {
       "id": 340,
@@ -15373,7 +16037,9 @@
         "standardClassServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-04-18"
     },
     {
       "id": 341,
@@ -15413,7 +16079,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-04-18"
     },
     {
       "id": 342,
@@ -15458,7 +16126,9 @@
         "roman",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-05-01"
     },
     {
       "id": 343,
@@ -15508,7 +16178,9 @@
         "roman",
         "saberClassServant",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-05-12"
     },
     {
       "id": 344,
@@ -15553,7 +16225,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-05-12"
     },
     {
       "id": 345,
@@ -15595,7 +16269,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-05-12"
     },
     {
       "id": 346,
@@ -15641,7 +16317,9 @@
         "hominidaeServant",
         "humanoid",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-05-19"
     },
     {
       "id": 347,
@@ -15687,7 +16365,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-05-19"
     },
     {
       "id": 348,
@@ -15728,7 +16408,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-05-19"
     },
     {
       "id": 349,
@@ -15772,7 +16454,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-06-03"
     },
     {
       "id": 350,
@@ -15815,7 +16499,9 @@
         "mechanical",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-06-07"
     },
     {
       "id": 351,
@@ -15854,7 +16540,9 @@
       "traits": [
         "humanoid",
         "immuneToPigify"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-07-06"
     },
     {
       "id": 352,
@@ -15894,7 +16582,9 @@
         "hominidaeServant",
         "humanoid",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-07-06"
     },
     {
       "id": 353,
@@ -15937,7 +16627,9 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-07-17"
     },
     {
       "id": 354,
@@ -15984,7 +16676,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-07-17"
     },
     {
       "id": 355,
@@ -16045,7 +16739,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-07-22"
     },
     {
       "id": 356,
@@ -16090,7 +16786,9 @@
         "riding",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-07-22"
     },
     {
       "id": 357,
@@ -16143,7 +16841,9 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-07-24"
     },
     {
       "id": 358,
@@ -16185,7 +16885,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-07-24"
     },
     {
       "id": 359,
@@ -16225,7 +16927,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2022-08-16",
       "svtId": 604500,
       "traits": [
         "divine",
@@ -16241,7 +16943,9 @@
         "summerModeServant",
         "valkyrie",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2024-07-24"
     },
     {
       "id": 360,
@@ -16281,7 +16985,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2022-08-16",
       "svtId": 604400,
       "traits": [
         "divine",
@@ -16297,7 +17001,9 @@
         "summerModeServant",
         "valkyrie",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2024-07-24"
     },
     {
       "id": 361,
@@ -16337,7 +17043,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2022-08-16",
       "svtId": 604300,
       "traits": [
         "divine",
@@ -16353,7 +17059,9 @@
         "summerModeServant",
         "valkyrie",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true,
+      "releasedNA": "2024-07-24"
     },
     {
       "id": 362,
@@ -16396,7 +17104,9 @@
         "levitating",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-09-01"
     },
     {
       "id": 363,
@@ -16439,7 +17149,9 @@
         "shinsengumiServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-09-01"
     },
     {
       "id": 364,
@@ -16487,7 +17199,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-09-01"
     },
     {
       "id": 365,
@@ -16534,7 +17248,9 @@
         "standardClassServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-10-10"
     },
     {
       "id": 366,
@@ -16581,7 +17297,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-10-10"
     },
     {
       "id": 367,
@@ -16624,7 +17342,9 @@
         "humanoid",
         "ryozanpaku",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-10-10"
     },
     {
       "id": 368,
@@ -16666,7 +17386,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-11-09"
     },
     {
       "id": 369,
@@ -16713,7 +17435,9 @@
         "moon",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-01-01"
     },
     {
       "id": 370,
@@ -16760,7 +17484,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2024-12-24"
     },
     {
       "id": 371,
@@ -16816,7 +17542,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-01-14"
     },
     {
       "id": 372,
@@ -16862,7 +17590,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-01-14"
     },
     {
       "id": 373,
@@ -16907,7 +17637,9 @@
         "hasCostume",
         "humanoid",
         "immuneToPigify"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-01-21"
     },
     {
       "id": 374,
@@ -16949,7 +17681,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-02-06"
     },
     {
       "id": 375,
@@ -16995,7 +17729,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-03-04"
     },
     {
       "id": 376,
@@ -17041,7 +17777,9 @@
         "immuneToPigify",
         "obstacleMaker",
         "superGiant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-03-24"
     },
     {
       "id": 377,
@@ -17084,7 +17822,9 @@
         "king",
         "roman",
         "saberface"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-03-27"
     },
     {
       "id": 378,
@@ -17125,7 +17865,9 @@
         "roman",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-03-27"
     },
     {
       "id": 379,
@@ -17172,7 +17914,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-03-27"
     },
     {
       "id": 380,
@@ -17217,7 +17961,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-04-23"
     },
     {
       "id": 381,
@@ -17263,7 +18009,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-05-18"
     },
     {
       "id": 382,
@@ -17306,7 +18054,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-05-18"
     },
     {
       "id": 383,
@@ -17357,7 +18107,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-05-25"
     },
     {
       "id": 384,
@@ -17404,7 +18156,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-06-07"
     },
     {
       "id": 385,
@@ -17450,7 +18204,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-07-05"
     },
     {
       "id": 386,
@@ -17493,7 +18249,9 @@
         "saberface",
         "standardClassServant",
         "summerModeServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-07-17"
     },
     {
       "id": 387,
@@ -17543,7 +18301,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-07-17"
     },
     {
       "id": 388,
@@ -17591,7 +18351,9 @@
         "livingHuman",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-07-17"
     },
     {
       "id": 389,
@@ -17635,7 +18397,9 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-07-17"
     },
     {
       "id": 390,
@@ -17685,7 +18449,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "summerModeServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-07-21"
     },
     {
       "id": 391,
@@ -17734,7 +18500,9 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-07-21"
     },
     {
       "id": 392,
@@ -17782,7 +18550,9 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-07-21"
     },
     {
       "id": 393,
@@ -17832,7 +18602,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-09-03"
     },
     {
       "id": 394,
@@ -17874,7 +18646,9 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-10-14"
     },
     {
       "id": 395,
@@ -17916,7 +18690,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-10-14"
     },
     {
       "id": 396,
@@ -17965,7 +18741,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-10-19"
     },
     {
       "id": 397,
@@ -18009,7 +18787,9 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-11-26"
     },
     {
       "id": 398,
@@ -18050,7 +18830,9 @@
         "shinsengumiServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-11-26"
     },
     {
       "id": 399,
@@ -18090,7 +18872,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-11-26"
     },
     {
       "id": 400,
@@ -18134,7 +18918,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-12-03"
     },
     {
       "id": 401,
@@ -18184,7 +18970,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2025-12-19"
     },
     {
       "id": 402,
@@ -18233,7 +19021,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-01-01"
     },
     {
       "id": 403,
@@ -18279,7 +19069,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-01-07"
     },
     {
       "id": 404,
@@ -18319,7 +19111,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-01-07"
     },
     {
       "id": 405,
@@ -18362,7 +19156,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-01-06"
     },
     {
       "id": 406,
@@ -18405,7 +19201,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-02-04"
     },
     {
       "id": 407,
@@ -18446,7 +19244,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-03-11"
     },
     {
       "id": 408,
@@ -18492,7 +19292,9 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-03-11"
     },
     {
       "id": 409,
@@ -18535,7 +19337,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-03-18"
     },
     {
       "id": 410,
@@ -18576,7 +19380,9 @@
         "hominidaeServant",
         "humanoid",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-03-18"
     },
     {
       "id": 413,
@@ -18618,7 +19424,9 @@
         "humanoid",
         "livingHuman",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-03-30"
     },
     {
       "id": 414,
@@ -18661,7 +19469,9 @@
         "humanoid",
         "livingHuman",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-03-29"
     },
     {
       "id": 415,
@@ -18701,7 +19511,9 @@
         "livingHuman",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-04-04"
     },
     {
       "id": 416,
@@ -18742,7 +19554,9 @@
         "humanoid",
         "immuneToPigify",
         "obstacleMaker"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-06-12"
     },
     {
       "id": 417,
@@ -18787,7 +19601,9 @@
         "humanoid",
         "immuneToPigify",
         "king"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-07-04"
     },
     {
       "id": 418,
@@ -18845,7 +19661,9 @@
         "livingHuman",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-07-15"
     },
     {
       "id": 419,
@@ -18892,7 +19710,9 @@
         "summerModeServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-07-15"
     },
     {
       "id": 420,
@@ -18932,7 +19752,9 @@
         "humanoid",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-07-15"
     },
     {
       "id": 421,
@@ -18981,7 +19803,9 @@
         "sakuraSeries",
         "summerModeServant",
         "superGiant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-07-29"
     },
     {
       "id": 422,
@@ -19025,7 +19849,9 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-07-29"
     },
     {
       "id": 423,
@@ -19071,7 +19897,9 @@
         "knightsOfTheRound",
         "saberface",
         "summerModeServant"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-07-29"
     },
     {
       "id": 424,
@@ -19112,7 +19940,9 @@
         "hominidaeServant",
         "humanoid",
         "mechanical"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-08-30"
     },
     {
       "id": 425,
@@ -19153,7 +19983,9 @@
         "hominidaeServant",
         "humanoid",
         "mechanical"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-08-30"
     },
     {
       "id": 426,
@@ -19204,7 +20036,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-09-25"
     },
     {
       "id": 427,
@@ -19254,7 +20088,9 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-11-13"
     },
     {
       "id": 428,
@@ -19303,7 +20139,9 @@
         "standardClassServant",
         "threatToHumanity",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-11-12"
     },
     {
       "id": 429,
@@ -19343,7 +20181,9 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-12-11"
     },
     {
       "id": 430,
@@ -19386,7 +20226,9 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "threatToHumanity"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-12-10"
     },
     {
       "id": 431,
@@ -19428,7 +20270,8 @@
         "hasSupereffectiveNPAgainstAlignmentEvil",
         "humanoid",
         "immuneToPigify"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 432,
@@ -19475,7 +20318,9 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false,
+      "releasedNA": "2026-02-28"
     },
     {
       "id": 433,
@@ -19523,7 +20368,8 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 434,
@@ -19567,7 +20413,8 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 435,
@@ -19611,7 +20458,8 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 437,
@@ -19656,7 +20504,8 @@
         "hasCostume",
         "hominidaeServant",
         "humanoid"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 438,
@@ -19705,7 +20554,8 @@
         "skyOrEarthServant",
         "superGiant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 439,
@@ -19750,7 +20600,8 @@
         "king",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 440,
@@ -19801,7 +20652,8 @@
         "standardClassServant",
         "undeadOrDemon",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 441,
@@ -19858,7 +20710,8 @@
         "skyOrEarthServant",
         "superGiant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 442,
@@ -19907,7 +20760,8 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 444,
@@ -19952,7 +20806,8 @@
         "divine",
         "hasCostume",
         "humanoid"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 445,
@@ -20001,7 +20856,8 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 446,
@@ -20045,7 +20901,8 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 447,
@@ -20091,7 +20948,8 @@
         "summerModeServant",
         "weakToEnumaElish",
         "wildbeast"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 448,
@@ -20138,7 +20996,8 @@
         "hominidaeServant",
         "humanoid",
         "summerModeServant"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 449,
@@ -20182,7 +21041,8 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 450,
@@ -20230,7 +21090,8 @@
         "standardClassServant",
         "summerModeServant",
         "superGiant"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 451,
@@ -20272,7 +21133,8 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 452,
@@ -20316,7 +21178,8 @@
         "riding",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 453,
@@ -20362,7 +21225,8 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 454,
@@ -20402,7 +21266,8 @@
         "humanoid",
         "shinsengumiServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 455,
@@ -20449,7 +21314,8 @@
         "shinsengumiServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 456,
@@ -20499,7 +21365,8 @@
         "shinsengumiServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 457,
@@ -20540,7 +21407,8 @@
         "humanoid",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 458,
@@ -20582,7 +21450,8 @@
         "havingAnimalsCharacteristics",
         "humanoid",
         "obstacleMaker"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 459,
@@ -20624,7 +21493,8 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 461,
@@ -20671,7 +21541,8 @@
         "saberClassServant",
         "saberface",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 462,
@@ -20715,7 +21586,8 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 463,
@@ -20763,7 +21635,8 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 464,
@@ -20810,7 +21683,8 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 465,
@@ -20862,7 +21736,8 @@
         "humanoid",
         "immuneToPigify",
         "standardClassServant"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 466,
@@ -20905,7 +21780,8 @@
         "saberClassServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 467,
@@ -20950,7 +21826,8 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 468,
@@ -20997,7 +21874,8 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 469,
@@ -21037,7 +21915,8 @@
         "humanoid",
         "king",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 470,
@@ -21084,7 +21963,8 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 471,
@@ -21133,7 +22013,8 @@
         "skyOrEarthExceptPseudoAndDemiServant",
         "skyOrEarthServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 472,
@@ -21166,7 +22047,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2026-07-06",
       "svtId": 106700,
       "traits": [
         "childServant",
@@ -21179,7 +22060,8 @@
         "saberface",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true
     },
     {
       "id": 473,
@@ -21212,7 +22094,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2026-07-06",
       "svtId": 306300,
       "traits": [
         "childServant",
@@ -21223,7 +22105,8 @@
         "saberface",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true
     },
     {
       "id": 474,
@@ -21266,7 +22149,8 @@
         "brynhildsBeloved",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 475,
@@ -21313,7 +22197,8 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 476,
@@ -21361,7 +22246,8 @@
         "summerModeServant",
         "superGiant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 477,
@@ -21408,7 +22294,8 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 478,
@@ -21461,7 +22348,8 @@
         "summerModeServant",
         "undeadOrDemon",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 479,
@@ -21512,7 +22400,8 @@
         "superGiant",
         "threatToHumanity",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 480,
@@ -21557,7 +22446,8 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 481,
@@ -21595,7 +22485,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2026-08-15",
       "svtId": 2801300,
       "traits": [
         "brynhildsBeloved",
@@ -21609,7 +22499,8 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true
     },
     {
       "id": 482,
@@ -21653,7 +22544,8 @@
         "mechanical",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 483,
@@ -21698,7 +22590,8 @@
         "skyOrEarthServant",
         "standardClassServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 484,
@@ -21742,7 +22635,8 @@
         "skyOrEarthServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 485,
@@ -21784,7 +22678,8 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     },
     {
       "id": 486,
@@ -21824,7 +22719,7 @@
       "obtain": [
         "eventReward"
       ],
-      "releasedJP": null,
+      "releasedJP": "2026-11-11",
       "svtId": 705500,
       "traits": [
         "divine",
@@ -21835,7 +22730,8 @@
         "standardClassServant",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": true
     },
     {
       "id": 487,
@@ -21884,7 +22780,8 @@
         "humanoid",
         "summerModeServant",
         "weakToEnumaElish"
-      ]
+      ],
+      "releasedJPApprox": false
     }
   ]
 }

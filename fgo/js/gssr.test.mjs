@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { upcomingGssr, rankPools, poolName, gssrKind } from './gssr.mjs';
-import { setDuel, undoDuel, duelKey, rateDuels, duelPoints, ranking, nextPair, progress, rankOf, ROUNDS } from './duel.mjs';
+import { setDuel, undoDuel, duelKey, rateDuels, duelPoints, ranking, nextPair, progress, rankOf, scopeServants, SCOPES, ROUNDS } from './duel.mjs';
 import { emptyCollection, migrateFgoCollection } from './collection.mjs';
 
 test('upcomingGssr : décalage NA, passés retirés, triés', () => {
@@ -93,4 +93,15 @@ test('duels : « aucun des deux » écarte les servants de la suite', () => {
   const rates = rateDuels(c.duels, ids);
   assert.deepEqual(nextPair(c.duels, rates, ids).sort(), ['3', '4']);
   assert.deepEqual(progress(rates, ids, 1), { round: 1, left: 1 });
+});
+
+test('duels : listes au choix', () => {
+  const S = [
+    { id: 1, rarity: 5, naAvailable: true, obtain: ['limited'] }, { id: 2, rarity: 5, naAvailable: true, obtain: ['permanent'] },
+    { id: 3, rarity: 4, naAvailable: true, obtain: ['limited'] }, { id: 4, rarity: 3, naAvailable: true, obtain: ['permanent'] },
+    { id: 5, rarity: 5, naAvailable: false, obtain: ['limited'] }, { id: 6, rarity: 4, naAvailable: true },
+  ];
+  const pick = (scope, opts) => scopeServants(S, scope, opts).map((s) => s.id);
+  assert.deepEqual(SCOPES.map((v) => pick(v, { gssr: [S[4]] })), [[1, 2], [1], [1, 3], [1, 2, 3, 4, 6], [5]]);
+  assert.deepEqual(pick('ssr', { naOnly: false }), [1, 2, 5]);
 });

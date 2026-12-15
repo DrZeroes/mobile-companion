@@ -19,7 +19,7 @@ const fetchImpl = async (url) => {
 const tmpDir = async () => pathToFileURL(`${await mkdtemp(path.join(os.tmpdir(), 'fgo-'))}${path.sep}`);
 const base = (outDir, extra = {}) => ({
   fetchImpl, sleepImpl: async () => {}, now: () => new Date('2026-12-01T06:00:00Z'),
-  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, ...extra,
+  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadServantDates: async () => new Map(), ...extra,
 });
 
 test('EXPORTS : les 4 exports Atlas', () => {
@@ -186,4 +186,15 @@ test('tier lists : écrit tierlists.json ; une source trop peu reconnue garde se
   const second = JSON.parse(await readFile(new URL('tierlists.json', outDir), 'utf8'));
   assert.deepEqual(second.ranks['1'], { am: 'S', gp: 'B' }, 'AppMedia (1 seul reconnu) → rangs précédents');
   assert.ok(warnings.some((w) => w.includes('AppMedia')));
+});
+
+test('run : dates de sortie des servants ; source KO → celles du fichier précédent', async () => {
+  const outDir = await tmpDir();
+  const read = async () => JSON.parse(await readFile(new URL('servants.json', outDir), 'utf8')).servants.find((x) => x.id === 413);
+  await run(base(outDir, { loadServantDates: async () => new Map([[413, { releasedJP: '2024-04-26', releasedJPApprox: false, releasedNA: '2026-03-30' }]]) }));
+  assert.equal((await read()).releasedNA, '2026-03-30');
+  const warnings = [];
+  await run(base(outDir, { loadServantDates: async () => { throw new Error('HTTP 502'); }, warn: (m) => warnings.push(m) }));
+  assert.equal((await read()).releasedNA, '2026-03-30');
+  assert.match(warnings[0], /dates de sortie/);
 });
