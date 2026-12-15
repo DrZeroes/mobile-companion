@@ -72,6 +72,18 @@ export function matchesQuery(item, query, fields) {
   return fields.some((f) => [item[f]].flat().some((v) => textMatches(v, query)));
 }
 
+// Surnoms courants de la communauté, absents des données du jeu (pour la recherche seulement).
+const NICKNAMES = {
+  3: 'Salter', 37: 'Waver', 78: 'Lalter', 86: 'MHX', 106: 'Jalter', 119: 'Lartoria', 129: 'Archtoria', 155: 'MHXA', 179: 'Maid Alter',
+  209: 'Okita Alter', 215: 'Skadi Caster', 216: 'Jarcher', 219: 'Summer Jalter', 220: 'Summer BB', 222: 'MHXX', 284: 'Castoria', 386: 'Summer Castoria', 423: 'MHXX Alter',
+};
+// Textes où chercher un servant par son nom ; « Artoria » marche aussi pour « Altria ».
+export function searchNames(s) {
+  const names = [s.name, ...(s.aliases || []), NICKNAMES[s.id]].filter(Boolean);
+  return [...names, ...names.filter((n) => n.includes('Altria')).map((n) => n.replaceAll('Altria', 'Artoria'))];
+}
+export const matchesServant = (s, query) => !String(query ?? '').trim() || searchNames(s).some((v) => textMatches(v, query));
+
 const statusOk = (id, status, owned, wanted) => {
   if (status === 'owned') return owned.has(id);
   if (status === 'missing') return !owned.has(id);
@@ -92,7 +104,7 @@ export function filterServants(list, {
       if (vals.length && !vals.some((v) => own.includes(v))) return false;
     }
     if (!statusOk(String(s.id), status, owned, wanted)) return false;
-    return matchesQuery(s, query, ['name', 'aliases', 'illustrator', 'voice']);
+    return matchesServant(s, query) || matchesQuery(s, query, ['illustrator', 'voice']);
   });
 }
 
