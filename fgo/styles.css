@@ -264,8 +264,7 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 
 /* Projets */
 .projects-head { padding: 0 1rem .4rem; }
-.project-total { margin: 0 1rem .8rem; padding: .6rem .8rem; border: 1px solid #d9a520; border-radius: 12px; background: var(--card); }
-.project-total h3 { margin: 0 0 .3rem; font-size: .95rem; }
+.project-total { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .8rem; margin: 0 1rem .8rem; padding: .6rem .8rem; border: 1px solid #d9a520; border-radius: 12px; background: var(--card); }
 .project-row { display: grid; grid-template-columns: 13rem minmax(0, 1fr) auto; align-items: start; }
 .project-box { min-width: 0; }
 .project-box .fields { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .35rem; }
@@ -280,10 +279,6 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 .mat-name { color: var(--muted); font-size: .72rem; }
 @media (max-width: 700px) { .project-row { grid-template-columns: 1fr auto; } .project-row .project-box { grid-column: 1 / -1; grid-row: 2; } }
 /* Inventaire */
-.project-count { margin: 0 0 .5rem; font-size: .8rem; color: var(--muted); }
-.project-stock { margin: 0 1rem .8rem; padding: .5rem .8rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
-.project-stock summary { cursor: pointer; font-weight: 600; }
-.project-stock .stocks { margin-top: .6rem; }
 .stocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: .3rem .6rem; }
 .stock { display: flex; align-items: center; gap: .35rem; min-height: 2.3rem; padding: .1rem .4rem; border: 1px solid var(--border); border-radius: 8px; font-size: .78rem; }
 .stock img { width: 1.9rem; height: 1.9rem; object-fit: contain; }
@@ -293,3 +288,10 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 .stock-state strong { color: var(--fg); }
 .stock.is-ok, .mat.is-ok { border-color: var(--owned); }
 .stock.is-ok .stock-state strong { color: var(--owned); }
+.stock[hidden], .resource-group[hidden] { display: none; }
+.resources { padding: .5rem 1rem 0; }
+.resources-help { margin-bottom: 0; }
+.resource-group { margin-bottom: .6rem; padding: .5rem .8rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+.resource-group summary { cursor: pointer; font-weight: 600; }
+.resource-group .facet-count { font-weight: 400; font-size: .8rem; color: var(--muted); }
+.resource-group .stocks { margin-top: .5rem; }

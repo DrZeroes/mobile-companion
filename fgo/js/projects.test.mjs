@@ -71,3 +71,17 @@ test('inventaire : ajout, zéro = absent, clés inconnues refusées, migration',
   assert.deepEqual(c.items, { qp: 5e6 });
   assert.deepEqual(migrateFgoCollection({ items: { x: 1, 6503: -2, 6505: 7.9 } }).items, { 6505: 7 });
 });
+test('projectCost : Mash s\'arrête au Nv 90, sans graal ; aucun servant ne donne NaN', async () => {
+  const mash = projectCost(data, { id: 1, rarity: 4 }, { level: 80 }, PROJECT_DEFAULTS);
+  assert.deepEqual([mash.exp, mash.grails], [12148500 - 8532000, 0]);
+  const servants = JSON.parse(await readFile(new URL('../data/servants.json', import.meta.url), 'utf8')).servants.filter((s) => data.servants[s.id]);
+  for (const s of servants) for (const level of [1, 80, 120]) {
+    const c = projectCost(data, s, { level }, { ...PROJECT_DEFAULTS, append1: 10 });
+    for (const k of ['qp', 'exp', 'embers', 'grails']) assert.ok(Number.isFinite(c[k]), `${s.name} ${level} ${k}`);
+  }
+});
+test('resourceGroup : chaque objet a son groupe', async () => {
+  const { resourceGroup } = await import('./projects.mjs');
+  const g = (id) => resourceGroup({ id: String(id), order: data.items[id]?.[2] });
+  assert.deepEqual(['qp', 6003, 6512, 6501, 6999, 7003, 94000505].map(g), ['main', 'gems', 'bronze', 'silver', 'gold', 'pieces', 'event']);
+});
