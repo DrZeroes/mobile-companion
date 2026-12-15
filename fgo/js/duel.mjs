@@ -95,12 +95,16 @@ export function nextPair(duels, rates, ids, rounds = ROUNDS) {
   return null;
 }
 
-// Avancement : manche en cours, duels faits et restants (environ) jusqu'à `rounds` duels par servant.
+// Avancement : manche en cours, duels restants (environ) jusqu'à `rounds` duels par servant, et % fait
+// (les servants écartés comptent comme terminés ; 100 % seulement quand il ne reste rien).
 export function progress(rates, ids, rounds = ROUNDS) {
   const live = ids.map(String).filter((id) => !rates.get(id)?.out);
   const games = live.map((id) => rates.get(id)?.games || 0);
+  const left = Math.ceil(games.reduce((s, g) => s + Math.max(0, rounds - g), 0) / 2);
+  const total = Math.ceil((ids.length * rounds) / 2);
   return {
     round: Math.min(rounds, (games.length ? Math.min(...games) : rounds) + 1),
-    left: Math.ceil(games.reduce((s, g) => s + Math.max(0, rounds - g), 0) / 2),
+    left,
+    pct: left && total ? Math.max(0, Math.floor((1 - left / total) * 100)) : 100,
   };
 }

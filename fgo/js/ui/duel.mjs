@@ -67,8 +67,7 @@ export function renderDuel(root, ctx) {
         s.naAvailable ? null : h('span', { class: 'badge badge-jp', text: t('card.jpOnly') })),
       h('h3', {}, icon ? h('img', { class: 'row-class-icon', src: icon, alt: t(`classGroup.${s.classGroup}`) }) : null, ` ${s.name} `, h('span', { class: 'row-stars', text: stars(s.rarity) })),
       h('dl', { class: 'duel-info' },
-        h('dt', { text: 'AppMedia' }), h('dd', {}, h('b', { text: r?.am || '—' })),
-        h('dt', { text: 'GamePress' }), h('dd', {}, h('b', { text: r?.gp || '—' })),
+        h('dt', { text: t('duel.tierlists') }), h('dd', { class: 'duel-ranks' }, 'AppMedia ', h('b', { text: r?.am || '—' }), ' · GamePress ', h('b', { text: r?.gp || '—' })),
         h('dt', { text: t('duel.np') }), h('dd', { text: s.npCard ? [t(`npCard.${s.npCard}`), s.npTarget ? t(`npTarget.${s.npTarget}`) : null].filter(Boolean).join(' · ') : '—' }),
         h('dt', { text: t('detail.deck') }), h('dd', {}, s.deck.map((c) => h('span', { class: `chip np-${c ?? 'none'}`, text: c ? t(`npCard.${c}`).slice(0, 1) : '?' }))),
         h('dt', { text: t('duel.stats', { lv }) }), h('dd', { text: g ? `${num(g.hp?.[lv - 1])} ${t('duel.hp')} · ${num(g.atk?.[lv - 1])} ATK` : '—' }),
@@ -93,7 +92,7 @@ export function renderDuel(root, ctx) {
     const rates = rateDuels(duels, list);
     const rounds = Math.max(ROUNDS, prefs.rounds | 0);
     pair = forced || nextPair(duels, rates, list, rounds);
-    const { round, left } = progress(rates, list, rounds);
+    const { round, left, pct } = progress(rates, list, rounds);
     const change = (patch) => { Object.assign(prefs, patch, { rounds: ROUNDS }); ctx.savePrefs(); draw(); };
     const choices = SCOPES.filter((v) => v !== 'gssr' || nextGssr.length).map((v) => ({ value: v, label: t(`duel.scope.${v}`, { n: inScope(v).length }) }));
     const tools = [
@@ -128,6 +127,7 @@ export function renderDuel(root, ctx) {
       showAll || rows.some((r) => r.list.length > TOP) ? h('button', { type: 'button', class: 'lang sim-open', text: t(showAll ? 'duel.less' : 'duel.more', { n: order.length }), onclick: () => { showAll = !showAll; draw(pair); } }) : null) : null;
     const game = pair ? [
       h('p', { class: 'duel-head' }, h('strong', { text: t('duel.round', { a: round, b: rounds }) }), ` · ${t('duel.left', { n: left })}`),
+      h('div', { class: 'duel-progress' }, h('progress', { max: '100', value: String(pct), 'aria-label': t('duel.progress') }), h('b', { text: `${pct} %` })),
       h('div', { class: 'duel-pair' }, side(pair[0], () => play(pair[0])), side(pair[1], () => play(pair[1]))),
       h('div', { class: 'duel-actions' }, h('button', { type: 'button', class: 'lang', text: t('duel.none'), onclick: () => play(0) }), undoBtn),
       h('p', { class: 'banner-name', text: t('duel.help') }),
