@@ -239,6 +239,7 @@
 .badge-grand { background: #b8860b; }
 .card.is-grand { box-shadow: 0 0 0 2px #d9a520; }
 .grand-holder { font-weight: 400; color: var(--muted); }
+.grands { padding: 0 1rem; }
 .grands h3 { margin: .6rem 0 .3rem; font-size: .95rem; }
 .grand-slots { display: flex; gap: .4rem; overflow-x: auto; padding-bottom: .4rem; }
 .grand-slot { flex: 0 0 6rem; width: 6rem; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .4rem .25rem;
