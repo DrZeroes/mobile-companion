@@ -7,7 +7,7 @@ export const CE_EFFECTS = [
   'quick', 'arts', 'buster', 'atk', 'damage',
   'critDamage', 'starGen', 'starRegen', 'starWeight',
   'defense', 'evade', 'guts', 'heal', 'debuffRes', 'debuffSuccess', 'pierce', 'taunt',
-  'event', 'exp', 'mcExp', 'qp', 'bond', 'friendPoint', 'other',
+  'event', 'exp', 'mcExp', 'qp', 'matDrop', 'bond', 'friendPoint', 'other',
 ];
 export const CE_OBTAINS = ['permanent', 'limited', 'eventReward', 'shop', 'drop', 'story', 'bond', 'valentine', 'campaign', 'exp'];
 
@@ -39,6 +39,11 @@ const order = (tags) => CE_EFFECTS.filter((e) => tags.has(e));
 // uniquement, pour que les filtres (lien, NP de départ…) ne montrent que des effets toujours valables.
 const EVENT_ONLY = /イベント期間限定|\[Event Only\]/i;
 
+// « +5 % de chances d'obtenir un matériau » : même fonction que les bonus d'événement, mais sans événement (EventId 0).
+const isMatDrop = (f) => f.funcType === 'eventDropRateUp' && f.svals?.[0]?.EventId === 0;
+// Matériau visé, d'après le texte NA : « Increase chance of (Dragon Fang) drops by 5% ».
+export const dropItem = (skills) => (skills || []).map((s) => /chance of \((.+?)\) drops/i.exec(s.detail || '')?.[1]).find(Boolean) ?? null;
+
 // Types d'effet d'une CE (toutes ses compétences, MLB comprise).
 export function effectTags(skills) {
   const tags = new Set();
@@ -55,7 +60,8 @@ export function effectTags(skills) {
           for (const c of cards.length ? cards : ['damage']) tags.add(c);
         } else if (BUFF_TAGS[b.type]) tags.add(BUFF_TAGS[b.type]);
         else if (FUNC_TAGS[f.funcType]) tags.add(FUNC_TAGS[f.funcType]);
-      } else if (FUNC_TAGS[f.funcType]) tags.add(FUNC_TAGS[f.funcType]);
+      } else if (isMatDrop(f)) tags.add('matDrop');
+      else if (FUNC_TAGS[f.funcType]) tags.add(FUNC_TAGS[f.funcType]);
     }
   }
   if (any && !tags.size) tags.add('other');
@@ -88,6 +94,7 @@ export function ceDetails(jpNice, naNice, chaldea, releases = new Map()) {
   const out = new Map();
   const add = (c, na) => {
     const r = releases.get(c.collectionNo);
+    const drop = dropItem(na?.skills);
     out.set(c.collectionNo, {
       lvMax: Number.isFinite(c.lvMax) ? c.lvMax : null,
       lvByLb: lvByLb(c),
@@ -96,6 +103,7 @@ export function ceDetails(jpNice, naNice, chaldea, releases = new Map()) {
       releasedNA: r?.na?.date ?? null,
       releasedNAApprox: r?.na ? r.na.approx : null,
       effects: effectTags(c.skills),
+      ...(drop ? { drop } : {}),
       text: na ? effectText(na.skills) : null,
       obtain: obtain.get(c.collectionNo) ?? null,
       imageFull: c.extraAssets?.charaGraph?.equip?.[String(c.id)] ?? null,

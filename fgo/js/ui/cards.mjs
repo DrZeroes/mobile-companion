@@ -87,6 +87,7 @@ export function ceCard(c, ctx) {
   const open = h('button', { type: 'button', class: 'ce-open', title: t('ceDetail.open'), onclick: () => ctx.openCeDetail(c.id) },
     portrait(c.image, c.name, `${c.rarity}★`),
     h('span', { class: 'name', text: c.name }),
+    c.drop ? h('span', { class: 'alias', title: t('ceEffect.matDrop'), text: `Drop : ${c.drop}` }) : null,
     h('span', { class: 'meta', text: `#${c.id} · ${stars(c.rarity)}${c.naAvailable ? '' : ` · ${t('card.jpOnly')}`}` }));
   el.append(open, actions);
   return el;

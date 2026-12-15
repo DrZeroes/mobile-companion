@@ -77,3 +77,11 @@ test('effectTags : une compétence limitée à un événement ne compte que comm
   assert.deepEqual(tags([bond('Increase Bond by 10% [Event Only]')]), ['event']);
   assert.deepEqual(tags([bond('Increase Bond by 2%')]), ['bond']);
 });
+test('matDrop : bonus de drop permanent (EventId 0) et matériau visé', async () => {
+  const { effectTags: tags, dropItem } = await import('./ce-details.mjs');
+  const skill = (EventId, detail) => ({ detail, functions: [{ funcType: 'eventDropRateUp', buffs: [], svals: [{ EventId }] }] });
+  assert.deepEqual(tags([skill(0, '')]), ['matDrop']);
+  assert.deepEqual(tags([skill(80034, '')]), ['event']);
+  assert.equal(dropItem([skill(0, 'Increase chance of (Dragon Fang) drops by 5% <Applied to original drop rate>')]), 'Dragon Fang');
+  assert.equal(dropItem([{ detail: 'x' }]), null);
+});

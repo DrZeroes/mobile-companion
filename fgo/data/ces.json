@@ -26329,13 +26329,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-01-26",
       "releasedJPApprox": false,
       "releasedNA": "2024-01-18",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Void's Dust"
     },
     {
       "id": 1528,
@@ -26908,13 +26909,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-02-28",
       "releasedJPApprox": false,
       "releasedNA": "2024-02-28",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Evil Bone"
     },
     {
       "id": 1565,
@@ -27272,13 +27274,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-03-30",
       "releasedJPApprox": false,
       "releasedNA": "2024-03-29",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Dragon Fang"
     },
     {
       "id": 1584,
@@ -27404,13 +27407,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-04-20",
       "releasedJPApprox": false,
       "releasedNA": "2024-04-12",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Proof of Hero"
     },
     {
       "id": 1591,
@@ -27421,13 +27425,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-04-20",
       "releasedJPApprox": false,
       "releasedNA": "2024-04-12",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Octuplet Crystals"
     },
     {
       "id": 1592,
@@ -27633,13 +27638,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-05-27",
       "releasedJPApprox": false,
       "releasedNA": "2024-05-19",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Shell of Reminiscence"
     },
     {
       "id": 1604,
@@ -27650,13 +27656,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-05-27",
       "releasedJPApprox": false,
       "releasedNA": "2024-05-19",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Phoenix Feather"
     },
     {
       "id": 1605,
@@ -27897,13 +27904,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-06-24",
       "releasedJPApprox": false,
       "releasedNA": "2024-05-31",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Forbidden Page"
     },
     {
       "id": 1619,
@@ -27914,13 +27922,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-06-24",
       "releasedJPApprox": false,
       "releasedNA": "2024-05-31",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Eternal Gear"
     },
     {
       "id": 1620,
@@ -28690,13 +28699,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-07-30",
       "releasedJPApprox": false,
       "releasedNA": "2024-07-06",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Tearstone of Blood"
     },
     {
       "id": 1665,
@@ -28707,13 +28717,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-07-31",
       "releasedJPApprox": false,
       "releasedNA": "2024-07-08",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Mystic Spinal Fluid"
     },
     {
       "id": 1666,
@@ -29242,13 +29253,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-09-03",
       "releasedJPApprox": false,
       "releasedNA": "2024-08-22",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Fool's Chain"
     },
     {
       "id": 1695,
@@ -29259,13 +29271,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-09-03",
       "releasedJPApprox": false,
       "releasedNA": "2024-08-22",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Stake of Wailing Night"
     },
     {
       "id": 1696,
@@ -29438,13 +29451,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-10-01",
       "releasedJPApprox": false,
       "releasedNA": "2024-09-30",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Seed of Yggdrasil"
     },
     {
       "id": 1706,
@@ -29455,13 +29469,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-10-01",
       "releasedJPApprox": false,
       "releasedNA": "2024-09-30",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Deadly Poisonous Needle"
     },
     {
       "id": 1707,
@@ -29644,13 +29659,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-10-31",
       "releasedJPApprox": false,
       "releasedNA": "2024-10-30",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Dragon's Reverse Scale"
     },
     {
       "id": 1717,
@@ -29661,13 +29677,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-10-31",
       "releasedJPApprox": false,
       "releasedNA": "2024-10-30",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Great Knight Medal"
     },
     {
       "id": 1718,
@@ -29791,13 +29808,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-11-28",
       "releasedJPApprox": false,
       "releasedNA": "2024-11-27",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Heart of the Foreign God"
     },
     {
       "id": 1725,
@@ -29808,13 +29826,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-11-28",
       "releasedJPApprox": false,
       "releasedNA": "2024-11-27",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Meteor Horseshoe"
     },
     {
       "id": 1726,
@@ -29946,13 +29965,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-12-30",
       "releasedJPApprox": false,
       "releasedNA": "2024-12-29",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Serpent Jewel"
     },
     {
       "id": 1734,
@@ -29963,13 +29983,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2022-12-30",
       "releasedJPApprox": false,
       "releasedNA": "2024-12-29",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Mystic Gunpowder"
     },
     {
       "id": 1735,
@@ -30119,13 +30140,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2023-01-31",
       "releasedJPApprox": false,
       "releasedNA": "2025-01-21",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Ghost Lantern"
     },
     {
       "id": 1744,
@@ -30961,13 +30983,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2023-02-28",
       "releasedJPApprox": false,
       "releasedNA": "2025-02-16",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Homunculus Baby"
     },
     {
       "id": 1797,
@@ -31538,13 +31561,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2023-05-31",
       "releasedJPApprox": false,
       "releasedNA": "2025-05-07",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Claw of Chaos"
     },
     {
       "id": 1828,
@@ -31699,13 +31723,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2023-06-30",
       "releasedJPApprox": false,
       "releasedNA": "2025-06-06",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Spirit Root"
     },
     {
       "id": 1837,
@@ -33827,13 +33852,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2023-12-31",
       "releasedJPApprox": false,
       "releasedNA": "2025-12-29",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Primordial Lanugo"
     },
     {
       "id": 1958,
@@ -35429,13 +35455,14 @@
       "naAvailable": true,
       "lvMax": 80,
       "effects": [
-        "event"
+        "matDrop"
       ],
       "obtain": "drop",
       "releasedJP": "2024-05-29",
       "releasedJPApprox": false,
       "releasedNA": "2026-05-02",
-      "releasedNAApprox": true
+      "releasedNAApprox": true,
+      "drop": "Black Beast Grease"
     },
     {
       "id": 2052,
