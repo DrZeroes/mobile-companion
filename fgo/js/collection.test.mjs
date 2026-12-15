@@ -14,7 +14,7 @@ test('FATEGC_FIELDS : 18 champs dans l\'ordre fategc', () => {
 });
 test('emptyCollection', () => {
   assert.deepEqual(emptyCollection('2026-12-01'), {
-    version: 1, updated: '2026-12-01', servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, fategc: null,
+    version: 1, updated: '2026-12-01', servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, fategc: null,
   });
 });
 test('clampField : bornes, défauts, pas de 20 pour les cartes', () => {
@@ -51,7 +51,7 @@ test('normServant : défauts + champs propres', () => {
 });
 test('migrateFgoCollection : tolère null et formes partielles', () => {
   const empty = migrateFgoCollection(null);
-  assert.deepEqual(Object.keys(empty), ['version', 'updated', 'servants', 'wanted', 'ces', 'grands', 'grandIdeas', 'projects', 'items', 'fategc']);
+  assert.deepEqual(Object.keys(empty), ['version', 'updated', 'servants', 'wanted', 'ces', 'grands', 'grandIdeas', 'projects', 'items', 'duels', 'fategc']);
   const m = migrateFgoCollection({
     servants: { 413: { npLevel: 3, skill1: 12 } },
     wanted: { 444: { priority: 'urgent', note: 5 }, 10: true },
@@ -205,4 +205,19 @@ test('moveCopiesToLevel : niveaux tapés dans Exemplaires', async () => {
   const pick = (x) => Object.fromEntries(Object.entries(x.ces).map(([id, v]) => [id, [v.level, v.copies, v.lb]]));
   assert.deepEqual(pick(n), { 1: [80, 1, 4], 2: [null, 5, 4], 3: [100, 1, 4], 4: [55, 1, 2], 5: [null, 1, 0], 6: [80, 1, 4], 7: [80, 7, 4], 8: [1, 3, 4] });
   assert.deepEqual(pick(moveCopiesToLevel(c, ['2']))[2], [5, 1, 4]);
+});
+test('projet : objectif jamais sous l’état actuel ; retrait annulable', async () => {
+  const { setProject, setProjectField, projectTarget, restoreProject } = await import('./collection.mjs');
+  let c = migrateFgoCollection({ servants: { 68: { level: 105, skill1: 8, append1: 4 } } });
+  c = setProject(c, 68, true);
+  assert.deepEqual([projectTarget(c, 68).level, projectTarget(c, 68).append1, projectTarget(c, 68).append2], [105, 4, 0]);
+  c = setProjectField(c, 68, 'skill1', 3);
+  assert.equal(c.projects['68'].skill1, 8);
+  c = setProjectField(c, 68, 'skill2', 9);
+  const saved = c.projects['68'];
+  assert.deepEqual(restoreProject(setProject(c, 68, false), 68, saved).projects['68'], saved);
+  c = setServantField(c, 68, 'skill2', 10); // le servant a progressé depuis
+  assert.equal(projectTarget(c, 68).skill2, 10);
+  assert.equal(setProjectField(setProject(emptyCollection(), 108, true), 108, 'skill1', 1).projects['108'].skill1, 1, 'non possédé : libre');
+  assert.equal(projectTarget(c, 999), null);
 });

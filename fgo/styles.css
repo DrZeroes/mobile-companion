@@ -376,3 +376,8 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .sim-card.r5.is-svt { box-shadow: 0 0 10px 2px #e0a800; }
 .sim-card.is-target { outline: 3px solid var(--owned); }
 .sim-n { position: absolute; top: .15rem; left: .25rem; padding: 0 .25rem; border-radius: 5px; background: var(--fg); color: var(--card); font-size: .7rem; font-weight: 700; }
+/* Tier list d'envie (duels) */
+.wt-s { --tier: #c93c3c; } .wt-d { --tier: #5b6472; }
+.wish-board { padding: 0; }
+.wish-more { align-self: center; color: var(--muted); font-weight: 700; padding: 0 .4rem; }
+.project-removed { justify-content: space-between; border-style: dashed; color: var(--muted); }

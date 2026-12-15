@@ -29,7 +29,7 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
 const key = (id) => String(id);
 
 export function emptyCollection(today = todayIso()) {
-  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, fategc: null };
+  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, fategc: null };
 }
 
 export function clampField(field, value) {
@@ -131,6 +131,15 @@ function normIdeas(ideas) {
   return Object.fromEntries(Object.keys(o).filter((id) => o[id] && /^[1-9]\d*$/.test(id)).map((id) => [id, true]));
 }
 
+// Résultats des duels : { 'a-b': a, b ou 0 }, a < b.
+function normDuels(duels) {
+  const o = duels && typeof duels === 'object' && !Array.isArray(duels) ? duels : {};
+  return Object.fromEntries(Object.entries(o).filter(([k, v]) => {
+    const m = /^([1-9]\d*)-([1-9]\d*)$/.exec(k);
+    return m && Number(m[1]) < Number(m[2]) && [0, Number(m[1]), Number(m[2])].includes(v);
+  }));
+}
+
 export function migrateFgoCollection(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
   const servants = mapValues(r.servants, normServant);
@@ -144,6 +153,7 @@ export function migrateFgoCollection(raw) {
     grandIdeas: normIdeas(r.grandIdeas),
     projects: mapValues(r.projects, normProject),
     items: normItems(r.items),
+    duels: normDuels(r.duels),
     fategc: r.fategc && typeof r.fategc === 'object' ? r.fategc : null,
   };
 }
@@ -174,6 +184,17 @@ export function setGrand(col, id, cls, on) {
   return { ...col, grands: { ...col.grands, [cls]: key(id) }, grandIdeas: without(col.grandIdeas || {}, key(id)) };
 }
 
+// Objectif réel d'un projet : jamais en dessous de l'état actuel du servant.
+export function projectTarget(col, id) {
+  const p = col.projects?.[key(id)];
+  if (!p) return null;
+  const u = col.servants?.[key(id)];
+  return Object.fromEntries(PROJECT_FIELDS.map((f) => [f, Math.max(p[f], u?.[f] ?? 0)]));
+}
+
+// Remet un projet retiré, avec ses objectifs.
+export const restoreProject = (col, id, project) => withSection(col, 'projects', { ...col.projects, [key(id)]: normProject(project) });
+
 export function setProject(col, id, on) {
   if (!!col.projects?.[key(id)] === !!on) return col;
   return withSection(col, 'projects', on ? { ...col.projects, [key(id)]: normProject({}) } : without(col.projects, key(id)));
@@ -182,7 +203,9 @@ export function setProject(col, id, on) {
 export function setProjectField(col, id, field, value) {
   const cur = col.projects?.[key(id)];
   if (!cur || !PROJECT_FIELDS.includes(field)) return col;
-  return withSection(col, 'projects', { ...col.projects, [key(id)]: normProject({ ...cur, [field]: value === '' ? null : value }) });
+  const next = normProject({ ...cur, [field]: value === '' ? null : value });
+  next[field] = Math.max(next[field], col.servants?.[key(id)]?.[field] ?? 0);
+  return withSection(col, 'projects', { ...col.projects, [key(id)]: next });
 }
 
 export function setItem(col, id, value) {
