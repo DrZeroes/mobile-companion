@@ -1,0 +1,101 @@
+// fgo/js/ui/resources.mjs - onglet Ressources : inventaire, besoins de tous les projets et ce qui manque.
+import { h } from './dom.mjs';
+import { itemList, commonItems, parseAmount, resourceGroup, RESOURCE_GROUPS } from '../projects.mjs';
+import { setItem } from '../collection.mjs';
+import { loadMats, projectTotals, fmt, fmtQp } from './projects.mjs';
+
+const SHOWS = ['missing', 'needed', 'all'];
+
+// Ligne d'inventaire : « j'en ai [ ] / besoin → manque ». need = 0 : aucun projet n'en demande.
+function stockRow({ id, name, icon, n: need }, ctx, sync) {
+  const { t } = ctx;
+  const big = id === 'qp';
+  const show = (n) => (big ? fmtQp(n) : fmt(n));
+  const have = () => ctx.state.collection.items?.[id] || 0;
+  const input = h('input', { type: 'text', inputmode: big ? 'text' : 'numeric', class: 'num-in stock-in', placeholder: '0', 'aria-label': t('project.have', { name }), title: big ? t('project.qpHelp') : t('project.have', { name }) });
+  const state = h('span', { class: 'stock-state' });
+  const row = h('label', { class: 'stock' },
+    icon ? h('img', { src: icon, alt: '', loading: 'lazy' }) : null,
+    h('span', { class: 'stock-name', text: name }), input, state);
+  row.sync = () => {
+    const n = have();
+    input.value = n ? (big ? fmtQp(n) : String(n)) : '';
+    if (!need) return;
+    const miss = Math.max(0, need - n);
+    row.classList.toggle('is-ok', !miss);
+    state.replaceChildren(`/ ${show(need)} `, h('strong', { text: miss ? t('project.missing', { n: show(miss) }) : '✓' }));
+  };
+  input.addEventListener('change', () => { ctx.save(setItem(ctx.state.collection, id, parseAmount(input.value))); row.sync(); sync(); });
+  row.sync();
+  row.need = need;
+  row.dataset.name = name;
+  return row;
+}
+
+export function render(root, ctx) {
+  const { t, state } = ctx;
+  const prefs = state.prefs.resources;
+  const body = h('div', { class: 'resources' });
+  let query = '';
+  let groups = [];
+
+  // Compteurs à jour pendant la saisie ; les lignes ne disparaissent pas sous les doigts.
+  const syncCounts = () => {
+    for (const g of groups) {
+      const need = g.rows.filter((r) => r.need);
+      g.count.textContent = need.length ? t('resources.count', { ok: need.filter((r) => r.classList.contains('is-ok')).length, n: need.length }) : '';
+    }
+  };
+  const applyFilter = () => {
+    const q = query.trim().toLowerCase();
+    let shown = 0;
+    for (const g of groups) {
+      let n = 0;
+      for (const r of g.rows) {
+        r.hidden = !((prefs.show === 'all' || (r.need && (prefs.show === 'needed' || !r.classList.contains('is-ok')))) && r.dataset.name.toLowerCase().includes(q));
+        if (!r.hidden) n += 1;
+      }
+      g.el.hidden = !n;
+      shown += n;
+    }
+    empty.hidden = shown > 0;
+    empty.textContent = t(prefs.show === 'missing' && !q && groups.some((g) => g.rows.some((r) => r.need)) ? 'resources.allGood' : 'resources.empty');
+  };
+  const empty = h('p', { class: 'empty', hidden: true });
+
+  const search = h('input', { type: 'search', class: 'ctl-search', placeholder: t('resources.search') });
+  search.addEventListener('input', () => { query = search.value; applyFilter(); });
+  const seg = h('div', { class: 'segmented', role: 'group' }, SHOWS.map((k) => h('button', {
+    type: 'button', class: 'seg-btn', 'aria-pressed': String(prefs.show === k), text: t(`resources.${k}`),
+    onclick: () => {
+      prefs.show = k;
+      ctx.savePrefs();
+      [...seg.children].forEach((b, i) => b.setAttribute('aria-pressed', String(SHOWS[i] === k)));
+      applyFilter();
+    },
+  })));
+  const foldAll = (open) => { for (const g of groups) g.el.open = open; };
+  root.append(h('section', { class: 'controls' }, search, seg,
+    h('button', { type: 'button', class: 'lang', text: t('resources.fold'), onclick: () => foldAll(false) }),
+    h('button', { type: 'button', class: 'lang', text: t('resources.unfold'), onclick: () => foldAll(true) })),
+  h('p', { class: 'grid-count resources-help', text: t('resources.help') }), body, empty);
+
+  loadMats().then((data) => {
+    const { sum } = projectTotals(ctx, data);
+    const main = ['qp', 'embers', 'grails'].map((id) => ({ id, name: t(`project.${id}`), icon: null, n: sum[id] }));
+    const needed = itemList(data, sum.items);
+    const ids = new Set(needed.map((x) => x.id));
+    const items = [...main, ...[...needed, ...commonItems(data).filter((x) => !ids.has(x.id))].sort((a, b) => a.order - b.order || a.id - b.id)];
+    groups = RESOURCE_GROUPS.map((key) => {
+      const rows = items.filter((x) => resourceGroup(x) === key).map((x) => stockRow(x, ctx, syncCounts));
+      const count = h('span', { class: 'facet-count' });
+      const el = h('details', { class: 'resource-group', open: prefs.folded?.[key] !== true },
+        h('summary', {}, h('span', { text: t(`resources.group.${key}`) }), ' ', count), h('div', { class: 'stocks' }, rows));
+      el.addEventListener('toggle', () => { prefs.folded = { ...prefs.folded, [key]: !el.open }; ctx.savePrefs(); });
+      return { key, rows, count, el };
+    }).filter((g) => g.rows.length);
+    body.replaceChildren(...groups.map((g) => g.el));
+    syncCounts();
+    applyFilter();
+  }, () => body.replaceChildren(h('p', { class: 'empty', text: t('project.error') })));
+}

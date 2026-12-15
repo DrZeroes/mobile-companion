@@ -2,6 +2,7 @@
 import { h, selectEl, pagedGrid } from './dom.mjs';
 import { ceCard } from './cards.mjs';
 import { filterCes, CE_TYPES, activeCeFilterCount } from '../catalog-view.mjs';
+import { misplacedCeLevels, moveCopiesToLevel } from '../collection.mjs';
 import { CE_EFFECTS, CE_OBTAINS } from '../../scripts/lib/ce-details.mjs';
 
 // Panneau « Effets » : boutons à sélection multiple (une CE doit avoir tous les effets choisis).
@@ -32,6 +33,25 @@ function effectPanel(ctx, prefs, pool, onChange) {
   return panel;
 }
 
+// Plus de 5 exemplaires et pas de niveau (ou un plus petit) : sans doute un niveau tapé dans la mauvaise case. On propose, sans rien changer d'office.
+function levelFix(ctx, prefs) {
+  const { t } = ctx;
+  const sure = misplacedCeLevels(ctx.state.collection, 6).length;
+  if (!sure || prefs.copiesOk) return null;
+  const all = misplacedCeLevels(ctx.state.collection, 2).length;
+  const move = (min, n) => h('button', {
+    type: 'button', class: 'lang', text: t(min === 2 ? 'ceFix.all' : 'ceFix.sure', { n }),
+    onclick: () => {
+      if (!window.confirm(t('ceFix.confirm', { n }))) return;
+      ctx.save(moveCopiesToLevel(ctx.state.collection, min, (id) => ctx.state.ceById.get(id)?.lvMax));
+      ctx.rerender();
+    },
+  });
+  return h('section', { class: 'ce-fix' }, h('p', { text: t('ceFix.text', { n: sure }) }),
+    move(6, sure), all > sure ? move(2, all) : null,
+    h('button', { type: 'button', class: 'lang', text: t('ceFix.no'), onclick: () => { prefs.copiesOk = true; ctx.savePrefs(); ctx.rerender(); } }));
+}
+
 export function render(root, ctx) {
   const { t } = ctx;
   const prefs = ctx.state.prefs.ces;
@@ -60,6 +80,8 @@ export function render(root, ctx) {
   const pool = ctx.state.ces.filter((c) => !prefs.naOnly || c.naAvailable);
   const search = h('input', { type: 'search', class: 'ctl-search', placeholder: t('search.placeholderCe'), value: prefs.query });
   search.addEventListener('input', () => update('query')(search.value));
+  const fix = levelFix(ctx, prefs);
+  if (fix) root.append(fix);
   root.append(h('section', { class: 'controls' },
     search,
     selectEl([{ value: '', label: `${t('facet.rarity')} : ${t('filter.any')}` },

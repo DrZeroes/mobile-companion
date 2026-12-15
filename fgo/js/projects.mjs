@@ -25,16 +25,18 @@ export function projectCost(data, servant, unit, target) {
     out.qp += step[0];
     for (const [id, n] of step[1]) out.items[id] = (out.items[id] || 0) + n;
   };
-  const from = Math.max(1, u.level || 1);
-  const to = Math.max(from, target.level || 1);
+  // Mash s'arrête au Nv 90 (courbe plus courte) et ne prend pas de graal.
+  const curve = data.exp[m.exp || 0];
+  const from = Math.min(curve.length, Math.max(1, u.level || 1));
+  const to = Math.min(curve.length, Math.max(from, target.level || 1));
   if (to > from) {
     out.done = false;
     const caps = CAPS[servant.rarity];
     for (let a = Math.max(ascFor(caps, from), u.ascension || 0); a < ascFor(caps, to); a += 1) add(m.asc[a]);
-    out.exp = data.exp[m.exp || 0][to - 1] - data.exp[m.exp || 0][from - 1];
+    out.exp = curve[to - 1] - curve[from - 1];
     out.embers = Math.ceil(out.exp / EMBER_EXP);
     const steps = data.grails[servant.rarity]; // [[qp, niveaux max ajoutés], …]
-    const need = (lv) => (lv <= caps[4] ? 0 : steps.findIndex((g) => caps[4] + g[1] >= lv) + 1);
+    const need = (lv) => (lv <= caps[4] || curve.length <= 90 ? 0 : steps.findIndex((g) => caps[4] + g[1] >= lv) + 1);
     for (let g = Math.max(need(from), u.grails || 0); g < need(to); g += 1) { out.grails += 1; out.qp += steps[g][0]; }
   }
   for (const f of ['skill1', 'skill2', 'skill3']) for (let l = Math.max(1, u[f] || 1); l < (target[f] || 1); l += 1) add(m.skill[l - 1]);
@@ -64,6 +66,16 @@ export function parseAmount(text) {
   if (!m) return 0;
   const n = m[2] ? Number(m[1].replace(',', '.')) : Number(m[1].replace(/[.,]/g, ''));
   return Number.isFinite(n) ? Math.round(n * ({ k: 1e3, m: 1e6, g: 1e9 }[m[2]?.toLowerCase()] ?? 1)) : 0;
+}
+
+// Groupes de l'onglet Ressources, d'après l'ordre des objets (voir materialsData) ; gemmes à part.
+export const RESOURCE_GROUPS = ['main', 'gems', 'bronze', 'silver', 'gold', 'pieces', 'event'];
+export function resourceGroup({ id, order }) {
+  if (['qp', 'embers', 'grails'].includes(id)) return 'main';
+  if (id >= 6001 && id <= 6299) return 'gems';
+  if (order >= 2e5) return 'event';
+  if (order >= 1e5) return 'pieces';
+  return ['bronze', 'silver', 'gold'][Math.floor(order / 1e4) - 1] ?? 'gold';
 }
 
 // Tout l'inventaire : objets communs à plusieurs servants (sans les objets d'ascension des événements).

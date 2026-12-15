@@ -152,12 +152,13 @@ export async function run({
     for (const c of ces) {
       const d = details.get(c.id);
       if (d) for (const f of CE_LIST_FIELDS) c[f] = d[f];
+      if (d?.drop) c.drop = d.drop; // matériau visé (CE de drop)
     }
   } else {
     const prev = new Map(((await readFile(cesUrl, 'utf8').then(JSON.parse, () => null))?.ces || []).map((c) => [c.id, c]));
     for (const c of ces) {
       const o = prev.get(c.id);
-      if (o) for (const f of CE_LIST_FIELDS) if (o[f] !== undefined) c[f] = o[f];
+      if (o) for (const f of [...CE_LIST_FIELDS, 'drop']) if (o[f] !== undefined) c[f] = o[f];
     }
   }
   checkFloor('servants', servants.length, minServants);
