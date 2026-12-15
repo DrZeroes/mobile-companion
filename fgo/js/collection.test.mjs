@@ -162,10 +162,13 @@ test('CE : limit break, niveau, date bornés ; addCe datée ; ancien « mlb » c
   assert.equal(setCe(c, 34, { level: '' }).ces['34'].level, null);
   assert.equal(migrateFgoCollection({ ces: { 5: { mlb: true } } }).ces['5'].lb, 4);
 });
-test('Grands : un seul par classe, réservé aux servants possédés', async () => {
+test('Grands : un seul par classe, possédé ou prévu', async () => {
   const { setGrand, isGrand } = await import('./collection.mjs');
   let c = addServant(addServant(emptyCollection(), 2), 8);
-  assert.equal(setGrand(c, 99, 'saber', true), c, 'non possédé → refusé');
+  const plan = setGrand(c, 99, 'saber', true);
+  assert.deepEqual(migrateFgoCollection(plan).grands, { saber: '99' }, 'non possédé → Grand prévu, gardé');
+  assert.equal(plan.servants['99'], undefined, 'prévoir n\'ajoute pas le servant');
+  assert.deepEqual(migrateFgoCollection({ grands: { saber: null, lancer: 'x' } }).grands, {});
   c = setGrand(c, 2, 'saber', true);
   assert.equal(isGrand(c, 2, 'saber'), true);
   c = setGrand(c, 8, 'saber', true);
@@ -173,6 +176,6 @@ test('Grands : un seul par classe, réservé aux servants possédés', async () 
   assert.equal(setGrand(c, 2, 'saber', false), c, 'décocher un autre ne change rien');
   assert.deepEqual(migrateFgoCollection(JSON.parse(JSON.stringify(c))).grands, { saber: '8' });
   assert.deepEqual(setGrand(c, 8, 'saber', false).grands, {});
-  assert.deepEqual(removeServant(c, 8).grands, {}, 'servant retiré → titre retiré');
+  assert.deepEqual(removeServant(c, 8).grands, { saber: '8' }, 'servant retiré → redevient prévu');
   assert.deepEqual(migrateFgoCollection({ servants: { 2: {} } }).grands, {}, 'ancienne sauvegarde');
 });

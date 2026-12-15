@@ -245,5 +245,8 @@
 .grand-slot { flex: 0 0 6rem; width: 6rem; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .4rem .25rem;
   border: 1px dashed var(--border); border-radius: 10px; background: var(--card); color: var(--muted); font: inherit; font-size: .72rem; text-align: center; }
 .grand-slot.is-set { border: 1px solid #d9a520; color: var(--fg); cursor: pointer; }
+.grand-slot.is-planned { border-style: dashed; }
+.grand-slot.is-planned .portrait { filter: grayscale(.85); opacity: .6; }
+.grand-plan { color: #b8860b; font-weight: 600; }
 .grand-empty { width: 2.75rem; height: 2.75rem; object-fit: contain; opacity: .45; }
 .grand-name { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

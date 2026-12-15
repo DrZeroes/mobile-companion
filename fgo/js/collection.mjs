@@ -93,22 +93,22 @@ const mapValues = (obj, fn) => Object.fromEntries(
   Object.entries(obj && typeof obj === 'object' ? obj : {}).map(([k, v]) => [k, fn(v)]),
 );
 
-// Grands (冠位) : { classe: id } — la classe est la clé, donc un seul Grand par classe. Réservé aux servants possédés.
-function normGrands(grands, servants) {
+// Grands (冠位) : { classe: id } — la classe est la clé, donc un seul Grand par classe.
+// Un servant non possédé est accepté : c'est un Grand prévu.
+function normGrands(grands) {
   const g = grands && typeof grands === 'object' && !Array.isArray(grands) ? grands : {};
-  return Object.fromEntries(Object.entries(g).map(([cls, id]) => [cls, key(id)]).filter(([, id]) => Object.hasOwn(servants, id)));
+  return Object.fromEntries(Object.entries(g).map(([cls, id]) => [cls, key(id)]).filter(([, id]) => /^[1-9]\d*$/.test(id)));
 }
 
 export function migrateFgoCollection(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
-  const servants = mapValues(r.servants, normServant);
   return {
     version: 1,
     updated: typeof r.updated === 'string' ? r.updated : todayIso(),
-    servants,
+    servants: mapValues(r.servants, normServant),
     wanted: mapValues(r.wanted, normWanted),
     ces: mapValues(r.ces, normCe),
-    grands: normGrands(r.grands, servants),
+    grands: normGrands(r.grands),
     fategc: r.fategc && typeof r.fategc === 'object' ? r.fategc : null,
   };
 }
@@ -126,15 +126,14 @@ export function addServant(col, id, today = todayIso()) {
 }
 
 export function removeServant(col, id) {
-  const servants = without(col.servants, key(id));
-  return { ...col, servants, grands: normGrands(col.grands, servants) };
+  return withSection(col, 'servants', without(col.servants, key(id)));
 }
 
 export const isGrand = (col, id, cls) => col.grands?.[cls] === key(id);
 
 // Désigne le Grand d'une classe (remplace le précédent) ou lui retire le titre.
 export function setGrand(col, id, cls, on) {
-  if (!cls || !col.servants[key(id)] || isGrand(col, id, cls) === !!on) return col;
+  if (!cls || isGrand(col, id, cls) === !!on) return col;
   return withSection(col, 'grands', on ? { ...col.grands, [cls]: key(id) } : without(col.grands, cls));
 }
 

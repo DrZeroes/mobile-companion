@@ -117,21 +117,22 @@ function draw(ctx) {
       h('span', { text: t('detail.owned') })),
   ];
 
+  // Grand de la classe : possible aussi sans posséder le servant (Grand prévu).
+  const cls = t(`classGroup.${s.classGroup}`);
+  const holder = isGrand(col(), id, s.classGroup) ? null : ctx.state.byId.get(col().grands?.[s.classGroup]);
+  parts.push(' ', h('label', { class: 'toggle toggle-grand' },
+    h('input', {
+      type: 'checkbox', checked: isGrand(col(), id, s.classGroup),
+      onchange: (e) => {
+        const prev = col().grands?.[s.classGroup];
+        if (prev) touched.add(prev);
+        redraw(setGrand(col(), id, s.classGroup, e.target.checked));
+      },
+    }),
+    h('span', { text: `👑 ${t(own ? 'grand.title' : 'grand.planned', { cls })}` }),
+    holder ? ' ' : null, holder ? h('small', { class: 'grand-holder', text: t('grand.replaces', { name: holder.name }) }) : null));
+
   if (own) {
-    const cls = t(`classGroup.${s.classGroup}`);
-    const holder = isGrand(col(), id, s.classGroup) ? null : ctx.state.byId.get(col().grands?.[s.classGroup]);
-    parts.push(' ', h('label', { class: 'toggle toggle-grand' },
-      h('input', {
-        type: 'checkbox', checked: isGrand(col(), id, s.classGroup),
-        onchange: (e) => {
-          if (!live()) return;
-          const prev = col().grands?.[s.classGroup];
-          if (prev) touched.add(prev);
-          redraw(setGrand(col(), id, s.classGroup, e.target.checked));
-        },
-      }),
-      h('span', { text: `👑 ${t('grand.title', { cls })}` }),
-      holder ? ' ' : null, holder ? h('small', { class: 'grand-holder', text: t('grand.replaces', { name: holder.name }) }) : null));
     const group = (fields, labelOf = (f) => t(`field.${f}`)) => h('div', { class: 'fields' },
       fields.map((f) => fieldInput(f, own[f], labelOf(f), setField(f))));
     // « Tous à [N] ✓ » au bout d'une ligne : N modifiable, borné aux limites des champs (le modèle borne aussi).

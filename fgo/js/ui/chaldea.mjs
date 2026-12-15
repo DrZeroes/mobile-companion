@@ -34,9 +34,11 @@ function grandStrip(ctx) {
       const cls = t(`classGroup.${c}`);
       const s = ctx.state.byId.get(grands[c]);
       const icon = classIconUrl(c);
+      const own = !!ctx.state.collection.servants[grands[c]];
       return s
-        ? h('button', { type: 'button', class: 'grand-slot is-set', title: `${t('grand.title', { cls })} : ${s.name}`, onclick: () => ctx.openDetail(s.id) },
-          portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'), h('strong', { text: cls }), h('span', { class: 'grand-name', text: s.name }))
+        ? h('button', { type: 'button', class: `grand-slot is-set${own ? '' : ' is-planned'}`, title: `${t(own ? 'grand.title' : 'grand.planned', { cls })} : ${s.name}`, onclick: () => ctx.openDetail(s.id) },
+          portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'), h('strong', { text: cls }), h('span', { class: 'grand-name', text: s.name }),
+          own ? null : h('span', { class: 'grand-plan', text: t('grand.plan') }))
         : h('div', { class: 'grand-slot', title: t('grand.title', { cls }) },
           icon ? h('img', { class: 'grand-empty', src: icon, alt: '', loading: 'lazy' }) : null, h('strong', { text: cls }), h('span', { class: 'grand-name', text: '—' }));
     })));
