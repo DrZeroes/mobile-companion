@@ -1,6 +1,6 @@
 // fgo/js/gssr.mjs - GSSR (福袋) : lots estimés pour le NA et classement selon la collection et la wishlist par paliers.
 import { addDays } from './banners.mjs';
-import { rankedIds, rateDuels, duelPoints } from './duel.mjs';
+import { rankedIds, rateDuels, duelPoints, rankOf } from './duel.mjs';
 
 // Points d'un servant tiré. « normal » = dans la wishlist mais pas encore classé.
 export const TIER_POINTS = { high: 10, a: 6, b: 3, c: 1, normal: 3 };
@@ -33,14 +33,15 @@ export function rankPools(pools, col, sort = 'score') {
       const own = col.servants[String(id)];
       const tier = col.wanted[String(id)]?.priority ?? null;
       const points = rates ? duelPoints(rates.get(String(id))) : tier ? (TIER_POINTS[tier] ?? TIER_POINTS.normal) : own ? 0 : NEW_POINTS;
-      return { id, owned: !!own, tier, points, place: place.get(String(id)) ?? 9999 };
+      const rank = rates?.get(String(id))?.games ? rankOf(points) : null;
+      return { id, owned: !!own, tier, points, rank, place: place.get(String(id)) ?? 9999 };
     }).sort((a, b) => b.points - a.points || a.place - b.place);
     const n = servants.length;
     const part = (f) => servants.filter(f).length / n;
     return {
       title: p.title, index, servants, best: Math.min(...servants.map((x) => x.place)),
       score: servants.reduce((s, x) => s + x.points, 0) / n,
-      wish: part((x) => x.tier), fresh: part((x) => !x.owned), dupe: part((x) => x.owned && !x.tier),
+      wish: part((x) => x.tier), top: part((x) => x.rank === 'S' || x.rank === 'A'), fresh: part((x) => !x.owned), dupe: part((x) => x.owned && !x.tier),
     };
   });
   const [k1, k2] = sort === 'fresh' ? ['fresh', 'score'] : ['score', 'fresh'];

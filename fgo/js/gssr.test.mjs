@@ -75,9 +75,9 @@ test('duels : un tournoi complet retrouve les préférences, sans paire répét�
   }
   assert.equal(n, (60 * ROUNDS) / 2);
   const rates = rateDuels(c.duels, ids);
-  assert.equal(progress(rates, ids).left, 0);
-  assert.equal(progress(rates, ids).pct, 100);
-  assert.equal(progress(rateDuels({}, ids), ids).pct, 0);
+  assert.equal(progress(c.duels, rates, ids).left, 0);
+  assert.equal(progress(c.duels, rates, ids).pct, 100);
+  assert.equal(progress({}, rateDuels({}, ids), ids).pct, 0);
   const order = ranking(rates, ids).map(Number);
   assert.equal(order.length, 60);
   const gap = order.reduce((s, id, i) => s + Math.abs(id - 1 - i), 0) / 60;
@@ -94,7 +94,7 @@ test('duels : « aucun des deux » écarte les servants de la suite', () => {
   const c = setDuel(emptyCollection(), 1, 2, 0);
   const rates = rateDuels(c.duels, ids);
   assert.deepEqual(nextPair(c.duels, rates, ids).sort(), ['3', '4']);
-  assert.deepEqual(progress(rates, ids, 1), { round: 1, left: 1, pct: 50 });
+  assert.deepEqual(progress(c.duels, rates, ids, 1), { round: 1, left: 1, pct: 50, bridge: false });
 });
 
 test('duels : listes au choix', () => {
@@ -106,4 +106,51 @@ test('duels : listes au choix', () => {
   const pick = (scope, opts) => scopeServants(S, scope, opts).map((s) => s.id);
   assert.deepEqual(SCOPES.map((v) => pick(v, { gssr: [S[4]] })), [[1, 2], [1], [1, 3], [1, 2, 3, 4, 6], [5]]);
   assert.deepEqual(pick('ssr', { naOnly: false }), [1, 2, 5]);
+});
+
+// Joue tous les duels proposés ; préférence réelle : petit numéro.
+function playAll(duels, ids, jp, log = []) {
+  let c = { ...emptyCollection(), duels };
+  for (;;) {
+    const pair = nextPair(c.duels, rateDuels(c.duels, ids), ids, ROUNDS, jp);
+    if (!pair) return { duels: c.duels, log };
+    assert.equal(duelKey(...pair) in c.duels, false);
+    c = setDuel(c, ...pair, Math.min(...pair.map(Number)));
+    log.push(pair);
+    assert.ok(log.length < 900);
+  }
+}
+const NA = Array.from({ length: 168 }, (_, i) => i + 35); // 35 à 202
+const JP = Array.from({ length: 34 }, (_, i) => i + 1); // 1 à 34 : tous préférés aux NA
+const jpSet = new Set(JP.map(String));
+const jpPlace = (duels) => { const ids = [...NA, ...JP]; const order = ranking(rateDuels(duels, ids), ids); return JP.reduce((s, id) => s + order.indexOf(String(id)), 0) / JP.length; };
+
+test('duels : servants JP ajoutés après coup → comparés aux NA déjà classés', () => {
+  const first = playAll({}, NA, jpSet).duels;
+  const { duels, log } = playAll(first, [...NA, ...JP], jpSet);
+  const mixed = log.filter((p) => jpSet.has(p[0]) !== jpSet.has(p[1])).length;
+  assert.ok(mixed / log.length > 0.8, `${mixed} duels JP-NA sur ${log.length}`);
+  assert.ok(new Set(log.map((p) => p[1])).size > 30, 'adversaires variés');
+  assert.ok(jpPlace(duels) < 45, `place moyenne ${jpPlace(duels)}`);
+});
+
+test('duels : JP et NA déjà classés séparément → quelques duels de raccord, puis fini', () => {
+  const ids = [...NA, ...JP];
+  const apart = { ...playAll({}, NA, jpSet).duels, ...playAll({}, JP, jpSet).duels };
+  const p = progress(apart, rateDuels(apart, ids), ids, ROUNDS, jpSet);
+  assert.deepEqual([p.left, p.bridge], [JP.length * 3, true]);
+  const { duels, log } = playAll(apart, ids, jpSet);
+  assert.equal(log.length, JP.length * 3);
+  assert.ok(log.every((x) => jpSet.has(x[0]) && !jpSet.has(x[1])));
+  assert.equal(progress(duels, rateDuels(duels, ids), ids, ROUNDS, jpSet).pct, 100);
+  assert.ok(jpPlace(duels) < jpPlace(apart) - 20, `place moyenne ${jpPlace(apart)} → ${jpPlace(duels)}`);
+});
+
+test('GSSR selon les duels : rang de chaque servant et part de S / A', () => {
+  let c = emptyCollection();
+  for (const o of [2, 3, 4, 5, 6, 7]) c = setDuel(c, 1, o, 1);
+  const [p] = rankPools([{ title: 'x', servants: [2, 1, 99] }], c, 'duel');
+  assert.deepEqual(p.servants.map((x) => [x.id, x.rank]), [[1, 'S'], [99, null], [2, 'B']]);
+  assert.equal(p.top.toFixed(2), '0.33');
+  assert.equal(rankPools([{ title: 'x', servants: [1] }], c)[0].servants[0].rank, null);
 });

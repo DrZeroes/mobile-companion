@@ -43,14 +43,24 @@ export function renderGssr(root, ctx, simulate) {
     })));
     const pools = rankPools(g.pools, state.collection, prefs.sort);
     const unranked = Object.values(state.collection.wanted).filter((w) => w.priority === 'normal').length;
-    const card = (p, i) => h('article', { class: `banner-card${p.wish ? ' is-wanted' : ''}`, dataset: { pool: p.title } },
+    // Selon la tier list d'envie : rang et note des duels à la place du palier de la wishlist.
+    const byDuel = prefs.sort === 'duel';
+    const note = (n) => n.toLocaleString(state.lang, { maximumFractionDigits: 1 });
+    const duelChip = (x) => {
+      const el = svtChip(x.id, ctx, { badge: false, marked: x.rank === 'S' || x.rank === 'A' });
+      if (x.rank) el.append(h('span', { class: `wish-badge wt-${x.rank.toLowerCase()}`, text: x.rank }));
+      el.append(h('span', { class: 'svt-ranks', text: x.rank ? t('duel.note', { n: note(x.points) }) : t('gssr.noDuel') }));
+      return el;
+    };
+    const card = (p, i) => h('article', { class: `banner-card${(byDuel ? p.top : p.wish) ? ' is-wanted' : ''}`, dataset: { pool: p.title } },
       h('div', { class: 'banner-head' },
         h('strong', { class: 'banner-date', text: `${i + 1}. ${poolName(p.title, state.lang)}` }),
-        p.wish ? h('span', { class: 'badge ok', text: t('gssr.wish', { p: pct(p.wish) }) }) : null,
+        byDuel && p.top ? h('span', { class: 'badge ok', text: t('gssr.top', { p: pct(p.top) }) }) : null,
+        !byDuel && p.wish ? h('span', { class: 'badge ok', text: t('gssr.wish', { p: pct(p.wish) }) }) : null,
         h('span', { class: 'badge', text: t('gssr.fresh', { p: pct(p.fresh) }) }),
         p.dupe ? h('span', { class: 'badge', text: t('gssr.dupe', { p: pct(p.dupe) }) }) : null,
-        h('span', { class: 'banner-jp', text: t('gssr.score', { n: p.score.toLocaleString(state.lang, { maximumFractionDigits: 1 }) }) })),
-      h('div', { class: 'banner-svts' }, p.servants.map((x) => svtChip(x.id, ctx))),
+        h('span', { class: 'banner-jp', text: t('gssr.score', { n: note(p.score) }) })),
+      h('div', { class: 'banner-svts' }, p.servants.map((x) => (byDuel ? duelChip(x) : svtChip(x.id, ctx)))),
       simulate ? h('button', { type: 'button', class: 'lang sim-open', text: t('sim.open'), onclick: () => simulate(g.id, p.index) }) : null);
     const more = pools.length > TOP ? h('button', { type: 'button', class: 'more', text: t('gssr.more', { n: pools.length - TOP }) }) : null;
     more?.addEventListener('click', () => more.replaceWith(...pools.slice(TOP).map((p, i) => card(p, i + TOP))));

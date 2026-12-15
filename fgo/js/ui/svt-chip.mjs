@@ -8,7 +8,7 @@ export function ranksText(r, t) {
   return [r?.am ? `${t('tier.am')} ${r.am}` : null, r?.gp ? `${t('tier.gp')} ${r.gp}` : null].filter(Boolean).join(' · ');
 }
 
-export function svtChip(id, ctx, { onclick, cls = '', badge = true, attrs = {} } = {}) {
+export function svtChip(id, ctx, { onclick, cls = '', badge = true, marked = null, attrs = {} } = {}) {
   const { t, state } = ctx;
   const key = String(id);
   const s = state.byId.get(key);
@@ -17,7 +17,7 @@ export function svtChip(id, ctx, { onclick, cls = '', badge = true, attrs = {} }
   const tier = state.collection.wanted[key]?.priority;
   const ranks = ranksText(state.tiers?.[key], t);
   return h('button', {
-    type: 'button', class: `banner-svt svt-chip${own && !tier ? ' is-owned' : ''}${tier ? ' is-wanted' : ''}${cls ? ` ${cls}` : ''}`,
+    type: 'button', class: `banner-svt svt-chip${own && !tier ? ' is-owned' : ''}${(marked ?? tier) ? ' is-wanted' : ''}${cls ? ` ${cls}` : ''}`,
     title: [name, ownText(own, t), tier ? `${t('banners.wanted')} ${t(`priority.${tier}`)}` : null, ranks].filter(Boolean).join(' — '),
     dataset: { id: key }, onclick: onclick || (() => s && ctx.openDetail(s.id)), ...attrs,
   },
