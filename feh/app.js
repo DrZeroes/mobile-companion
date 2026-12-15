@@ -3,6 +3,7 @@ import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { bindDetailBackdrop } from '../shared/detail-panel.mjs';
 import { askImportMode } from '../shared/import-dialog.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
+import { showDataDate } from '../shared/data-date.mjs';
 import { mergeSections, unknownIds, withUpdated, downloadJson, readJsonFile } from '../shared/collection-io.mjs';
 import { collectionFor } from '../shared/backup.mjs';
 import { attachCloud } from '../shared/cloud-game.mjs';
@@ -11,7 +12,7 @@ import {
   colorHex, classIconPath, moveIconPath, imageCandidates, shortOrigin, displayRarity,
 } from './js/hero-media.mjs';
 import {
-  buildFacetOptions, applyFilters, sortHeroes, sortUnitsByObtained, sortHeroesByObtained, groupByPerson, orderedBy, poolTier, isDancer,
+  buildFacetOptions, applyFilters, sortHeroes, sortUnitsByObtained, groupByPerson, orderedBy, poolTier, isDancer,
   originGroup, GAME_GROUPS,
   CATEGORY_ORDER, BLESSING_ORDER, COLOR_ORDER, WEAPON_ORDER, MOVE_ORDER,
 } from './js/catalog-view.mjs';
@@ -48,7 +49,7 @@ const quickActive = () => state.quickAdd && state.view === 'catalogue';
 const state = {
   heroes: [], dicts: {}, lang: 'en', t: (k) => k,
   filters: Object.fromEntries(FACETS.map((f) => [f, null])),
-  query: '', sort: 'obtained-desc', group: false, quickAdd: false,
+  query: '', sort: 'release-desc', group: false, quickAdd: false,
   list: [], shown: 0, view: 'catalogue',
   collection: emptyCollection(), status: 'all', wishMissingOnly: false, detailCtx: null,
   statsClosed: [], frManual: {},
@@ -112,8 +113,6 @@ function partnerFor(hero) {
     .join(', ');
 }
 
-// Le tri par date de sortie a laissé la place à la date d'ajout (catalogue et caserne).
-
 function readPrefs() {
   try {
     const p = JSON.parse(localStorage.getItem(LS_PREFS) || '{}');
@@ -123,7 +122,8 @@ function readPrefs() {
         if (state.filters[f] === '') state.filters[f] = null;
       }
       if (typeof p.query === 'string') state.query = p.query;
-      if (p.sort) state.sort = String(p.sort);
+      // « Obtenu » n'existe plus que dans la caserne.
+      if (p.sort && !String(p.sort).startsWith('obtained')) state.sort = String(p.sort);
       state.group = !!p.group;
       state.quickAdd = !!p.quickAdd;
       if (STATUSES.includes(p.status)) state.status = p.status;
@@ -173,6 +173,7 @@ function applyStaticI18n() {
     el.setAttribute(attr, state.t(key));
   }
   $('#lang-toggle').textContent = state.t(state.lang === 'en' ? 'lang.fr' : 'lang.en');
+  showDataDate(state.dataDate, state.lang, state.t);
 }
 
 function applyThemeButton() { syncThemeButton($('#theme-toggle'), state.t); }
@@ -223,7 +224,7 @@ function syncFilterControls() {
 function hasActiveControls() {
   return FACETS.some((f) => state.filters[f])
     || state.query !== ''
-    || state.sort !== 'obtained-desc'
+    || state.sort !== 'release-desc'
     || state.group
     || state.status !== 'all';
 }
@@ -456,20 +457,10 @@ function renderGroups() {
   }
 }
 
-function catalogueSort(heroes) {
-  const [key, dir] = state.sort.split('-');
-  return key === 'obtained' ? sortHeroesByObtained(heroes, state.collection.owned, dir) : sortHeroes(heroes, state.sort);
-}
-// Après un ajout ou un changement de date : remet le catalogue dans l'ordre, sans redessiner pour rien.
-function resortIfStale() {
-  if (!state.sort.startsWith('obtained')) return;
-  const next = catalogueSort(state.list);
-  if (next.some((h, i) => h !== state.list[i])) recompute();
-}
 function recompute() {
   syncResetButton();
   const filtered = applyFilters(state.heroes, state.filters, state.query);
-  state.list = catalogueSort(filtered);
+  state.list = sortHeroes(filtered, state.sort);
   if (state.status === 'wanted') {
     const w = wantedIdSet(state.collection);
     state.list = state.list.filter((h) => w.has(h.id));
@@ -1868,7 +1859,6 @@ function closeDetail() {
   state.detailCtx = null;
   if (state.view === 'caserne') renderCaserneList();
   else if (state.view === 'manuels') renderManuels();
-  else if (state.view === 'catalogue') resortIfStale();
 }
 
 function syncSortButtons() {
@@ -1885,7 +1875,7 @@ function onSortClick(dim) {
   if (cur.startsWith(dim)) {
     state.sort = cur.endsWith('asc') ? `${dim}-desc` : `${dim}-asc`;
   } else {
-    state.sort = dim === 'obtained' || dim === 'release' ? `${dim}-desc` : `${dim}-asc`;
+    state.sort = dim === 'release' ? `${dim}-desc` : `${dim}-asc`;
   }
   writePrefs();
   syncSortButtons();
@@ -1915,6 +1905,7 @@ async function main() {
   ]);
   const catalog = await heroesRes.json();
   state.heroes = catalog.heroes || [];
+  state.dataDate = catalog.generatedAt ?? null;
   const common = { en: {}, fr: {} };
   try { if (cEnRes && cEnRes.ok) common.en = await cEnRes.json(); } catch { /* ignore */ }
   try { if (cFrRes && cFrRes.ok) common.fr = await cFrRes.json(); } catch { /* ignore */ }
@@ -1960,7 +1951,6 @@ async function main() {
   $('#search').addEventListener('input', (e) => { state.query = e.target.value; writePrefs(); recompute(); });
   $('#sort-dex').addEventListener('click', () => onSortClick('dex'));
   $('#sort-release').addEventListener('click', () => onSortClick('release'));
-  $('#sort-date').addEventListener('click', () => onSortClick('obtained'));
   $('#sort-name').addEventListener('click', () => onSortClick('name'));
   $('#group-toggle').addEventListener('change', (e) => { state.group = e.target.checked; writePrefs(); recompute(); });
   $('#quick-add').addEventListener('click', () => {
@@ -1978,7 +1968,7 @@ async function main() {
   $('#filter-reset').addEventListener('click', () => {
     for (const f of FACETS) state.filters[f] = null;
     state.query = '';
-    state.sort = 'obtained-desc';
+    state.sort = 'release-desc';
     state.group = false;
     state.quickAdd = false;
     state.status = 'all';

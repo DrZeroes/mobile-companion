@@ -1,4 +1,6 @@
 {
+  "data.updated": "Données du {date} à {time}",
+  "data.updatedHelp": "Dernier changement du catalogue. Les nouveautés sont cherchées automatiquement ; la date ne bouge que s'il y en a.",
   "hub.title": "Mes jeux mobile companion",
   "hub.tagline": "Suivi de collection de mes jeux mobile",
   "hub.start": "Commencer",

@@ -203,14 +203,6 @@ export function sortUnitsByObtained(entries, dir = 'desc') {
   });
 }
 
-// Héros triés par date d'ajout à la caserne (exemplaire le plus récent). Sans date ou non possédés : à la fin,
-// du plus récemment sorti au plus ancien.
-export function sortHeroesByObtained(heroes, owned, dir = 'desc') {
-  return sortUnitsByObtained(heroes.map((hero, idx) => ({
-    hero, idx, unit: { date: (owned[hero.id] || []).reduce((m, u) => (u.date > m ? u.date : m), '') },
-  })), dir).map((e) => e.hero);
-}
-
 export function sortHeroes(heroes, key = 'release-desc') {
   const out = [...heroes];
   switch (key) {

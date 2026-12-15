@@ -1,4 +1,6 @@
 {
+  "data.updated": "Data from {date}, {time}",
+  "data.updatedHelp": "Last catalogue change. New content is checked for automatically; the date only moves when there is some.",
   "hub.title": "My mobile games companion",
   "hub.tagline": "Collection trackers for my mobile games",
   "hub.start": "Start",
