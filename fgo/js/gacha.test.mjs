@@ -99,3 +99,23 @@ test('budget réel : tickets puis quartz, jamais dépassé, même total que pull
   assert.deepEqual(ownedBudget({ 2: 345, 11: 351, 4001: 250 }), { sq: 395, tickets: 250, free: 345, fragments: 351, fromFragments: 50 });
   assert.deepEqual([ownedBudget().sq, ownedBudget().tickets], [0, 0]);
 });
+
+test('tirage de 11 : les garanties ne gonflent pas les taux des 5★ et des servants 4★', () => {
+  const groups = [[1, 5, 0.8, 1], [1, 5, 0.2, 2], [1, 4, 3, 3], [1, 3, 40, 4], [0, 5, 4, 5], [0, 4, 12, 6], [0, 3, 40, 7]].map(([svt, r, w, id]) => ({ svt: !!svt, r, w, pu: id === 1, ids: [id] }));
+  let seed = 7;
+  const rand = () => { seed = (seed + 0x6D2B79F5) | 0; let x = Math.imul(seed ^ (seed >>> 15), 1 | seed); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
+  const N = 200000;
+  const n = {};
+  let multi = 0;
+  for (let k = 0; k < N; k++) {
+    const out = pullEleven(groups, rand);
+    if (!(out.some((x) => x.r >= 4) && out.some((x) => x.svt))) assert.fail('garantie manquante');
+    for (const x of out) n[x.id] = (n[x.id] || 0) + 1;
+    if (out.some((x) => x.id === 1)) multi += 1;
+  }
+  const near = (got, want, tol) => assert.ok(Math.abs(got - want) < tol, `${got} au lieu de ${want}`);
+  near((100 * n[1]) / (N * 11), 0.8, 0.02);
+  near((100 * n[3]) / (N * 11), 3, 0.05);
+  near((100 * n[5]) / (N * 11), 4, 0.05);
+  near(100 * (multi / N), 100 * chance(0.008, 11), 0.2);
+});
