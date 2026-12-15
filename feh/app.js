@@ -3,6 +3,7 @@ import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { bindDetailBackdrop } from '../shared/detail-panel.mjs';
 import { askImportMode } from '../shared/import-dialog.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
+import { showDataDate } from '../shared/data-date.mjs';
 import { mergeSections, unknownIds, withUpdated, downloadJson, readJsonFile } from '../shared/collection-io.mjs';
 import { collectionFor } from '../shared/backup.mjs';
 import { attachCloud } from '../shared/cloud-game.mjs';
@@ -172,6 +173,7 @@ function applyStaticI18n() {
     el.setAttribute(attr, state.t(key));
   }
   $('#lang-toggle').textContent = state.t(state.lang === 'en' ? 'lang.fr' : 'lang.en');
+  showDataDate(state.dataDate, state.lang, state.t);
 }
 
 function applyThemeButton() { syncThemeButton($('#theme-toggle'), state.t); }
@@ -1903,6 +1905,7 @@ async function main() {
   ]);
   const catalog = await heroesRes.json();
   state.heroes = catalog.heroes || [];
+  state.dataDate = catalog.generatedAt ?? null;
   const common = { en: {}, fr: {} };
   try { if (cEnRes && cEnRes.ok) common.en = await cEnRes.json(); } catch { /* ignore */ }
   try { if (cFrRes && cFrRes.ok) common.fr = await cFrRes.json(); } catch { /* ignore */ }

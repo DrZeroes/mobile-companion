@@ -3,6 +3,7 @@ import { askImportMode } from '../shared/import-dialog.mjs';
 import { bindDetailBackdrop } from '../shared/detail-panel.mjs';
 import { resolveLang, makeTranslator, mergeDicts } from '../shared/i18n.mjs';
 import { restoreTheme, toggleTheme, syncThemeButton } from '../shared/theme.mjs';
+import { showDataDate } from '../shared/data-date.mjs';
 import { downloadJson, readJsonFile, withUpdated } from '../shared/collection-io.mjs';
 import { collectionFor } from '../shared/backup.mjs';
 import { attachCloud } from '../shared/cloud-game.mjs';
@@ -91,6 +92,7 @@ function applyStaticI18n() {
   document.documentElement.lang = state.lang;
   for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = state.t(el.dataset.i18n);
   $('#lang-toggle').textContent = state.t(state.lang === 'en' ? 'lang.fr' : 'lang.en');
+  showDataDate(state.meta?.generatedAt, state.lang, state.t);
   $('#sheet-btn').title = state.t('action.importSheet');
   syncThemeButton($('#theme-toggle'), state.t);
 }
