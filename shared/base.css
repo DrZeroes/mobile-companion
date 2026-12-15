@@ -27,7 +27,6 @@ body { margin: 0; background: var(--bg); color: var(--fg);
 .brand strong { display: block; font-size: 1rem; }
 .brand .tagline { font-size: .8rem; color: var(--muted); }
 #data-date { display: block; font-size: .72rem; }
-@media (max-width: 600px) { .brand .tagline:not(#data-date) { display: none; } }
 .lang { border: 1px solid var(--border); background: var(--card); color: var(--fg);
   border-radius: 8px; padding: .35rem .6rem; cursor: pointer; font-weight: 600; }
 a.lang { text-decoration: none; display: inline-block; }

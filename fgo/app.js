@@ -23,6 +23,7 @@ const VIEW_MODULES = {
   catalogue: './js/ui/catalogue.mjs',
   chaldea: './js/ui/chaldea.mjs',
   stats: './js/ui/stats-view.mjs',
+  projects: './js/ui/projects.mjs',
   wishlist: './js/ui/wishlist.mjs',
   banners: './js/ui/banners.mjs',
   ces: './js/ui/ces.mjs',

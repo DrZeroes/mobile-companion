@@ -261,3 +261,21 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 .badge-idea { background: #7a6a3a; }
 .grand-empty { width: 2.75rem; height: 2.75rem; object-fit: contain; opacity: .45; }
 .grand-name { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Projets */
+.projects-head { padding: 0 1rem .4rem; }
+.project-total { margin: 0 1rem .8rem; padding: .6rem .8rem; border: 1px solid #d9a520; border-radius: 12px; background: var(--card); }
+.project-total h3 { margin: 0 0 .3rem; font-size: .95rem; }
+.project-row { display: grid; grid-template-columns: 13rem minmax(0, 1fr) auto; align-items: start; }
+.project-box { min-width: 0; }
+.project-box .fields { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .35rem; }
+.project-box .field { width: 3.4rem; flex: 0 0 auto; }
+.project-box .num-in { width: 100%; box-sizing: border-box; }
+.project-target { font-size: .78rem; font-weight: 600; align-self: center; }
+.project-line { margin: .4rem 0; font-size: .85rem; }
+.project-done { margin: .4rem 0; color: var(--owned); font-weight: 600; }
+.mats { display: flex; flex-wrap: wrap; gap: .3rem; }
+.mat { display: inline-flex; align-items: center; gap: .25rem; padding: .1rem .4rem .1rem .15rem; border: 1px solid var(--border); border-radius: 8px; font-size: .78rem; }
+.mat img { width: 1.9rem; height: 1.9rem; object-fit: contain; }
+.mat-name { color: var(--muted); font-size: .72rem; }
+@media (max-width: 700px) { .project-row { grid-template-columns: 1fr auto; } .project-row .project-box { grid-column: 1 / -1; grid-row: 2; } }

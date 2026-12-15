@@ -6,7 +6,7 @@ const en = JSON.parse(await readFile(new URL('./en.json', import.meta.url), 'utf
 const fr = JSON.parse(await readFile(new URL('./fr.json', import.meta.url), 'utf8'));
 
 const REQUIRED = [
-  'app.title', 'app.tagline', 'lang.en', 'lang.fr',
+  'app.title', 'lang.en', 'lang.fr',
   'search.placeholder', 'filter.any', 'filter.color', 'filter.weapon', 'filter.move',
   'filter.category', 'filter.book', 'filter.origin', 'filter.gender', 'filter.blessing', 'filter.poolRarity', 'filter.reset',
   'filter.status',

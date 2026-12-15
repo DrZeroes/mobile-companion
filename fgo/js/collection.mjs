@@ -27,7 +27,7 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
 const key = (id) => String(id);
 
 export function emptyCollection(today = todayIso()) {
-  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, fategc: null };
+  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, fategc: null };
 }
 
 export function clampField(field, value) {
@@ -93,6 +93,21 @@ const mapValues = (obj, fn) => Object.fromEntries(
   Object.entries(obj && typeof obj === 'object' ? obj : {}).map(([k, v]) => [k, fn(v)]),
 );
 
+// Projets : { id: objectif } — servant possédé ou non. Par défaut, les conditions du Grand : Nv 100, skills 10/10/10.
+export const PROJECT_FIELDS = ['level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5'];
+export const PROJECT_BOUNDS = Object.fromEntries(PROJECT_FIELDS.map((f) => [f, f === 'level' ? [1, 100] : BOUNDS[f].slice(0, 2)]));
+export const PROJECT_DEFAULTS = Object.freeze({
+  level: 100, skill1: 10, skill2: 10, skill3: 10, append1: 0, append2: 0, append3: 0, append4: 0, append5: 0,
+});
+function normProject(raw) {
+  const r = raw && typeof raw === 'object' ? raw : {};
+  return Object.fromEntries(PROJECT_FIELDS.map((f) => {
+    const n = Math.floor(Number(r[f] ?? NaN));
+    const [min, max] = PROJECT_BOUNDS[f];
+    return [f, Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : PROJECT_DEFAULTS[f]];
+  }));
+}
+
 // Grands (冠位) : { classe: id } — la classe est la clé, donc un seul Grand par classe. Réservé aux servants possédés.
 function normGrands(grands, servants) {
   const g = grands && typeof grands === 'object' && !Array.isArray(grands) ? grands : {};
@@ -116,6 +131,7 @@ export function migrateFgoCollection(raw) {
     ces: mapValues(r.ces, normCe),
     grands: normGrands(r.grands, servants),
     grandIdeas: normIdeas(r.grandIdeas),
+    projects: mapValues(r.projects, normProject),
     fategc: r.fategc && typeof r.fategc === 'object' ? r.fategc : null,
   };
 }
@@ -144,6 +160,17 @@ export function setGrand(col, id, cls, on) {
   if (!cls || !col.servants[key(id)] || isGrand(col, id, cls) === !!on) return col;
   if (!on) return withSection(col, 'grands', without(col.grands, cls));
   return { ...col, grands: { ...col.grands, [cls]: key(id) }, grandIdeas: without(col.grandIdeas || {}, key(id)) };
+}
+
+export function setProject(col, id, on) {
+  if (!!col.projects?.[key(id)] === !!on) return col;
+  return withSection(col, 'projects', on ? { ...col.projects, [key(id)]: normProject({}) } : without(col.projects, key(id)));
+}
+
+export function setProjectField(col, id, field, value) {
+  const cur = col.projects?.[key(id)];
+  if (!cur || !PROJECT_FIELDS.includes(field)) return col;
+  return withSection(col, 'projects', { ...col.projects, [key(id)]: normProject({ ...cur, [field]: value === '' ? null : value }) });
 }
 
 export const isGrandIdea = (col, id) => !!col.grandIdeas?.[key(id)];

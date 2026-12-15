@@ -23,11 +23,11 @@ export function planImport(json, current, { merge = false, servantIds = new Set(
   } else {
     const inc = migrateFgoCollection(json);
     next = merge
-      ? { ...mergeSections(cur, inc, ['servants', 'wanted', 'ces', 'grands', 'grandIdeas']), fategc: inc.fategc ?? cur.fategc }
+      ? { ...mergeSections(cur, inc, ['servants', 'wanted', 'ces', 'grands', 'grandIdeas', 'projects']), fategc: inc.fategc ?? cur.fategc }
       : inc;
   }
   next = migrateFgoCollection(next);
   // Les ids servants et CE se chevauchent (ex. 191) : deux vérifications séparées.
-  const unknown = unknownIds(next, ['servants', 'wanted', 'grandIdeas'], servantIds).size + unknownIds(next, ['ces'], ceIds).size;
+  const unknown = unknownIds(next, ['servants', 'wanted', 'grandIdeas', 'projects'], servantIds).size + unknownIds(next, ['ces'], ceIds).size;
   return { collection: next, warnings, unknown, format };
 }

@@ -212,3 +212,26 @@ export function statsMap(jp) {
   }
   return out;
 }
+
+// Matériaux d'amélioration (onglet Projets) : { items: { id: [nom, icône, ordre] }, exp: [courbes cumulées], grails: { rareté: [[qp, +niveaux]] },
+// servants: { n°: { exp?, asc: [étape], skill: [étape], append: [étape] } } } avec étape = [qp, [[idObjet, quantité]]].
+const ITEM_RANK = { bronze: 1, silver: 2, gold: 3 };
+export function materialsData(jp, grailCost) {
+  const items = {};
+  const curves = [];
+  const servants = {};
+  const steps = (mats) => Object.keys(mats || {}).sort((a, b) => a - b).map((k) => [mats[k].qp, (mats[k].items || []).map(({ item, amount }) => {
+    const family = item.type === 'skillLvUp' ? 0 : item.type === 'tdLvUp' ? 1e5 : 2e5;
+    items[item.id] ||= [item.name, item.icon, family + (ITEM_RANK[item.background] || 4) * 1e4 + (item.priority || 0) % 1e4];
+    return [item.id, amount];
+  })]);
+  for (const s of (jp || []).filter(isPlayableServant)) {
+    if (!Array.isArray(s.expGrowth) || !s.skillMaterials) continue;
+    const curve = JSON.stringify(s.expGrowth);
+    let exp = curves.indexOf(curve);
+    if (exp < 0) exp = curves.push(curve) - 1;
+    servants[s.collectionNo] = { ...(exp ? { exp } : {}), asc: steps(s.ascensionMaterials), skill: steps(s.skillMaterials), append: steps(s.appendSkillMaterials) };
+  }
+  const grails = Object.fromEntries(Object.entries(grailCost || {}).map(([r, g]) => [r, Object.keys(g).sort((a, b) => a - b).map((k) => [g[k].qp, g[k].addLvMax])]));
+  return { items, exp: curves.map((c) => JSON.parse(c)), grails, servants };
+}

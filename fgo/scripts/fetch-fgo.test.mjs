@@ -4,13 +4,14 @@ import { readFile, writeFile, mkdtemp, readdir } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { run, EXPORTS, OBTAIN_URL, SUMMONS_URL } from './fetch-fgo.mjs';
+import { run, EXPORTS, OBTAIN_URL, SUMMONS_URL, GRAIL_COST_PATH } from './fetch-fgo.mjs';
 
 const fx = JSON.parse(await readFile(new URL('./fixtures/atlas-sample.json', import.meta.url), 'utf8'));
 const byPath = Object.fromEntries(Object.entries(EXPORTS).map(([k, p]) => [p, fx[k]]));
 const fetchImpl = async (url) => {
   if (url === OBTAIN_URL) return { ok: true, status: 200, json: async () => fx.chaldeaServants };
   if (url === SUMMONS_URL) return { ok: true, status: 200, json: async () => [{ startTime: { JP: 1430000000 }, puSvt: [1] }] };
+  if (url.endsWith(`/${GRAIL_COST_PATH}`)) return { ok: true, status: 200, json: async () => ({ 5: { 1: { qp: 1, addLvMax: 2 } } }) };
   const key = Object.keys(byPath).find((p) => url.endsWith(`/${p}`));
   if (!key) return { ok: false, status: 404, json: async () => ({}) };
   return { ok: true, status: 200, json: async () => byPath[key] };
