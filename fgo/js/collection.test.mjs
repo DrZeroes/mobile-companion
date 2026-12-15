@@ -14,7 +14,7 @@ test('FATEGC_FIELDS : 18 champs dans l\'ordre fategc', () => {
 });
 test('emptyCollection', () => {
   assert.deepEqual(emptyCollection('2026-12-01'), {
-    version: 1, updated: '2026-12-01', servants: {}, wanted: {}, ces: {}, grands: {}, fategc: null,
+    version: 1, updated: '2026-12-01', servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, fategc: null,
   });
 });
 test('clampField : bornes, défauts, pas de 20 pour les cartes', () => {
@@ -51,7 +51,7 @@ test('normServant : défauts + champs propres', () => {
 });
 test('migrateFgoCollection : tolère null et formes partielles', () => {
   const empty = migrateFgoCollection(null);
-  assert.deepEqual(Object.keys(empty), ['version', 'updated', 'servants', 'wanted', 'ces', 'grands', 'fategc']);
+  assert.deepEqual(Object.keys(empty), ['version', 'updated', 'servants', 'wanted', 'ces', 'grands', 'grandIdeas', 'fategc']);
   const m = migrateFgoCollection({
     servants: { 413: { npLevel: 3, skill1: 12 } },
     wanted: { 444: { priority: 'urgent', note: 5 }, 10: true },
@@ -162,13 +162,10 @@ test('CE : limit break, niveau, date bornés ; addCe datée ; ancien « mlb » c
   assert.equal(setCe(c, 34, { level: '' }).ces['34'].level, null);
   assert.equal(migrateFgoCollection({ ces: { 5: { mlb: true } } }).ces['5'].lb, 4);
 });
-test('Grands : un seul par classe, possédé ou prévu', async () => {
+test('Grands : un seul par classe, réservé aux servants possédés', async () => {
   const { setGrand, isGrand } = await import('./collection.mjs');
   let c = addServant(addServant(emptyCollection(), 2), 8);
-  const plan = setGrand(c, 99, 'saber', true);
-  assert.deepEqual(migrateFgoCollection(plan).grands, { saber: '99' }, 'non possédé → Grand prévu, gardé');
-  assert.equal(plan.servants['99'], undefined, 'prévoir n\'ajoute pas le servant');
-  assert.deepEqual(migrateFgoCollection({ grands: { saber: null, lancer: 'x' } }).grands, {});
+  assert.equal(setGrand(c, 99, 'saber', true), c, 'non possédé → refusé');
   c = setGrand(c, 2, 'saber', true);
   assert.equal(isGrand(c, 2, 'saber'), true);
   c = setGrand(c, 8, 'saber', true);
@@ -176,6 +173,17 @@ test('Grands : un seul par classe, possédé ou prévu', async () => {
   assert.equal(setGrand(c, 2, 'saber', false), c, 'décocher un autre ne change rien');
   assert.deepEqual(migrateFgoCollection(JSON.parse(JSON.stringify(c))).grands, { saber: '8' });
   assert.deepEqual(setGrand(c, 8, 'saber', false).grands, {});
-  assert.deepEqual(removeServant(c, 8).grands, { saber: '8' }, 'servant retiré → redevient prévu');
+  assert.deepEqual(removeServant(c, 8).grands, {}, 'servant retiré → titre retiré');
   assert.deepEqual(migrateFgoCollection({ servants: { 2: {} } }).grands, {}, 'ancienne sauvegarde');
+});
+test('Grands envisagés : plusieurs par classe, possédés ou non ; choisi → plus envisagé', async () => {
+  const { setGrand, setGrandIdea, isGrandIdea } = await import('./collection.mjs');
+  let c = addServant(emptyCollection(), 70);
+  for (const id of [70, 312, 128]) c = setGrandIdea(c, id, true);
+  assert.deepEqual(migrateFgoCollection(JSON.parse(JSON.stringify(c))).grandIdeas, { 70: true, 128: true, 312: true });
+  assert.deepEqual(Object.keys(c.servants), ['70'], 'envisager n\'ajoute pas le servant');
+  c = setGrand(c, 70, 'lancer', true);
+  assert.deepEqual([isGrandIdea(c, 70), isGrandIdea(c, 312), c.grands.lancer], [false, true, '70']);
+  assert.deepEqual(setGrandIdea(c, 312, false).grandIdeas, { 128: true });
+  assert.deepEqual(migrateFgoCollection({ grandIdeas: { x: true, 5: false } }).grandIdeas, {});
 });

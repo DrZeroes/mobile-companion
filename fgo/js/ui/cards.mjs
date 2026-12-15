@@ -1,6 +1,6 @@
 // fgo/js/ui/cards.mjs - carte servant (catalogue) et carte Craft Essence.
 import { h, portrait, stars, numberInput, lbSelect, tierBadges } from './dom.mjs';
-import { isGrand, addServant, removeServant, setWanted, setCe, addCe, removeCe } from '../collection.mjs';
+import { isGrand, isGrandIdea, addServant, removeServant, setWanted, setCe, addCe, removeCe } from '../collection.mjs';
 import { classIconUrl } from '../catalog-view.mjs';
 
 export function servantCard(s, ctx) {
@@ -29,7 +29,8 @@ export function servantCard(s, ctx) {
     h('span', { class: 'name', text: s.name }),
     s.aliases?.length ? h('span', { class: 'alias', title: s.aliases.join(' · '), text: s.aliases.join(' · ') }) : null,
     h('div', { class: 'badges' },
-      grand ? h('span', { class: 'badge badge-grand', title: t(own ? 'grand.title' : 'grand.planned', { cls }), text: t(own ? 'grand.badge' : 'grand.badgePlanned') }) : null,
+      grand ? h('span', { class: 'badge badge-grand', title: t('grand.title', { cls }), text: t('grand.badge') }) : null,
+      !grand && isGrandIdea(ctx.state.collection, id) ? h('span', { class: 'badge badge-idea', title: t('grand.idea', { cls }), text: t('grand.badgeIdea') }) : null,
       own ? h('span', { class: 'badge', text: `NP${own.npLevel}` }) : null,
       s.naAvailable ? null : h('span', { class: 'badge badge-jp', text: t('card.jpOnly') })),
     h('div', { class: 'card-actions' },
