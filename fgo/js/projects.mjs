@@ -69,14 +69,29 @@ export function parseAmount(text) {
 }
 
 // Groupes de l'onglet Ressources, d'après l'ordre des objets (voir materialsData) ; gemmes à part.
-export const RESOURCE_GROUPS = ['main', 'gems', 'bronze', 'silver', 'gold', 'pieces', 'event'];
-export function resourceGroup({ id, order }) {
+export const RESOURCE_GROUPS = ['main', 'summon', 'ap', 'enhance', 'gems', 'bronze', 'silver', 'gold', 'pieces', 'event'];
+export function resourceGroup({ id, order, group }) {
+  if (group) return group;
   if (['qp', 'embers', 'grails'].includes(id)) return 'main';
   if (id >= 6001 && id <= 6299) return 'gems';
   if (order >= 2e5) return 'event';
   if (order >= 1e5) return 'pieces';
   return ['bronze', 'silver', 'gold'][Math.floor(order / 1e4) - 1] ?? 'gold';
 }
+
+// Objets hors matériaux de servants : aucun projet n'en demande, ils servent seulement à noter ce qu'on a.
+// [id Atlas, nom en jeu, n° d'icône si différent]. Leyline Stone et Teapot changent d'id à chaque
+// distribution (durée limitée) : un seul compteur chacun, sous l'id de leur icône.
+const OTHER_ITEMS = {
+  summon: [[2, 'Saint Quartz (Free)', 6], [11, 'Saint Quartz Fragment', 16], [4001, 'Summon Ticket'], [3, 'Mana Prism', 7], [46, 'Pure Prism'],
+    [18, 'Rare Prism'], [94137703, 'Pure Prism Exchange Restock Ticket'], [48, 'Leaf of Evocation']],
+  ap: [[103, 'Bronze Sapling'], [102, 'Bronze Fruit'], [104, 'Bronzed Cobalt Fruit'], [101, 'Silver Fruit'], [100, 'Golden Fruit'],
+    [94054401, 'Leyline Stone'], [94065901, "Stargazer's Teapot"]],
+  enhance: [[7998, 'Tear of the Holy Grail'], [5000, 'Quick Code Opener'], [5001, 'Arts Code Opener'], [5002, 'Buster Code Opener'], [5003, 'Code Remover'],
+    [1000, 'Lantern of Chaldea'], [2000, "Beast's Footprint"], [50, 'Sand of Starlight'], [51, 'Torch of Nova'], [52, 'Torch of the Morning Star'], [53, 'Torch of the Polar Star']],
+};
+export const otherItems = () => Object.entries(OTHER_ITEMS).flatMap(([group, list]) => list.map(([id, name, icon]) => (
+  { id: String(id), name, icon: `https://static.atlasacademy.io/NA/Items/${icon ?? id}.png`, n: 0, group })));
 
 // Tout l'inventaire : objets communs à plusieurs servants (sans les objets d'ascension des événements).
 export const commonItems = (data) => itemList(data, Object.fromEntries(Object.keys(data.items).map((id) => [id, 0]))).filter((x) => x.order < 2e5);

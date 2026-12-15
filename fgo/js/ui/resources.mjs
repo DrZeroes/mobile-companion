@@ -1,6 +1,6 @@
 // fgo/js/ui/resources.mjs - onglet Ressources : inventaire, besoins de tous les projets et ce qui manque.
 import { h } from './dom.mjs';
-import { itemList, commonItems, parseAmount, resourceGroup, RESOURCE_GROUPS } from '../projects.mjs';
+import { itemList, commonItems, otherItems, parseAmount, resourceGroup, RESOURCE_GROUPS } from '../projects.mjs';
 import { setItem } from '../collection.mjs';
 import { loadMats, projectTotals, fmt, fmtQp } from './projects.mjs';
 
@@ -85,7 +85,7 @@ export function render(root, ctx) {
     const main = ['qp', 'embers', 'grails'].map((id) => ({ id, name: t(`project.${id}`), icon: null, n: sum[id] }));
     const needed = itemList(data, sum.items);
     const ids = new Set(needed.map((x) => x.id));
-    const items = [...main, ...[...needed, ...commonItems(data).filter((x) => !ids.has(x.id))].sort((a, b) => a.order - b.order || a.id - b.id)];
+    const items = [...main, ...otherItems(), ...[...needed, ...commonItems(data).filter((x) => !ids.has(x.id))].sort((a, b) => a.order - b.order || a.id - b.id)];
     groups = RESOURCE_GROUPS.map((key) => {
       const rows = items.filter((x) => resourceGroup(x) === key).map((x) => stockRow(x, ctx, syncCounts));
       const count = h('span', { class: 'facet-count' });

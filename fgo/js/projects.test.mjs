@@ -1,4 +1,7 @@
 import { test } from 'node:test';
+import { otherItems, resourceGroup as groupOf, RESOURCE_GROUPS as GROUPS } from './projects.mjs';
+import { readFileSync } from 'node:fs';
+import { setItem as putItem } from './collection.mjs';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { projectCost, sumCosts, itemList } from './projects.mjs';
@@ -84,4 +87,15 @@ test('resourceGroup : chaque objet a son groupe', async () => {
   const { resourceGroup } = await import('./projects.mjs');
   const g = (id) => resourceGroup({ id: String(id), order: data.items[id]?.[2] });
   assert.deepEqual(['qp', 6003, 6512, 6501, 6999, 7003, 94000505].map(g), ['main', 'gems', 'bronze', 'silver', 'gold', 'pieces', 'event']);
+});
+
+test('ressources hors matériaux : sans doublon, rangées dans un groupe, enregistrables', () => {
+  const list = otherItems();
+  const mats = JSON.parse(readFileSync(new URL('../data/servant-mats.json', import.meta.url), 'utf8')).items;
+  assert.equal(new Set(list.map((x) => x.id)).size, list.length);
+  for (const x of list) {
+    assert.ok(!mats[x.id], `${x.name} déjà dans les matériaux`);
+    assert.ok(GROUPS.includes(groupOf(x)));
+    assert.equal(putItem({ items: {} }, x.id, 31540).items[x.id], 31540);
+  }
 });
