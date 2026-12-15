@@ -335,6 +335,12 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 .rows > .segmented { align-self: flex-start; flex-wrap: wrap; max-width: 100%; }
 .duel { padding: .6rem 1rem 1.5rem; display: flex; flex-direction: column; gap: .7rem; }
 .duel-head { margin: 0; }
+.duel-progress { display: flex; align-items: center; gap: .6rem; }
+.duel-progress progress { flex: 1; min-width: 0; height: .7rem; appearance: none; border: 0; border-radius: 99px; overflow: hidden; background: var(--border); }
+.duel-progress progress::-webkit-progress-bar { background: var(--border); }
+.duel-progress progress::-webkit-progress-value { background: var(--owned); }
+.duel-progress progress::-moz-progress-bar { background: var(--owned); }
+.duel-ranks { white-space: nowrap; }
 .duel-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; max-width: 64rem; width: 100%; margin: 0 auto; }
 .duel-pair.is-single { grid-template-columns: minmax(0, 32rem); justify-content: center; }
 .duel-side { display: flex; flex-direction: column; min-width: 0; background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
@@ -357,6 +363,7 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
   .duel-img { height: 32vh; }
   .duel-info { grid-template-columns: 1fr; gap: 0; font-size: .78rem; }
   .duel-info dd { margin-bottom: .25rem; }
+  .duel-info .duel-ranks { white-space: normal; font-size: .7rem; letter-spacing: -.01em; }
   .duel-panel h3 { font-size: .95rem; }
 }
 .tier-add input[type=search] { flex: 1 1 14rem; max-width: 24rem; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--fg); padding: .45rem .7rem; font: inherit; }

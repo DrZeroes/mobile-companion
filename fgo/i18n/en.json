@@ -316,6 +316,8 @@
   "duel.scope.all": "All servants ({n})",
   "duel.scope.gssr": "Next GSSR 5★ ({n})",
   "duel.naOnly": "Only those already available on NA",
+  "duel.tierlists": "Tier lists",
+  "duel.progress": "Duel progress",
   "duel.round": "Round {a} / {b}",
   "duel.left": "about {n} duels left",
   "duel.notWanted": "Not in wishlist",

@@ -76,6 +76,8 @@ test('duels : un tournoi complet retrouve les préférences, sans paire répét�
   assert.equal(n, (60 * ROUNDS) / 2);
   const rates = rateDuels(c.duels, ids);
   assert.equal(progress(rates, ids).left, 0);
+  assert.equal(progress(rates, ids).pct, 100);
+  assert.equal(progress(rateDuels({}, ids), ids).pct, 0);
   const order = ranking(rates, ids).map(Number);
   assert.equal(order.length, 60);
   const gap = order.reduce((s, id, i) => s + Math.abs(id - 1 - i), 0) / 60;
@@ -92,7 +94,7 @@ test('duels : « aucun des deux » écarte les servants de la suite', () => {
   const c = setDuel(emptyCollection(), 1, 2, 0);
   const rates = rateDuels(c.duels, ids);
   assert.deepEqual(nextPair(c.duels, rates, ids).sort(), ['3', '4']);
-  assert.deepEqual(progress(rates, ids, 1), { round: 1, left: 1 });
+  assert.deepEqual(progress(rates, ids, 1), { round: 1, left: 1, pct: 50 });
 });
 
 test('duels : listes au choix', () => {
