@@ -7,7 +7,7 @@ import { fetchExport } from './lib/atlas.mjs';
 import { fetchRoadmap, WIKI } from './lib/fandom.mjs';
 import { ceDetails, svtIdMap, eventAnchors, shopAnchors, dataTimes, releaseDates, mergeMin } from './lib/ce-details.mjs';
 import { fetchTierlists, mergeRanks, APPMEDIA_URL, GAMEPRESS_URL } from './lib/tierlists.mjs';
-import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, statsMap } from './lib/normalize.mjs';
+import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, statsMap, materialsData } from './lib/normalize.mjs';
 
 export const EXPORTS = {
   servantsJP: 'JP/nice_servant_lore_lang_en.json',
@@ -91,6 +91,8 @@ async function fetchCeDetails(opts) {
   });
   return ceDetails(x.jp, x.na, chaldea, releases);
 }
+// Coût en QP des graals par rareté (Projets). Facultatif : en cas d'échec on garde l'ancien servant-mats.json.
+export const GRAIL_COST_PATH = 'JP/NiceSvtGrailCost.json';
 const CE_LIST_FIELDS = ['lvMax', 'effects', 'obtain', 'releasedJP', 'releasedJPApprox', 'releasedNA', 'releasedNAApprox'];
 
 // Données Chaldea : modes d'obtention + date de sortie JP (bannières en repli, facultatives).
@@ -175,6 +177,11 @@ export async function run({
   const cesCatalog = { generatedAt, source: SOURCE_CES, count: ces.length, ces };
   await writeFile(servantsUrl, `${JSON.stringify(servantsCatalog, null, 2)}\n`, 'utf8');
   await writeFile(cesUrl, `${JSON.stringify(cesCatalog, null, 2)}\n`, 'utf8');
+  const grailCost = await fetchExport(GRAIL_COST_PATH, { ...opts, expect: 'object' }).catch((err) => { warn(`[fetch-fgo] coût des graals indisponible (${err.message}) — servant-mats.json gardé`); return null; });
+  if (grailCost?.['5']) {
+    const mats = materialsData(raw.servantsJP, grailCost);
+    if (Object.keys(mats.servants).length >= minServants) await writeFile(new URL('servant-mats.json', outDir), `${JSON.stringify({ generatedAt, source: 'Atlas Academy JP nice_servant (materials) + NiceSvtGrailCost', ...mats })}\n`, 'utf8');
+  }
   const stats = statsMap(raw.servantsJP);
   if (Object.keys(stats).length) await writeFile(new URL('servant-stats.json', outDir), `${JSON.stringify({ generatedAt, source: 'Atlas Academy JP nice_servant (atkGrowth / hpGrowth)', stats })}\n`, 'utf8');
   if (details) {

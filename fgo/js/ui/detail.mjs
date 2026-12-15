@@ -2,9 +2,10 @@
 import { h, portrait, selectEl, fieldInput, quickFill, boundsOf, stars, formatDate, tierBadges } from './dom.mjs';
 import {
   FATEGC_FIELDS, addServant, removeServant, setServantField, setGoal,
-  setWanted, setWantedPriority, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel, isGrand, setGrand, isGrandIdea, setGrandIdea } from '../collection.mjs';
+  setWanted, setWantedPriority, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel, isGrand, setGrand, isGrandIdea, setGrandIdea, setProject } from '../collection.mjs';
 import { extraSlotOf, costumeOptions, naRelease, traitLabel } from '../catalog-view.mjs';
 import { servantCard } from './cards.mjs';
+import { projectBox } from './projects.mjs';
 
 let currentId = null;
 let dirty = false;
@@ -57,7 +58,8 @@ function draw(ctx) {
   const col = () => ctx.state.collection;
   const own = col().servants[id];
   const want = col().wanted[id];
-  const save = (next) => { dirty = true; ctx.save(next); };
+  let projectEl = null;
+  const save = (next) => { dirty = true; ctx.save(next); projectEl?.refresh(); };
   const redraw = (next) => { save(next); draw(ctx); };
   // Le servant a pu être retiré ailleurs (carte, import) pendant que la fiche est ouverte.
   const live = () => {
@@ -142,6 +144,13 @@ function draw(ctx) {
       h('input', { type: 'checkbox', checked: isGrandIdea(col(), id), onchange: (e) => redraw(setGrandIdea(col(), id, e.target.checked)) }),
       h('span', { text: `🤔 ${t('grand.idea', { cls })}${cat}` })));
   }
+
+  // Projet : objectif (Nv 100, 10/10/10 par défaut) et ressources manquantes, servant possédé ou non.
+  const project = !!col().projects?.[id];
+  parts.push(h('div', {}, h('label', { class: 'toggle' },
+    h('input', { type: 'checkbox', checked: project, onchange: (e) => redraw(setProject(col(), id, e.target.checked)) }),
+    h('span', { text: `📋 ${t('project.toggle')}` }))));
+  if (project) { projectEl = projectBox(s, ctx, save); parts.push(projectEl); }
 
   if (own) {
     const group = (fields, labelOf = (f) => t(`field.${f}`)) => h('div', { class: 'fields' },

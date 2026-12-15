@@ -220,3 +220,12 @@ test('aliasesOf : noms secondaires utiles, sans doublon du nom principal', async
   assert.deepEqual(aliasesOf({ name: 'Medea (Lily)', battleName: 'Medea Lily' }, 'Medea (Lily)'), []);
   assert.deepEqual(aliasesOf({}, 'X'), []);
 });
+test('materialsData : étapes, objets, courbes et graals compacts', async () => {
+  const { materialsData } = await import('./normalize.mjs');
+  const item = { id: 6003, name: 'Gem of Lancer', icon: 'x.png', type: 'skillLvUp', background: 'bronze', priority: 102 };
+  const s = { type: 'normal', collectionNo: 312, expGrowth: [0, 100], ascensionMaterials: {}, skillMaterials: { 1: { qp: 200000, items: [{ item, amount: 5 }] } } };
+  const m = materialsData([s, { type: 'enemy', collectionNo: 0 }], { 5: { 1: { qp: 9, addLvMax: 2 }, 2: { qp: 10, addLvMax: 4 } } });
+  assert.deepEqual(m.servants, { 312: { asc: [], skill: [[200000, [[6003, 5]]]], append: [] } });
+  assert.deepEqual(m.items, { 6003: ['Gem of Lancer', 'x.png', 10102] });
+  assert.deepEqual([m.exp, m.grails], [[[0, 100]], { 5: [[9, 2], [10, 4]] }]);
+});

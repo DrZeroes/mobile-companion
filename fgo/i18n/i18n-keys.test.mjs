@@ -35,7 +35,7 @@ test('clés dynamiques : facettes, tris, CE, champs, paliers, avertissements', (
     ...ORDERS.npTarget.map((v) => `npTargetShort.${v}`),
     'fategc.multipleProfiles', 'fategc.noProfile', 'priority.high', 'priority.normal',
     'status.all', 'status.owned', 'status.missing', 'status.wanted',
-    ...['catalogue', 'chaldea', 'stats', 'wishlist', 'ces', 'about'].map((v) => `nav.${v}`),
+    ...['catalogue', 'chaldea', 'projects', 'stats', 'wishlist', 'ces', 'about'].map((v) => `nav.${v}`),
   ];
   assert.deepEqual(missing(keys), []);
 });
