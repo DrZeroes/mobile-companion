@@ -76,12 +76,19 @@ export function ceCard(c, ctx) {
   if (own) {
     actions.append(
       lbSelect(own.lb, t, (n) => { if (ctx.state.collection.ces[id]) ctx.save(setCe(ctx.state.collection, id, { lb: n })); }),
-      numberInput(own.copies, { min: 1, max: 99, step: 1, label: t('ces.copies') }, (v, input) => {
+      h('label', { class: 'ce-field', title: t('ceDetail.level') }, h('span', { text: t('short.level') }), numberInput(own.level, { min: 1, max: c.lvMax || 100, step: 1, label: t('ceDetail.level') }, (v, input) => {
+        if (!ctx.state.collection.ces[id]) { refresh(); return; }
+        const n = Math.round(Number(v));
+        const next = setCe(ctx.state.collection, id, { level: v === '' || !Number.isFinite(n) ? null : Math.min(c.lvMax || 100, n) });
+        ctx.save(next);
+        input.value = next.ces[id].level ?? '';
+      })),
+      h('label', { class: 'ce-field', title: t('ces.copies') }, h('span', { text: t('ces.copiesShort') }), numberInput(own.copies, { min: 1, max: 99, step: 1, label: t('ces.copies') }, (v, input) => {
         if (!ctx.state.collection.ces[id]) { refresh(); return; }
         const next = setCe(ctx.state.collection, id, { copies: v });
         ctx.save(next);
         input.value = next.ces[id].copies;
-      }),
+      })),
     );
   }
   const open = h('button', { type: 'button', class: 'ce-open', title: t('ceDetail.open'), onclick: () => ctx.openCeDetail(c.id) },

@@ -238,6 +238,20 @@ export function setCe(col, id, patch = {}) {
   return withSection(col, 'ces', { ...col.ces, [key(id)]: normCe({ ...cur, ...p }) });
 }
 
+// Niveaux saisis par erreur dans « Exemplaires » (la case n'avait pas de nom) : CE sans niveau avec au moins `min` exemplaires.
+export function misplacedCeLevels(col, min) {
+  return Object.keys(col.ces).filter((id) => col.ces[id].level === null && col.ces[id].copies >= min);
+}
+// Les déplace dans le niveau (borné au max de la CE), exemplaires remis à 1. Les exemplaires plafonnaient à 99 : 99 = 100 saisi.
+export function moveCopiesToLevel(col, min, lvMaxOf = () => CE_MAX_LEVEL) {
+  const ces = { ...col.ces };
+  for (const id of misplacedCeLevels(col, min)) {
+    const n = ces[id].copies === 99 ? CE_MAX_LEVEL : ces[id].copies;
+    ces[id] = normCe({ ...ces[id], level: Math.min(n, lvMaxOf(id) || CE_MAX_LEVEL), copies: 1 });
+  }
+  return withSection(col, 'ces', ces);
+}
+
 // Ajout d'une CE à la collection, datée du jour.
 export function addCe(col, id, today = todayIso()) {
   return setCe(col, id, { date: today });

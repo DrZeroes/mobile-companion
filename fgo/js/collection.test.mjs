@@ -187,3 +187,14 @@ test('Grands envisagés : plusieurs par classe, possédés ou non ; choisi → p
   assert.deepEqual(setGrandIdea(c, 312, false).grandIdeas, { 128: true });
   assert.deepEqual(migrateFgoCollection({ grandIdeas: { x: true, 5: false } }).grandIdeas, {});
 });
+test('moveCopiesToLevel : niveaux tapés dans Exemplaires', async () => {
+  const { misplacedCeLevels, moveCopiesToLevel } = await import('./collection.mjs');
+  const c = migrateFgoCollection({ ces: {
+    1: { lb: 4, copies: 80 }, 2: { lb: 4, copies: 5 }, 3: { lb: 4, copies: 100 }, 4: { lb: 0, copies: 50, level: 20 }, 5: { lb: 0 }, 6: { lb: 4, copies: 90 },
+  } });
+  assert.deepEqual(misplacedCeLevels(c, 6), ['1', '3', '6']);
+  const n = moveCopiesToLevel(c, 6, (id) => (id === '3' ? 100 : 80));
+  const pick = (x) => Object.fromEntries(Object.entries(x.ces).map(([id, v]) => [id, [v.level, v.copies, v.lb]]));
+  assert.deepEqual(pick(n), { 1: [80, 1, 4], 2: [null, 5, 4], 3: [100, 1, 4], 4: [20, 50, 0], 5: [null, 1, 0], 6: [80, 1, 4] });
+  assert.deepEqual(pick(moveCopiesToLevel(c, 2))[2], [5, 1, 4]);
+});

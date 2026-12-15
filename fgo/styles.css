@@ -295,3 +295,8 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 .resource-group summary { cursor: pointer; font-weight: 600; }
 .resource-group .facet-count { font-weight: 400; font-size: .8rem; color: var(--muted); }
 .resource-group .stocks { margin-top: .5rem; }
+/* Cartes CE : niveau et exemplaires avec leur nom */
+.ce-field { display: inline-flex; align-items: center; gap: .2rem; font-size: .7rem; color: var(--muted); }
+.card.ce .ce-field .num-in { width: 3.1rem; box-sizing: border-box; padding-inline: .25rem; }
+.ce-fix { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .6rem 1rem 0; padding: .6rem .8rem; border: 1px solid #d9a520; border-radius: 12px; background: var(--card); }
+.ce-fix p { flex: 1 1 100%; margin: 0; }
