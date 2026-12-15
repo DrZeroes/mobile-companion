@@ -56,3 +56,18 @@ test('projets dans la collection : ajout, bornes, retrait, migration', () => {
   assert.deepEqual(setProject(c, 312, false).projects, {});
   assert.deepEqual(migrateFgoCollection({}).projects, {});
 });
+test('parseAmount : suffixes, séparateurs, vide', async () => {
+  const { parseAmount } = await import('./projects.mjs');
+  assert.deepEqual(['120M', '1,5M', '1.5m', '300k', '1 200 000', '1,200,000', '42', '', 'abc', '-3'].map(parseAmount),
+    [120e6, 1.5e6, 1.5e6, 300e3, 1200000, 1200000, 42, 0, 0, 0]);
+});
+test('inventaire : ajout, zéro = absent, clés inconnues refusées, migration', async () => {
+  const { setItem } = await import('./collection.mjs');
+  let c = setItem(setItem(emptyCollection(), 6512, '24'), 'qp', 5e6);
+  assert.deepEqual(c.items, { 6512: 24, qp: 5e6 });
+  assert.equal(setItem(c, 'x', 3), c);
+  assert.deepEqual(migrateFgoCollection(JSON.parse(JSON.stringify(c))).items, c.items);
+  c = setItem(c, 6512, 0);
+  assert.deepEqual(c.items, { qp: 5e6 });
+  assert.deepEqual(migrateFgoCollection({ items: { x: 1, 6503: -2, 6505: 7.9 } }).items, { 6505: 7 });
+});

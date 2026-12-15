@@ -279,3 +279,17 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 .mat img { width: 1.9rem; height: 1.9rem; object-fit: contain; }
 .mat-name { color: var(--muted); font-size: .72rem; }
 @media (max-width: 700px) { .project-row { grid-template-columns: 1fr auto; } .project-row .project-box { grid-column: 1 / -1; grid-row: 2; } }
+/* Inventaire */
+.project-count { margin: 0 0 .5rem; font-size: .8rem; color: var(--muted); }
+.project-stock { margin: 0 1rem .8rem; padding: .5rem .8rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+.project-stock summary { cursor: pointer; font-weight: 600; }
+.project-stock .stocks { margin-top: .6rem; }
+.stocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: .3rem .6rem; }
+.stock { display: flex; align-items: center; gap: .35rem; min-height: 2.3rem; padding: .1rem .4rem; border: 1px solid var(--border); border-radius: 8px; font-size: .78rem; }
+.stock img { width: 1.9rem; height: 1.9rem; object-fit: contain; }
+.stock-name { flex: 1 1 0; min-width: 0; line-height: 1.15; }
+.stock-in { width: 3.8rem; }
+.stock-state { white-space: nowrap; color: var(--muted); }
+.stock-state strong { color: var(--fg); }
+.stock.is-ok, .mat.is-ok { border-color: var(--owned); }
+.stock.is-ok .stock-state strong { color: var(--owned); }

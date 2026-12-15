@@ -27,7 +27,7 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
 const key = (id) => String(id);
 
 export function emptyCollection(today = todayIso()) {
-  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, fategc: null };
+  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, fategc: null };
 }
 
 export function clampField(field, value) {
@@ -108,6 +108,14 @@ function normProject(raw) {
   }));
 }
 
+// Inventaire : { idObjet | 'qp' | 'embers' | 'grails': quantité } ; 0 = absent.
+const ITEM_KEY = /^([1-9]\d*|qp|embers|grails)$/;
+const itemCount = (v) => { const n = Math.floor(Number(v)); return Number.isFinite(n) && n > 0 ? Math.min(n, 1e12) : 0; };
+function normItems(raw) {
+  const o = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
+  return Object.fromEntries(Object.entries(o).map(([k, v]) => [k, itemCount(v)]).filter(([k, n]) => ITEM_KEY.test(k) && n));
+}
+
 // Grands (冠位) : { classe: id } — la classe est la clé, donc un seul Grand par classe. Réservé aux servants possédés.
 function normGrands(grands, servants) {
   const g = grands && typeof grands === 'object' && !Array.isArray(grands) ? grands : {};
@@ -132,6 +140,7 @@ export function migrateFgoCollection(raw) {
     grands: normGrands(r.grands, servants),
     grandIdeas: normIdeas(r.grandIdeas),
     projects: mapValues(r.projects, normProject),
+    items: normItems(r.items),
     fategc: r.fategc && typeof r.fategc === 'object' ? r.fategc : null,
   };
 }
@@ -171,6 +180,12 @@ export function setProjectField(col, id, field, value) {
   const cur = col.projects?.[key(id)];
   if (!cur || !PROJECT_FIELDS.includes(field)) return col;
   return withSection(col, 'projects', { ...col.projects, [key(id)]: normProject({ ...cur, [field]: value === '' ? null : value }) });
+}
+
+export function setItem(col, id, value) {
+  if (!ITEM_KEY.test(key(id))) return col;
+  const n = itemCount(value);
+  return withSection(col, 'items', n ? { ...col.items, [key(id)]: n } : without(col.items || {}, key(id)));
 }
 
 export const isGrandIdea = (col, id) => !!col.grandIdeas?.[key(id)];
