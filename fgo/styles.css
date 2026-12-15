@@ -410,3 +410,11 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .sim-left { margin: 0; }
 .sim-left[hidden] { display: none; }
 .banner-card button:disabled { opacity: .45; cursor: not-allowed; }
+.svt-filter summary { cursor: pointer; font-weight: 600; }
+.svt-picker { display: flex; flex-direction: column; gap: .5rem; margin-top: .5rem; }
+.svt-picker .segmented { flex-wrap: wrap; }
+.svt-choices { max-height: 19rem; overflow-y: auto; padding: .25rem; }
+.svt-classes { display: flex; flex-wrap: wrap; gap: .3rem; }
+.svt-class { width: 2.3rem; height: 2.3rem; padding: .2rem; border: 1px solid var(--border); border-radius: 9px; background: var(--bg); color: var(--fg); cursor: pointer; }
+.svt-class img { width: 100%; height: 100%; object-fit: contain; }
+.svt-class[aria-pressed=true] { outline: 3px solid var(--owned); }

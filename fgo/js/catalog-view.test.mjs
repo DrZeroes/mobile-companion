@@ -277,3 +277,10 @@ test('GRAND_SLOTS : chaque classe dans une seule case, Extra I / Extra II', asyn
   assert.deepEqual(GRAND_SLOTS.flatMap((g) => g.classes).sort(), [...ORDERS.classGroup].sort());
   assert.deepEqual(['ruler', 'shielder', 'beast', 'saber'].map(extraSlotOf), ['extra1', 'extra1', 'extra2', null]);
 });
+
+test('recherche par surnom : Castoria, Artoria, Jalter', async () => {
+  const { matchesServant } = await import('./catalog-view.mjs');
+  const castoria = { id: 284, name: 'Altria Caster', aliases: [] };
+  assert.deepEqual(['castoria', 'artoria caster', 'altria', '', 'jalter'].map((q) => matchesServant(castoria, q)), [true, true, true, true, false]);
+  assert.equal(matchesServant({ id: 106, name: "Jeanne d'Arc (Alter)" }, 'Jalter'), true);
+});

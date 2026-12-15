@@ -3,7 +3,7 @@ import { h } from './dom.mjs';
 import { svtChip } from './svt-chip.mjs';
 import { setWanted, setWantedTier, TIERS } from '../collection.mjs';
 import { rankedIds } from '../duel.mjs';
-import { matchesQuery } from '../catalog-view.mjs';
+import { matchesServant } from '../catalog-view.mjs';
 import { nextGssrServants } from './gssr.mjs';
 
 const MAX_RESULTS = 60;
@@ -51,7 +51,7 @@ export function renderTiers(root, ctx) {
   function drawResults() {
     const { wanted, servants } = state.collection;
     const q = query.trim();
-    const pool = q ? state.servants.filter((s) => s.rarity >= 4 && matchesQuery(s, q, ['name', 'aliases'])) : suggested;
+    const pool = q ? state.servants.filter((s) => s.rarity >= 4 && matchesServant(s, q)) : suggested;
     const list = pool.filter((s) => q || (!wanted[String(s.id)] && (prefs.withOwned || !servants[String(s.id)])));
     count.textContent = t(q ? 'tiers.found' : 'tiers.suggested', { n: list.length });
     results.replaceChildren(...(q ? list.slice(0, MAX_RESULTS) : list).map((s) => chip(String(s.id), true)));
