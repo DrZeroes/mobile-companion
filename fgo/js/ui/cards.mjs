@@ -16,7 +16,8 @@ export function servantCard(s, ctx) {
   const refresh = () => { el.replaceWith(servantCard(s, ctx)); ctx.refreshDetail?.(id); };
   const icon = classIconUrl(s.classGroup);
   el.setAttribute('aria-label', `${s.name} · ${cls} · ${stars(s.rarity)}`);
-  el.append(
+  // append() écrirait « null » : on retire les éléments absents.
+  el.append(...[
     h('div', { class: 'portrait-wrap' },
       portrait(s.image, s.name, cls.slice(0, 3)),
       icon ? h('img', { class: 'class-icon', src: icon, alt: cls, title: cls, loading: 'lazy' }) : null,
@@ -48,7 +49,7 @@ export function servantCard(s, ctx) {
           refresh();
         },
       })),
-  );
+  ].filter(Boolean));
   el.addEventListener('click', () => ctx.openDetail(s.id));
   el.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target === el) ctx.openDetail(s.id); });
   return el;
