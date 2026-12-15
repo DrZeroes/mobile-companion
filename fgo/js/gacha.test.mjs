@@ -85,3 +85,17 @@ test('standardGroups / readGroups : total 100 %', () => {
   near(rateOf(g, 4), 0.015, 1e-12);
   assert.deepEqual(readGroups([[1, 5, 0.8, 1, 0]], [[7]]), [{ svt: true, r: 5, w: 0.8, pu: true, ids: [7] }]);
 });
+
+test('budget réel : tickets puis quartz, jamais dépassé, même total que pullsFor', async () => {
+  const { runBudget, budgetLeft, ownedBudget } = await import('./gacha.mjs');
+  const groups = [{ svt: true, r: 5, w: 1, pu: false, ids: [1] }, { svt: true, r: 4, w: 99, pu: false, ids: [2] }];
+  for (const budget of [{ sq: 395, tickets: 250 }, { sq: 29, tickets: 1 }, { sq: 2, tickets: 0 }, { sq: 900, tickets: 0 }]) {
+    const r = runBudget(newRun(), budget, groups, () => 0.5);
+    assert.equal(r.pulls, pullsFor(budget.sq, budget.tickets));
+    assert.deepEqual(budgetLeft(r, budget), { sq: budget.sq % 3, tickets: 0 });
+  }
+  const hit = runBudget(newRun(), { sq: 300, tickets: 5 }, groups, () => 0, 1);
+  assert.deepEqual([hit.pulls, hit.tickets, hit.sq], [1, 1, 0]);
+  assert.deepEqual(ownedBudget({ 2: 345, 11: 351, 4001: 250 }), { sq: 395, tickets: 250, free: 345, fragments: 351, fromFragments: 50 });
+  assert.deepEqual([ownedBudget().sq, ownedBudget().tickets], [0, 0]);
+});

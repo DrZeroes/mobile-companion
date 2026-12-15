@@ -51,7 +51,7 @@ export function pullGssr(groups, rng, withSr = true) {
 }
 
 const isTop = (x) => x.svt && x.r === 5 && x.pu;
-export const newRun = () => ({ pulls: 0, singles: 0, sq: 0, hit: false, pityUsed: false, last: [], got: {} });
+export const newRun = () => ({ pulls: 0, singles: 0, sq: 0, tickets: 0, hit: false, pityUsed: false, last: [], got: {} });
 
 // Ajoute un lot de tirages au compteur. Garantie : au 330e tirage sans 5★ mis en avant, il tombe à coup sûr.
 function add(run, cards, sq, groups, rng) {
@@ -70,11 +70,11 @@ function add(run, cards, sq, groups, rng) {
 }
 
 export function runEleven(run, groups, rng) { return add(run, pullEleven(groups, rng), SQ_TEN, groups, rng); }
-// À l'unité : le 11e tirage est offert tous les 10.
-export function runOne(run, groups, rng) {
+// À l'unité (3 quartz ou 1 ticket) : le 11e tirage est offert tous les 10.
+export function runOne(run, groups, rng, ticket = false) {
   const singles = run.singles + 1;
   const n = singles % 10 === 0 ? 2 : 1;
-  return { ...add(run, Array.from({ length: n }, () => pullOne(groups, rng)), SQ_ONE, groups, rng), singles };
+  return { ...add(run, Array.from({ length: n }, () => pullOne(groups, rng)), ticket ? 0 : SQ_ONE, groups, rng), singles, tickets: run.tickets + (ticket ? 1 : 0) };
 }
 export function runGssr(run, groups, rng, withSr) { return add(run, pullGssr(groups, rng, withSr), SQ_GSSR, [], rng); }
 // Par 11 jusqu'à obtenir la cible (au plus `max` fois).
@@ -84,6 +84,32 @@ export function runUntil(run, groups, rng, targetId, max = 100) {
   let r = run;
   for (let i = 0; i < max && (r.got[key]?.n || 0) === before; i++) r = runEleven(r, groups, rng);
   return r;
+}
+
+// Budget réel : { sq, tickets }. Ce qu'il en reste après les tirages déjà faits.
+export const budgetLeft = (run, budget) => ({ sq: Math.max(0, (budget.sq || 0) - run.sq), tickets: Math.max(0, (budget.tickets || 0) - run.tickets) });
+// Dépense le budget (tickets d'abord, puis quartz par 11, puis à l'unité) jusqu'à la cible, ou jusqu'au bout si
+// targetId est null.
+export function runBudget(run, budget, groups, rng, targetId = null) {
+  const key = `s${targetId}`;
+  const before = run.got[key]?.n || 0;
+  let r = run;
+  while (targetId == null || (r.got[key]?.n || 0) === before) {
+    const left = budgetLeft(r, budget);
+    if (left.tickets > 0) r = runOne(r, groups, rng, true);
+    else if (left.sq >= SQ_TEN) r = runEleven(r, groups, rng);
+    else if (left.sq >= SQ_ONE) r = runOne(r, groups, rng);
+    else break;
+  }
+  return r;
+}
+
+// Ressources de l'inventaire utilisables pour invoquer : quartz (7 fragments = 1 quartz) et tickets.
+export const FRAGMENTS_PER_SQ = 7;
+export function ownedBudget(items = {}) {
+  const fragments = items['11'] || 0;
+  const fromFragments = Math.floor(fragments / FRAGMENTS_PER_SQ);
+  return { sq: (items['2'] || 0) + fromFragments, tickets: items['4001'] || 0, free: items['2'] || 0, fragments, fromFragments };
 }
 
 // Taux d'un servant par tirage (0 à 1).

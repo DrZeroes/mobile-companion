@@ -43,7 +43,7 @@ const defaultPrefs = () => ({
   banners: { interestingOnly: false, newOnly: false, tab: 'list', svts: [], svtsAll: false },
   gssr: { id: null, sort: 'duel' },
   duel: { scope: 'ssr', naOnly: true, rounds: 7 },
-  sim: { id: null, pool: 0, target: null, sq: 300, tickets: 0 },
+  sim: { id: null, pool: 0, target: null, sq: 300, tickets: 0, limit: true },
 });
 
 const state = {

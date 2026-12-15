@@ -407,3 +407,6 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .svt-remove { position: absolute; top: .1rem; right: .3rem; font-size: .8rem; color: var(--muted); }
 .banner-svt.is-picked { outline: 3px solid var(--owned); }
 .rows > .rows { padding: 0; }
+.sim-left { margin: 0; }
+.sim-left[hidden] { display: none; }
+.banner-card button:disabled { opacity: .45; cursor: not-allowed; }
