@@ -22,7 +22,9 @@ export const SERVANT_DEFAULTS = Object.freeze({
 });
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
-const PRIORITIES = new Set(['high', 'normal']);
+// Paliers de la wishlist, du plus voulu au moins voulu : high = S ; normal = à classer (valeurs d'origine gardées).
+export const TIERS = ['high', 'a', 'b', 'c', 'normal'];
+const PRIORITIES = new Set(TIERS);
 const todayIso = () => new Date().toISOString().slice(0, 10);
 const key = (id) => String(id);
 
@@ -66,6 +68,7 @@ function normWanted(w) {
   return {
     priority: PRIORITIES.has(o.priority) ? o.priority : 'normal',
     note: typeof o.note === 'string' ? o.note : '',
+    ...(Number.isFinite(o.order) ? { order: o.order } : {}), // rang dans le palier (duels)
   };
 }
 
@@ -220,8 +223,13 @@ export function setWanted(col, id, on) {
 export function setWantedPriority(col, id, priority) {
   const cur = col.wanted[key(id)];
   if (!cur || !PRIORITIES.has(priority)) return col;
-  return withSection(col, 'wanted', { ...col.wanted, [key(id)]: { ...cur, priority } });
+  if (cur.priority === priority) return col;
+  const { order, ...rest } = cur; // nouveau palier : en fin de palier
+  return withSection(col, 'wanted', { ...col.wanted, [key(id)]: { ...rest, priority } });
 }
+
+// Ajoute à la wishlist si besoin, directement dans un palier.
+export const setWantedTier = (col, id, tier) => (PRIORITIES.has(tier) ? setWantedPriority(setWanted(col, id, true), id, tier) : col);
 
 export function setWantedNote(col, id, note) {
   const cur = col.wanted[key(id)];

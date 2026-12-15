@@ -199,6 +199,50 @@ export function bannerList(summons, sinceSec) {
   return out.sort((a, b) => a.startJP.localeCompare(b.startJP) || a.id.localeCompare(b.id));
 }
 
+// GSSR JP récents (Chaldea summons) : 5★ de chaque lot. Les « Destiny Order » (un seul lot, au choix) sont écartés.
+export function gssrList(summons, sinceSec) {
+  const out = [];
+  for (const b of summons || []) {
+    const start = b?.startTime?.JP;
+    const end = b?.endTime?.JP;
+    if (!/^gssr/.test(b?.type || '') || !Number.isFinite(start) || start < sinceSec) continue;
+    const pools = (b.subSummons || []).map((p) => ({
+      title: String(p.title || ''),
+      servants: [...new Set((p.probs || []).filter((x) => x.isSvt && x.rarity === 5).flatMap((x) => x.ids || []))],
+    })).filter((p) => p.servants.length);
+    if (pools.length < 2) continue;
+    out.push({
+      id: String(b.id ?? start), name: b.name || '', startJP: jstDate(start), endJP: jstDate(Number.isFinite(end) && end > start ? end : start),
+      link: b.noticeLink?.JP || null, pools,
+    });
+  }
+  return out.sort((a, b) => a.startJP.localeCompare(b.startJP));
+}
+
+// Taux réels des bannières et GSSR récents (simulateur), quand Chaldea les connaît. Les mêmes listes d'ids reviennent
+// partout : elles sont partagées. groupe = [servant 0/1, rareté, taux %, mis en avant 0/1, n° de liste].
+export function gachaRates(summons, sinceSec) {
+  const lists = [];
+  const seen = new Map();
+  const listIndex = (ids) => {
+    const k = ids.join();
+    if (!seen.has(k)) { seen.set(k, lists.length); lists.push(ids); }
+    return seen.get(k);
+  };
+  const banners = {};
+  for (const b of summons || []) {
+    const start = b?.startTime?.JP;
+    if (!Number.isFinite(start) || start < sinceSec) continue;
+    const pools = (b.subSummons || []).map((p) => ({
+      title: String(p.title || ''),
+      groups: (p.probs || []).filter((x) => x.weight > 0 && x.ids?.length)
+        .map((x) => [x.isSvt ? 1 : 0, x.rarity, x.weight, x.display ? 1 : 0, listIndex(x.ids)]),
+    })).filter((p) => Math.abs(p.groups.reduce((s, g) => s + g[2], 0) - 100) < 0.5);
+    if (pools.length) banners[String(b.id ?? start)] = { pools };
+  }
+  return { lists, banners };
+}
+
 // Courbes ATK / PV par niveau (Atlas atkGrowth / hpGrowth, index = niveau - 1, jusqu'au Nv 120)
 // et points de lien cumulés (bondGrowth : bond[i] = total pour atteindre le lien i + 1, jusqu'au lien 15).
 // Fichier à part (servant-stats.json), chargé seulement par Ma Chaldéa.

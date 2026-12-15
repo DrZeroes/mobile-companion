@@ -2,7 +2,7 @@
 import { h, portrait, selectEl, fieldInput, quickFill, boundsOf, stars, formatDate, tierBadges } from './dom.mjs';
 import {
   FATEGC_FIELDS, addServant, removeServant, setServantField, setGoal,
-  setWanted, setWantedPriority, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel, isGrand, setGrand, isGrandIdea, setGrandIdea, setProject } from '../collection.mjs';
+  setWanted, setWantedPriority, TIERS, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel, isGrand, setGrand, isGrandIdea, setGrandIdea, setProject } from '../collection.mjs';
 import { extraSlotOf, costumeOptions, naRelease, traitLabel } from '../catalog-view.mjs';
 import { servantCard } from './cards.mjs';
 import { projectBox } from './projects.mjs';
@@ -227,7 +227,7 @@ function draw(ctx) {
   if (want) {
     parts.push(
       h('label', { class: 'field' }, h('span', { text: t('detail.priority') }),
-        selectEl(['high', 'normal'].map((p) => ({ value: p, label: t(`priority.${p}`) })), want.priority,
+        selectEl(TIERS.map((p) => ({ value: p, label: t(`priority.${p}`) })), want.priority,
           (v) => save(setWantedPriority(col(), id, v)))),
       h('label', { class: 'field wide' }, h('span', { text: t('detail.note') }),
         textInput('text', want.note, (v) => save(setWantedNote(col(), id, v)))),
