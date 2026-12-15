@@ -238,9 +238,13 @@ export function setCe(col, id, patch = {}) {
   return withSection(col, 'ces', { ...col.ces, [key(id)]: normCe({ ...cur, ...p }) });
 }
 
-// Niveaux saisis par erreur dans « Exemplaires » (la case n'avait pas de nom) : CE sans niveau avec au moins `min` exemplaires.
+// Niveaux saisis par erreur dans « Exemplaires » (la case n'avait pas de nom) : CE sans niveau avec au moins `min` exemplaires,
+// ou dont les exemplaires (6 et plus) dépassent le niveau noté : niveau 54, puis 55 tapé à côté.
 export function misplacedCeLevels(col, min) {
-  return Object.keys(col.ces).filter((id) => col.ces[id].level === null && col.ces[id].copies >= min);
+  return Object.keys(col.ces).filter((id) => {
+    const { level, copies } = col.ces[id];
+    return copies >= min && (level === null || (copies >= 6 && copies > level));
+  });
 }
 // Les déplace dans le niveau (borné au max de la CE), exemplaires remis à 1. Les exemplaires plafonnaient à 99 : 99 = 100 saisi.
 export function moveCopiesToLevel(col, min, lvMaxOf = () => CE_MAX_LEVEL) {

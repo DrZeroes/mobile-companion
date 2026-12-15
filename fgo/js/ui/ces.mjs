@@ -33,7 +33,7 @@ function effectPanel(ctx, prefs, pool, onChange) {
   return panel;
 }
 
-// Plus de 5 exemplaires et pas de niveau : sans doute un niveau tapé dans la mauvaise case. On propose, sans rien changer d'office.
+// Plus de 5 exemplaires et pas de niveau (ou un plus petit) : sans doute un niveau tapé dans la mauvaise case. On propose, sans rien changer d'office.
 function levelFix(ctx, prefs) {
   const { t } = ctx;
   const sure = misplacedCeLevels(ctx.state.collection, 6).length;

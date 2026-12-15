@@ -233,7 +233,7 @@
   "wishlist.remove": "Remove",
   "ces.count": "{n} Craft Essences",
   "ces.copiesShort": "Qty",
-  "ceFix.text": "{n} CEs have more than 5 copies and no level. If you typed the level in that box, I can move it to the right place.",
+  "ceFix.text": "{n} CEs have more than 5 copies, and no level or a lower one. If you typed the level in that box, I can move it to the right place.",
   "ceFix.sure": "Move these {n} CEs",
   "ceFix.all": "Also move those from 2 to 5 ({n} CEs)",
   "ceFix.no": "No, it is the number of copies",
