@@ -27,7 +27,7 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
 const key = (id) => String(id);
 
 export function emptyCollection(today = todayIso()) {
-  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, fategc: null };
+  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, fategc: null };
 }
 
 export function clampField(field, value) {
@@ -93,14 +93,29 @@ const mapValues = (obj, fn) => Object.fromEntries(
   Object.entries(obj && typeof obj === 'object' ? obj : {}).map(([k, v]) => [k, fn(v)]),
 );
 
+// Grands (冠位) : { classe: id } — la classe est la clé, donc un seul Grand par classe. Réservé aux servants possédés.
+function normGrands(grands, servants) {
+  const g = grands && typeof grands === 'object' && !Array.isArray(grands) ? grands : {};
+  return Object.fromEntries(Object.entries(g).map(([cls, id]) => [cls, key(id)]).filter(([, id]) => Object.hasOwn(servants, id)));
+}
+
+// Grands envisagés : { id: true } — autant qu'on veut par classe, possédés ou non.
+function normIdeas(ideas) {
+  const o = ideas && typeof ideas === 'object' && !Array.isArray(ideas) ? ideas : {};
+  return Object.fromEntries(Object.keys(o).filter((id) => o[id] && /^[1-9]\d*$/.test(id)).map((id) => [id, true]));
+}
+
 export function migrateFgoCollection(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
+  const servants = mapValues(r.servants, normServant);
   return {
     version: 1,
     updated: typeof r.updated === 'string' ? r.updated : todayIso(),
-    servants: mapValues(r.servants, normServant),
+    servants,
     wanted: mapValues(r.wanted, normWanted),
     ces: mapValues(r.ces, normCe),
+    grands: normGrands(r.grands, servants),
+    grandIdeas: normIdeas(r.grandIdeas),
     fategc: r.fategc && typeof r.fategc === 'object' ? r.fategc : null,
   };
 }
@@ -118,7 +133,24 @@ export function addServant(col, id, today = todayIso()) {
 }
 
 export function removeServant(col, id) {
-  return withSection(col, 'servants', without(col.servants, key(id)));
+  const servants = without(col.servants, key(id));
+  return { ...col, servants, grands: normGrands(col.grands, servants) };
+}
+
+export const isGrand = (col, id, cls) => col.grands?.[cls] === key(id);
+
+// Désigne le Grand d'une classe (remplace le précédent) ou lui retire le titre. Choisi → il n'est plus « envisagé ».
+export function setGrand(col, id, cls, on) {
+  if (!cls || !col.servants[key(id)] || isGrand(col, id, cls) === !!on) return col;
+  if (!on) return withSection(col, 'grands', without(col.grands, cls));
+  return { ...col, grands: { ...col.grands, [cls]: key(id) }, grandIdeas: without(col.grandIdeas || {}, key(id)) };
+}
+
+export const isGrandIdea = (col, id) => !!col.grandIdeas?.[key(id)];
+
+export function setGrandIdea(col, id, on) {
+  if (isGrandIdea(col, id) === !!on) return col;
+  return withSection(col, 'grandIdeas', on ? { ...col.grandIdeas, [key(id)]: true } : without(col.grandIdeas, key(id)));
 }
 
 const EDITABLE = new Set([...FATEGC_FIELDS, 'ascension', 'grails', 'costumes', 'date']);

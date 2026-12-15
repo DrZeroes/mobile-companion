@@ -2,16 +2,18 @@
 import { h, portrait, selectEl, fieldInput, quickFill, boundsOf, stars, formatDate, tierBadges } from './dom.mjs';
 import {
   FATEGC_FIELDS, addServant, removeServant, setServantField, setGoal,
-  setWanted, setWantedPriority, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel } from '../collection.mjs';
+  setWanted, setWantedPriority, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel, isGrand, setGrand, isGrandIdea, setGrandIdea } from '../collection.mjs';
 import { costumeOptions, naRelease, traitLabel } from '../catalog-view.mjs';
 import { servantCard } from './cards.mjs';
 
 let currentId = null;
 let dirty = false;
+let touched = new Set(); // cartes à redessiner à la fermeture (fiches ouvertes + ancien Grand remplacé)
 
 export function openDetail(id, ctx) {
   currentId = String(id);
   dirty = false;
+  touched = new Set([currentId]);
   draw(ctx);
   document.getElementById('detail').hidden = false;
 }
@@ -29,9 +31,11 @@ export function closeDetail(ctx) {
   dirty = false;
   if (ctx.state.view === 'catalogue' && id != null) {
     // Le catalogue garde sa pagination et son défilement : on ne remplace que la carte touchée.
-    const s = ctx.state.byId.get(id);
-    for (const el of document.getElementById('view').querySelectorAll(`.card[data-id="${id}"]`)) {
-      if (s) el.replaceWith(servantCard(s, ctx)); else el.remove();
+    for (const tid of touched) {
+      const s = ctx.state.byId.get(tid);
+      for (const el of document.getElementById('view').querySelectorAll(`.card[data-id="${tid}"]`)) {
+        if (s) el.replaceWith(servantCard(s, ctx)); else el.remove();
+      }
     }
     return;
   }
@@ -112,6 +116,30 @@ function draw(ctx) {
       }),
       h('span', { text: t('detail.owned') })),
   ];
+
+  // Grand de la classe (un seul, possédé) ; sinon « envisagé » (autant qu'on veut, possédé ou non).
+  const cls = t(`classGroup.${s.classGroup}`);
+  const grand = isGrand(col(), id, s.classGroup);
+  if (own) {
+    const holder = grand ? null : ctx.state.byId.get(col().grands?.[s.classGroup]);
+    parts.push(' ', h('label', { class: 'toggle toggle-grand' },
+      h('input', {
+        type: 'checkbox', checked: grand,
+        onchange: (e) => {
+          if (!live()) return;
+          const prev = col().grands?.[s.classGroup];
+          if (prev) touched.add(prev);
+          redraw(setGrand(col(), id, s.classGroup, e.target.checked));
+        },
+      }),
+      h('span', { text: `👑 ${t('grand.title', { cls })}` }),
+      holder ? ' ' : null, holder ? h('small', { class: 'grand-holder', text: t('grand.replaces', { name: holder.name }) }) : null));
+  }
+  if (!grand) {
+    parts.push(' ', h('label', { class: 'toggle toggle-idea' },
+      h('input', { type: 'checkbox', checked: isGrandIdea(col(), id), onchange: (e) => redraw(setGrandIdea(col(), id, e.target.checked)) }),
+      h('span', { text: `🤔 ${t('grand.idea', { cls })}` })));
+  }
 
   if (own) {
     const group = (fields, labelOf = (f) => t(`field.${f}`)) => h('div', { class: 'fields' },
