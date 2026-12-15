@@ -89,6 +89,7 @@ function draw(ctx) {
     h('p', { class: 'sub', text: `#${s.id}${s.naAvailable ? '' : ` · ${t('card.jpOnly')}`}` }),
     portrait(s.imageFull || s.image, s.name, s.name.slice(0, 2), 'big'),
     h('dl', { class: 'info' },
+      ...(s.nameJP ? [h('dt', { text: t('detail.nameJp') }), h('dd', { text: `${s.nameJP} · ${t('detail.nameProvisional')}` })] : []),
       ...(s.aliases?.length ? [h('dt', { text: t('detail.aliases') }), h('dd', { text: s.aliases.join(' · ') })] : []),
       h('dt', { text: t('detail.number') }), h('dd', { text: `#${s.id}` }),
       h('dt', { text: t('detail.svtId') }), h('dd', { text: s.svtId != null ? String(s.svtId) : '—' }),

@@ -46,6 +46,7 @@ function draw(ctx, extra) {
     h('p', { class: 'sub', text: `#${c.id} · ${stars(c.rarity)}${c.naAvailable ? '' : ` · ${t('card.jpOnly')}`}` }),
     portrait(extra?.imageFull || c.image, c.name, `${c.rarity}★`, 'big ce-art'),
     h('dl', { class: 'info' },
+      ...(c.nameJP ? [h('dt', { text: t('detail.nameJp') }), h('dd', { text: `${c.nameJP} · ${t('detail.nameProvisional')}` })] : []),
       h('dt', { text: t('detail.number') }), h('dd', { text: `#${c.id}` }),
       h('dt', { text: t('facet.rarity') }), h('dd', { text: stars(c.rarity) }),
       h('dt', { text: t('facet.ceType') }), h('dd', { text: t(`ceType.${c.ceType}`) }),

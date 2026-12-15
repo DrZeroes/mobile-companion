@@ -7,6 +7,7 @@ import { fetchExport } from './lib/atlas.mjs';
 import { fetchRoadmap, WIKI } from './lib/fandom.mjs';
 import { ceDetails, svtIdMap, eventAnchors, shopAnchors, dataTimes, releaseDates, mergeMin } from './lib/ce-details.mjs';
 import { fetchTierlists, mergeRanks, APPMEDIA_URL, GAMEPRESS_URL } from './lib/tierlists.mjs';
+import { fetchWikiNames, applyWikiNames, isJapanese } from './lib/wiki-names.mjs';
 import { servantDates } from './lib/servant-dates.mjs';
 import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, gssrList, gachaRates, statsMap, materialsData } from './lib/normalize.mjs';
 
@@ -140,6 +141,7 @@ export async function run({
   loadCeDetails = null,
   loadServantDates = null,
   loadTierlists = null,
+  loadWikiNames = (kind, ids) => fetchWikiNames(kind, ids, { fetchImpl }),
 } = {}) {
   const opts = { fetchImpl };
   if (sleepImpl) opts.sleepImpl = sleepImpl;
@@ -190,11 +192,26 @@ export async function run({
   let roadmap = null;
   try { roadmap = await loadRoadmap(); } catch (err) { warn(`[fetch-fgo] calendrier du wiki indisponible (${err.message})`); }
 
+  // Noms provisoires du wiki, au plus tard : les tier lists reconnaissent les servants par leur nom d'origine.
+  // En cas d'échec, noms du catalogue précédent.
+  const withNames = async (kind, list, url) => {
+    const ids = list.filter((x) => isJapanese(x.name)).map((x) => x.id);
+    if (!ids.length) return list;
+    const prev = (await readFile(url, 'utf8').then(JSON.parse).catch(() => null))?.[kind] || [];
+    const names = new Map(prev.filter((x) => x.nameJP).map((x) => [x.id, x.name]));
+    try { for (const [id, name] of await loadWikiNames(kind, ids)) names.set(id, name); } catch (err) {
+      warn(`[fetch-fgo] noms provisoires du wiki indisponibles (${err.message}) — reprise du catalogue précédent`);
+    }
+    return applyWikiNames(list, names);
+  };
+  const namedServants = await withNames('servants', servants, servantsUrl);
+  const namedCes = await withNames('ces', ces, cesUrl);
+
   const generatedAt = now().toISOString();
   const servantsCatalog = {
-    generatedAt, source: SOURCE_SERVANTS, count: servants.length, naLagDays: roadmap?.lagDays ?? naLagDays(servants, generatedAt), servants,
+    generatedAt, source: SOURCE_SERVANTS, count: servants.length, naLagDays: roadmap?.lagDays ?? naLagDays(servants, generatedAt), servants: namedServants,
   };
-  const cesCatalog = { generatedAt, source: SOURCE_CES, count: ces.length, ces };
+  const cesCatalog = { generatedAt, source: SOURCE_CES, count: ces.length, ces: namedCes };
   await writeFile(servantsUrl, `${JSON.stringify(servantsCatalog, null, 2)}\n`, 'utf8');
   await writeFile(cesUrl, `${JSON.stringify(cesCatalog, null, 2)}\n`, 'utf8');
   const grailCost = await fetchExport(GRAIL_COST_PATH, { ...opts, expect: 'object' }).catch((err) => { warn(`[fetch-fgo] coût des graals indisponible (${err.message}) — servant-mats.json gardé`); return null; });

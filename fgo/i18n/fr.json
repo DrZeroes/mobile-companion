@@ -459,6 +459,8 @@
   "ces.lb": "Limit break",
   "ces.lbN": "LB {n}",
   "ces.lbMax": "MLB",
+  "detail.nameJp": "Nom japonais",
+  "detail.nameProvisional": "nom anglais provisoire (wiki)",
   "ceDetail.open": "Voir la fiche",
   "ceDetail.lvMax": "Niveau max",
   "ceDetail.effects": "Types d'effet",

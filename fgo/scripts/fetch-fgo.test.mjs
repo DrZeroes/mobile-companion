@@ -19,7 +19,7 @@ const fetchImpl = async (url) => {
 const tmpDir = async () => pathToFileURL(`${await mkdtemp(path.join(os.tmpdir(), 'fgo-'))}${path.sep}`);
 const base = (outDir, extra = {}) => ({
   fetchImpl, sleepImpl: async () => {}, now: () => new Date('2026-12-01T06:00:00Z'),
-  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadServantDates: async () => new Map(), ...extra,
+  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadWikiNames: async () => new Map(), loadServantDates: async () => new Map(), ...extra,
 });
 
 test('EXPORTS : les 4 exports Atlas', () => {
@@ -114,6 +114,23 @@ test('run : Chaldea indisponible → obtention reprise du fichier précédent, a
   assert.deepEqual(s.servants.find((x) => x.id === 1).obtain, []);
   assert.equal(warnings.length, 1);
   assert.match(warnings[0], /obtention indisponibles/);
+});
+test('run : nom japonais → nom provisoire du wiki ; wiki en panne → nom précédent gardé', async () => {
+  const outDir = await tmpDir();
+  const asJp = async (url) => {
+    const res = await fetchImpl(url);
+    return { ...res, json: async () => {
+      const d = await res.json();
+      return Array.isArray(d) ? d.map((x) => (x.collectionNo === 413 ? { ...x, name: 'ダイダロス' } : x)) : d;
+    } };
+  };
+  const read = async () => JSON.parse(await readFile(new URL('servants.json', outDir), 'utf8')).servants.find((x) => x.id === 413);
+  await run(base(outDir, { fetchImpl: asJp, loadWikiNames: async () => new Map([[413, 'Daedalus']]) }));
+  assert.deepEqual([(await read()).name, (await read()).nameJP], ['Daedalus', 'ダイダロス']);
+  const warnings = [];
+  await run(base(outDir, { fetchImpl: asJp, warn: (m) => warnings.push(m), loadWikiNames: async () => { throw new Error('panne'); } }));
+  assert.equal((await read()).name, 'Daedalus');
+  assert.ok(warnings.some((w) => /noms provisoires/.test(w)));
 });
 test('run : date de sortie JP et décalage NA', async () => {
   const outDir = await tmpDir();

@@ -44261,7 +44261,7 @@
     },
     {
       "id": 2551,
-      "name": "ダブル・スイート",
+      "name": "Double Sweet",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94091700.png",
@@ -44277,11 +44277,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ダブル・スイート"
     },
     {
       "id": 2552,
-      "name": "スノー・ハート",
+      "name": "Snow Heart",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94091800.png",
@@ -44297,11 +44298,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "スノー・ハート"
     },
     {
       "id": 2553,
-      "name": "バレンタイン・ランチ",
+      "name": "Valentine Lunch",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94091900.png",
@@ -44317,11 +44319,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "バレンタイン・ランチ"
     },
     {
       "id": 2554,
-      "name": "サイン・オブ・スプリング",
+      "name": "Sign of Spring",
       "rarity": 5,
       "ceType": "svtEquipEventReward",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94092000.png",
@@ -44338,11 +44341,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "サイン・オブ・スプリング"
     },
     {
       "id": 2555,
-      "name": "アンブロシア結晶",
+      "name": "Crystallized Ambrosia",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93117800.png",
@@ -44356,11 +44360,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "アンブロシア結晶"
     },
     {
       "id": 2556,
-      "name": "フフ……栄光と勝利の月桂冠",
+      "name": "Ha ha......Laurel Wreath of Triumph and Glory",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98096000.png",
@@ -44371,11 +44376,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "フフ……栄光と勝利の月桂冠"
     },
     {
       "id": 2557,
-      "name": "トリニティ・メタトロンチョコ",
+      "name": "Trinity Metatron Choco",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98096100.png",
@@ -44386,11 +44392,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "トリニティ・メタトロンチョコ"
     },
     {
       "id": 2558,
-      "name": "磨崖碑文",
+      "name": "Cliff Inscription",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98096200.png",
@@ -44401,11 +44408,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "磨崖碑文"
     },
     {
       "id": 2559,
-      "name": "イノセント・ダーク",
+      "name": "Innocent Dark",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98096300.png",
@@ -44416,11 +44424,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "イノセント・ダーク"
     },
     {
       "id": 2560,
-      "name": "アナザースペース・アナザーディメンジョン",
+      "name": "Another Space Another Dimension",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98096400.png",
@@ -44431,11 +44440,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "アナザースペース・アナザーディメンジョン"
     },
     {
       "id": 2561,
-      "name": "スカイドーム",
+      "name": "Sky Dome",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98096500.png",
@@ -44446,11 +44456,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "スカイドーム"
     },
     {
       "id": 2562,
-      "name": "所長のお気に入り",
+      "name": "Director's Favourite",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98096600.png",
@@ -44461,11 +44472,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "所長のお気に入り"
     },
     {
       "id": 2563,
-      "name": "アップルリップ・アイランド",
+      "name": "Applelip Island",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98096700.png",
@@ -44476,11 +44488,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "アップルリップ・アイランド"
     },
     {
       "id": 2564,
-      "name": "シャークチェス・チョコ",
+      "name": "Shark Chess Choco",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98096800.png",
@@ -44491,11 +44504,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "シャークチェス・チョコ"
     },
     {
       "id": 2565,
-      "name": "呼延灼アイランドチョコ",
+      "name": "Huyan Zhuo's Island Choco",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98096900.png",
@@ -44506,11 +44520,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "呼延灼アイランドチョコ"
     },
     {
       "id": 2566,
-      "name": "五宝月団子",
+      "name": "Gohō Tsuki Dango",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98097000.png",
@@ -44521,11 +44536,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "五宝月団子"
     },
     {
       "id": 2567,
-      "name": "妖精イリヤチョコ（4/7スケール）",
+      "name": "Fairy Illya Choco (4/7 Scale)",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98097100.png",
@@ -44536,11 +44552,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "妖精イリヤチョコ（4/7スケール）"
     },
     {
       "id": 2568,
-      "name": "本日の紅茶",
+      "name": "Today's Black Tea",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98097200.png",
@@ -44551,11 +44568,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "本日の紅茶"
     },
     {
       "id": 2569,
-      "name": "鶴とココアと雛ぬいと",
+      "name": "With a Crane, Cocoa, and a Hina Doll Plushie",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98097300.png",
@@ -44566,11 +44584,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "鶴とココアと雛ぬいと"
     },
     {
       "id": 2570,
-      "name": "なだめの香り",
+      "name": "Soothing Fragrance",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98097400.png",
@@ -44581,11 +44600,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "なだめの香り"
     },
     {
       "id": 2571,
-      "name": "にゃんにゃんチョコ（仮）",
+      "name": "Nyan Nyan Choco (Provisional)",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98097500.png",
@@ -44596,11 +44616,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "にゃんにゃんチョコ（仮）"
     },
     {
       "id": 2572,
-      "name": "青い帯留め",
+      "name": "Azure Obidome",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98097600.png",
@@ -44611,11 +44632,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "青い帯留め"
     },
     {
       "id": 2573,
-      "name": "大陸の絹織物",
+      "name": "Continental Brocade",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98097700.png",
@@ -44626,11 +44648,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "大陸の絹織物"
     },
     {
       "id": 2574,
-      "name": "毛皮の肩掛け",
+      "name": "Fur Shawl",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98097800.png",
@@ -44641,11 +44664,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "毛皮の肩掛け"
     },
     {
       "id": 2575,
-      "name": "ファイナルハロウィン・スペシャルチョコ",
+      "name": "Final Halloween Special Choco",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98097900.png",
@@ -44656,11 +44680,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ファイナルハロウィン・スペシャルチョコ"
     },
     {
       "id": 2576,
-      "name": "キングエリザチョコ",
+      "name": "King Eliza Choco",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98098000.png",
@@ -44671,11 +44696,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "キングエリザチョコ"
     },
     {
       "id": 2577,
-      "name": "グランドセイバーチョコ",
+      "name": "Grand Saber Choco",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98098100.png",
@@ -44686,11 +44712,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "グランドセイバーチョコ"
     },
     {
       "id": 2578,
-      "name": "花咲かじいさんの縁側",
+      "name": "Hanasaka Jiisan's Engawa",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98098200.png",
@@ -44701,11 +44728,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "花咲かじいさんの縁側"
     },
     {
       "id": 2579,
-      "name": "ごく普通のカレー",
+      "name": "Completely Normal Curry",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98098300.png",
@@ -44716,11 +44744,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ごく普通のカレー"
     },
     {
       "id": 2580,
-      "name": "チョコレートの花園",
+      "name": "Chocolate Flower Garden",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98098400.png",
@@ -44731,11 +44760,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "チョコレートの花園"
     },
     {
       "id": 2581,
-      "name": "チョコチップメロンパン",
+      "name": "Choco Chip Melonpan",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98098500.png",
@@ -44746,11 +44776,12 @@
       "releasedJP": "2026-02-13",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "チョコチップメロンパン"
     },
     {
       "id": 2582,
-      "name": "カルデア・ホームスイートホーム",
+      "name": "Chaldea Home Sweet Home",
       "rarity": 4,
       "ceType": "svtEquipChocolate",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98098600.png",
@@ -44761,11 +44792,12 @@
       "releasedJP": "2026-02-17",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "カルデア・ホームスイートホーム"
     },
     {
       "id": 2583,
-      "name": "記憶の大図書館",
+      "name": "Great Library of Memories",
       "rarity": 5,
       "ceType": "svtEquipManaExchange",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94092100.png",
@@ -44778,11 +44810,12 @@
       "releasedJP": "2026-03-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "記憶の大図書館"
     },
     {
       "id": 2584,
-      "name": "トラジェクトリー・オブ・フェイト",
+      "name": "Trajectory of Fate",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94090700.png",
@@ -44797,11 +44830,12 @@
       "releasedJP": "2026-03-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "トラジェクトリー・オブ・フェイト"
     },
     {
       "id": 2585,
-      "name": "ファイブ・ラウンズ",
+      "name": "Five Rounds",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94090800.png",
@@ -44817,11 +44851,12 @@
       "releasedJP": "2026-03-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ファイブ・ラウンズ"
     },
     {
       "id": 2586,
-      "name": "プレゼント・フォー・ユー",
+      "name": "Present for You",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94090900.png",
@@ -44837,7 +44872,8 @@
       "releasedJP": "2026-03-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "プレゼント・フォー・ユー"
     },
     {
       "id": 2587,
@@ -44880,7 +44916,7 @@
     },
     {
       "id": 2589,
-      "name": "フェアリー・ファーム",
+      "name": "Fairy Farm",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94091200.png",
@@ -44896,11 +44932,12 @@
       "releasedJP": "2026-03-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "フェアリー・ファーム"
     },
     {
       "id": 2590,
-      "name": "グランド・ギャザリング",
+      "name": "Grand Gathering",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94091300.png",
@@ -44915,11 +44952,12 @@
       "releasedJP": "2026-03-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "グランド・ギャザリング"
     },
     {
       "id": 2591,
-      "name": "ライト・オブ・ナイト",
+      "name": "Light of Night",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94091400.png",
@@ -44934,11 +44972,12 @@
       "releasedJP": "2026-03-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ライト・オブ・ナイト"
     },
     {
       "id": 2592,
-      "name": "ドラバス～10th記念ライブ～",
+      "name": "Dragon Busters ~10th Anniversary Live~",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94091500.png",
@@ -44953,11 +44992,12 @@
       "releasedJP": "2026-03-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ドラバス～10th記念ライブ～"
     },
     {
       "id": 2593,
-      "name": "翠嶺の息吹",
+      "name": "Breath of the Verdant Peaks",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94091600.png",
@@ -44972,11 +45012,12 @@
       "releasedJP": "2026-03-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "翠嶺の息吹"
     },
     {
       "id": 2594,
-      "name": "我に来たれ、貴き君よ",
+      "name": "To Me, Good Sire",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93117700.png",
@@ -44990,11 +45031,12 @@
       "releasedJP": "2026-03-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "我に来たれ、貴き君よ"
     },
     {
       "id": 2595,
-      "name": "春の園へ",
+      "name": "To the Spring Garden",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93117900.png",
@@ -45007,11 +45049,12 @@
       "releasedJP": "2026-03-30",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "春の園へ"
     },
     {
       "id": 2596,
-      "name": "月海原生徒会の会計",
+      "name": "Tsukimihara Student Council Treasurer",
       "rarity": 5,
       "ceType": "normal",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94092200.png",
@@ -45025,11 +45068,12 @@
       "releasedJP": "2026-04-08",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "月海原生徒会の会計"
     },
     {
       "id": 2597,
-      "name": "裏庭の厨房",
+      "name": "Kitchen in the Backyard",
       "rarity": 4,
       "ceType": "normal",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94092300.png",
@@ -45043,11 +45087,12 @@
       "releasedJP": "2026-04-08",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "裏庭の厨房"
     },
     {
       "id": 2598,
-      "name": "選ばれし者",
+      "name": "The Chosen One",
       "rarity": 3,
       "ceType": "normal",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94092400.png",
@@ -45062,11 +45107,12 @@
       "releasedJP": "2026-04-08",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "選ばれし者"
     },
     {
       "id": 2599,
-      "name": "花霞",
+      "name": "Hazy Curtain of Cherry Blossoms",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94092500.png",
@@ -45083,11 +45129,12 @@
       "releasedJP": "2026-04-25",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "花霞"
     },
     {
       "id": 2600,
-      "name": "輝く石のように",
+      "name": "Like a Shining Stone",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94092600.png",
@@ -45102,11 +45149,12 @@
       "releasedJP": "2026-04-25",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "輝く石のように"
     },
     {
       "id": 2601,
-      "name": "もてなしの流儀",
+      "name": "Art of Hospitality",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94092700.png",
@@ -45122,11 +45170,12 @@
       "releasedJP": "2026-04-25",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "もてなしの流儀"
     },
     {
       "id": 2602,
-      "name": "アライアンス",
+      "name": "Alliance",
       "rarity": 5,
       "ceType": "svtEquipEventReward",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94092800.png",
@@ -45142,11 +45191,12 @@
       "releasedJP": "2026-04-25",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "アライアンス"
     },
     {
       "id": 2603,
-      "name": "CE EXP Card: ロックにキメてこうぜ！",
+      "name": "Craft Essence EXP Card: Let’s Rock It Out!",
       "rarity": 4,
       "ceType": "svtEquipExp",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98098900.png",
@@ -45157,11 +45207,12 @@
       "releasedJP": "2026-04-25",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "CE EXP Card: ロックにキメてこうぜ！"
     },
     {
       "id": 2604,
-      "name": "白紙の経典（奇の章）",
+      "name": "The Blank Scripture (Chapter of Oddities)",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93118000.png",
@@ -45175,11 +45226,12 @@
       "releasedJP": "2026-04-25",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "白紙の経典（奇の章）"
     },
     {
       "id": 2605,
-      "name": "月とラブリュス",
+      "name": "Labrys and the Moon",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93118200.png",
@@ -45193,11 +45245,12 @@
       "releasedJP": "2026-04-25",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "月とラブリュス"
     },
     {
       "id": 2606,
-      "name": "死因に非ず",
+      "name": "Not the Cause of Death",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93118100.png",
@@ -45211,11 +45264,12 @@
       "releasedJP": "2026-05-02",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "死因に非ず"
     },
     {
       "id": 2607,
-      "name": "流転の剣聖",
+      "name": "Sword Saints of Wandering",
       "rarity": 5,
       "ceType": "svtEquipManaExchange",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94093200.png",
@@ -45228,11 +45282,12 @@
       "releasedJP": "2026-06-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "流転の剣聖"
     },
     {
       "id": 2608,
-      "name": "未だ見ぬ勝利",
+      "name": "Victory Yet Unseen",
       "rarity": 5,
       "ceType": "normal",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94092900.png",
@@ -45247,11 +45302,12 @@
       "releasedJP": "2026-06-03",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "未だ見ぬ勝利"
     },
     {
       "id": 2609,
-      "name": "苦い記憶",
+      "name": "Bitter Memories",
       "rarity": 4,
       "ceType": "normal",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94093000.png",
@@ -45266,11 +45322,12 @@
       "releasedJP": "2026-06-03",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "苦い記憶"
     },
     {
       "id": 2610,
-      "name": "惨禍の萌芽",
+      "name": "Early Signs of Catastrophe",
       "rarity": 3,
       "ceType": "normal",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94093100.png",
@@ -45284,11 +45341,12 @@
       "releasedJP": "2026-06-03",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "惨禍の萌芽"
     },
     {
       "id": 2611,
-      "name": "貴方への祈り",
+      "name": "A Prayer to You",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93118300.png",
@@ -45302,11 +45360,12 @@
       "releasedJP": "2026-06-03",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "貴方への祈り"
     },
     {
       "id": 2612,
-      "name": "バイブレント・カラー",
+      "name": "Vibrant Color",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94093300.png",
@@ -45322,11 +45381,12 @@
       "releasedJP": "2026-07-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "バイブレント・カラー"
     },
     {
       "id": 2613,
-      "name": "彫姫の行進",
+      "name": "March of the Sculpture Princess",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94093400.png",
@@ -45343,11 +45403,12 @@
       "releasedJP": "2026-07-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "彫姫の行進"
     },
     {
       "id": 2614,
-      "name": "フォレスト・エデュケーター",
+      "name": "Forest Educator",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94093500.png",
@@ -45363,11 +45424,12 @@
       "releasedJP": "2026-07-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "フォレスト・エデュケーター"
     },
     {
       "id": 2615,
-      "name": "ドリーム・プール",
+      "name": "Dream Pool",
       "rarity": 5,
       "ceType": "svtEquipEventReward",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94093600.png",
@@ -45383,11 +45445,12 @@
       "releasedJP": "2026-07-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ドリーム・プール"
     },
     {
       "id": 2616,
-      "name": "愛しき代償",
+      "name": "Dearest Penance",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93118400.png",
@@ -45401,11 +45464,12 @@
       "releasedJP": "2026-07-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "愛しき代償"
     },
     {
       "id": 2617,
-      "name": "光の園の思い出",
+      "name": "Memories of the Garden of Light",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93118500.png",
@@ -45419,11 +45483,12 @@
       "releasedJP": "2026-07-06",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "光の園の思い出"
     },
     {
       "id": 2618,
-      "name": "闇の園の思い出",
+      "name": "Memories of the Garden of Darkness",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93118600.png",
@@ -45437,11 +45502,12 @@
       "releasedJP": "2026-07-06",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "闇の園の思い出"
     },
     {
       "id": 2619,
-      "name": "星見の回廊",
+      "name": "Stargazer's Gallery",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93118700.png",
@@ -45454,11 +45520,12 @@
       "releasedJP": "2026-07-10",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "星見の回廊"
     },
     {
       "id": 2620,
-      "name": "英霊学装：アーサー・ペンドラゴン",
+      "name": "Heroic Spirit Academy Outfit: Arthur Pendragon (Prototype)",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93119700.png",
@@ -45471,11 +45538,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：アーサー・ペンドラゴン"
     },
     {
       "id": 2621,
-      "name": "英霊学装：アスカラポス",
+      "name": "Heroic Spirit Academy Outfit: Ascalaphus",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93119800.png",
@@ -45488,11 +45556,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：アスカラポス"
     },
     {
       "id": 2622,
-      "name": "英霊学装：アスクレピオス",
+      "name": "Heroic Spirit Academy Outfit: Asclepius",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93119900.png",
@@ -45505,11 +45574,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：アスクレピオス"
     },
     {
       "id": 2623,
-      "name": "英霊学装：アムール〔カレン〕",
+      "name": "Heroic Spirit Academy Outfit: Amor (Caren)",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93120000.png",
@@ -45522,11 +45592,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：アムール〔カレン〕"
     },
     {
       "id": 2624,
-      "name": "英霊学装：アルトリア・ペンドラゴン〔オルタ〕",
+      "name": "Heroic Spirit Academy Outfit: Artoria Pendragon (Alter)",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93124500.png",
@@ -45539,11 +45610,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：アルトリア・ペンドラゴン〔オルタ〕"
     },
     {
       "id": 2625,
-      "name": "英霊学装：アレキサンダー",
+      "name": "Heroic Spirit Academy Outfit: Alexander",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93120100.png",
@@ -45556,11 +45628,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：アレキサンダー"
     },
     {
       "id": 2626,
-      "name": "英霊学装：アンデルセン",
+      "name": "Heroic Spirit Academy Outfit: Hans Christian Andersen",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93124600.png",
@@ -45573,11 +45646,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：アンデルセン"
     },
     {
       "id": 2627,
-      "name": "英霊学装：イアソン",
+      "name": "Heroic Spirit Academy Outfit: Jason",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93120200.png",
@@ -45590,11 +45664,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：イアソン"
     },
     {
       "id": 2628,
-      "name": "英霊学装：イリヤスフィール",
+      "name": "Heroic Spirit Academy Outfit: Illyasviel von Einzbern",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93120300.png",
@@ -45607,11 +45682,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：イリヤスフィール"
     },
     {
       "id": 2629,
-      "name": "英霊学装：インドラ",
+      "name": "Heroic Spirit Academy Outfit: Indra",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93120400.png",
@@ -45624,11 +45700,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：インドラ"
     },
     {
       "id": 2630,
-      "name": "英霊学装：ヴァン・ゴッホ〔マイナー〕",
+      "name": "Heroic Spirit Academy Outfit: Van Gogh (Miner)",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93120500.png",
@@ -45641,11 +45718,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ヴァン・ゴッホ〔マイナー〕"
     },
     {
       "id": 2631,
-      "name": "英霊学装：エドワード・ティーチ",
+      "name": "Heroic Spirit Academy Outfit: Edward Teach",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93124700.png",
@@ -45658,11 +45736,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：エドワード・ティーチ"
     },
     {
       "id": 2632,
-      "name": "英霊学装：燕青",
+      "name": "Heroic Spirit Academy Outfit: Yan Qing",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93120600.png",
@@ -45675,11 +45754,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：燕青"
     },
     {
       "id": 2633,
-      "name": "英霊学装：刑部姫",
+      "name": "Heroic Spirit Academy Outfit: Osakabehime",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93120700.png",
@@ -45692,11 +45772,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：刑部姫"
     },
     {
       "id": 2634,
-      "name": "英霊学装：オジマンディアス",
+      "name": "Heroic Spirit Academy Outfit: Ozymandias",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93120800.png",
@@ -45709,11 +45790,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：オジマンディアス"
     },
     {
       "id": 2635,
-      "name": "英霊学装：カーマ",
+      "name": "Heroic Spirit Academy Outfit: Kama",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93120900.png",
@@ -45726,11 +45808,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：カーマ"
     },
     {
       "id": 2636,
-      "name": "英霊学装：葛飾北斎",
+      "name": "Heroic Spirit Academy Outfit: Katsushika Hokusai",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93121000.png",
@@ -45743,11 +45826,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：葛飾北斎"
     },
     {
       "id": 2637,
-      "name": "英霊学装：巌窟王　モンテ・クリスト",
+      "name": "Heroic Spirit Academy Outfit: The Count of Monte Cristo",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93121100.png",
@@ -45760,11 +45844,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：巌窟王　モンテ・クリスト"
     },
     {
       "id": 2638,
-      "name": "英霊学装：ギルガメッシュ",
+      "name": "Heroic Spirit Academy Outfit: Gilgamesh",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93121200.png",
@@ -45777,11 +45862,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ギルガメッシュ"
     },
     {
       "id": 2639,
-      "name": "英霊学装：クー・フーリン",
+      "name": "Heroic Spirit Academy Outfit: Cú Chulainn",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93124800.png",
@@ -45794,11 +45880,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：クー・フーリン"
     },
     {
       "id": 2640,
-      "name": "英霊学装：クー・フーリン〔オルタ〕",
+      "name": "Heroic Spirit Academy Outfit: Cú Chulainn (Alter)",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93121300.png",
@@ -45811,11 +45898,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：クー・フーリン〔オルタ〕"
     },
     {
       "id": 2641,
-      "name": "英霊学装：ジェームズ・モリアーティ",
+      "name": "Heroic Spirit Academy Outfit: James Moriarty",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93121400.png",
@@ -45828,11 +45916,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ジェームズ・モリアーティ"
     },
     {
       "id": 2642,
-      "name": "英霊学装：ジャック・ド・モレー",
+      "name": "Heroic Spirit Academy Outfit: Jacques de Molay",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93121500.png",
@@ -45845,11 +45934,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ジャック・ド・モレー"
     },
     {
       "id": 2643,
-      "name": "英霊学装：シャルロット・コルデー",
+      "name": "Heroic Spirit Academy Outfit: Charlotte Corday",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93121600.png",
@@ -45862,11 +45952,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：シャルロット・コルデー"
     },
     {
       "id": 2644,
-      "name": "英霊学装：酒呑童子",
+      "name": "Heroic Spirit Academy Outfit: Shuten Dōji",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93124900.png",
@@ -45879,11 +45970,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：酒呑童子"
     },
     {
       "id": 2645,
-      "name": "英霊学装：ジュネス・クレーン",
+      "name": "Heroic Spirit Academy Outfit: Jeunesse Crane",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93125000.png",
@@ -45896,11 +45988,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ジュネス・クレーン"
     },
     {
       "id": 2646,
-      "name": "英霊学装：女王メイヴ",
+      "name": "Heroic Spirit Academy Outfit: Queen Medb",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93121700.png",
@@ -45913,11 +46006,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：女王メイヴ"
     },
     {
       "id": 2647,
-      "name": "英霊学装：諸葛孔明〔エルメロイⅡ世〕",
+      "name": "Heroic Spirit Academy Outfit: Zhuge Liang (Lord El-Melloi II)",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93121800.png",
@@ -45930,11 +46024,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：諸葛孔明〔エルメロイⅡ世〕"
     },
     {
       "id": 2648,
-      "name": "英霊学装：徐福",
+      "name": "Heroic Spirit Academy Outfit: Xu Fu",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93121900.png",
@@ -45947,11 +46042,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：徐福"
     },
     {
       "id": 2649,
-      "name": "英霊学装：清少納言",
+      "name": "Heroic Spirit Academy Outfit: Sei Shōnagon",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93122000.png",
@@ -45964,11 +46060,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：清少納言"
     },
     {
       "id": 2650,
-      "name": "英霊学装：高杉晋作",
+      "name": "Heroic Spirit Academy Outfit: Takasugi Shinsaku",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93125100.png",
@@ -45981,11 +46078,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：高杉晋作"
     },
     {
       "id": 2651,
-      "name": "英霊学装：ダンテ・アリギエーリ",
+      "name": "Heroic Spirit Academy Outfit: Dante Alighieri",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93125200.png",
@@ -45998,11 +46096,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ダンテ・アリギエーリ"
     },
     {
       "id": 2652,
-      "name": "英霊学装：ツタンカーメン",
+      "name": "Heroic Spirit Academy Outfit: Tutankhamun",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93122100.png",
@@ -46015,11 +46114,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ツタンカーメン"
     },
     {
       "id": 2653,
-      "name": "英霊学装：テノチティトラン",
+      "name": "Heroic Spirit Academy Outfit: Tenochtitlan",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93122200.png",
@@ -46032,11 +46132,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：テノチティトラン"
     },
     {
       "id": 2654,
-      "name": "英霊学装：デメテル",
+      "name": "Heroic Spirit Academy Outfit: Demeter",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93122300.png",
@@ -46049,11 +46150,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：デメテル"
     },
     {
       "id": 2655,
-      "name": "英霊学装：テュフォン・エフェメロス＆イプシロン",
+      "name": "Heroic Spirit Academy Outfit: Typhon Ephemeros & Epsilon",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93122400.png",
@@ -46066,11 +46168,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：テュフォン・エフェメロス＆イプシロン"
     },
     {
       "id": 2656,
-      "name": "英霊学装：藤堂平助",
+      "name": "Heroic Spirit Academy Outfit: Tōdō Heisuke",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93122500.png",
@@ -46083,11 +46186,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：藤堂平助"
     },
     {
       "id": 2657,
-      "name": "英霊学装：ドゥルガー",
+      "name": "Heroic Spirit Academy Outfit: Durga",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93125300.png",
@@ -46100,11 +46204,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ドゥルガー"
     },
     {
       "id": 2658,
-      "name": "英霊学装：ネモ",
+      "name": "Heroic Spirit Academy Outfit: Nemo",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93122600.png",
@@ -46117,11 +46222,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ネモ"
     },
     {
       "id": 2659,
-      "name": "英霊学装：ネモ／ノア",
+      "name": "Heroic Spirit Academy Outfit: Nemo/Noah",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93125400.png",
@@ -46134,11 +46240,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ネモ／ノア"
     },
     {
       "id": 2660,
-      "name": "英霊学装：ネロ・クラウディウス",
+      "name": "Heroic Spirit Academy Outfit: Nero Claudius",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93122700.png",
@@ -46151,11 +46258,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ネロ・クラウディウス"
     },
     {
       "id": 2661,
-      "name": "英霊学装：バーヴァン・シー",
+      "name": "Heroic Spirit Academy Outfit: Baobhan Sith",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93122800.png",
@@ -46168,11 +46276,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：バーヴァン・シー"
     },
     {
       "id": 2662,
-      "name": "英霊学装：パーシヴァル",
+      "name": "Heroic Spirit Academy Outfit: Percival",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93122900.png",
@@ -46185,11 +46294,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：パーシヴァル"
     },
     {
       "id": 2663,
-      "name": "英霊学装：花咲翁",
+      "name": "Heroic Spirit Academy Outfit: Hanasaka no Okina",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93123000.png",
@@ -46202,11 +46312,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：花咲翁"
     },
     {
       "id": 2664,
-      "name": "英霊学装：原田左之助",
+      "name": "Heroic Spirit Academy Outfit: Harada Sanosuke",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93123100.png",
@@ -46219,11 +46330,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：原田左之助"
     },
     {
       "id": 2665,
-      "name": "英霊学装：パリス",
+      "name": "Heroic Spirit Academy Outfit: Paris",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93123200.png",
@@ -46236,11 +46348,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：パリス"
     },
     {
       "id": 2666,
-      "name": "英霊学装：フランケンシュタイン",
+      "name": "Heroic Spirit Academy Outfit: Frankenstein",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93123300.png",
@@ -46253,11 +46366,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：フランケンシュタイン"
     },
     {
       "id": 2667,
-      "name": "英霊学装：ブリトマート",
+      "name": "Heroic Spirit Academy Outfit: Britomart",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93123400.png",
@@ -46270,11 +46384,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ブリトマート"
     },
     {
       "id": 2668,
-      "name": "英霊学装：フローラ",
+      "name": "Heroic Spirit Academy Outfit: Flora",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93123500.png",
@@ -46287,11 +46402,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：フローラ"
     },
     {
       "id": 2669,
-      "name": "英霊学装：マシュ・キリエライト",
+      "name": "Heroic Spirit Academy Outfit: Mashu Kyrielight",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93125500.png",
@@ -46304,11 +46420,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：マシュ・キリエライト"
     },
     {
       "id": 2670,
-      "name": "英霊学装：マルタ",
+      "name": "Heroic Spirit Academy Outfit: Martha",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93123600.png",
@@ -46321,11 +46438,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：マルタ"
     },
     {
       "id": 2671,
-      "name": "英霊学装：宮本伊織",
+      "name": "Heroic Spirit Academy Outfit: Miyamoto Iori",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93123700.png",
@@ -46338,11 +46456,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：宮本伊織"
     },
     {
       "id": 2672,
-      "name": "英霊学装：宮本武蔵",
+      "name": "Heroic Spirit Academy Outfit: Miyamoto Musashi",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93123800.png",
@@ -46355,11 +46474,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：宮本武蔵"
     },
     {
       "id": 2673,
-      "name": "英霊学装：メタトロン・ジャンヌ",
+      "name": "Heroic Spirit Academy Outfit: Metatron Jeanne",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93123900.png",
@@ -46372,11 +46492,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：メタトロン・ジャンヌ"
     },
     {
       "id": 2674,
-      "name": "英霊学装：メリュジーヌ",
+      "name": "Heroic Spirit Academy Outfit: Mélusine",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93125600.png",
@@ -46389,11 +46510,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：メリュジーヌ"
     },
     {
       "id": 2675,
-      "name": "英霊学装：モルガン",
+      "name": "Heroic Spirit Academy Outfit: Morgan",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93124000.png",
@@ -46406,11 +46528,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：モルガン"
     },
     {
       "id": 2676,
-      "name": "英霊学装：蘭陵王",
+      "name": "Heroic Spirit Academy Outfit: Lanling Wang",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93124100.png",
@@ -46423,11 +46546,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：蘭陵王"
     },
     {
       "id": 2677,
-      "name": "英霊学装：レオナルド・ダ・ヴィンチ",
+      "name": "Heroic Spirit Academy Outfit: Leonardo Da Vinci",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93124200.png",
@@ -46440,11 +46564,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：レオナルド・ダ・ヴィンチ"
     },
     {
       "id": 2678,
-      "name": "英霊学装：レディ・アヴァロン",
+      "name": "Heroic Spirit Academy Outfit: Lady Avalon",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93124300.png",
@@ -46457,11 +46582,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：レディ・アヴァロン"
     },
     {
       "id": 2679,
-      "name": "英霊学装：ロウヒ",
+      "name": "Heroic Spirit Academy Outfit: Louhi",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93124400.png",
@@ -46474,11 +46600,12 @@
       "releasedJP": "2026-08-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "英霊学装：ロウヒ"
     },
     {
       "id": 2680,
-      "name": "アフター・パーティー",
+      "name": "After Party",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94093700.png",
@@ -46491,11 +46618,12 @@
       "releasedJP": "2026-08-02",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "アフター・パーティー"
     },
     {
       "id": 2681,
-      "name": "フレームド・モーメント",
+      "name": "Framed Moment",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94093800.png",
@@ -46510,11 +46638,12 @@
       "releasedJP": "2026-08-02",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "フレームド・モーメント"
     },
     {
       "id": 2682,
-      "name": "アズ・ユージュアル",
+      "name": "As Usual",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94093900.png",
@@ -46528,11 +46657,12 @@
       "releasedJP": "2026-08-02",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "アズ・ユージュアル"
     },
     {
       "id": 2683,
-      "name": "人理の徒",
+      "name": "Disciples of Human Order",
       "rarity": 5,
       "ceType": "normal",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94094000.png",
@@ -46546,11 +46676,12 @@
       "releasedJP": "2026-08-02",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "人理の徒"
     },
     {
       "id": 2684,
-      "name": "鷹の巣の落日",
+      "name": "Setting Sun at the Eagle's Nest",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93118800.png",
@@ -46563,11 +46694,12 @@
       "releasedJP": "2026-08-02",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "鷹の巣の落日"
     },
     {
       "id": 2685,
-      "name": "「FGO 藤丸立香はわからない」Season4",
+      "name": "\"FGO Fujimaru Ritsuka Doesn't Get It\" Season4",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93118900.png",
@@ -46580,11 +46712,12 @@
       "releasedJP": "2026-08-07",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "「FGO 藤丸立香はわからない」Season4"
     },
     {
       "id": 2686,
-      "name": "豊穣の海",
+      "name": "Sea of Abundance",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94094100.png",
@@ -46602,11 +46735,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "豊穣の海"
     },
     {
       "id": 2687,
-      "name": "サマー・アーマー",
+      "name": "Summer Armour",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94094200.png",
@@ -46621,11 +46755,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "サマー・アーマー"
     },
     {
       "id": 2688,
-      "name": "幽世の使者",
+      "name": "Emissary of the Afterlife",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94094300.png",
@@ -46639,11 +46774,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "幽世の使者"
     },
     {
       "id": 2689,
-      "name": "マブイ・ロード",
+      "name": "Spirit Lord",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94094400.png",
@@ -46658,11 +46794,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "マブイ・ロード"
     },
     {
       "id": 2690,
-      "name": "シープ・イズ・ザ・ゴート",
+      "name": "Sheep is the GOAT",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94094500.png",
@@ -46677,11 +46814,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "シープ・イズ・ザ・ゴート"
     },
     {
       "id": 2691,
-      "name": "わくわくざぶーん～沖縄支店～",
+      "name": "Exciting Splash ~Okinawa Branch Store~",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94094600.png",
@@ -46697,11 +46835,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "わくわくざぶーん～沖縄支店～"
     },
     {
       "id": 2692,
-      "name": "ル・グテ",
+      "name": "Le Goûter",
       "rarity": 5,
       "ceType": "svtEquipEventReward",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94094700.png",
@@ -46717,11 +46856,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ル・グテ"
     },
     {
       "id": 2693,
-      "name": "渓谷の神秘",
+      "name": "Sacred Mysteries of the Valley",
       "rarity": 5,
       "ceType": "svtEquipEventReward",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94094800.png",
@@ -46737,11 +46877,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "渓谷の神秘"
     },
     {
       "id": 2694,
-      "name": "くらくら堪能セット",
+      "name": "Kurakura Full Experience Set",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93119600.png",
@@ -46754,11 +46895,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "くらくら堪能セット"
     },
     {
       "id": 2695,
-      "name": "レディ・ロングアームの探偵事務所",
+      "name": "Lady Longarm's Detective Agency",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93119300.png",
@@ -46772,11 +46914,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "レディ・ロングアームの探偵事務所"
     },
     {
       "id": 2696,
-      "name": "ドラゴンロッド　サマーヴァイパーＥＸ",
+      "name": "Dragon Rod: Summer Viper EX",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93119100.png",
@@ -46790,11 +46933,12 @@
       "releasedJP": "2026-08-12",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ドラゴンロッド　サマーヴァイパーＥＸ"
     },
     {
       "id": 2697,
-      "name": "リリン＆リリスｓグッズセット",
+      "name": "Lilin & Liliths Goods Set",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93119000.png",
@@ -46808,11 +46952,12 @@
       "releasedJP": "2026-08-14",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "リリン＆リリスｓグッズセット"
     },
     {
       "id": 2698,
-      "name": "ミス・トールフットの美術館",
+      "name": "Miss Tallfoot's Art Museum",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93119400.png",
@@ -46826,11 +46971,12 @@
       "releasedJP": "2026-08-14",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ミス・トールフットの美術館"
     },
     {
       "id": 2699,
-      "name": "地獄コンパクト",
+      "name": "Hell's Compact",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93119500.png",
@@ -46843,11 +46989,12 @@
       "releasedJP": "2026-08-14",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "地獄コンパクト"
     },
     {
       "id": 2700,
-      "name": "南海の花の衣装",
+      "name": "Southern Sea's Floral Garment",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93119200.png",
@@ -46860,11 +47007,12 @@
       "releasedJP": "2026-08-15",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "南海の花の衣装"
     },
     {
       "id": 2701,
-      "name": "ガン・ディーラー",
+      "name": "Gun Dealer",
       "rarity": 5,
       "ceType": "svtEquipManaExchange",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94094900.png",
@@ -46877,11 +47025,12 @@
       "releasedJP": "2026-09-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ガン・ディーラー"
     },
     {
       "id": 2702,
-      "name": "ヴァリアント・ウルフ",
+      "name": "Variant Wolf",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94095000.png",
@@ -46896,11 +47045,12 @@
       "releasedJP": "2026-09-16",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ヴァリアント・ウルフ"
     },
     {
       "id": 2703,
-      "name": "フォーチュン・テラー",
+      "name": "Fortune Teller",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94095100.png",
@@ -46915,11 +47065,12 @@
       "releasedJP": "2026-09-16",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "フォーチュン・テラー"
     },
     {
       "id": 2704,
-      "name": "トーメンテッド・ガーディアン",
+      "name": "Tormented Guardian",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94095200.png",
@@ -46933,11 +47084,12 @@
       "releasedJP": "2026-09-16",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "トーメンテッド・ガーディアン"
     },
     {
       "id": 2705,
-      "name": "ピース・オブ・メモリー",
+      "name": "Piece of Memory",
       "rarity": 5,
       "ceType": "svtEquipEventReward",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94095300.png",
@@ -46955,11 +47107,12 @@
       "releasedJP": "2026-09-16",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ピース・オブ・メモリー"
     },
     {
       "id": 2706,
-      "name": "ミッシングウィング",
+      "name": "Missing Wing",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93125700.png",
@@ -46974,11 +47127,12 @@
       "releasedJP": "2026-09-16",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ミッシングウィング"
     },
     {
       "id": 2707,
-      "name": "桃狐半月国傾剣",
+      "name": "Peach Fox Half-Moon Nation-Toppling Sword",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93126200.png",
@@ -46992,7 +47146,8 @@
       "releasedJP": "2026-10-23",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "桃狐半月国傾剣"
     },
     {
       "id": 2708,
@@ -47030,7 +47185,7 @@
     },
     {
       "id": 2710,
-      "name": "泡沫の遭逢",
+      "name": "Fleeting Encounter",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94096600.png",
@@ -47045,11 +47200,12 @@
       "releasedJP": "2026-11-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "泡沫の遭逢"
     },
     {
       "id": 2711,
-      "name": "帰路への旗印",
+      "name": "A Banner for the Road Home",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94096700.png",
@@ -47066,11 +47222,12 @@
       "releasedJP": "2026-11-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "帰路への旗印"
     },
     {
       "id": 2712,
-      "name": "秘湯の来訪者",
+      "name": "Visitor to the Secret Hot Spring",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94096800.png",
@@ -47086,11 +47243,12 @@
       "releasedJP": "2026-11-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "秘湯の来訪者"
     },
     {
       "id": 2713,
-      "name": "いざ、尋常に川中島！？",
+      "name": "To Kawanakajima, for an Honorable Showdown!?",
       "rarity": 5,
       "ceType": "svtEquipEventReward",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94096900.png",
@@ -47107,11 +47265,12 @@
       "releasedJP": "2026-11-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "いざ、尋常に川中島！？"
     },
     {
       "id": 2714,
-      "name": "概念礼装EXPカード：ヤマタイガールズ！",
+      "name": "Craft Essence EXP Card: Yamatai Girls!",
       "rarity": 4,
       "ceType": "svtEquipExp",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98099000.png",
@@ -47122,11 +47281,12 @@
       "releasedJP": "2026-11-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "概念礼装EXPカード：ヤマタイガールズ！"
     },
     {
       "id": 2715,
-      "name": "概念礼装EXPカード：爆・DAN・ジョー！",
+      "name": "Craft Essence EXP Card: Baku-DAN-Jō!",
       "rarity": 3,
       "ceType": "svtEquipExp",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98099100.png",
@@ -47137,11 +47297,12 @@
       "releasedJP": "2026-11-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "概念礼装EXPカード：爆・DAN・ジョー！"
     },
     {
       "id": 2716,
-      "name": "放課後邪馬台国",
+      "name": "After-School Yamatai-koku",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93126400.png",
@@ -47156,11 +47317,12 @@
       "releasedJP": "2026-11-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "放課後邪馬台国"
     },
     {
       "id": 2717,
-      "name": "ツイン・ヤタガラス",
+      "name": "Twin Yatagarasu",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93126700.png",
@@ -47174,11 +47336,12 @@
       "releasedJP": "2026-11-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "ツイン・ヤタガラス"
     },
     {
       "id": 2718,
-      "name": "平蜘蛛くん",
+      "name": "Hiragumo-kun",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93126600.png",
@@ -47191,11 +47354,12 @@
       "releasedJP": "2026-11-11",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "平蜘蛛くん"
     },
     {
       "id": 2719,
-      "name": "利休＆駒姫ストラップ",
+      "name": "Rikyū & Komahime Strap",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93126500.png",
@@ -47209,11 +47373,12 @@
       "releasedJP": "2026-11-16",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "利休＆駒姫ストラップ"
     },
     {
       "id": 2720,
-      "name": "魔法使いの夜",
+      "name": "Witch on the Holy Night",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93126800.png",
@@ -47226,11 +47391,12 @@
       "releasedJP": "2026-11-20",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "魔法使いの夜"
     },
     {
       "id": 2721,
-      "name": "坂の上の魔女",
+      "name": "Witches on the Hill",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93126900.png",
@@ -47243,11 +47409,12 @@
       "releasedJP": "2026-11-27",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "坂の上の魔女"
     },
     {
       "id": 2722,
-      "name": "容赦なく完全に",
+      "name": "Utterly Ruthless",
       "rarity": 5,
       "ceType": "svtEquipManaExchange",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94097900.png",
@@ -47260,11 +47427,12 @@
       "releasedJP": "2026-12-01",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "容赦なく完全に"
     },
     {
       "id": 2723,
-      "name": "無間冤罪地獄からの脱出",
+      "name": "Escape from the Hell of False Accusations",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93127100.png",
@@ -47277,11 +47445,12 @@
       "releasedJP": "2026-12-07",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "無間冤罪地獄からの脱出"
     },
     {
       "id": 2724,
-      "name": "カルデア学園ウィンターキャンプ",
+      "name": "Chaldea Academy Winter Camp",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93127000.png",
@@ -47294,7 +47463,8 @@
       "releasedJP": "2026-12-10",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "カルデア学園ウィンターキャンプ"
     },
     {
       "id": 402020,

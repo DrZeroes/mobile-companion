@@ -22504,7 +22504,7 @@
     },
     {
       "id": 482,
-      "name": "ダイダロス",
+      "name": "Daedalus",
       "aliases": [],
       "className": "berserker",
       "classGroup": "berserker",
@@ -22545,11 +22545,12 @@
         "standardClassServant",
         "weakToEnumaElish"
       ],
-      "releasedJPApprox": false
+      "releasedJPApprox": false,
+      "nameJP": "ダイダロス"
     },
     {
       "id": 483,
-      "name": "タマモアリア",
+      "name": "Tamamo Aria",
       "aliases": [],
       "className": "rider",
       "classGroup": "rider",
@@ -22591,11 +22592,12 @@
         "standardClassServant",
         "weakToEnumaElish"
       ],
-      "releasedJPApprox": false
+      "releasedJPApprox": false,
+      "nameJP": "タマモアリア"
     },
     {
       "id": 484,
-      "name": "卑弥呼＆壱与",
+      "name": "Himiko & Iyo",
       "aliases": [],
       "className": "pretender",
       "classGroup": "pretender",
@@ -22636,7 +22638,8 @@
         "summerModeServant",
         "weakToEnumaElish"
       ],
-      "releasedJPApprox": false
+      "releasedJPApprox": false,
+      "nameJP": "卑弥呼＆壱与"
     },
     {
       "id": 485,
@@ -22683,9 +22686,9 @@
     },
     {
       "id": 486,
-      "name": "松永久秀",
+      "name": "Matsunaga Hisahide",
       "aliases": [
-        "松永弾正"
+        "Matsunaga Danjō"
       ],
       "className": "berserker",
       "classGroup": "berserker",
@@ -22731,13 +22734,14 @@
         "summerModeServant",
         "weakToEnumaElish"
       ],
-      "releasedJPApprox": true
+      "releasedJPApprox": true,
+      "nameJP": "松永久秀"
     },
     {
       "id": 487,
-      "name": "ダイナマイト利休",
+      "name": "Dynamite Rikyū",
       "aliases": [
-        "キューティ駒"
+        "Cutie Koma"
       ],
       "className": "foreigner",
       "classGroup": "foreigner",
@@ -22781,7 +22785,8 @@
         "summerModeServant",
         "weakToEnumaElish"
       ],
-      "releasedJPApprox": false
+      "releasedJPApprox": false,
+      "nameJP": "ダイナマイト利休"
     }
   ]
 }
