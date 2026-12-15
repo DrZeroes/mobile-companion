@@ -35,11 +35,16 @@ const FUNC_TAGS = {
 const CARD_TAGS = { cardQuick: 'quick', cardArts: 'arts', cardBuster: 'buster' };
 const order = (tags) => CE_EFFECTS.filter((e) => tags.has(e));
 
+// Compétence active seulement pendant un événement (mention à la fin du texte, JP ou NA) : rangée dans « event »
+// uniquement, pour que les filtres (lien, NP de départ…) ne montrent que des effets toujours valables.
+const EVENT_ONLY = /イベント期間限定|\[Event Only\]/i;
+
 // Types d'effet d'une CE (toutes ses compétences, MLB comprise).
 export function effectTags(skills) {
   const tags = new Set();
   let any = false;
   for (const s of skills || []) {
+    if (EVENT_ONLY.test(s.detail || '')) { tags.add('event'); continue; }
     for (const f of s.functions || []) {
       if (f.funcType === 'none') continue;
       any = true;

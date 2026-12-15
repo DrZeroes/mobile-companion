@@ -69,3 +69,11 @@ test('dates de sortie : repères événements / boutiques, import initial ignor�
   assert.deepEqual(lvByLb({ ascensionAdd: { lvMax: { ascension: { 0: 20, 1: 40, 2: 60, 3: 80, 4: 100 } } } }), [20, 40, 60, 80, 100]);
   assert.equal(lvByLb({}), null);
 });
+test('effectTags : une compétence limitée à un événement ne compte que comme « event »', async () => {
+  const { effectTags: tags } = await import('./ce-details.mjs');
+  const evade = { detail: 'x', functions: [{ funcType: 'addState', buffs: [{ type: 'avoidance' }] }] };
+  const bond = (detail) => ({ detail, functions: [{ funcType: 'servantFriendshipUp', buffs: [] }] });
+  assert.deepEqual(tags([evade, bond('絆を10%増やす【『ツングースカ・サンクチュアリ』イベント期間限定】')]), ['evade', 'event']);
+  assert.deepEqual(tags([bond('Increase Bond by 10% [Event Only]')]), ['event']);
+  assert.deepEqual(tags([bond('Increase Bond by 2%')]), ['bond']);
+});

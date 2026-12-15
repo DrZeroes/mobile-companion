@@ -472,7 +472,7 @@
       "lvMax": 80,
       "effects": [
         "npStart",
-        "damage"
+        "event"
       ],
       "obtain": "permanent",
       "releasedJP": "2015-10-21",
@@ -541,7 +541,7 @@
       "lvMax": 100,
       "effects": [
         "quick",
-        "damage"
+        "event"
       ],
       "obtain": "permanent",
       "releasedJP": "2015-10-21",
@@ -5397,7 +5397,7 @@
       "effects": [
         "npDamage",
         "buster",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2016-09-08",
@@ -5416,7 +5416,7 @@
       "effects": [
         "npDamage",
         "arts",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2016-09-08",
@@ -11272,8 +11272,8 @@
       "lvMax": 100,
       "effects": [
         "npDamage",
-        "damage",
-        "guts"
+        "guts",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2017-09-06",
@@ -12177,9 +12177,9 @@
       "lvMax": 100,
       "effects": [
         "npStart",
-        "damage",
         "critDamage",
-        "starGen"
+        "starGen",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2018-01-24",
@@ -13588,9 +13588,9 @@
       "lvMax": 100,
       "effects": [
         "npGain",
-        "damage",
         "critDamage",
-        "starRegen"
+        "starRegen",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2018-04-29",
@@ -15374,9 +15374,9 @@
       "naAvailable": true,
       "lvMax": 100,
       "effects": [
-        "damage",
         "critDamage",
-        "guts"
+        "guts",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2018-09-19",
@@ -16020,7 +16020,6 @@
         "quick",
         "arts",
         "buster",
-        "damage",
         "event"
       ],
       "obtain": "eventReward",
@@ -16160,7 +16159,7 @@
       "effects": [
         "npDamage",
         "quick",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2019-01-23",
@@ -17142,7 +17141,7 @@
       "effects": [
         "quick",
         "arts",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2019-03-27",
@@ -17633,8 +17632,8 @@
       "effects": [
         "quick",
         "arts",
-        "damage",
-        "critDamage"
+        "critDamage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2019-07-04",
@@ -18802,7 +18801,7 @@
         "npDamage",
         "quick",
         "buster",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2019-08-14",
@@ -19037,9 +19036,9 @@
       "naAvailable": true,
       "lvMax": 100,
       "effects": [
-        "damage",
         "defense",
-        "guts"
+        "guts",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2019-09-18",
@@ -19152,7 +19151,6 @@
       "effects": [
         "npGain",
         "npDamage",
-        "damage",
         "starRegen",
         "event"
       ],
@@ -19173,7 +19171,6 @@
       "effects": [
         "quick",
         "buster",
-        "damage",
         "critDamage",
         "event"
       ],
@@ -19723,7 +19720,7 @@
         "npGain",
         "npRegen",
         "starRegen",
-        "bond"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2020-01-22",
@@ -20900,8 +20897,8 @@
       "effects": [
         "npGain",
         "quick",
-        "damage",
-        "starRegen"
+        "starRegen",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2020-05-25",
@@ -22021,8 +22018,8 @@
       "lvMax": 100,
       "effects": [
         "npGain",
-        "damage",
-        "critDamage"
+        "critDamage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2020-08-17",
@@ -22380,8 +22377,8 @@
       "lvMax": 100,
       "effects": [
         "npStart",
-        "damage",
-        "critDamage"
+        "critDamage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2020-10-09",
@@ -22541,9 +22538,9 @@
       "naAvailable": true,
       "lvMax": 100,
       "effects": [
-        "damage",
         "critDamage",
-        "starRegen"
+        "starRegen",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2020-11-11",
@@ -23960,7 +23957,8 @@
       "effects": [
         "arts",
         "buster",
-        "damage"
+        "damage",
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2021-03-24",
@@ -23980,7 +23978,7 @@
         "npRegen",
         "npDamage",
         "buster",
-        "damage"
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2021-03-24",
@@ -23999,7 +23997,7 @@
       "effects": [
         "npStart",
         "buster",
-        "damage"
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2021-03-24",
@@ -24018,7 +24016,7 @@
       "effects": [
         "buster",
         "critDamage",
-        "bond"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2021-03-24",
@@ -25368,7 +25366,7 @@
         "npStart",
         "npDamage",
         "arts",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2021-09-08",
@@ -25643,7 +25641,6 @@
       "effects": [
         "npGain",
         "buster",
-        "damage",
         "starRegen",
         "event"
       ],
@@ -25664,7 +25661,6 @@
       "effects": [
         "npStart",
         "npDamage",
-        "damage",
         "debuffRes",
         "event"
       ],
@@ -25683,7 +25679,6 @@
       "naAvailable": true,
       "lvMax": 100,
       "effects": [
-        "damage",
         "critDamage",
         "guts",
         "event"
@@ -25814,7 +25809,8 @@
       "lvMax": 100,
       "effects": [
         "npStart",
-        "damage"
+        "damage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2021-11-17",
@@ -26102,9 +26098,8 @@
         "npStart",
         "quick",
         "buster",
-        "damage",
         "critDamage",
-        "bond"
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2021-12-22",
@@ -26124,8 +26119,7 @@
         "npGain",
         "overcharge",
         "arts",
-        "damage",
-        "bond"
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2021-12-22",
@@ -26143,10 +26137,9 @@
       "lvMax": 60,
       "effects": [
         "npGain",
-        "damage",
         "critDamage",
         "evade",
-        "bond"
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2021-12-22",
@@ -27242,8 +27235,8 @@
       "effects": [
         "npGain",
         "npDamage",
-        "damage",
-        "guts"
+        "guts",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2022-03-16",
@@ -27358,7 +27351,6 @@
         "npDamage",
         "quick",
         "arts",
-        "damage",
         "event"
       ],
       "obtain": "eventReward",
@@ -28983,7 +28975,7 @@
         "npDamage",
         "arts",
         "buster",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2022-08-10",
@@ -29744,8 +29736,8 @@
       "lvMax": 100,
       "effects": [
         "arts",
-        "damage",
-        "guts"
+        "guts",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2022-11-09",
@@ -31363,7 +31355,7 @@
         "npGain",
         "arts",
         "buster",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2023-04-26",
@@ -31491,9 +31483,9 @@
       "naAvailable": true,
       "lvMax": 100,
       "effects": [
-        "damage",
         "guts",
-        "heal"
+        "heal",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2023-05-24",
@@ -31743,8 +31735,8 @@
       "effects": [
         "npGain",
         "arts",
-        "damage",
-        "pierce"
+        "pierce",
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2023-07-05",
@@ -31763,8 +31755,8 @@
       "effects": [
         "quick",
         "arts",
-        "damage",
-        "starRegen"
+        "starRegen",
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2023-07-05",
@@ -31783,7 +31775,7 @@
       "effects": [
         "npStart",
         "arts",
-        "damage"
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2023-07-05",
@@ -31803,7 +31795,7 @@
         "npStart",
         "critDamage",
         "debuffRes",
-        "bond"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2023-07-05",
@@ -32847,13 +32839,10 @@
       "lvMax": 100,
       "effects": [
         "npStart",
-        "npDamage",
-        "quick",
         "arts",
         "buster",
-        "critDamage",
-        "starGen",
-        "defense"
+        "defense",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2023-08-11",
@@ -33267,7 +33256,8 @@
       "lvMax": 100,
       "effects": [
         "npStart",
-        "damage"
+        "damage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2023-09-20",
@@ -33382,8 +33372,8 @@
         "npDamage",
         "arts",
         "buster",
-        "damage",
-        "critDamage"
+        "critDamage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2023-10-25",
@@ -34054,8 +34044,8 @@
       "effects": [
         "npStart",
         "npDamage",
-        "damage",
-        "heal"
+        "heal",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2024-01-17",
@@ -35338,7 +35328,8 @@
         "npStart",
         "quick",
         "buster",
-        "damage"
+        "damage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2024-04-26",
@@ -36555,7 +36546,7 @@
         "npDamage",
         "arts",
         "buster",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2024-08-14",
@@ -36929,7 +36920,8 @@
         "npStart",
         "quick",
         "arts",
-        "damage"
+        "damage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2024-10-16",
@@ -37026,7 +37018,6 @@
       "effects": [
         "npStart",
         "npGain",
-        "damage",
         "critDamage",
         "event"
       ],
@@ -37294,7 +37285,7 @@
         "npGain",
         "npDamage",
         "arts",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2024-12-25",
@@ -37597,7 +37588,8 @@
       "lvMax": 100,
       "effects": [
         "npStart",
-        "damage"
+        "damage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2025-01-15",
@@ -41760,8 +41752,8 @@
         "npStart",
         "npDamage",
         "buster",
-        "damage",
-        "critDamage"
+        "critDamage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2025-08-13",
@@ -42218,7 +42210,7 @@
         "npStart",
         "npGain",
         "damage",
-        "bond"
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2025-09-05",
@@ -42238,8 +42230,7 @@
         "npStart",
         "npGain",
         "npDamage",
-        "damage",
-        "bond"
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2025-09-05",
@@ -42259,8 +42250,7 @@
         "npStart",
         "arts",
         "buster",
-        "damage",
-        "bond"
+        "event"
       ],
       "obtain": "limited",
       "releasedJP": "2025-09-05",
@@ -42646,7 +42636,8 @@
       "lvMax": 100,
       "effects": [
         "npStart",
-        "damage"
+        "damage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2025-09-24",
@@ -45117,8 +45108,8 @@
       "effects": [
         "npStart",
         "npGain",
-        "damage",
-        "defense"
+        "defense",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2026-04-25",
@@ -45359,7 +45350,7 @@
         "npStart",
         "npGain",
         "npDamage",
-        "damage"
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2026-07-01",
@@ -46692,7 +46683,8 @@
       "effects": [
         "npStart",
         "npDamage",
-        "damage"
+        "damage",
+        "event"
       ],
       "obtain": "eventReward",
       "releasedJP": "2026-08-12",
