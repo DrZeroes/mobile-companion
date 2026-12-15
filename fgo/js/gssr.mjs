@@ -1,10 +1,8 @@
-// fgo/js/gssr.mjs - GSSR (福袋) : lots estimés pour le NA et classement selon la collection et la wishlist par paliers.
+// fgo/js/gssr.mjs - GSSR (福袋) : lots estimés pour le NA et classement selon la tier list d'envie (duels).
 import { addDays } from './banners.mjs';
-import { rankedIds, rateDuels, duelPoints, rankOf } from './duel.mjs';
+import { rateDuels, duelPoints, rankOf } from './duel.mjs';
 
 // Points d'un servant tiré. « normal » = dans la wishlist mais pas encore classé.
-export const TIER_POINTS = { high: 10, a: 6, b: 3, c: 1, normal: 3 };
-export const NEW_POINTS = 0.5; // nouveau, hors wishlist ; un doublon hors wishlist vaut 0
 
 // Le Nouvel An a une date fixe : même jour, deux ans plus tard. Les autres suivent le décalage mesuré.
 const plusTwoYears = (iso) => `${Number(iso.slice(0, 4)) + 2}${iso.slice(4)}`;
@@ -23,29 +21,26 @@ export function upcomingGssr(list, lagDays, todayIso) {
 }
 
 // Chaque 5★ d'un lot a la même chance : les parts sont des moyennes simples.
-// score = points moyens du 5★ garanti ; sort : 'score' (wishlist), 'duel' (classement des duels) ou 'fresh' (nouveaux d'abord).
-// À égalité, le lot qui contient le servant le mieux classé (duels) passe devant.
-export function rankPools(pools, col, sort = 'score') {
-  const place = new Map(rankedIds(col.wanted).map((id, i) => [id, i]));
-  const rates = sort === 'duel' ? rateDuels(col.duels) : null;
+// Lots notés avec la tier list d'envie (duels) ; la wishlist n'est pas lue. score = note moyenne du 5★ garanti ;
+// sort : 'duel' (meilleure note) ou 'fresh' (le plus de servants pas encore possédés).
+export function rankPools(pools, col, sort = 'duel') {
+  const rates = rateDuels(col.duels);
   const rows = (pools || []).filter((p) => p.servants.length).map((p, index) => {
     const servants = p.servants.map((id) => {
-      const own = col.servants[String(id)];
-      const tier = col.wanted[String(id)]?.priority ?? null;
-      const points = rates ? duelPoints(rates.get(String(id))) : tier ? (TIER_POINTS[tier] ?? TIER_POINTS.normal) : own ? 0 : NEW_POINTS;
-      const rank = rates?.get(String(id))?.games ? rankOf(points) : null;
-      return { id, owned: !!own, tier, points, rank, place: place.get(String(id)) ?? 9999 };
-    }).sort((a, b) => b.points - a.points || a.place - b.place);
+      const r = rates.get(String(id));
+      const points = duelPoints(r);
+      return { id, owned: !!col.servants[String(id)], points, rank: r?.games ? rankOf(points) : null };
+    }).sort((a, b) => b.points - a.points);
     const n = servants.length;
     const part = (f) => servants.filter(f).length / n;
     return {
-      title: p.title, index, servants, best: Math.min(...servants.map((x) => x.place)),
+      title: p.title, index, servants,
       score: servants.reduce((s, x) => s + x.points, 0) / n,
-      wish: part((x) => x.tier), top: part((x) => x.rank === 'S' || x.rank === 'A'), fresh: part((x) => !x.owned), dupe: part((x) => x.owned && !x.tier),
+      top: part((x) => x.rank === 'S' || x.rank === 'A'), fresh: part((x) => !x.owned), dupe: part((x) => x.owned),
     };
   });
   const [k1, k2] = sort === 'fresh' ? ['fresh', 'score'] : ['score', 'fresh'];
-  return rows.sort((a, b) => b[k1] - a[k1] || b[k2] - a[k2] || a.best - b.best || a.index - b.index);
+  return rows.sort((a, b) => b[k1] - a[k1] || b[k2] - a[k2] || a.index - b.index);
 }
 
 // Titres japonais des lots → [japonais, français, anglais]. L'ordre compte : les plus longs d'abord.

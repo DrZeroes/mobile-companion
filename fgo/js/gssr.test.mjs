@@ -15,23 +15,10 @@ test('upcomingGssr : décalage NA, passés retirés, triés', () => {
   assert.deepEqual([gssrKind(g[0]), gssrKind(g[2])], ['newYear', 'anniversary']);
 });
 
-test('rankPools : paliers, doublons, nouveaux ; un servant possédé mais voulu compte', () => {
-  const col = { servants: { 1: {}, 2: {} }, wanted: { 2: { priority: 'a' }, 3: { priority: 'high' }, 4: { priority: 'normal' } } };
-  const pools = [
-    { title: 'dup', servants: [1] }, { title: 'neuf', servants: [8, 9] }, { title: 'S', servants: [1, 3] },
-    { title: 'A', servants: [2] }, { title: 'N', servants: [4] }, { title: 'vide', servants: [] },
-  ];
-  const r = rankPools(pools, col);
-  assert.deepEqual(r.map((x) => [x.title, x.score]), [['A', 6], ['S', 5], ['N', 3], ['neuf', 0.5], ['dup', 0]]);
-  assert.deepEqual([r[1].wish, r[1].fresh, r[1].dupe], [0.5, 0.5, 0.5]);
-  assert.deepEqual([r[0].wish, r[0].fresh, r[0].dupe], [1, 0, 0]);
-  assert.equal(r[1].servants[0].id, 3);
-  assert.deepEqual(rankPools(pools, col, 'fresh').map((x) => x.title), ['N', 'neuf', 'S', 'A', 'dup']);
-});
-
-test('rankPools : à égalité, le servant le mieux classé départage', () => {
-  const col = { servants: {}, wanted: { 1: { priority: 'a', order: 2 }, 2: { priority: 'a', order: 1 } } };
-  assert.deepEqual(rankPools([{ title: 'x', servants: [1] }, { title: 'y', servants: [2] }], col).map((p) => p.title), ['y', 'x']);
+test('rankPools : le plus de nouveaux, puis la note des duels', () => {
+  const col = { servants: { 3: {} }, wanted: { 3: { priority: 'high' } }, duels: { '1-9': 1 } };
+  const r = rankPools([{ title: 'doublon', servants: [3] }, { title: 'neuf', servants: [2] }, { title: 'aimé', servants: [1] }, { title: 'vide', servants: [] }], col, 'fresh');
+  assert.deepEqual(r.map((x) => [x.title, x.fresh, x.dupe]), [['aimé', 1, 0], ['neuf', 1, 0], ['doublon', 0, 1]]);
 });
 
 test('poolName : titres JP traduits, inconnus gardés', () => {
@@ -152,5 +139,4 @@ test('GSSR selon les duels : rang de chaque servant et part de S / A', () => {
   const [p] = rankPools([{ title: 'x', servants: [2, 1, 99] }], c, 'duel');
   assert.deepEqual(p.servants.map((x) => [x.id, x.rank]), [[1, 'S'], [99, null], [2, 'B']]);
   assert.equal(p.top.toFixed(2), '0.33');
-  assert.equal(rankPools([{ title: 'x', servants: [1] }], c)[0].servants[0].rank, null);
 });
