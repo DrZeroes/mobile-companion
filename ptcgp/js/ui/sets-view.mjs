@@ -22,6 +22,7 @@ export function render(root, ctx) {
     if (boosters.length > 1 || (boosters[0] && boosters[0].cards)) {
       block.append(h('h4', { text: t('sets.boosters') }));
       if (!set.pullRates) block.append(h('p', { class: 'sub', text: t('sets.noRates') }));
+      if (set.pullRatesFrom) block.append(h('p', { class: 'sub', text: t('sets.ratesFrom', { code: set.pullRatesFrom }) }));
       boosters.forEach((b, i) => {
         const right = b.expectedNew == null ? t('sets.missing', { n: b.missing })
           : t('sets.expected', { n: b.expectedNew.toFixed(2) });

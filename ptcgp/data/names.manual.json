@@ -1,0 +1,6 @@
+{
+  "_note": "Noms français de secours, utilisés tant que flibustier/pokemon-tcg-pocket-database ne publie pas les siens. codes : nom anglais → code, si Bulbapedia ne le donne pas.",
+  "codes": {},
+  "sets": { "C2": "Légende des Océans d'Argent" },
+  "cards": { "Grimsley": "Pieris" }
+}

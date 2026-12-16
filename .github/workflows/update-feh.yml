@@ -16,7 +16,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -28,7 +28,13 @@ jobs:
         run: node --test
 
       - name: Regenerate catalog
-        run: node feh/scripts/fetch-heroes.mjs
+        # Le wiki limite parfois le robot (« ratelimited ») : on patiente 4 min et on recommence, 3 essais en tout.
+        run: |
+          for i in 1 2 3; do
+            node feh/scripts/fetch-heroes.mjs && exit 0
+            if [ "$i" -lt 3 ]; then echo "::warning::Essai $i raté, nouvel essai dans 4 min"; sleep 240; fi
+          done
+          exit 1
 
       - name: Commit if changed
         run: |

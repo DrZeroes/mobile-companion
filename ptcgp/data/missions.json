@@ -1,8 +1,1534 @@
 {
- "generatedAt": "2026-12-16T01:29:49.122Z",
+ "generatedAt": "2026-12-16T08:23:48.091Z",
  "source": "https://www.serebii.net/tcgpocket/themedcollections.shtml",
- "count": 500,
+ "count": 531,
  "missions": [
+  {
+   "set": "C2",
+   "name": "C2 Special Mission 1 Collect 5 Legend of the Silver Ocean cards",
+   "reqs": [
+    {
+     "kind": "text",
+     "text": "Any card from the set"
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "An Adventure Awaits",
+   "reqs": [
+    {
+     "kind": "text",
+     "text": "Any card from the set"
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "C2 Special Mission 2 The Beach of Beginnings",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-003",
+      "C2-089"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-006"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-007"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-029"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-030",
+      "C2-115"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-050"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-058"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "C2 Special Mission 3 Hop On Lapras and Set Off!",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-022"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-087",
+      "C2-108"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Vibrant Beach",
+   "reqs": [
+    {
+     "kind": "text",
+     "text": "Any card from the set"
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-003",
+      "C2-089"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-006"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-007"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-029"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-030",
+      "C2-115"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-050"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-058"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-022"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Vibrant Beach (Cover)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "C2 Special Mission 4 The Overgrown Jungle",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-004"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-080"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-015"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-081",
+      "C2-098"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "C2 Special Mission 5 The Ruins Beyond the Forest",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-042"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-041"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-044"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-082"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Island's Hidden Ruins",
+   "reqs": [
+    {
+     "kind": "text",
+     "text": "Any card from the set"
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-003",
+      "C2-089"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-006"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-007"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-029"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-030",
+      "C2-115"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-050"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-058"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-022"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-087",
+      "C2-108"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-004"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-080"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-015"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-081",
+      "C2-098"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-042"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-041"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-044"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-082"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Island's Hidden Ruins (Cover)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "C2 Special Mission 6 Pokémon Crossing the Harsh Seas",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-020"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-060"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-061"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-045"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-034"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-035"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-067"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-037"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-026"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "C2 Special Mission 7 Shadows Lurking in the Shipwreck",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-033"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-046"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-049"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-097"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Storm's Aftermath",
+   "reqs": [
+    {
+     "kind": "text",
+     "text": "Any card from the set"
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-003",
+      "C2-089"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-006"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-007"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-029"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-030",
+      "C2-115"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-050"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-058"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-022"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-087",
+      "C2-108"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-004"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-080"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-015"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-081",
+      "C2-098"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-042"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-041"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-044"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-082"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-020"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-060"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-061"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-045"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-034"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-035"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-067"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-037"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-026"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-033"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-046"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-049"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-097"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Storm's Aftermath (Cover)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "C2 Special Mission 8 The Silent, Sunken Temple",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-017"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-018"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-019"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-032"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-057"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-009"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-031"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-068"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "C2 Special Mission 9 Deep-Sea Diving",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-026"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-092"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-057"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "C2 Special Mission 10 Silver Feathers Shining in the Sea 1",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-083"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Silver Feather card",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Silver Feathers Shining in the Sea 2",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-083"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Silver Feather card",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Seabed Where Legends Dwell",
+   "reqs": [
+    {
+     "kind": "text",
+     "text": "Any card from the set"
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-003",
+      "C2-089"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-006"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-007"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-029"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-030",
+      "C2-115"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-050"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-058"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-022"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-087",
+      "C2-108"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-004"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-080"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-015"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-081",
+      "C2-098"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-042"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-041"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-044"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-082"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-020"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-060"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-061"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-045"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-034"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-035"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-067"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-037"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-026"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-033"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-046"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-049"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-097"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-017"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-018"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-019"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-032"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-057"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-009"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-031"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-068"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-026"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Seabed Where legends Dwell (Cover)"
+    },
+    {
+     "item": "Lugia ex card",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Dazzling Flames",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-090"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-091"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-109"
+     ]
+    }
+   ],
+   "rewards": []
+  },
+  {
+   "set": "C2",
+   "name": "Legend of the Silver Ocean Museum 1",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-089"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-090"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-091"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-092"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-093"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-094"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-095"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-096"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-097"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-098"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 36
+    },
+    {
+     "item": "Pack Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Legend of the Silver Ocean Museum 2",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-109"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-110"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-111"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-112"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-113"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-114"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "item": "Wonder Hourglass",
+     "qty": 36
+    },
+    {
+     "item": "Pack Hourglass",
+     "qty": 12
+    },
+    {
+     "item": "Shop Ticket",
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Piplup's Big Adventure",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-025"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-102"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-111"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-050"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-032"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-023"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-049"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-082"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Piplup Emblem"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Mega Starmie's Fierce Assault!",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-020"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-021"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-101"
+     ]
+    },
+    {
+     "kind": "one",
+     "ids": [
+      "C2-110"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Mega Starmie Emblem"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Collect 2 Liepard cards",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-096"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Liepard (Icon)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Collect 2 Bellossom cards",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-089"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Bellossom (Icon)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Collect 2 Dragapult cards",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-097"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Dragapult (Icon)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Collect 2 Piplup ex card",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-111"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Piplup ver. 2 (Icon)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Collect 2 Galarian Perrserker ex cards",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-104"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Galarian Perrserker (Icon)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Collect 2 Canari cards",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-106"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Canari (Icon)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Collect 3 Mega Delphox ex cards",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-014",
+      "C2-100",
+      "C2-109"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Mega Delphox (Icon)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Collect 3 Mega Starmie ex cards",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-021",
+      "C2-101",
+      "C2-110"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Mega Starmie (Icon)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Collect 3 Wailmer cards",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-023",
+      "C2-122"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Wailmer (Icon)"
+    }
+   ]
+  },
+  {
+   "set": "C2",
+   "name": "Collect 3 Lanturn cards",
+   "reqs": [
+    {
+     "kind": "one",
+     "ids": [
+      "C2-032"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "text": "Lanturn (Icon)"
+    }
+   ]
+  },
   {
    "set": "C1",
    "name": "The Strongest Dual Type (Fighting/Psychic)",

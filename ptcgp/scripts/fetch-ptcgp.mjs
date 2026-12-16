@@ -6,13 +6,14 @@ import { fileURLToPath } from 'node:url';
 import { fetchExport, DEFAULT_UA } from '../../fgo/scripts/lib/atlas.mjs';
 import { flattenSets, buildCards, buildSets, mergePullRates } from './lib/normalize.mjs';
 import { probeCandidates } from '../js/images.mjs';
+import { fetchSpare, mergeSpare, previousFound, frenchNames, borrowRates } from './lib/spare.mjs';
 import { parseThemedCollections, SEREBII_URL } from './lib/missions.mjs';
 
 export const FLIB = 'https://raw.githubusercontent.com/flibustier/pokemon-tcg-pocket-database/main/dist/';
 export const SOURCES = {
   cardsExtra: 'cards.extra.json', cardsFr: 'cards.fr.json', sets: 'sets.json', pullRates: 'pullRates.json', rarities: 'rarities.json',
 };
-const SOURCE_LABEL = 'flibustier/pokemon-tcg-pocket-database (MIT) ; images TCGdex / Limitless TCG';
+const SOURCE_LABEL = 'flibustier/pokemon-tcg-pocket-database (MIT) ; secours Serebii ; images TCGdex / Limitless TCG';
 
 export async function probeImage(url, fetchImpl) {
   try {
@@ -23,7 +24,7 @@ export async function probeImage(url, fetchImpl) {
   }
 }
 
-async function readManualRates(url) {
+async function readManual(url) {
   try {
     return JSON.parse(await readFile(url, 'utf8'));
   } catch (err) {
@@ -31,6 +32,17 @@ async function readManualRates(url) {
     throw err;
   }
 }
+
+// Noms français des espèces (partie Pokémon GO du site) : pour les Pokémon sans carte déjà traduite.
+const POKEDEX = new URL('../../pogo/data/pokedex.json', import.meta.url);
+async function readSpecies() {
+  try {
+    const list = Object.values(JSON.parse(await readFile(POKEDEX, 'utf8'))).find(Array.isArray) || [];
+    return list.filter((p) => !p.form && p.name?.en && p.name?.fr).map((p) => p.name);
+  } catch { return []; }
+}
+
+const readPrev = (url) => readFile(url, 'utf8').then(JSON.parse).catch(() => null);
 
 async function previousCount(url) {
   let text;
@@ -69,6 +81,7 @@ export async function run({
   warn = (msg) => console.warn(msg),
   loadMissions, // (fetchImpl) → HTML de la page Serebii ; remplaçable en test
   minMissions = 300,
+  loadSpare = (input) => fetchSpare(input, { fetchImpl, warn, ...(sleepImpl ? { wait: sleepImpl } : {}) }),
 } = {}) {
   const opts = { fetchImpl, expect: 'any' };
   if (sleepImpl) opts.sleepImpl = sleepImpl;
@@ -77,8 +90,21 @@ export async function run({
   const raw = {};
   for (const [key, file] of Object.entries(SOURCES)) raw[key] = await fetchExport(FLIB + file, opts);
 
-  const flat = flattenSets(raw.sets);
-  const cards = buildCards(raw.cardsExtra, raw.cardsFr, flat);
+  const listed = flattenSets(raw.sets);
+  const main = buildCards(raw.cardsExtra, raw.cardsFr, listed);
+  // Secours : extensions et cartes que la source principale n'a pas encore (ou celles du dernier passage si panne).
+  const cardsUrl = new URL('cards.json', outDir);
+  const setsUrl = new URL('sets.json', outDir);
+  const prevSets = (await readPrev(setsUrl))?.sets ?? [];
+  const names = await readManual(new URL('names.manual.json', outDir));
+  const complete = new Set(listed.filter((s) => s.count && main.filter((c) => c.set === s.code).length >= s.count).map((s) => s.code));
+  const found = [];
+  try { found.push(...await loadSpare({ known: [...prevSets, ...listed], cards: main, codes: names.codes, complete })); } catch (err) { warn(`[fetch-ptcgp] Serebii indisponible (${err.message}) — ajouts précédents gardés`); }
+  found.push(...previousFound(prevSets, (await readPrev(cardsUrl))?.cards));
+  const merged = mergeSpare({ sets: listed, cards: main }, found, { fr: frenchNames(main, await readSpecies(), names.cards), setNames: names.sets });
+  const flat = merged.sets;
+  const cards = merged.cards;
+  if (merged.added.length) warn(`[fetch-ptcgp] ${merged.added.length} cartes ajoutées depuis Serebii (${[...new Set(merged.added.map((c) => c.set))].join(', ')})`);
   const images = new Map();
   for (const s of flat) {
     for (const cand of probeCandidates(s.code)) {
@@ -86,11 +112,9 @@ export async function run({
     }
     if (!images.has(s.code)) warn(`[fetch-ptcgp] aucune image trouvée pour ${s.code} — vignettes de repli`);
   }
-  const manual = await readManualRates(new URL('pullRates.manual.json', outDir));
-  const sets = buildSets(flat, mergePullRates(raw.pullRates, manual), images);
+  const manual = await readManual(new URL('pullRates.manual.json', outDir));
+  const sets = borrowRates(buildSets(flat, mergePullRates(raw.pullRates, manual), images), cards);
 
-  const cardsUrl = new URL('cards.json', outDir);
-  const setsUrl = new URL('sets.json', outDir);
   if (cards.length < minCards) {
     throw new Error(`[fetch-ptcgp] refusing to write: only ${cards.length} cards (floor ${minCards}) — likely a partial source`);
   }

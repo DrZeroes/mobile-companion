@@ -4,7 +4,7 @@ import { PROMO_TAB, pad3 } from '../scripts/lib/normalize.mjs';
 export const TCGDEX = 'https://assets.tcgdex.net';
 export const LIMITLESS = 'https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket';
 
-export const promoCode = (code) => PROMO_TAB[code] ?? code;
+export const promoCode = (code) => PROMO_TAB[code] ?? code.replace(/^PROMO-/, 'P-');
 export const tcgdexUrl = (set, number, lang) => `${TCGDEX}/${lang === 'fr' ? 'fr' : 'en'}/tcgp/${set}/${pad3(number)}/low.webp`;
 export const limitlessUrl = (set, number) => `${LIMITLESS}/${set}/${set}_${pad3(number)}_EN_SM.webp`;
 
