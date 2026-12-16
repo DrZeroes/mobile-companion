@@ -155,6 +155,9 @@
   "missions.item.packHourglass": "Pack Hourglass",
   "missions.item.shopTicket": "Shop Ticket",
   "missions.item.emblemTicket": "Emblem Ticket ({set})",
+  "missions.secret": "Secret",
+  "missions.secretHelp": "Secret mission: it only shows up in the game once completed.",
+  "missions.secretUnknown": "Secret missions not listed yet",
   "missions.source": "Mission and reward list:",
   "missions.manual": "I already completed it in the game (even if I no longer have the cards)",
   "missions.manualHelp": "Marked as completed by hand"
