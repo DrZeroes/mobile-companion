@@ -1,23 +1,8 @@
 {
-  "generatedAt": "2026-12-13T20:03:13.551Z",
+  "generatedAt": "2026-12-16T01:21:53.557Z",
   "source": "https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/summons.json",
-  "count": 197,
+  "count": 196,
   "banners": [
-    {
-      "id": "2024_dragon_castle_pu",
-      "name": "踊るドラゴン･キャッスル！ 阿曇磯良(ひびき＆千鍵)ピックアップ召喚",
-      "type": "limited",
-      "startJP": "2024-06-28",
-      "endJP": "2024-07-19",
-      "image": "https://news.fate-go.jp/wp-content/uploads/2024/dragon_castle_pu_drobl/top_banner.png",
-      "imageAlt": "https://media.fgo.wiki/d/d3/舞动龙宫城！_阿昙矶良(响＆千键)推荐召唤_jp.png",
-      "link": "https://news.fate-go.jp/2024/dragon_castle_pu/",
-      "servants": [
-        416,
-        56,
-        134
-      ]
-    },
     {
       "id": "2024_dragon_castle_pu2",
       "name": "踊るドラゴン･キャッスル！ 諸葛孔明〔エルメロイⅡ世〕ピックアップ召喚",
