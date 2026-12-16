@@ -229,8 +229,8 @@ async function main() {
     if (file) onImport(file);
   });
 
-  const [servants, ces, tierlists, en, fr, cEn, cFr] = await Promise.all([
-    loadJson('data/servants.json'), loadJson('data/ces.json'), loadJson('data/tierlists.json'),
+  const [servants, ces, tierlists, roadmap, en, fr, cEn, cFr] = await Promise.all([
+    loadJson('data/servants.json'), loadJson('data/ces.json'), loadJson('data/tierlists.json'), loadJson('data/roadmap.json'),
     loadJson('i18n/en.json'), loadJson('i18n/fr.json'),
     loadJson('../shared/i18n/en.json'), loadJson('../shared/i18n/fr.json'),
   ]);
@@ -245,6 +245,7 @@ async function main() {
   state.tierDate = tierlists?.generatedAt?.slice(0, 10) || null;
   state.byId = new Map(state.servants.map((s) => [String(s.id), s]));
   state.ceById = new Map(state.ces.map((c) => [String(c.id), c]));
+  state.roadmap = roadmap; // calendrier NA du wiki : dates des Grands
   state.meta = {
     generatedAt: servants?.generatedAt ?? null, servantsCount: state.servants.length, cesCount: state.ces.length,
     naLagDays: servants?.naLagDays ?? null,

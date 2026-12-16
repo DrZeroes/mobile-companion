@@ -461,3 +461,8 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
   .detail.wide .detail-rest { grid-column: 1; }
   .detail.wide .detail-kit { grid-column: 2; grid-row: 1 / span 2; }
 }
+/* Date d'ouverture des Grands, par classe */
+.grand-info { margin: 0 0 .5rem; font-size: .8rem; color: var(--muted); }
+.grand-date { margin-top: .35rem; text-align: center; font-size: .68rem; line-height: 1.25; color: var(--muted); }
+.grand-date strong { display: block; color: #b8860b; }
+.grand-date.is-out { color: var(--fg); }
