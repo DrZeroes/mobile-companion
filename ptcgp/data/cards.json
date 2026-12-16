@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:40:51.520Z",
+  "generatedAt": "2026-12-16T19:37:55.126Z",
   "source": "flibustier/pokemon-tcg-pocket-database (MIT) ; secours Serebii ; images TCGdex / Limitless TCG",
   "count": 4720,
   "cards": [
@@ -86518,9 +86518,7 @@
       "type": "pokemon",
       "stage": "basic",
       "health": 60,
-      "print": null,
-      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/12.jpg",
-      "via": "serebii"
+      "print": "cPK_10_023060_00_FOKKO_C"
     },
     {
       "id": "C2-013",
@@ -88156,9 +88154,7 @@
       "type": "pokemon",
       "stage": "basic",
       "health": 60,
-      "print": null,
-      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/90.jpg",
-      "via": "serebii"
+      "print": "cPK_20_023060_00_FOKKO_AR"
     },
     {
       "id": "C2-091",
@@ -88933,9 +88929,7 @@
       "type": "pokemon",
       "stage": "stage1",
       "health": 180,
-      "print": null,
-      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/127.jpg",
-      "via": "serebii"
+      "print": "cPK_20_021820_02_ALOLANASSYex_SSR"
     },
     {
       "id": "C2-128",
@@ -88954,9 +88948,7 @@
       "type": "pokemon",
       "stage": "stage1",
       "health": 250,
-      "print": null,
-      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/128.jpg",
-      "via": "serebii"
+      "print": "cPK_20_019980_02_WHALOHex_SSR"
     },
     {
       "id": "C2-129",
@@ -88975,9 +88967,7 @@
       "type": "pokemon",
       "stage": "basic",
       "health": 120,
-      "print": null,
-      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/129.jpg",
-      "via": "serebii"
+      "print": "cPK_20_020160_02_ROTOMex_SSR"
     },
     {
       "id": "C2-130",
@@ -89402,15 +89392,13 @@
         "fr": "Feunnec"
       },
       "rarity": "PROMO",
-      "rarityCode": null,
+      "rarityCode": "C",
       "packs": [],
       "element": "fire",
       "type": "pokemon",
       "stage": "basic",
       "health": 60,
-      "print": null,
-      "img": "https://www.serebii.net/tcgpocket/promo-c/20.jpg",
-      "via": "serebii"
+      "print": "cPK_90_023060_00_FOKKO_C"
     },
     {
       "id": "PROMO-C-021",
@@ -89497,15 +89485,13 @@
         "fr": "Wattouat"
       },
       "rarity": "PROMO",
-      "rarityCode": null,
+      "rarityCode": "AR",
       "packs": [],
       "element": "lightning",
       "type": "pokemon",
       "stage": "basic",
       "health": 70,
-      "print": null,
-      "img": "https://www.serebii.net/tcgpocket/promo-c/25.jpg",
-      "via": "serebii"
+      "print": "cPK_90_011640_01_MERRIEP_AR"
     },
     {
       "id": "PROMO-C-026",
@@ -89516,15 +89502,13 @@
         "fr": "Lainergie"
       },
       "rarity": "PROMO",
-      "rarityCode": null,
+      "rarityCode": "AR",
       "packs": [],
       "element": "lightning",
       "type": "pokemon",
       "stage": "stage1",
       "health": 90,
-      "print": null,
-      "img": "https://www.serebii.net/tcgpocket/promo-c/26.jpg",
-      "via": "serebii"
+      "print": "cPK_90_011650_00_MOKOKO_AR"
     },
     {
       "id": "PROMO-C-027",
@@ -89535,15 +89519,13 @@
         "fr": "Pharamp"
       },
       "rarity": "PROMO",
-      "rarityCode": null,
+      "rarityCode": "AR",
       "packs": [],
       "element": "lightning",
       "type": "pokemon",
       "stage": "stage2",
       "health": 140,
-      "print": null,
-      "img": "https://www.serebii.net/tcgpocket/promo-c/27.jpg",
-      "via": "serebii"
+      "print": "cPK_90_011660_00_DENRYU_AR"
     },
     {
       "id": "SP1-001",

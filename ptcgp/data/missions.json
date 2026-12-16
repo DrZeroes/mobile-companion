@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T09:40:51.520Z",
+ "generatedAt": "2026-12-16T19:37:55.126Z",
  "source": "https://www.serebii.net/tcgpocket/themedcollections.shtml",
  "count": 531,
  "missions": [
@@ -848,6 +848,46 @@
    "reqs": [
     {
      "kind": "text",
+     "text": "C2 Special Mission 1 Collect 5 Legend of the Silver Ocean cards (Collection)"
+    },
+    {
+     "kind": "text",
+     "text": "C2 Special Mission 2 The Beach of Beginnings (Collection)"
+    },
+    {
+     "kind": "text",
+     "text": "C2 Special Mission 3 Hop On Lapras and Set Off! (Collection)"
+    },
+    {
+     "kind": "text",
+     "text": "C2 Special Mission 4 The Overgrown Jungle (Collection)"
+    },
+    {
+     "kind": "text",
+     "text": "C2 Special Mission 5 The Ruins Beyond the Forest (Collection)"
+    },
+    {
+     "kind": "text",
+     "text": "C2 Special Mission 6 Pokémon Crossing the Harsh Seas (Collection)"
+    },
+    {
+     "kind": "text",
+     "text": "C2 Special Mission 7 Shadows Lurking in the Shipwreck (Collection)"
+    },
+    {
+     "kind": "text",
+     "text": "C2 Special Mission 8 The Silent, Sunken Temple (Collection)"
+    },
+    {
+     "kind": "text",
+     "text": "C2 Special Mission 9 Deep-Sea Diving (Collection)"
+    },
+    {
+     "kind": "text",
+     "text": "C2 Special Mission 10 Silver Feathers Shining in the Sea 1 (Collection)"
+    },
+    {
+     "kind": "text",
      "text": "Any card from the set"
     },
     {
@@ -1122,7 +1162,11 @@
      ]
     }
    ],
-   "rewards": []
+   "rewards": [
+    {
+     "text": "Twinkling Night Sky (Backdrop)"
+    }
+   ]
   },
   {
    "set": "C2",
@@ -2248,7 +2292,11 @@
      ]
     }
    ],
-   "rewards": [],
+   "rewards": [
+    {
+     "text": "Memories of a Journey (Backdrop)"
+    }
+   ],
    "secret": true
   },
   {
@@ -15910,7 +15958,11 @@
      "text": "Any Mega Evolution Pokémon ex card"
     }
    ],
-   "rewards": [],
+   "rewards": [
+    {
+     "text": "Mega Evolution Pokemon ex (Backdrop)"
+    }
+   ],
    "secret": false
   },
   {
