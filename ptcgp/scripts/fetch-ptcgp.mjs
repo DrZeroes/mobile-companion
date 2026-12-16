@@ -7,6 +7,7 @@ import { fetchExport, DEFAULT_UA } from '../../fgo/scripts/lib/atlas.mjs';
 import { flattenSets, buildCards, buildSets, mergePullRates } from './lib/normalize.mjs';
 import { probeCandidates } from '../js/images.mjs';
 import { fetchSpare, mergeSpare, previousFound, frenchNames, borrowRates } from './lib/spare.mjs';
+import { addSecrets } from './lib/secrets.mjs';
 import { parseThemedCollections, SEREBII_URL } from './lib/missions.mjs';
 
 export const FLIB = 'https://raw.githubusercontent.com/flibustier/pokemon-tcg-pocket-database/main/dist/';
@@ -81,6 +82,7 @@ export async function run({
   warn = (msg) => console.warn(msg),
   loadMissions, // (fetchImpl) → HTML de la page Serebii ; remplaçable en test
   minMissions = 300,
+  loadSecrets = (missions, previous, sets) => addSecrets(missions, previous, sets, { fetchImpl, warn, ...(sleepImpl ? { wait: sleepImpl } : {}) }),
   loadSpare = (input) => fetchSpare(input, { fetchImpl, warn, ...(sleepImpl ? { wait: sleepImpl } : {}) }),
 } = {}) {
   const opts = { fetchImpl, expect: 'any' };
@@ -133,10 +135,12 @@ export async function run({
   try {
     const html = await (loadMissions || fetchSerebii)(fetchImpl);
     if (html != null) {
-      const { missions, unknownSets } = parseThemedCollections(html, sets, cards);
+      const missionsUrl = new URL('missions.json', outDir);
+      const { missions: listed, unknownSets } = parseThemedCollections(html, sets, cards);
+      const missions = listed.length >= minMissions ? await loadSecrets(listed, (await readPrev(missionsUrl))?.missions, sets) : listed;
       if (unknownSets.length) warn(`[fetch-ptcgp] missions : extensions inconnues ignorées (${unknownSets.join(', ')})`);
       if (missions.length >= minMissions) {
-        await writeFile(new URL('missions.json', outDir), `${JSON.stringify({ generatedAt, source: SEREBII_URL, count: missions.length, missions }, null, 1)}\n`, 'utf8');
+        await writeFile(missionsUrl, `${JSON.stringify({ generatedAt, source: SEREBII_URL, count: missions.length, missions }, null, 1)}\n`, 'utf8');
       } else warn(`[fetch-ptcgp] missions : seulement ${missions.length} lues — fichier précédent gardé`);
     }
   } catch (err) { warn(`[fetch-ptcgp] missions indisponibles (${err.message})`); }

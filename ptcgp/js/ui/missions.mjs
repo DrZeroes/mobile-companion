@@ -34,6 +34,9 @@ export async function render(view, ctx) {
     return r.qty ? `${label} × ${r.qty}` : label;
   };
 
+  // Restes d'encodage de la source (« PokÃ© », « &star; »). À l'affichage seulement : le nom brut sert de clé.
+  const missionName = (m) => m.name.replace(/Ã©|\\u00e9/g, 'é').replace(/&star;/g, '★');
+
   let all = [];
   const compute = () => { all = data.missions.map((m) => ({ m, p: missionProgress(m, cards, state.collection.missions || {}) })); };
   compute();
@@ -85,6 +88,8 @@ export async function render(view, ctx) {
           h('span', { class: 'mission-group-name' }, h('strong', { text: setName(code) }), h('span', { class: 'mission-group-code', text: code })),
           h('span', { class: 'mission-bar', style: `--p:${pct}%`, title: `${pct} %` }),
           h('span', { class: 'mission-group-count', text: `${setDone} / ${setAll.length}` })),
+        // Aucune information : on le dit, plutôt que de laisser croire qu'il n'y en a pas.
+        setAll.every(({ m }) => m.secret === undefined) ? h('p', { class: 'mission-secret-unknown', text: t('missions.secretUnknown') }) : null,
         h('div', { class: 'mission-list' }, group.map(({ m, p }) => missionCard(m, p))));
       sec.addEventListener('toggle', () => { prefs.openSets[code] = sec.open; ctx.savePrefs(); });
       list.append(sec);
@@ -152,7 +157,8 @@ export async function render(view, ctx) {
       h('span', { text: t('missions.manual') }));
     const det = h('details', { class: `mission mission-${p.status}`, open: open.has(key) },
       h('summary', {},
-        h('span', { class: 'mission-name', text: m.name }),
+        h('span', { class: 'mission-name' },
+          m.secret ? h('span', { class: 'badge mission-secret', title: t('missions.secretHelp'), text: `🔒 ${t('missions.secret')}` }) : null, missionName(m)),
         h('span', { class: 'mission-bar', style: `--p:${pct}%`, title: `${p.done} / ${p.total}` }),
         h('span', { class: 'mission-prog', text: `${p.done} / ${p.total}${p.unknown ? ' + ?' : ''}` }),
         h('span', { class: `badge mission-badge ${p.status}`, text: t(`missions.status.${p.status}`) + (p.manual ? ' ✎' : ''), title: p.manual ? t('missions.manualHelp') : null })),

@@ -210,3 +210,5 @@
   background: var(--card); font-size: .9rem; }
 .below-ctl .num-in { width: 3.2rem; }
 .below-ctl.on { border-color: currentColor; font-weight: 600; }
+.mission-secret { display: inline-block; margin-right: .5rem; background: #6b4fbb; color: #fff; font-size: .72rem; white-space: nowrap; }
+.mission-secret-unknown { margin: 0; padding: .5rem .9rem; color: var(--muted); font-size: .75rem; font-style: italic; }

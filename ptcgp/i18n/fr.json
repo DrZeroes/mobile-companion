@@ -155,6 +155,9 @@
   "missions.item.packHourglass": "Sablier de booster",
   "missions.item.shopTicket": "Ticket boutique",
   "missions.item.emblemTicket": "Ticket emblème ({set})",
+  "missions.secret": "Secrète",
+  "missions.secretHelp": "Mission secrète : elle n'apparaît dans le jeu qu'une fois terminée.",
+  "missions.secretUnknown": "Missions secrètes pas encore répertoriées",
   "missions.source": "Liste des missions et récompenses :",
   "missions.manual": "Je l'ai déjà terminée dans le jeu (même si je n'ai plus les cartes)",
   "missions.manualHelp": "Marquée terminée à la main"
