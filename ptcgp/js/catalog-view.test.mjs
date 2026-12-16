@@ -56,3 +56,12 @@ test('sortCards : n° (ordre des extensions), nom selon la langue, rareté', () 
   assert.deepEqual(ids(sortCards(C, 'name-asc', SETS, 'en')).slice(0, 2), ['A1-001', 'B4b-001']);
   assert.deepEqual(ids(sortCards(C, 'rarity-desc', SETS, 'fr'))[0], 'A1-284');
 });
+
+test('filterCards : moins de N exemplaires, combinable avec « Possédés »', () => {
+  const [a, b] = C;
+  const counts = { [a.id]: 1, [b.id]: 2 };
+  const mine = new Set([a.id, b.id]);
+  assert.equal(filterCards(C, { below: 2, counts }).length, C.length - 1, 'les cartes à 0 comptent');
+  assert.deepEqual(filterCards(C, { below: 2, counts, status: 'owned', owned: mine }).map((c) => c.id), [a.id]);
+  for (const off of [null, '', 0, -1, 'x']) assert.equal(filterCards(C, { below: off, counts }).length, C.length);
+});

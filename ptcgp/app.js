@@ -31,7 +31,7 @@ const VIEWS = Object.keys(VIEW_MODULES);
 const $ = (sel) => document.querySelector(sel);
 
 const defaultPrefs = () => ({
-  catalogue: { query: '', filters: {}, status: 'all', sort: 'id-asc', panelOpen: false },
+  catalogue: { query: '', filters: {}, status: 'all', below: null, sort: 'id-asc', panelOpen: false },
   wishlist: { missingOnly: false },
   missions: { sets: [], status: 'all', query: '', openSets: {}, panelOpen: false },
 });
