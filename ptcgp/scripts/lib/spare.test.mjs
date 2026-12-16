@@ -60,6 +60,8 @@ test('previousFound: les ajouts du dernier passage survivent à une panne', () =
   const again = mergeSpare({ sets, cards }, previousFound(m.sets, m.cards));
   assert.deepEqual(again.cards, m.cards);
   assert.deepEqual(again.sets, m.sets);
+  const both = mergeSpare({ sets, cards }, [...found(), ...previousFound(m.sets, m.cards)]);
+  assert.equal(both.cards.length, m.cards.length, 'lue aujourd’hui et déjà là au dernier passage : pas de doublon');
 });
 
 test('borrowRates: taux de la dernière extension comparable, signalés', () => {

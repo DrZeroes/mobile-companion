@@ -109,6 +109,7 @@ export function mergeSpare({ sets, cards }, found, { fr = (x) => x, setNames = {
     const inKnown = (c) => (!known || !c.packs.length || c.packs.every((p) => known.packs.includes(p)) ? c : { ...c, packs: known.packs.length === 1 ? known.packs : ['All'] });
     const extra = list.filter((c) => !have.has(c.id)).map(inKnown);
     if (!extra.length) continue;
+    for (const c of extra) have.add(c.id); // la même extension peut revenir (lue aujourd'hui + dernier passage)
     added.push(...extra.map((c) => (typeof c.name === 'string' ? { ...c, name: { en: c.name, fr: fr(c.name) }, stage: stages.get(c.name) ?? null } : c)));
     if (known) continue;
     const series = seriesOf(z.code);
