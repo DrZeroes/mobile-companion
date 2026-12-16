@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:24:02.476Z",
+  "generatedAt": "2026-12-16T01:29:49.122Z",
   "source": "flibustier/pokemon-tcg-pocket-database (MIT) ; images TCGdex / Limitless TCG",
   "rarities": {
     "C": {
@@ -2844,8 +2844,8 @@
         "First Partners"
       ],
       "image": {
-        "source": "none",
-        "set": null
+        "source": "limitless",
+        "set": "SP1"
       },
       "pullRates": {
         "Regular Pack": {
