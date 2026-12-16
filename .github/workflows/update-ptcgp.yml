@@ -3,7 +3,7 @@ name: Update PTCGP catalog
 on:
   workflow_dispatch:
   schedule:
-    - cron: "40 5 * * *"  # tous les jours 05:40 UTC
+    - cron: "40 */3 * * *"  # toutes les 3 h : une extension sort à 01:00 UTC
 
 permissions:
   contents: write
@@ -36,3 +36,7 @@ jobs:
           else
             echo "No substantive catalog changes."
           fi
+
+      # Échec volontaire (e-mail de GitHub) si une extension sortie manque encore.
+      - name: Check no set is missing
+        run: node ptcgp/scripts/check-sets.mjs

@@ -44,10 +44,11 @@ export function setHue(code) {
   return n;
 }
 
-function packImage(pack) {
+function packImage(pack, spare) {
   const fallback = () => h('div', { class: 'pack-fallback', text: pack });
   const img = h('img', { class: 'pack-img', loading: 'lazy', alt: pack, src: `${PACK_IMG}${encodeURIComponent(pack)}.webp` });
-  img.addEventListener('error', () => img.replaceWith(fallback()), { once: true });
+  let next = spare; // image de secours d'une extension toute neuve
+  img.addEventListener('error', () => { if (next) { img.src = next; next = null; } else img.replaceWith(fallback()); });
   return img;
 }
 
@@ -69,6 +70,8 @@ export function render(root, ctx) {
     const s = { ...s0, packs: sortPacks(s0.packs, sort.key, sort.dir) };
     const title = t('home.series', { series: s.series === 'Special' ? t('home.special') : s.series });
     const isBest = (p) => !!s.best && p.set === s.best.set && p.pack === s.best.pack;
+    const setOf = (p) => state.setByCode.get(p.set);
+    const about = (p) => (setOf(p)?.pullRatesFrom ? '≈ ' : ''); // taux provisoires
     const cell = (tag, p, cls, ...children) => h(tag, {
       class: `${cls}${isBest(p) ? ' is-best' : ''}`, style: `--hue:${setHue(p.set)}`, title: `${p.pack} (${p.set})`,
     }, ...children);
@@ -79,11 +82,11 @@ export function render(root, ctx) {
         h('span', { class: 'pk-name', text: p.pack }),
         isBest(p) ? h('span', { class: 'pk-best', text: t('home.bestBadge') }) : null)))),
       h('tbody', {},
-        h('tr', {}, ...s.packs.map((p) => cell('td', p, 'pk-img', packImage(p.pack)))),
+        h('tr', {}, ...s.packs.map((p) => cell('td', p, 'pk-img', packImage(p.pack, setOf(p)?.packImages?.[p.pack])))),
         band(t('home.owned')),
         h('tr', {}, ...s.packs.map((p) => cell('td', p, 'pk-val', pct(p.pctOwned)))),
         band(t('home.chanceLabel')),
-        h('tr', {}, ...s.packs.map((p) => cell('td', p, 'pk-val pk-chance pk-last', p.pAny == null ? '—' : pct(p.pAny, 3))))));
+        h('tr', {}, ...s.packs.map((p) => cell('td', p, 'pk-val pk-chance pk-last', p.pAny == null ? '—' : about(p) + pct(p.pAny, 3))))));
 
     const summary = h('summary', { class: 'series-summary' }, h('h3', { text: title }));
     const block = h('details', { class: 'set-block series-block', open: !folded.has(s.series) }, summary);
@@ -94,7 +97,7 @@ export function render(root, ctx) {
     if (s.best) {
       summary.append(h('p', { class: 'sub series-best-line' },
         `${t('home.bestLabel')} : `,
-        h('strong', { class: 'series-best-pct', text: pct(s.best.pAny, 3) }),
+        h('strong', { class: 'series-best-pct', text: about(s.best) + pct(s.best.pAny, 3) }),
         ` — ${s.best.pack} (${s.best.set})`));
     }
     block.append(h('div', { class: 'pack-scroll' }, table));

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T01:29:49.122Z",
-  "source": "flibustier/pokemon-tcg-pocket-database (MIT) ; images TCGdex / Limitless TCG",
-  "count": 4574,
+  "generatedAt": "2026-12-16T08:23:02.223Z",
+  "source": "flibustier/pokemon-tcg-pocket-database (MIT) ; secours Serebii ; images TCGdex / Limitless TCG",
+  "count": 4866,
   "cards": [
     {
       "id": "A1-001",
@@ -86271,6 +86271,5550 @@
       "print": "cPK_20_022780_02_GIRATINAex_UR"
     },
     {
+      "id": "C2-001",
+      "set": "C2",
+      "number": 1,
+      "name": {
+        "en": "Oddish",
+        "fr": "Mystherbe"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/1.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-001",
+      "set": "C2",
+      "number": 1,
+      "name": {
+        "en": "Oddish",
+        "fr": "Mystherbe"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/1.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-002",
+      "set": "C2",
+      "number": 2,
+      "name": {
+        "en": "Gloom",
+        "fr": "Ortide"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/2.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-002",
+      "set": "C2",
+      "number": 2,
+      "name": {
+        "en": "Gloom",
+        "fr": "Ortide"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/2.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-003",
+      "set": "C2",
+      "number": 3,
+      "name": {
+        "en": "Bellossom",
+        "fr": "Joliflor"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 130,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/3.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-003",
+      "set": "C2",
+      "number": 3,
+      "name": {
+        "en": "Bellossom",
+        "fr": "Joliflor"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 130,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/3.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-004",
+      "set": "C2",
+      "number": 4,
+      "name": {
+        "en": "Venonat",
+        "fr": "Mimitoss"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/4.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-004",
+      "set": "C2",
+      "number": 4,
+      "name": {
+        "en": "Venonat",
+        "fr": "Mimitoss"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/4.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-005",
+      "set": "C2",
+      "number": 5,
+      "name": {
+        "en": "Venomoth",
+        "fr": "Aéromite"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/5.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-005",
+      "set": "C2",
+      "number": 5,
+      "name": {
+        "en": "Venomoth",
+        "fr": "Aéromite"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/5.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-006",
+      "set": "C2",
+      "number": 6,
+      "name": {
+        "en": "Shuckle",
+        "fr": "Caratroc"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/6.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-006",
+      "set": "C2",
+      "number": 6,
+      "name": {
+        "en": "Shuckle",
+        "fr": "Caratroc"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/6.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-007",
+      "set": "C2",
+      "number": 7,
+      "name": {
+        "en": "Wimpod",
+        "fr": "Sovkipou"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/7.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-007",
+      "set": "C2",
+      "number": 7,
+      "name": {
+        "en": "Wimpod",
+        "fr": "Sovkipou"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/7.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-008",
+      "set": "C2",
+      "number": 8,
+      "name": {
+        "en": "Golisopod",
+        "fr": "Sarmuraï"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/8.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-008",
+      "set": "C2",
+      "number": 8,
+      "name": {
+        "en": "Golisopod",
+        "fr": "Sarmuraï"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/8.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-009",
+      "set": "C2",
+      "number": 9,
+      "name": {
+        "en": "Dhelmise",
+        "fr": "Sinistrail"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/9.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-009",
+      "set": "C2",
+      "number": 9,
+      "name": {
+        "en": "Dhelmise",
+        "fr": "Sinistrail"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/9.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-010",
+      "set": "C2",
+      "number": 10,
+      "name": {
+        "en": "Larvesta",
+        "fr": "Pyronille"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/10.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-010",
+      "set": "C2",
+      "number": 10,
+      "name": {
+        "en": "Larvesta",
+        "fr": "Pyronille"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/10.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-011",
+      "set": "C2",
+      "number": 11,
+      "name": {
+        "en": "Volcarona",
+        "fr": "Pyrax"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/11.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-011",
+      "set": "C2",
+      "number": 11,
+      "name": {
+        "en": "Volcarona",
+        "fr": "Pyrax"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/11.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-012",
+      "set": "C2",
+      "number": 12,
+      "name": {
+        "en": "Fennekin",
+        "fr": "Feunnec"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/12.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-012",
+      "set": "C2",
+      "number": 12,
+      "name": {
+        "en": "Fennekin",
+        "fr": "Feunnec"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/12.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-013",
+      "set": "C2",
+      "number": 13,
+      "name": {
+        "en": "Braixen",
+        "fr": "Roussil"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/13.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-013",
+      "set": "C2",
+      "number": 13,
+      "name": {
+        "en": "Braixen",
+        "fr": "Roussil"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/13.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-014",
+      "set": "C2",
+      "number": 14,
+      "name": {
+        "en": "Mega Delphox ex",
+        "fr": "Méga-Goupelin-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": null,
+      "health": 210,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/14.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-014",
+      "set": "C2",
+      "number": 14,
+      "name": {
+        "en": "Mega Delphox ex",
+        "fr": "Méga-Goupelin-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": null,
+      "health": 210,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/14.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-015",
+      "set": "C2",
+      "number": 15,
+      "name": {
+        "en": "Sizzlipede",
+        "fr": "Grillepattes"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/15.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-015",
+      "set": "C2",
+      "number": 15,
+      "name": {
+        "en": "Sizzlipede",
+        "fr": "Grillepattes"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/15.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-016",
+      "set": "C2",
+      "number": 16,
+      "name": {
+        "en": "Centiskorch",
+        "fr": "Scolocendre"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/16.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-016",
+      "set": "C2",
+      "number": 16,
+      "name": {
+        "en": "Centiskorch",
+        "fr": "Scolocendre"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/16.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-017",
+      "set": "C2",
+      "number": 17,
+      "name": {
+        "en": "Horsea",
+        "fr": "Hypotrempe"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/17.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-017",
+      "set": "C2",
+      "number": 17,
+      "name": {
+        "en": "Horsea",
+        "fr": "Hypotrempe"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/17.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-018",
+      "set": "C2",
+      "number": 18,
+      "name": {
+        "en": "Seadra",
+        "fr": "Hypocéan"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/18.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-018",
+      "set": "C2",
+      "number": 18,
+      "name": {
+        "en": "Seadra",
+        "fr": "Hypocéan"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/18.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-019",
+      "set": "C2",
+      "number": 19,
+      "name": {
+        "en": "Kingdra",
+        "fr": "Hyporoi"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/19.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-019",
+      "set": "C2",
+      "number": 19,
+      "name": {
+        "en": "Kingdra",
+        "fr": "Hyporoi"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/19.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-020",
+      "set": "C2",
+      "number": 20,
+      "name": {
+        "en": "Staryu",
+        "fr": "Stari"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/20.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-020",
+      "set": "C2",
+      "number": 20,
+      "name": {
+        "en": "Staryu",
+        "fr": "Stari"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/20.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-021",
+      "set": "C2",
+      "number": 21,
+      "name": {
+        "en": "Mega Starmie ex",
+        "fr": "Méga-Staross-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 190,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/21.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-021",
+      "set": "C2",
+      "number": 21,
+      "name": {
+        "en": "Mega Starmie ex",
+        "fr": "Méga-Staross-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 190,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/21.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-022",
+      "set": "C2",
+      "number": 22,
+      "name": {
+        "en": "Lapras",
+        "fr": "Lokhlass"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/22.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-022",
+      "set": "C2",
+      "number": 22,
+      "name": {
+        "en": "Lapras",
+        "fr": "Lokhlass"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/22.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-023",
+      "set": "C2",
+      "number": 23,
+      "name": {
+        "en": "Wailmer",
+        "fr": "Wailmer"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/23.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-023",
+      "set": "C2",
+      "number": 23,
+      "name": {
+        "en": "Wailmer",
+        "fr": "Wailmer"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/23.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-024",
+      "set": "C2",
+      "number": 24,
+      "name": {
+        "en": "Wailord",
+        "fr": "Wailord"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 200,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/24.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-024",
+      "set": "C2",
+      "number": 24,
+      "name": {
+        "en": "Wailord",
+        "fr": "Wailord"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 200,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/24.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-025",
+      "set": "C2",
+      "number": 25,
+      "name": {
+        "en": "Piplup ex",
+        "fr": "Tiplouf-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/25.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-025",
+      "set": "C2",
+      "number": 25,
+      "name": {
+        "en": "Piplup ex",
+        "fr": "Tiplouf-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/25.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-026",
+      "set": "C2",
+      "number": 26,
+      "name": {
+        "en": "Wishiwashi",
+        "fr": "Froussardine"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 30,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/26.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-026",
+      "set": "C2",
+      "number": 26,
+      "name": {
+        "en": "Wishiwashi",
+        "fr": "Froussardine"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 30,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/26.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-027",
+      "set": "C2",
+      "number": 27,
+      "name": {
+        "en": "Mareanie",
+        "fr": "Vorastérie"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/27.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-027",
+      "set": "C2",
+      "number": 27,
+      "name": {
+        "en": "Mareanie",
+        "fr": "Vorastérie"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/27.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-028",
+      "set": "C2",
+      "number": 28,
+      "name": {
+        "en": "Toxapex",
+        "fr": "Prédastérie"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 110,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/28.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-028",
+      "set": "C2",
+      "number": 28,
+      "name": {
+        "en": "Toxapex",
+        "fr": "Prédastérie"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 110,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/28.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-029",
+      "set": "C2",
+      "number": 29,
+      "name": {
+        "en": "Pikachu",
+        "fr": "Pikachu"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/29.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-029",
+      "set": "C2",
+      "number": 29,
+      "name": {
+        "en": "Pikachu",
+        "fr": "Pikachu"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/29.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-030",
+      "set": "C2",
+      "number": 30,
+      "name": {
+        "en": "Alolan Raichu",
+        "fr": "Raichu d’Alola"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 110,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/30.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-030",
+      "set": "C2",
+      "number": 30,
+      "name": {
+        "en": "Alolan Raichu",
+        "fr": "Raichu d’Alola"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 110,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/30.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-031",
+      "set": "C2",
+      "number": 31,
+      "name": {
+        "en": "Chinchou",
+        "fr": "Loupio"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/31.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-031",
+      "set": "C2",
+      "number": 31,
+      "name": {
+        "en": "Chinchou",
+        "fr": "Loupio"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/31.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-032",
+      "set": "C2",
+      "number": 32,
+      "name": {
+        "en": "Lanturn",
+        "fr": "Lanturn"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/32.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-032",
+      "set": "C2",
+      "number": 32,
+      "name": {
+        "en": "Lanturn",
+        "fr": "Lanturn"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/32.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-033",
+      "set": "C2",
+      "number": 33,
+      "name": {
+        "en": "Rotom",
+        "fr": "Motisma"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/33.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-033",
+      "set": "C2",
+      "number": 33,
+      "name": {
+        "en": "Rotom",
+        "fr": "Motisma"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/33.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-034",
+      "set": "C2",
+      "number": 34,
+      "name": {
+        "en": "Tynamo",
+        "fr": "Anchwatt"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 40,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/34.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-034",
+      "set": "C2",
+      "number": 34,
+      "name": {
+        "en": "Tynamo",
+        "fr": "Anchwatt"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 40,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/34.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-035",
+      "set": "C2",
+      "number": 35,
+      "name": {
+        "en": "Eelektrik",
+        "fr": "Lampéroie"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/35.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-035",
+      "set": "C2",
+      "number": 35,
+      "name": {
+        "en": "Eelektrik",
+        "fr": "Lampéroie"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/35.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-036",
+      "set": "C2",
+      "number": 36,
+      "name": {
+        "en": "Mega Eelektross ex",
+        "fr": "Méga-Ohmassacre-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": null,
+      "health": 220,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/36.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-036",
+      "set": "C2",
+      "number": 36,
+      "name": {
+        "en": "Mega Eelektross ex",
+        "fr": "Méga-Ohmassacre-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": null,
+      "health": 220,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/36.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-037",
+      "set": "C2",
+      "number": 37,
+      "name": {
+        "en": "Stunfisk",
+        "fr": "Limonde"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/37.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-037",
+      "set": "C2",
+      "number": 37,
+      "name": {
+        "en": "Stunfisk",
+        "fr": "Limonde"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/37.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-038",
+      "set": "C2",
+      "number": 38,
+      "name": {
+        "en": "Morpeko",
+        "fr": "Morpeko"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/38.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-038",
+      "set": "C2",
+      "number": 38,
+      "name": {
+        "en": "Morpeko",
+        "fr": "Morpeko"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/38.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-039",
+      "set": "C2",
+      "number": 39,
+      "name": {
+        "en": "Togepi",
+        "fr": "Togepi"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/39.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-039",
+      "set": "C2",
+      "number": 39,
+      "name": {
+        "en": "Togepi",
+        "fr": "Togepi"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/39.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-040",
+      "set": "C2",
+      "number": 40,
+      "name": {
+        "en": "Togetic",
+        "fr": "Togetic"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/40.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-040",
+      "set": "C2",
+      "number": 40,
+      "name": {
+        "en": "Togetic",
+        "fr": "Togetic"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/40.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-041",
+      "set": "C2",
+      "number": 41,
+      "name": {
+        "en": "Togekiss",
+        "fr": "Togekiss"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 140,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/41.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-041",
+      "set": "C2",
+      "number": 41,
+      "name": {
+        "en": "Togekiss",
+        "fr": "Togekiss"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 140,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/41.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-042",
+      "set": "C2",
+      "number": 42,
+      "name": {
+        "en": "Natu",
+        "fr": "Natu"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/42.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-042",
+      "set": "C2",
+      "number": 42,
+      "name": {
+        "en": "Natu",
+        "fr": "Natu"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/42.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-043",
+      "set": "C2",
+      "number": 43,
+      "name": {
+        "en": "Xatu",
+        "fr": "Xatu"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/43.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-043",
+      "set": "C2",
+      "number": 43,
+      "name": {
+        "en": "Xatu",
+        "fr": "Xatu"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/43.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-044",
+      "set": "C2",
+      "number": 44,
+      "name": {
+        "en": "Sigilyph",
+        "fr": "Cryptéro"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/44.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-044",
+      "set": "C2",
+      "number": 44,
+      "name": {
+        "en": "Sigilyph",
+        "fr": "Cryptéro"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/44.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-045",
+      "set": "C2",
+      "number": 45,
+      "name": {
+        "en": "Frillish",
+        "fr": "Viskuse"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/45.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-045",
+      "set": "C2",
+      "number": 45,
+      "name": {
+        "en": "Frillish",
+        "fr": "Viskuse"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/45.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-046",
+      "set": "C2",
+      "number": 46,
+      "name": {
+        "en": "Jellicent",
+        "fr": "Moyade"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/46.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-046",
+      "set": "C2",
+      "number": 46,
+      "name": {
+        "en": "Jellicent",
+        "fr": "Moyade"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/46.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-047",
+      "set": "C2",
+      "number": 47,
+      "name": {
+        "en": "Hoopa",
+        "fr": "Hoopa"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/47.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-047",
+      "set": "C2",
+      "number": 47,
+      "name": {
+        "en": "Hoopa",
+        "fr": "Hoopa"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/47.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-048",
+      "set": "C2",
+      "number": 48,
+      "name": {
+        "en": "Sinistea",
+        "fr": "Théffroi"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 30,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/48.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-048",
+      "set": "C2",
+      "number": 48,
+      "name": {
+        "en": "Sinistea",
+        "fr": "Théffroi"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 30,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/48.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-049",
+      "set": "C2",
+      "number": 49,
+      "name": {
+        "en": "Polteageist",
+        "fr": "Polthégeist"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/49.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-049",
+      "set": "C2",
+      "number": 49,
+      "name": {
+        "en": "Polteageist",
+        "fr": "Polthégeist"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/49.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-050",
+      "set": "C2",
+      "number": 50,
+      "name": {
+        "en": "Machop",
+        "fr": "Machoc"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/50.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-050",
+      "set": "C2",
+      "number": 50,
+      "name": {
+        "en": "Machop",
+        "fr": "Machoc"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/50.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-051",
+      "set": "C2",
+      "number": 51,
+      "name": {
+        "en": "Machoke",
+        "fr": "Machopeur"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/51.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-051",
+      "set": "C2",
+      "number": 51,
+      "name": {
+        "en": "Machoke",
+        "fr": "Machopeur"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/51.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-052",
+      "set": "C2",
+      "number": 52,
+      "name": {
+        "en": "Machamp",
+        "fr": "Mackogneur"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/52.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-052",
+      "set": "C2",
+      "number": 52,
+      "name": {
+        "en": "Machamp",
+        "fr": "Mackogneur"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/52.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-053",
+      "set": "C2",
+      "number": 53,
+      "name": {
+        "en": "Barboach",
+        "fr": "Barloche"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/53.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-053",
+      "set": "C2",
+      "number": 53,
+      "name": {
+        "en": "Barboach",
+        "fr": "Barloche"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/53.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-054",
+      "set": "C2",
+      "number": 54,
+      "name": {
+        "en": "Whiscash",
+        "fr": "Barbicha"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/54.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-054",
+      "set": "C2",
+      "number": 54,
+      "name": {
+        "en": "Whiscash",
+        "fr": "Barbicha"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/54.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-055",
+      "set": "C2",
+      "number": 55,
+      "name": {
+        "en": "Baltoy",
+        "fr": "Balbuto"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/55.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-055",
+      "set": "C2",
+      "number": 55,
+      "name": {
+        "en": "Baltoy",
+        "fr": "Balbuto"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/55.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-056",
+      "set": "C2",
+      "number": 56,
+      "name": {
+        "en": "Claydol",
+        "fr": "Kaorine"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/56.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-056",
+      "set": "C2",
+      "number": 56,
+      "name": {
+        "en": "Claydol",
+        "fr": "Kaorine"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/56.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-057",
+      "set": "C2",
+      "number": 57,
+      "name": {
+        "en": "Relicanth",
+        "fr": "Relicanth"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/57.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-057",
+      "set": "C2",
+      "number": 57,
+      "name": {
+        "en": "Relicanth",
+        "fr": "Relicanth"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/57.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-058",
+      "set": "C2",
+      "number": 58,
+      "name": {
+        "en": "Sandygast",
+        "fr": "Bacabouh"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/58.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-058",
+      "set": "C2",
+      "number": 58,
+      "name": {
+        "en": "Sandygast",
+        "fr": "Bacabouh"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/58.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-059",
+      "set": "C2",
+      "number": 59,
+      "name": {
+        "en": "Palossand",
+        "fr": "Trépassable"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 140,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/59.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-059",
+      "set": "C2",
+      "number": 59,
+      "name": {
+        "en": "Palossand",
+        "fr": "Trépassable"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 140,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/59.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-060",
+      "set": "C2",
+      "number": 60,
+      "name": {
+        "en": "Carvanha",
+        "fr": "Carvanha"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/60.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-060",
+      "set": "C2",
+      "number": 60,
+      "name": {
+        "en": "Carvanha",
+        "fr": "Carvanha"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/60.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-061",
+      "set": "C2",
+      "number": 61,
+      "name": {
+        "en": "Sharpedo",
+        "fr": "Sharpedo"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/61.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-061",
+      "set": "C2",
+      "number": 61,
+      "name": {
+        "en": "Sharpedo",
+        "fr": "Sharpedo"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/61.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-062",
+      "set": "C2",
+      "number": 62,
+      "name": {
+        "en": "Purrloin",
+        "fr": "Chacripan"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 50,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/62.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-062",
+      "set": "C2",
+      "number": 62,
+      "name": {
+        "en": "Purrloin",
+        "fr": "Chacripan"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 50,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/62.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-063",
+      "set": "C2",
+      "number": 63,
+      "name": {
+        "en": "Liepard",
+        "fr": "Léopardus"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/63.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-063",
+      "set": "C2",
+      "number": 63,
+      "name": {
+        "en": "Liepard",
+        "fr": "Léopardus"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/63.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-064",
+      "set": "C2",
+      "number": 64,
+      "name": {
+        "en": "Pawniard",
+        "fr": "Scalpion"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/64.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-064",
+      "set": "C2",
+      "number": 64,
+      "name": {
+        "en": "Pawniard",
+        "fr": "Scalpion"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/64.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-065",
+      "set": "C2",
+      "number": 65,
+      "name": {
+        "en": "Bisharp",
+        "fr": "Scalproie"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/65.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-065",
+      "set": "C2",
+      "number": 65,
+      "name": {
+        "en": "Bisharp",
+        "fr": "Scalproie"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/65.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-066",
+      "set": "C2",
+      "number": 66,
+      "name": {
+        "en": "Kingambit",
+        "fr": "Scalpereur"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/66.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-066",
+      "set": "C2",
+      "number": 66,
+      "name": {
+        "en": "Kingambit",
+        "fr": "Scalpereur"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/66.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-067",
+      "set": "C2",
+      "number": 67,
+      "name": {
+        "en": "Skrelp",
+        "fr": "Venalgue"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/67.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-067",
+      "set": "C2",
+      "number": 67,
+      "name": {
+        "en": "Skrelp",
+        "fr": "Venalgue"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/67.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-068",
+      "set": "C2",
+      "number": 68,
+      "name": {
+        "en": "Dragalge",
+        "fr": "Kravarech"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/68.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-068",
+      "set": "C2",
+      "number": 68,
+      "name": {
+        "en": "Dragalge",
+        "fr": "Kravarech"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/68.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-069",
+      "set": "C2",
+      "number": 69,
+      "name": {
+        "en": "Galarian Meowth",
+        "fr": "Miaouss de Galar"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/69.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-069",
+      "set": "C2",
+      "number": 69,
+      "name": {
+        "en": "Galarian Meowth",
+        "fr": "Miaouss de Galar"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/69.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-070",
+      "set": "C2",
+      "number": 70,
+      "name": {
+        "en": "Galarian Perrserker ex",
+        "fr": "Berserkatt de Galar-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/70.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-070",
+      "set": "C2",
+      "number": 70,
+      "name": {
+        "en": "Galarian Perrserker ex",
+        "fr": "Berserkatt de Galar-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/70.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-071",
+      "set": "C2",
+      "number": 71,
+      "name": {
+        "en": "Mawile",
+        "fr": "Mysdibule"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/71.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-071",
+      "set": "C2",
+      "number": 71,
+      "name": {
+        "en": "Mawile",
+        "fr": "Mysdibule"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/71.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-072",
+      "set": "C2",
+      "number": 72,
+      "name": {
+        "en": "Jirachi",
+        "fr": "Jirachi"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/72.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-072",
+      "set": "C2",
+      "number": 72,
+      "name": {
+        "en": "Jirachi",
+        "fr": "Jirachi"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/72.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-073",
+      "set": "C2",
+      "number": 73,
+      "name": {
+        "en": "Dreepy",
+        "fr": "Fantyrm"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "dragon",
+      "type": "pokemon",
+      "stage": null,
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/73.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-073",
+      "set": "C2",
+      "number": 73,
+      "name": {
+        "en": "Dreepy",
+        "fr": "Fantyrm"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "dragon",
+      "type": "pokemon",
+      "stage": null,
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/73.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-074",
+      "set": "C2",
+      "number": 74,
+      "name": {
+        "en": "Drakloak",
+        "fr": "Dispareptil"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "dragon",
+      "type": "pokemon",
+      "stage": null,
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/74.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-074",
+      "set": "C2",
+      "number": 74,
+      "name": {
+        "en": "Drakloak",
+        "fr": "Dispareptil"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "dragon",
+      "type": "pokemon",
+      "stage": null,
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/74.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-075",
+      "set": "C2",
+      "number": 75,
+      "name": {
+        "en": "Dragapult",
+        "fr": "Lanssorien"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "dragon",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/75.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-075",
+      "set": "C2",
+      "number": 75,
+      "name": {
+        "en": "Dragapult",
+        "fr": "Lanssorien"
+      },
+      "rarity": "R",
+      "rarityCode": "R",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "dragon",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/75.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-076",
+      "set": "C2",
+      "number": 76,
+      "name": {
+        "en": "Pidgey",
+        "fr": "Roucool"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 50,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/76.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-076",
+      "set": "C2",
+      "number": 76,
+      "name": {
+        "en": "Pidgey",
+        "fr": "Roucool"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 50,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/76.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-077",
+      "set": "C2",
+      "number": 77,
+      "name": {
+        "en": "Pidgeotto",
+        "fr": "Roucoups"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/77.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-077",
+      "set": "C2",
+      "number": 77,
+      "name": {
+        "en": "Pidgeotto",
+        "fr": "Roucoups"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/77.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-078",
+      "set": "C2",
+      "number": 78,
+      "name": {
+        "en": "Pidgeot",
+        "fr": "Roucarnage"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 130,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/78.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-078",
+      "set": "C2",
+      "number": 78,
+      "name": {
+        "en": "Pidgeot",
+        "fr": "Roucarnage"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 130,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/78.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-079",
+      "set": "C2",
+      "number": 79,
+      "name": {
+        "en": "Lugia ex",
+        "fr": "Lugia-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/79.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-079",
+      "set": "C2",
+      "number": 79,
+      "name": {
+        "en": "Lugia ex",
+        "fr": "Lugia-ex"
+      },
+      "rarity": "RR",
+      "rarityCode": "RR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/79.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-080",
+      "set": "C2",
+      "number": 80,
+      "name": {
+        "en": "Oranguru",
+        "fr": "Gouroutan"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/80.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-080",
+      "set": "C2",
+      "number": 80,
+      "name": {
+        "en": "Oranguru",
+        "fr": "Gouroutan"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/80.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-081",
+      "set": "C2",
+      "number": 81,
+      "name": {
+        "en": "Shroodle",
+        "fr": "Gribouraigne"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/81.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-081",
+      "set": "C2",
+      "number": 81,
+      "name": {
+        "en": "Shroodle",
+        "fr": "Gribouraigne"
+      },
+      "rarity": "C",
+      "rarityCode": "C",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/81.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-082",
+      "set": "C2",
+      "number": 82,
+      "name": {
+        "en": "Grafaiai",
+        "fr": "Tag-Tag"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/82.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-082",
+      "set": "C2",
+      "number": 82,
+      "name": {
+        "en": "Grafaiai",
+        "fr": "Tag-Tag"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/82.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-083",
+      "set": "C2",
+      "number": 83,
+      "name": {
+        "en": "Silver Feather",
+        "fr": "Silver Feather"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "item",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/83.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-083",
+      "set": "C2",
+      "number": 83,
+      "name": {
+        "en": "Silver Feather",
+        "fr": "Silver Feather"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "item",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/83.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-084",
+      "set": "C2",
+      "number": 84,
+      "name": {
+        "en": "Giant Bomb",
+        "fr": "Giant Bomb"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "tool",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/84.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-084",
+      "set": "C2",
+      "number": 84,
+      "name": {
+        "en": "Giant Bomb",
+        "fr": "Giant Bomb"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "tool",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/84.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-085",
+      "set": "C2",
+      "number": 85,
+      "name": {
+        "en": "Canari",
+        "fr": "Canari"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/85.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-085",
+      "set": "C2",
+      "number": 85,
+      "name": {
+        "en": "Canari",
+        "fr": "Canari"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/85.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-086",
+      "set": "C2",
+      "number": 86,
+      "name": {
+        "en": "Grimsley",
+        "fr": "Pieris"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/86.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-086",
+      "set": "C2",
+      "number": 86,
+      "name": {
+        "en": "Grimsley",
+        "fr": "Pieris"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/86.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-087",
+      "set": "C2",
+      "number": 87,
+      "name": {
+        "en": "Young Expeditioner",
+        "fr": "Young Expeditioner"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/87.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-087",
+      "set": "C2",
+      "number": 87,
+      "name": {
+        "en": "Young Expeditioner",
+        "fr": "Young Expeditioner"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/87.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-088",
+      "set": "C2",
+      "number": 88,
+      "name": {
+        "en": "Sunken Temple",
+        "fr": "Sunken Temple"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "stadium",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/88.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-088",
+      "set": "C2",
+      "number": 88,
+      "name": {
+        "en": "Sunken Temple",
+        "fr": "Sunken Temple"
+      },
+      "rarity": "U",
+      "rarityCode": "U",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "stadium",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/88.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-089",
+      "set": "C2",
+      "number": 89,
+      "name": {
+        "en": "Bellossom",
+        "fr": "Joliflor"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 130,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/89.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-089",
+      "set": "C2",
+      "number": 89,
+      "name": {
+        "en": "Bellossom",
+        "fr": "Joliflor"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 130,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/89.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-090",
+      "set": "C2",
+      "number": 90,
+      "name": {
+        "en": "Fennekin",
+        "fr": "Feunnec"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/90.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-090",
+      "set": "C2",
+      "number": 90,
+      "name": {
+        "en": "Fennekin",
+        "fr": "Feunnec"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/90.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-091",
+      "set": "C2",
+      "number": 91,
+      "name": {
+        "en": "Braixen",
+        "fr": "Roussil"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/91.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-091",
+      "set": "C2",
+      "number": 91,
+      "name": {
+        "en": "Braixen",
+        "fr": "Roussil"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/91.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-092",
+      "set": "C2",
+      "number": 92,
+      "name": {
+        "en": "Wishiwashi",
+        "fr": "Froussardine"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 30,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/92.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-092",
+      "set": "C2",
+      "number": 92,
+      "name": {
+        "en": "Wishiwashi",
+        "fr": "Froussardine"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 30,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/92.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-093",
+      "set": "C2",
+      "number": 93,
+      "name": {
+        "en": "Togekiss",
+        "fr": "Togekiss"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 140,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/93.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-093",
+      "set": "C2",
+      "number": 93,
+      "name": {
+        "en": "Togekiss",
+        "fr": "Togekiss"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 140,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/93.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-094",
+      "set": "C2",
+      "number": 94,
+      "name": {
+        "en": "Polteageist",
+        "fr": "Polthégeist"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/94.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-094",
+      "set": "C2",
+      "number": 94,
+      "name": {
+        "en": "Polteageist",
+        "fr": "Polthégeist"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/94.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-095",
+      "set": "C2",
+      "number": 95,
+      "name": {
+        "en": "Machamp",
+        "fr": "Mackogneur"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/95.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-095",
+      "set": "C2",
+      "number": 95,
+      "name": {
+        "en": "Machamp",
+        "fr": "Mackogneur"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fighting",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/95.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-096",
+      "set": "C2",
+      "number": 96,
+      "name": {
+        "en": "Liepard",
+        "fr": "Léopardus"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/96.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-096",
+      "set": "C2",
+      "number": 96,
+      "name": {
+        "en": "Liepard",
+        "fr": "Léopardus"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "darkness",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/96.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-097",
+      "set": "C2",
+      "number": 97,
+      "name": {
+        "en": "Dragapult",
+        "fr": "Lanssorien"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "dragon",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/97.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-097",
+      "set": "C2",
+      "number": 97,
+      "name": {
+        "en": "Dragapult",
+        "fr": "Lanssorien"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "dragon",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/97.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-098",
+      "set": "C2",
+      "number": 98,
+      "name": {
+        "en": "Shroodle",
+        "fr": "Gribouraigne"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/98.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-098",
+      "set": "C2",
+      "number": 98,
+      "name": {
+        "en": "Shroodle",
+        "fr": "Gribouraigne"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/98.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-099",
+      "set": "C2",
+      "number": 99,
+      "name": {
+        "en": "Silver Feather",
+        "fr": "Silver Feather"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "item",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/99.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-099",
+      "set": "C2",
+      "number": 99,
+      "name": {
+        "en": "Silver Feather",
+        "fr": "Silver Feather"
+      },
+      "rarity": "AR",
+      "rarityCode": "AR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "item",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/99.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-100",
+      "set": "C2",
+      "number": 100,
+      "name": {
+        "en": "Mega Delphox ex",
+        "fr": "Méga-Goupelin-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": null,
+      "health": 210,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/100.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-100",
+      "set": "C2",
+      "number": 100,
+      "name": {
+        "en": "Mega Delphox ex",
+        "fr": "Méga-Goupelin-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": null,
+      "health": 210,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/100.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-101",
+      "set": "C2",
+      "number": 101,
+      "name": {
+        "en": "Mega Starmie ex",
+        "fr": "Méga-Staross-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 190,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/101.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-101",
+      "set": "C2",
+      "number": 101,
+      "name": {
+        "en": "Mega Starmie ex",
+        "fr": "Méga-Staross-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 190,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/101.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-102",
+      "set": "C2",
+      "number": 102,
+      "name": {
+        "en": "Piplup ex",
+        "fr": "Tiplouf-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/102.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-102",
+      "set": "C2",
+      "number": 102,
+      "name": {
+        "en": "Piplup ex",
+        "fr": "Tiplouf-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/102.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-103",
+      "set": "C2",
+      "number": 103,
+      "name": {
+        "en": "Mega Eelektross ex",
+        "fr": "Méga-Ohmassacre-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": null,
+      "health": 220,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/103.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-103",
+      "set": "C2",
+      "number": 103,
+      "name": {
+        "en": "Mega Eelektross ex",
+        "fr": "Méga-Ohmassacre-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": null,
+      "health": 220,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/103.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-104",
+      "set": "C2",
+      "number": 104,
+      "name": {
+        "en": "Galarian Perrserker ex",
+        "fr": "Berserkatt de Galar-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/104.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-104",
+      "set": "C2",
+      "number": 104,
+      "name": {
+        "en": "Galarian Perrserker ex",
+        "fr": "Berserkatt de Galar-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/104.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-105",
+      "set": "C2",
+      "number": 105,
+      "name": {
+        "en": "Lugia ex",
+        "fr": "Lugia-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/105.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-105",
+      "set": "C2",
+      "number": 105,
+      "name": {
+        "en": "Lugia ex",
+        "fr": "Lugia-ex"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/105.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-106",
+      "set": "C2",
+      "number": 106,
+      "name": {
+        "en": "Canari",
+        "fr": "Canari"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/106.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-106",
+      "set": "C2",
+      "number": 106,
+      "name": {
+        "en": "Canari",
+        "fr": "Canari"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/106.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-107",
+      "set": "C2",
+      "number": 107,
+      "name": {
+        "en": "Grimsley",
+        "fr": "Pieris"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/107.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-107",
+      "set": "C2",
+      "number": 107,
+      "name": {
+        "en": "Grimsley",
+        "fr": "Pieris"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/107.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-108",
+      "set": "C2",
+      "number": 108,
+      "name": {
+        "en": "Young Expeditioner",
+        "fr": "Young Expeditioner"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/108.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-108",
+      "set": "C2",
+      "number": 108,
+      "name": {
+        "en": "Young Expeditioner",
+        "fr": "Young Expeditioner"
+      },
+      "rarity": "SR",
+      "rarityCode": "SR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/108.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-109",
+      "set": "C2",
+      "number": 109,
+      "name": {
+        "en": "Mega Delphox ex",
+        "fr": "Méga-Goupelin-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": null,
+      "health": 210,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/109.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-109",
+      "set": "C2",
+      "number": 109,
+      "name": {
+        "en": "Mega Delphox ex",
+        "fr": "Méga-Goupelin-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": null,
+      "health": 210,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/109.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-110",
+      "set": "C2",
+      "number": 110,
+      "name": {
+        "en": "Mega Starmie ex",
+        "fr": "Méga-Staross-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 190,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/110.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-110",
+      "set": "C2",
+      "number": 110,
+      "name": {
+        "en": "Mega Starmie ex",
+        "fr": "Méga-Staross-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 190,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/110.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-111",
+      "set": "C2",
+      "number": 111,
+      "name": {
+        "en": "Piplup ex",
+        "fr": "Tiplouf-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/111.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-111",
+      "set": "C2",
+      "number": 111,
+      "name": {
+        "en": "Piplup ex",
+        "fr": "Tiplouf-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/111.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-112",
+      "set": "C2",
+      "number": 112,
+      "name": {
+        "en": "Mega Eelektross ex",
+        "fr": "Méga-Ohmassacre-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": null,
+      "health": 220,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/112.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-112",
+      "set": "C2",
+      "number": 112,
+      "name": {
+        "en": "Mega Eelektross ex",
+        "fr": "Méga-Ohmassacre-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": null,
+      "health": 220,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/112.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-113",
+      "set": "C2",
+      "number": 113,
+      "name": {
+        "en": "Galarian Perrserker ex",
+        "fr": "Berserkatt de Galar-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/113.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-113",
+      "set": "C2",
+      "number": 113,
+      "name": {
+        "en": "Galarian Perrserker ex",
+        "fr": "Berserkatt de Galar-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/113.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-114",
+      "set": "C2",
+      "number": 114,
+      "name": {
+        "en": "Lugia ex",
+        "fr": "Lugia-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/114.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-114",
+      "set": "C2",
+      "number": 114,
+      "name": {
+        "en": "Lugia ex",
+        "fr": "Lugia-ex"
+      },
+      "rarity": "SAR",
+      "rarityCode": "SAR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/114.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-115",
+      "set": "C2",
+      "number": 115,
+      "name": {
+        "en": "Alolan Raichu",
+        "fr": "Raichu d’Alola"
+      },
+      "rarity": "IM",
+      "rarityCode": "IM",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 110,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/115.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-115",
+      "set": "C2",
+      "number": 115,
+      "name": {
+        "en": "Alolan Raichu",
+        "fr": "Raichu d’Alola"
+      },
+      "rarity": "IM",
+      "rarityCode": "IM",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 110,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/115.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-116",
+      "set": "C2",
+      "number": 116,
+      "name": {
+        "en": "Lugia ex",
+        "fr": "Lugia-ex"
+      },
+      "rarity": "IM",
+      "rarityCode": "IM",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/116.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-116",
+      "set": "C2",
+      "number": 116,
+      "name": {
+        "en": "Lugia ex",
+        "fr": "Lugia-ex"
+      },
+      "rarity": "IM",
+      "rarityCode": "IM",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/116.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-117",
+      "set": "C2",
+      "number": 117,
+      "name": {
+        "en": "Venonat",
+        "fr": "Mimitoss"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/117.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-117",
+      "set": "C2",
+      "number": 117,
+      "name": {
+        "en": "Venonat",
+        "fr": "Mimitoss"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/117.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-118",
+      "set": "C2",
+      "number": 118,
+      "name": {
+        "en": "Venomoth",
+        "fr": "Aéromite"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/118.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-118",
+      "set": "C2",
+      "number": 118,
+      "name": {
+        "en": "Venomoth",
+        "fr": "Aéromite"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/118.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-119",
+      "set": "C2",
+      "number": 119,
+      "name": {
+        "en": "Wimpod",
+        "fr": "Sovkipou"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/119.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-119",
+      "set": "C2",
+      "number": 119,
+      "name": {
+        "en": "Wimpod",
+        "fr": "Sovkipou"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/119.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-120",
+      "set": "C2",
+      "number": 120,
+      "name": {
+        "en": "Golisopod",
+        "fr": "Sarmuraï"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/120.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-120",
+      "set": "C2",
+      "number": 120,
+      "name": {
+        "en": "Golisopod",
+        "fr": "Sarmuraï"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/120.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-121",
+      "set": "C2",
+      "number": 121,
+      "name": {
+        "en": "Kingdra",
+        "fr": "Hyporoi"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/121.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-121",
+      "set": "C2",
+      "number": 121,
+      "name": {
+        "en": "Kingdra",
+        "fr": "Hyporoi"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 150,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/121.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-122",
+      "set": "C2",
+      "number": 122,
+      "name": {
+        "en": "Wailmer",
+        "fr": "Wailmer"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/122.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-122",
+      "set": "C2",
+      "number": 122,
+      "name": {
+        "en": "Wailmer",
+        "fr": "Wailmer"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/122.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-123",
+      "set": "C2",
+      "number": 123,
+      "name": {
+        "en": "Tynamo",
+        "fr": "Anchwatt"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 40,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/123.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-123",
+      "set": "C2",
+      "number": 123,
+      "name": {
+        "en": "Tynamo",
+        "fr": "Anchwatt"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 40,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/123.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-124",
+      "set": "C2",
+      "number": 124,
+      "name": {
+        "en": "Eelektrik",
+        "fr": "Lampéroie"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/124.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-124",
+      "set": "C2",
+      "number": 124,
+      "name": {
+        "en": "Eelektrik",
+        "fr": "Lampéroie"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/124.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-125",
+      "set": "C2",
+      "number": 125,
+      "name": {
+        "en": "Morpeko",
+        "fr": "Morpeko"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/125.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-125",
+      "set": "C2",
+      "number": 125,
+      "name": {
+        "en": "Morpeko",
+        "fr": "Morpeko"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/125.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-126",
+      "set": "C2",
+      "number": 126,
+      "name": {
+        "en": "Sigilyph",
+        "fr": "Cryptéro"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/126.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-126",
+      "set": "C2",
+      "number": 126,
+      "name": {
+        "en": "Sigilyph",
+        "fr": "Cryptéro"
+      },
+      "rarity": "S",
+      "rarityCode": "S",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/126.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-127",
+      "set": "C2",
+      "number": 127,
+      "name": {
+        "en": "Alolan Exeggutor ex",
+        "fr": "Noadkoko d’Alola-ex"
+      },
+      "rarity": "SSR",
+      "rarityCode": "SSR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 180,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/127.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-127",
+      "set": "C2",
+      "number": 127,
+      "name": {
+        "en": "Alolan Exeggutor ex",
+        "fr": "Noadkoko d’Alola-ex"
+      },
+      "rarity": "SSR",
+      "rarityCode": "SSR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 180,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/127.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-128",
+      "set": "C2",
+      "number": 128,
+      "name": {
+        "en": "Wailord ex",
+        "fr": "Wailord-ex"
+      },
+      "rarity": "SSR",
+      "rarityCode": "SSR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 250,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/128.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-128",
+      "set": "C2",
+      "number": 128,
+      "name": {
+        "en": "Wailord ex",
+        "fr": "Wailord-ex"
+      },
+      "rarity": "SSR",
+      "rarityCode": "SSR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 250,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/128.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-129",
+      "set": "C2",
+      "number": 129,
+      "name": {
+        "en": "Rotom ex",
+        "fr": "Motisma-ex"
+      },
+      "rarity": "SSR",
+      "rarityCode": "SSR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/129.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-129",
+      "set": "C2",
+      "number": 129,
+      "name": {
+        "en": "Rotom ex",
+        "fr": "Motisma-ex"
+      },
+      "rarity": "SSR",
+      "rarityCode": "SSR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/129.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-130",
+      "set": "C2",
+      "number": 130,
+      "name": {
+        "en": "Mega Eelektross ex",
+        "fr": "Méga-Ohmassacre-ex"
+      },
+      "rarity": "SSR",
+      "rarityCode": "SSR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": null,
+      "health": 220,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/130.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-130",
+      "set": "C2",
+      "number": 130,
+      "name": {
+        "en": "Mega Eelektross ex",
+        "fr": "Méga-Ohmassacre-ex"
+      },
+      "rarity": "SSR",
+      "rarityCode": "SSR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": null,
+      "health": 220,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/130.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-131",
+      "set": "C2",
+      "number": 131,
+      "name": {
+        "en": "Piplup ex",
+        "fr": "Tiplouf-ex"
+      },
+      "rarity": "UR",
+      "rarityCode": "UR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/131.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-131",
+      "set": "C2",
+      "number": 131,
+      "name": {
+        "en": "Piplup ex",
+        "fr": "Tiplouf-ex"
+      },
+      "rarity": "UR",
+      "rarityCode": "UR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "water",
+      "type": "pokemon",
+      "stage": null,
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/131.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-132",
+      "set": "C2",
+      "number": 132,
+      "name": {
+        "en": "Jirachi",
+        "fr": "Jirachi"
+      },
+      "rarity": "UR",
+      "rarityCode": "UR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/legendofthesilverocean/132.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "C2-132",
+      "set": "C2",
+      "number": 132,
+      "name": {
+        "en": "Jirachi",
+        "fr": "Jirachi"
+      },
+      "rarity": "UR",
+      "rarityCode": "UR",
+      "packs": [
+        "Legend of the Silver Ocean"
+      ],
+      "element": "metal",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/legendofthesilverocean/132.jpg",
+      "via": "serebii"
+    },
+    {
       "id": "PROMO-C-001",
       "set": "PROMO-C",
       "number": 1,
@@ -86506,6 +92050,538 @@
       "stage": "stage2",
       "health": 240,
       "print": "cPK_90_022770_00_MEGAKAIRYUex_RR"
+    },
+    {
+      "id": "PROMO-C-014",
+      "set": "PROMO-C",
+      "number": 14,
+      "name": {
+        "en": "Venomoth",
+        "fr": "Aéromite"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/14.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-014",
+      "set": "PROMO-C",
+      "number": 14,
+      "name": {
+        "en": "Venomoth",
+        "fr": "Aéromite"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 80,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/14.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-015",
+      "set": "PROMO-C",
+      "number": 15,
+      "name": {
+        "en": "Bellsprout",
+        "fr": "Chétiflor"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/15.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-015",
+      "set": "PROMO-C",
+      "number": 15,
+      "name": {
+        "en": "Bellsprout",
+        "fr": "Chétiflor"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/15.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-016",
+      "set": "PROMO-C",
+      "number": 16,
+      "name": {
+        "en": "Weepinbell",
+        "fr": "Boustiflor"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/16.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-016",
+      "set": "PROMO-C",
+      "number": 16,
+      "name": {
+        "en": "Weepinbell",
+        "fr": "Boustiflor"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/16.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-017",
+      "set": "PROMO-C",
+      "number": 17,
+      "name": {
+        "en": "Mega Victreebel ex",
+        "fr": "Méga-Empiflor-ex"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": null,
+      "health": 230,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/17.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-017",
+      "set": "PROMO-C",
+      "number": 17,
+      "name": {
+        "en": "Mega Victreebel ex",
+        "fr": "Méga-Empiflor-ex"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": null,
+      "health": 230,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/17.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-018",
+      "set": "PROMO-C",
+      "number": 18,
+      "name": {
+        "en": "Heracross",
+        "fr": "Scarhino"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/18.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-018",
+      "set": "PROMO-C",
+      "number": 18,
+      "name": {
+        "en": "Heracross",
+        "fr": "Scarhino"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "grass",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/18.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-019",
+      "set": "PROMO-C",
+      "number": 19,
+      "name": {
+        "en": "Volcarona",
+        "fr": "Pyrax"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/19.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-019",
+      "set": "PROMO-C",
+      "number": 19,
+      "name": {
+        "en": "Volcarona",
+        "fr": "Pyrax"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 120,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/19.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-020",
+      "set": "PROMO-C",
+      "number": 20,
+      "name": {
+        "en": "Fennekin",
+        "fr": "Feunnec"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/20.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-020",
+      "set": "PROMO-C",
+      "number": 20,
+      "name": {
+        "en": "Fennekin",
+        "fr": "Feunnec"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "fire",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/20.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-021",
+      "set": "PROMO-C",
+      "number": 21,
+      "name": {
+        "en": "Bouffalant",
+        "fr": "Frison"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/21.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-021",
+      "set": "PROMO-C",
+      "number": 21,
+      "name": {
+        "en": "Bouffalant",
+        "fr": "Frison"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 100,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/21.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-022",
+      "set": "PROMO-C",
+      "number": 22,
+      "name": {
+        "en": "Lechonk",
+        "fr": "Gourmelet"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/22.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-022",
+      "set": "PROMO-C",
+      "number": 22,
+      "name": {
+        "en": "Lechonk",
+        "fr": "Gourmelet"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "colorless",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/22.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-023",
+      "set": "PROMO-C",
+      "number": 23,
+      "name": {
+        "en": "Alder",
+        "fr": "Alder"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/23.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-023",
+      "set": "PROMO-C",
+      "number": 23,
+      "name": {
+        "en": "Alder",
+        "fr": "Alder"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": null,
+      "type": "supporter",
+      "stage": null,
+      "health": null,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/23.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-024",
+      "set": "PROMO-C",
+      "number": 24,
+      "name": {
+        "en": "Togepi",
+        "fr": "Togepi"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/24.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-024",
+      "set": "PROMO-C",
+      "number": 24,
+      "name": {
+        "en": "Togepi",
+        "fr": "Togepi"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "psychic",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 60,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/24.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-025",
+      "set": "PROMO-C",
+      "number": 25,
+      "name": {
+        "en": "Mareep",
+        "fr": "Wattouat"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/25.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-025",
+      "set": "PROMO-C",
+      "number": 25,
+      "name": {
+        "en": "Mareep",
+        "fr": "Wattouat"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "basic",
+      "health": 70,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/25.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-026",
+      "set": "PROMO-C",
+      "number": 26,
+      "name": {
+        "en": "Flaaffy",
+        "fr": "Lainergie"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/26.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-026",
+      "set": "PROMO-C",
+      "number": 26,
+      "name": {
+        "en": "Flaaffy",
+        "fr": "Lainergie"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage1",
+      "health": 90,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/26.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-027",
+      "set": "PROMO-C",
+      "number": 27,
+      "name": {
+        "en": "Ampharos",
+        "fr": "Pharamp"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 140,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/promo-c/27.jpg",
+      "via": "serebii"
+    },
+    {
+      "id": "PROMO-C-027",
+      "set": "PROMO-C",
+      "number": 27,
+      "name": {
+        "en": "Ampharos",
+        "fr": "Pharamp"
+      },
+      "rarity": "PROMO",
+      "rarityCode": null,
+      "packs": [],
+      "element": "lightning",
+      "type": "pokemon",
+      "stage": "stage2",
+      "health": 140,
+      "print": null,
+      "img": "https://www.serebii.net/tcgpocket/th/promo-c/27.jpg",
+      "via": "serebii"
     },
     {
       "id": "SP1-001",

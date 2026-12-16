@@ -8,11 +8,12 @@ import { cardImage } from '../images.mjs';
 const label = (c, lang) => (lang === 'en' ? c.name.en : c.name.fr) || c.name.en;
 
 export function cardPicture(c, ctx, cls = 'portrait') {
-  const src = cardImage(c, ctx.state.setByCode.get(c.set)?.image, ctx.state.lang);
+  // c.img : image de secours d'une carte que la source principale n'a pas encore.
+  const srcs = [cardImage(c, ctx.state.setByCode.get(c.set)?.image, ctx.state.lang), c.img].filter(Boolean);
   const fallback = () => h('div', { class: `fallback ${cls}`, text: `${label(c, ctx.state.lang)}\n${raritySymbol(c.rarity)}` });
-  if (!src) return fallback();
-  const img = h('img', { class: cls, loading: 'lazy', alt: label(c, ctx.state.lang), src });
-  img.addEventListener('error', () => img.replaceWith(fallback()), { once: true });
+  if (!srcs.length) return fallback();
+  const img = h('img', { class: cls, loading: 'lazy', alt: label(c, ctx.state.lang), src: srcs.shift() });
+  img.addEventListener('error', () => { if (srcs.length) img.src = srcs.shift(); else img.replaceWith(fallback()); });
   return img;
 }
 
