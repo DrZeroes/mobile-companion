@@ -206,3 +206,7 @@
   .mission-group > summary { grid-template-columns: minmax(0, 1fr) 4rem; }
   .mission-group > summary .mission-bar { display: none; }
 }
+.below-ctl { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem .6rem; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--card); font-size: .9rem; }
+.below-ctl .num-in { width: 3.2rem; }
+.below-ctl.on { border-color: currentColor; font-weight: 600; }

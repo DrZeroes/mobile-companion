@@ -44,9 +44,16 @@ export function facetOptions(cards, facet, sets) {
 
 const fold = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
+// « Moins de N exemplaires » : entier ≥ 1, sinon pas de filtre.
+export function parseBelow(v) {
+  const n = Math.floor(Number(v));
+  return Number.isFinite(n) && n >= 1 ? n : null;
+}
+
 export function filterCards(cards, {
-  filters = {}, query = '', status = 'all', owned = new Set(), wanted = new Set(),
+  filters = {}, query = '', status = 'all', owned = new Set(), wanted = new Set(), below = null, counts = {},
 } = {}) {
+  const max = parseBelow(below);
   const q = fold(query).trim();
   return cards.filter((c) => {
     for (const f of CHIP_FACETS) {
@@ -59,6 +66,7 @@ export function filterCards(cards, {
     if (status === 'owned' && !owned.has(c.id)) return false;
     if (status === 'missing' && owned.has(c.id)) return false;
     if (status === 'wanted' && !wanted.has(c.id)) return false;
+    if (max != null && (counts[c.id] || 0) >= max) return false;
     if (q && ![c.name?.fr, c.name?.en, c.id].some((v) => fold(v).includes(q))) return false;
     return true;
   });

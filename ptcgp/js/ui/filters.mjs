@@ -1,7 +1,7 @@
 // ptcgp/js/ui/filters.mjs - recherche + statut + tri (en haut) ; panneau « Filtres ⇅ » en boutons multi-sélection.
 import { h } from './dom.mjs';
 import {
-  CHIP_FACETS, SORTS, DEFAULT_DIR, facetOptions, selectedValues, toggleValue, parseSort,
+  CHIP_FACETS, SORTS, DEFAULT_DIR, facetOptions, selectedValues, toggleValue, parseSort, parseBelow,
 } from '../catalog-view.mjs';
 
 const STATUSES = ['all', 'owned', 'missing', 'wanted'];
@@ -60,7 +60,13 @@ export function filterBar(ctx, prefs, onChange) {
     onChange(false);
   }, t('filter.sort'));
   syncSort();
-  wrap.append(search, status, sort);
+  const belowIn = h('input', { type: 'number', class: 'num-in', min: 1, max: 99, step: 1, inputmode: 'numeric', placeholder: '–' });
+  belowIn.value = parseBelow(prefs.below) ?? '';
+  const below = h('label', { class: 'below-ctl', title: t('filter.belowHelp') }, h('span', { text: t('filter.below') }), belowIn, h('span', { text: t('filter.belowUnit') }));
+  const syncBelow = () => below.classList.toggle('on', parseBelow(prefs.below) != null);
+  belowIn.addEventListener('input', () => { prefs.below = parseBelow(belowIn.value); syncBelow(); onChange(false); });
+  syncBelow();
+  wrap.append(search, status, below, sort);
 
   const panel = h('details', { class: 'filter-panel', open: prefs.panelOpen !== false });
   panel.addEventListener('toggle', () => { prefs.panelOpen = panel.open; ctx.savePrefs(); });
@@ -97,7 +103,7 @@ export function filterBar(ctx, prefs, onChange) {
   }
   panel.append(h('div', { class: 'filter-selects' }, h('button', {
     type: 'button', class: 'reset', text: t('filter.reset'),
-    onclick: () => { Object.assign(prefs, { query: '', filters: {}, status: 'all', sort: 'id-asc' }); onChange(true); },
+    onclick: () => { Object.assign(prefs, { query: '', filters: {}, status: 'all', below: null, sort: 'id-asc' }); onChange(true); },
   })));
   wrap.append(panel);
   return wrap;
