@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:06:03.936Z",
+  "generatedAt": "2026-12-16T08:36:03.190Z",
   "source": "feheroes.fandom.com Cargo API (Units + UnitStats + LegendaryHero + MythicHero + SummoningAvailability)",
   "count": 1446,
   "heroes": [
@@ -129,7 +129,8 @@
       ],
       "category": "rearmed",
       "properties": [
-        "rearmed"
+        "rearmed",
+        "special"
       ],
       "blessing": null,
       "poolRarity": null,
@@ -22091,9 +22092,10 @@
       "origins": [
         "Fire Emblem: Three Houses"
       ],
-      "category": "special",
+      "category": "tempest",
       "properties": [
-        "special"
+        "special",
+        "tempest"
       ],
       "blessing": null,
       "poolRarity": null,
