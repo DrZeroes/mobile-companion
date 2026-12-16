@@ -13,6 +13,8 @@ function loadGrowth() {
 const fmt = (n) => (n == null ? '—' : n.toLocaleString('en-US'));
 // Points de lien compacts : 320k, 1.03M.
 const fmtPts = (n) => (n == null ? '✓' : n >= 1e6 ? `${(n / 1e6).toFixed(2).replace(/\.?0+$/, '')}M` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : String(n));
+import { GRAND_EXTRA_MORE, nextGrands } from '../grand.mjs';
+import { grandDate, grandSlotDate } from './release.mjs';
 import { isGrand, setServantField, removeServant, maxLevel } from '../collection.mjs';
 
 function dateInput(value, label, onChange) {
@@ -35,20 +37,26 @@ function grandStrip(ctx) {
     return h('button', { type: 'button', class: `grand-idea${own ? '' : ' not-owned'}`, title: label, 'aria-label': label, onclick: () => ctx.openDetail(s.id) },
       portrait(s.image, s.name, s.name.slice(0, 2), 'thumb'));
   };
+  const next = nextGrands(ctx.state.roadmap, ctx.state.meta.naLagDays, new Date().toISOString()).map((x) => x.key);
+  const more = grandDate(GRAND_EXTRA_MORE, ctx);
   return h('section', { class: 'grands' },
     h('h3', { text: `👑 ${t('grand.mine')}` }),
     Object.keys(grands).length || ideas.length ? null : h('p', { class: 'grid-count', text: t('grand.hint') }),
+    h('p', { class: 'grand-info', text: t('grand.info', { more: more.text }) }),
     h('div', { class: 'grand-slots' }, GRAND_SLOTS.map(({ key, classes }) => {
       const extra = classes.length > 1;
       const set = classes.map((c) => ctx.state.byId.get(grands[c])).filter(Boolean);
       const list = ideas.filter((s) => classes.includes(s.classGroup));
       const name = t(extra ? `grand.${key}` : `classGroup.${key}`);
       const names = classes.map((c) => t(`classGroup.${c}`)).join(' / ');
+      const date = grandSlotDate(key, ctx);
       return h('div', { class: `grand-slot${set.length ? ' is-set' : ''}${extra ? ' is-extra' : ''}` },
         extra ? h('div', { class: 'grand-cat', title: names }, h('strong', { text: name }), h('span', { class: 'grand-classes', text: names })) : null,
         h('div', { class: 'grand-row' }, set.length ? set.map(main) : h('div', { class: 'grand-main' },
           h('span', { class: 'grand-icons' }, classes.map((c) => h('img', { class: 'grand-empty', src: classIconUrl(c), alt: '', title: t(`classGroup.${c}`), loading: 'lazy' }))),
           extra ? null : h('strong', { text: name }), h('span', { class: 'grand-name', text: '—' }))),
+        h('div', { class: `grand-date${next.includes(key) ? ' is-next' : ''} is-${date.status}`, title: t('grand.dateHelp', { jp: date.jpText }) },
+          next.includes(key) ? h('strong', { text: t('grand.next') }) : null, h('span', { text: date.text })),
         list.length ? h('div', { class: 'grand-ideas' }, h('span', { class: 'grand-plan', text: t('grand.ideas') }), list.map(idea)) : null);
     })));
 }

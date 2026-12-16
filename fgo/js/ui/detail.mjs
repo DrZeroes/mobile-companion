@@ -3,8 +3,8 @@ import { h, portrait, selectEl, fieldInput, quickFill, boundsOf, stars, formatDa
 import {
   FATEGC_FIELDS, addServant, removeServant, setServantField, setGoal,
   setWanted, setWantedPriority, TIERS, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel, isGrand, setGrand, isGrandIdea, setGrandIdea, setProject } from '../collection.mjs';
-import { jpReleaseText, naReleaseText } from './release.mjs';
-import { extraSlotOf, costumeOptions, traitLabel } from '../catalog-view.mjs';
+import { jpReleaseText, naReleaseText, grandSlotDate } from './release.mjs';
+import { GRAND_SLOTS, extraSlotOf, costumeOptions, traitLabel } from '../catalog-view.mjs';
 import { servantCard } from './cards.mjs';
 import { projectBox } from './projects.mjs';
 import { kitBlock } from './svt-kit.mjs';
@@ -47,6 +47,15 @@ export function closeDetail(ctx) {
     return;
   }
   ctx.rerender(); // la vue reflète les modifications faites dans la fiche
+}
+
+// Quand pourra-t-on le choisir comme Grand ? Rien pour une classe sans case.
+function grandInfo(s, ctx) {
+  const key = GRAND_SLOTS.find((g) => g.classes.includes(s.classGroup))?.key;
+  if (!key) return [];
+  const { t } = ctx;
+  const g = grandSlotDate(key, ctx);
+  return [h('dt', { text: t('grand.from') }), h('dd', { text: t('grand.fromText', { na: g.text, jp: g.jpText }) })];
 }
 
 function textInput(type, value, onChange, attrs = {}) {
@@ -117,6 +126,7 @@ function draw(ctx) {
       h('dt', { text: t('detail.obtain') }), h('dd', { text: (s.obtain || []).map((o) => t(`obtain.${o}`)).join(' · ') || '—' }),
       h('dt', { text: t('detail.releaseJp') }), h('dd', { text: jpReleaseText(s, ctx) }),
       h('dt', { text: t('detail.releaseNa') }), h('dd', { text: naReleaseText(s, ctx) }),
+      ...grandInfo(s, ctx),
       h('dt', { text: t('detail.illustrator') }), h('dd', { text: s.illustrator || '—' }),
       h('dt', { text: t('detail.voice') }), h('dd', { text: s.voice || '—' }),
       h('dt', { text: t('detail.traits') }), h('dd', { class: 'traits', text: (s.traits || []).map(traitLabel).join(' · ') || '—' })),
