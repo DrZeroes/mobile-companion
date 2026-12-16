@@ -34,3 +34,11 @@ export function statusMatches(filter, status) {
   if (filter === 'done') return status === 'done' || status === 'check';
   return true;
 }
+
+// Plusieurs statuts à la fois : [] = toutes. « Toutes » vide la sélection ; tout sélectionner revient à « Toutes ».
+export function toggleStatus(selected, status) {
+  if (status === 'all') return [];
+  const next = selected.includes(status) ? selected.filter((s) => s !== status) : [...selected, status];
+  return next.length === MISSION_STATUSES.length - 1 ? [] : next;
+}
+export const anyStatusMatches = (selected, status) => !selected.length || selected.some((s) => statusMatches(s, status));

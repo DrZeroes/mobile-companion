@@ -32,3 +32,15 @@ test('missions cochées à la main : terminées même sans les cartes ; enregist
   col = setMissionDone(col, missionKey(mission), false);
   assert.deepEqual(col.missions, {});
 });
+
+test('statuts multiples : cumul, retrait, retour à « toutes »', async () => {
+  const { toggleStatus, anyStatusMatches } = await import('./missions.mjs');
+  assert.deepEqual(toggleStatus([], 'done'), ['done']);
+  assert.deepEqual(toggleStatus(['done'], 'started'), ['done', 'started']);
+  assert.deepEqual(toggleStatus(['done', 'started'], 'done'), ['started']);
+  assert.deepEqual(toggleStatus(['done', 'started'], 'todo'), []);
+  assert.deepEqual(toggleStatus(['done'], 'all'), []);
+  assert.equal(anyStatusMatches([], 'todo'), true);
+  assert.equal(anyStatusMatches(['done', 'started'], 'done'), true);
+  assert.equal(anyStatusMatches(['done'], 'todo'), false);
+});

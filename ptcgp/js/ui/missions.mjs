@@ -1,7 +1,7 @@
 // ptcgp/js/ui/missions.mjs - onglet Missions : missions de collection (secrètes ou non) par extension, avec
 // prérequis cochés d'après la collection et récompenses. Données : data/missions.json (Serebii, mis à jour par le script).
 import { h } from './dom.mjs';
-import { reqDone, missionProgress, missionKey, MISSION_STATUSES, statusMatches } from '../missions.mjs';
+import { reqDone, missionProgress, missionKey, MISSION_STATUSES, statusMatches, toggleStatus, anyStatusMatches } from '../missions.mjs';
 import { setMissionDone } from '../collection.mjs';
 
 let cache = null;
@@ -14,7 +14,7 @@ export async function render(view, ctx) {
   const data = await load();
   if (!root.isConnected) return; // onglet changé pendant le chargement
   if (!data?.missions?.length) { root.append(h('p', { class: 'empty', text: t('missions.unavailable') })); return; }
-  const prefs = (state.prefs.missions ||= { sets: [], status: 'all', query: '' });
+  const prefs = (state.prefs.missions ||= { sets: [], statuses: [], query: '' });
   const cards = state.collection.cards;
   const cardName = (id) => { const c = state.byId.get(id); return c ? (state.lang === 'en' ? c.name.en : c.name.fr || c.name.en) : id; };
   const setName = (code) => { const s = state.setByCode.get(code); return s ? (state.lang === 'en' ? s.name.en : s.name.fr || s.name.en) : code; };
@@ -42,11 +42,17 @@ export async function render(view, ctx) {
   compute();
   const codes = [...new Set(data.missions.map((m) => m.set))];
 
-  // prefs : { sets: [codes], status, query, openSets: { code: bool } } ; ancien « set » unique repris.
+  // prefs : { sets: [codes], statuses: [], query, openSets: { code: bool } } ; anciens « set » et « status » uniques repris.
   if (prefs.set && !prefs.sets) prefs.sets = [prefs.set];
   delete prefs.set;
   prefs.sets ||= [];
+  prefs.statuses ||= prefs.status && prefs.status !== 'all' ? [prefs.status] : [];
+  delete prefs.status;
   prefs.openSets ||= {};
+  // « En cours » / « Terminées » : extensions ouvertes d'office. Celles repliées entre-temps ne sont retenues que
+  // pour ce filtre, sans toucher aux choix faits dans « Toutes ».
+  let statusOpen = {};
+  const autoOpen = () => prefs.statuses.length > 0 && !prefs.statuses.includes('todo');
   const inSets = (m) => !prefs.sets.length || prefs.sets.includes(m.set);
   const isDone = (p) => p.status === 'done' || p.status === 'check';
 
@@ -61,8 +67,8 @@ export async function render(view, ctx) {
     statusBox.replaceChildren(...MISSION_STATUSES.map((st) => {
       const n = scope.filter(({ p }) => statusMatches(st, p.status)).length;
       return h('button', {
-        type: 'button', class: 'seg-btn', 'aria-pressed': String((prefs.status || 'all') === st),
-        onclick: () => { prefs.status = st; ctx.savePrefs(); draw(); },
+        type: 'button', class: 'seg-btn', 'aria-pressed': String(st === 'all' ? !prefs.statuses.length : prefs.statuses.includes(st)),
+        onclick: () => { prefs.statuses = toggleStatus(prefs.statuses, st); statusOpen = {}; syncReset(); ctx.savePrefs(); draw(); },
       }, h('span', { text: t(`missions.filter.${st}`) }), h('span', { class: 'seg-count', text: ` ${n}` }));
     }));
   };
@@ -70,7 +76,7 @@ export async function render(view, ctx) {
   const draw = () => {
     drawStatus();
     const q = (prefs.query || '').trim().toLowerCase();
-    const shown = all.filter(({ m, p }) => inSets(m) && statusMatches(prefs.status, p.status)
+    const shown = all.filter(({ m, p }) => inSets(m) && anyStatusMatches(prefs.statuses, p.status)
       && (!q || m.name.toLowerCase().includes(q) || m.reqs.some((r) => (r.ids || []).some((id) => cardName(id).toLowerCase().includes(q)))));
     const scope = all.filter(({ m }) => inSets(m));
     summary.textContent = t('missions.summary', { shown: shown.length, done: scope.filter(({ p }) => isDone(p)).length, total: scope.length });
@@ -83,7 +89,7 @@ export async function render(view, ctx) {
       const setAll = all.filter(({ m }) => m.set === code);
       const setDone = setAll.filter(({ p }) => isDone(p)).length;
       const pct = Math.round((100 * setDone) / setAll.length);
-      const sec = h('details', { class: 'mission-group', open: prefs.openSets[code] ?? (filtering || code === codes[0]) },
+      const sec = h('details', { class: 'mission-group', open: autoOpen() ? statusOpen[code] ?? true : prefs.openSets[code] ?? (filtering || code === codes[0]) },
         h('summary', {},
           h('span', { class: 'mission-group-name' }, h('strong', { text: setName(code) }), h('span', { class: 'mission-group-code', text: code })),
           h('span', { class: 'mission-bar', style: `--p:${pct}%`, title: `${pct} %` }),
@@ -91,7 +97,11 @@ export async function render(view, ctx) {
         // Aucune information : on le dit, plutôt que de laisser croire qu'il n'y en a pas.
         setAll.every(({ m }) => m.secret === undefined) ? h('p', { class: 'mission-secret-unknown', text: t('missions.secretUnknown') }) : null,
         h('div', { class: 'mission-list' }, group.map(({ m, p }) => missionCard(m, p))));
-      sec.addEventListener('toggle', () => { prefs.openSets[code] = sec.open; ctx.savePrefs(); });
+      // Au clic (et non sur « toggle », émis aussi à l'affichage d'un groupe déjà ouvert) : seul le choix du joueur compte.
+      sec.firstChild.addEventListener('click', () => {
+        if (autoOpen()) statusOpen[code] = !sec.open;
+        else { prefs.openSets[code] = !sec.open; ctx.savePrefs(); }
+      });
       list.append(sec);
     }
   };
@@ -112,9 +122,9 @@ export async function render(view, ctx) {
     return btn;
   }));
   const reset = h('button', { type: 'button', class: 'reset', text: t('filter.reset'), onclick: () => {
-    Object.assign(prefs, { sets: [], status: 'all', query: '' }); ctx.savePrefs(); ctx.rerender();
+    Object.assign(prefs, { sets: [], statuses: [], query: '' }); ctx.savePrefs(); ctx.rerender();
   } });
-  const syncReset = () => { reset.hidden = !prefs.sets.length && !prefs.query && (prefs.status || 'all') === 'all'; };
+  const syncReset = () => { reset.hidden = !prefs.sets.length && !prefs.query && !prefs.statuses.length; };
   panel.append(h('summary', {}, h('span', { text: t('filter.title') }), h('span', { class: 'filter-arrows', 'aria-hidden': 'true', text: '⇅' })),
     h('p', { class: 'chip-legend', text: t('missions.set') }), setChips);
 
