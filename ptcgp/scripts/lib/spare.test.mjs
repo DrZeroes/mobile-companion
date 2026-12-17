@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { seriesOf, parseSetList, parseSetPage, parseSetCode, withCodes, frenchNames, incomplete, mergeSpare, previousFound, borrowRates, fetchSpare } from './spare.mjs';
-import { missingSets } from '../check-sets.mjs';
+import { missingSets, setsWithoutRates } from '../check-sets.mjs';
 
 const line = (slug, name, total, date) => `<tr>\n<td class="cen"><a href="/tcgpocket/${slug}"><u>${name}</u></a></td>${total ? `<td class="cen">${total}</td>` : ''}<td class="cen">${date}</td></tr>`;
 const list = line('ocean', 'Legend of the Ocean', 3, 'December 16th 2026') + line('dualfusion', 'Dual Fusion', 2, 'October 29th 2026') + line('firstpartners', 'First Partners', 0, '') + line('promo-c', 'Promo-C', 0, '') + line('promo-b', 'Promo-B', 0, '');
@@ -68,6 +68,9 @@ test('borrowRates: taux de la dernière extension comparable, signalés', () => 
   const m = mergeSpare({ sets, cards }, found());
   const r = borrowRates(m.sets, m.cards);
   assert.deepEqual([r[1].pullRates, r[1].pullRatesFrom, r[2].pullRates], [{ r: 1 }, 'C1', undefined]);
+  // Extension venue de la source principale, mais sans ses taux : empruntés aussi.
+  const main = borrowRates(m.sets.map(({ via, ...s }) => s), m.cards);
+  assert.equal(main[1].pullRatesFrom, 'C1');
 });
 
 test('incomplete: total dépassé, promos en cours, extension complète laissée en paix', () => {
@@ -81,4 +84,9 @@ test('fetchSpare: liste illisible = erreur ; alerte sur une extension sortie et 
   const sets = [{ code: 'C1', name: { en: 'Dual Fusion' } }, { code: 'SP1', name: { en: 'First Partners' } }];
   assert.deepEqual(missingSets(parseSetList(list), sets, '2026-12-16').map((s) => s.slug), ['ocean']);
   assert.deepEqual(missingSets(parseSetList(list), sets, '2026-12-15'), []);
+});
+
+test('setsWithoutRates: booster sans taux signalé, promos ignorées', () => {
+  const sets = [{ code: 'C1', packs: ['P'], pullRates: { r: 1 } }, { code: 'C2', packs: ['Q'] }, { code: 'PROMO-C', packs: [] }, { code: 'PROMO-B', packs: ['x'] }];
+  assert.deepEqual(setsWithoutRates(sets).map((s) => s.code), ['C2']);
 });
