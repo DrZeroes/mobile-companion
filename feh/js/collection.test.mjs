@@ -226,3 +226,16 @@ test('réserve : par exemplaire, conservée à la relecture, absente une fois re
   assert.deepEqual(['all', 'active', 'reserve'].map((p) => c.owned.A.filter((u) => inPlace(u, p)).length), [2, 1, 1]);
   assert.deepEqual(setUnit(c, 'A', 1, { reserve: false }).owned.A[1], U());
 });
+
+test('setBuild : investissement noté, nettoyé, retiré quand vide ; conservé par la migration', async () => {
+  const { setBuild, addUnit, migrateCollection, emptyCollection } = await import('./collection.mjs');
+  let c = addUnit(emptyCollection(), 'X');
+  c = setBuild(c, 'X', 0, { refine: 'spd', skills: '  Distant Counter, Fury 4 ' });
+  assert.deepEqual(c.owned.X[0].build, { refine: 'spd', skills: 'Distant Counter, Fury 4' });
+  c = setBuild(c, 'X', 0, { refine: 'nope', seal: 'Speed +3' });
+  assert.deepEqual(c.owned.X[0].build, { skills: 'Distant Counter, Fury 4', seal: 'Speed +3' });
+  assert.deepEqual(migrateCollection(JSON.parse(JSON.stringify(c))).owned.X[0].build, c.owned.X[0].build);
+  c = setBuild(c, 'X', 0, { skills: '', seal: ' ' });
+  assert.equal('build' in c.owned.X[0], false);
+  assert.equal(setBuild(c, 'Y', 0, { notes: 'x' }), c);
+});
