@@ -72,6 +72,11 @@ export function render(root, ctx) {
     const isBest = (p) => !!s.best && p.set === s.best.set && p.pack === s.best.pack;
     const setOf = (p) => state.setByCode.get(p.set);
     const about = (p) => (setOf(p)?.pullRatesFrom ? '≈ ' : ''); // taux provisoires
+    // Taux pas encore publiés : on le dit en clair sous la valeur, et pourquoi dans l'info-bulle.
+    const guess = (p) => {
+      const from = setOf(p)?.pullRatesFrom;
+      return from ? h('span', { class: 'pk-guess', title: t('home.guessHelp', { code: from }), text: t('home.guess', { code: from }) }) : null;
+    };
     const cell = (tag, p, cls, ...children) => h(tag, {
       class: `${cls}${isBest(p) ? ' is-best' : ''}`, style: `--hue:${setHue(p.set)}`, title: `${p.pack} (${p.set})`,
     }, ...children);
@@ -86,7 +91,7 @@ export function render(root, ctx) {
         band(t('home.owned')),
         h('tr', {}, ...s.packs.map((p) => cell('td', p, 'pk-val', pct(p.pctOwned)))),
         band(t('home.chanceLabel')),
-        h('tr', {}, ...s.packs.map((p) => cell('td', p, 'pk-val pk-chance pk-last', p.pAny == null ? '—' : about(p) + pct(p.pAny, 3))))));
+        h('tr', {}, ...s.packs.map((p) => cell('td', p, 'pk-val pk-chance pk-last', p.pAny == null ? '—' : about(p) + pct(p.pAny, 3), p.pAny == null ? null : guess(p))))));
 
     const summary = h('summary', { class: 'series-summary' }, h('h3', { text: title }));
     const block = h('details', { class: 'set-block series-block', open: !folded.has(s.series) }, summary);
@@ -98,7 +103,7 @@ export function render(root, ctx) {
       summary.append(h('p', { class: 'sub series-best-line' },
         `${t('home.bestLabel')} : `,
         h('strong', { class: 'series-best-pct', text: about(s.best) + pct(s.best.pAny, 3) }),
-        ` — ${s.best.pack} (${s.best.set})`));
+        ` — ${s.best.pack} (${s.best.set})`, guess(s.best) ? ' · ' : null, guess(s.best)));
     }
     block.append(h('div', { class: 'pack-scroll' }, table));
     root.append(block);

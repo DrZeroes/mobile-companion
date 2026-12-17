@@ -121,6 +121,8 @@
   "home.series": "Série {series}",
   "home.special": "Spéciale",
   "home.bestLabel": "Meilleure chance d'une carte nouvelle",
+  "home.guess": "taux supposés ({code})",
+  "home.guessHelp": "Taux de tirage pas encore publiés pour ce booster : on suppose les mêmes que l'extension {code}, qui a les mêmes raretés. Le chiffre s'ajustera tout seul quand les vrais taux seront connus.",
   "home.owned": "% possédé",
   "home.chanceLabel": "Chance d'une nouvelle carte",
   "home.bestBadge": "★ Meilleur",
