@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:37:55.126Z",
+  "generatedAt": "2026-12-17T01:54:34.529Z",
   "source": "flibustier/pokemon-tcg-pocket-database (MIT) ; secours Serebii ; images TCGdex / Limitless TCG",
   "rarities": {
     "C": {
@@ -124,7 +124,7 @@
         "Pikachu"
       ],
       "image": {
-        "source": "limitless",
+        "source": "tcgdex",
         "set": "A1"
       },
       "pullRates": {
@@ -212,7 +212,7 @@
         "Mew"
       ],
       "image": {
-        "source": "limitless",
+        "source": "tcgdex",
         "set": "A1a"
       },
       "pullRates": {
@@ -301,7 +301,7 @@
         "Palkia"
       ],
       "image": {
-        "source": "limitless",
+        "source": "tcgdex",
         "set": "A2"
       },
       "pullRates": {
@@ -389,7 +389,7 @@
         "Arceus"
       ],
       "image": {
-        "source": "limitless",
+        "source": "tcgdex",
         "set": "A2a"
       },
       "pullRates": {
@@ -477,7 +477,7 @@
         "Shining"
       ],
       "image": {
-        "source": "limitless",
+        "source": "tcgdex",
         "set": "A2b"
       },
       "pullRates": {
@@ -580,7 +580,7 @@
         "Solgaleo"
       ],
       "image": {
-        "source": "limitless",
+        "source": "tcgdex",
         "set": "A3"
       },
       "pullRates": {
@@ -682,7 +682,7 @@
         "Extradimensional"
       ],
       "image": {
-        "source": "limitless",
+        "source": "tcgdex",
         "set": "A3a"
       },
       "pullRates": {
@@ -887,7 +887,7 @@
         "Lugia"
       ],
       "image": {
-        "source": "limitless",
+        "source": "tcgdex",
         "set": "A4"
       },
       "pullRates": {
@@ -1265,7 +1265,7 @@
         "Vol. 13"
       ],
       "image": {
-        "source": "limitless",
+        "source": "tcgdex",
         "set": "P-A"
       },
       "pullRates": null
