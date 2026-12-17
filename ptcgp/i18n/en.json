@@ -121,6 +121,8 @@
   "home.series": "{series} Series",
   "home.special": "Special",
   "home.bestLabel": "Best chance to pull a new card",
+  "home.guess": "assumed rates ({code})",
+  "home.guessHelp": "Pull rates not published yet for this pack: assumed to match set {code}, which has the same rarities. The figure will update by itself once the real rates are known.",
   "home.owned": "% owned",
   "home.chanceLabel": "Chance of a new card",
   "home.bestBadge": "★ Best",
