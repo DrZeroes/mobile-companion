@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T01:21:53.557Z",
+  "generatedAt": "2026-12-17T11:47:00.638Z",
   "source": "Atlas Academy exports (JP basic_equip_lang_en + NA basic_equip)",
-  "count": 2731,
+  "count": 2737,
   "ces": [
     {
       "id": 1,
@@ -47465,6 +47465,120 @@
       "releasedNA": null,
       "releasedNAApprox": null,
       "nameJP": "カルデア学園ウィンターキャンプ"
+    },
+    {
+      "id": 2725,
+      "name": "アーチ・スマイリング",
+      "rarity": 5,
+      "ceType": "svtEquipEvent",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_94098000.png",
+      "naAvailable": false,
+      "lvMax": 100,
+      "effects": [
+        "damage",
+        "evade",
+        "event"
+      ],
+      "obtain": null,
+      "releasedJP": "2026-12-17",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null
+    },
+    {
+      "id": 2726,
+      "name": "聖夜の一頁",
+      "rarity": 4,
+      "ceType": "svtEquipEvent",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_94098100.png",
+      "naAvailable": false,
+      "lvMax": 80,
+      "effects": [
+        "npRegen",
+        "npDamage",
+        "quick",
+        "arts",
+        "event"
+      ],
+      "obtain": null,
+      "releasedJP": "2026-12-17",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null
+    },
+    {
+      "id": 2727,
+      "name": "嗤う傍聴者",
+      "rarity": 3,
+      "ceType": "svtEquipEvent",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_94098200.png",
+      "naAvailable": false,
+      "lvMax": 60,
+      "effects": [
+        "damage",
+        "event"
+      ],
+      "obtain": null,
+      "releasedJP": "2026-12-17",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null
+    },
+    {
+      "id": 2728,
+      "name": "白雪と共に",
+      "rarity": 5,
+      "ceType": "svtEquipEventReward",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_94098300.png",
+      "naAvailable": false,
+      "lvMax": 100,
+      "effects": [
+        "npStart",
+        "buster",
+        "damage",
+        "event"
+      ],
+      "obtain": null,
+      "releasedJP": "2026-12-17",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null
+    },
+    {
+      "id": 2729,
+      "name": "背を押してくれたもの",
+      "rarity": 4,
+      "ceType": "svtEquipFriendShip",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_93127200.png",
+      "naAvailable": false,
+      "lvMax": 80,
+      "effects": [
+        "npDamage",
+        "damage"
+      ],
+      "obtain": null,
+      "releasedJP": "2026-12-17",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null
+    },
+    {
+      "id": 2730,
+      "name": "悪い子用プレゼント袋",
+      "rarity": 4,
+      "ceType": "svtEquipFriendShip",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_93127300.png",
+      "naAvailable": false,
+      "lvMax": 80,
+      "effects": [
+        "damage",
+        "starRegen"
+      ],
+      "obtain": null,
+      "releasedJP": "2026-12-17",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null
     },
     {
       "id": 402020,

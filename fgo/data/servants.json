@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T01:21:53.557Z",
+  "generatedAt": "2026-12-17T11:47:00.638Z",
   "source": "Atlas Academy exports (JP nice_servant_lore_lang_en + NA basic_servant) + Chaldea (chaldea-center/chaldea-data, obtain)",
-  "count": 475,
+  "count": 477,
   "naLagDays": 720,
   "servants": [
     {
@@ -22787,6 +22787,97 @@
       ],
       "releasedJPApprox": false,
       "nameJP": "ダイナマイト利休"
+    },
+    {
+      "id": 488,
+      "name": "ジャンヌ・ダルク・オルタ・サンタ",
+      "aliases": [
+        "ジャンヌオルタサンタ"
+      ],
+      "className": "lancer",
+      "classGroup": "lancer",
+      "rarity": 5,
+      "attribute": "human",
+      "deck": [
+        "quick",
+        "quick",
+        "arts",
+        "arts",
+        "buster"
+      ],
+      "npCard": "arts",
+      "npTarget": "aoe",
+      "alignments": [
+        "chaotic",
+        "good"
+      ],
+      "gender": "female",
+      "illustrator": "Takashi Takeuchi",
+      "voice": "Maaya Sakamoto",
+      "costumes": [
+        {
+          "id": 306530,
+          "name": "マスクオフ"
+        }
+      ],
+      "image": "https://static.atlasacademy.io/JP/Faces/f_3065000.png",
+      "imageFull": "https://static.atlasacademy.io/JP/CharaGraph/306500/306500a@1.png",
+      "naAvailable": false,
+      "obtain": [],
+      "releasedJP": "2026-12-17",
+      "svtId": 306500,
+      "traits": [
+        "hasCostume",
+        "hominidaeServant",
+        "humanoid",
+        "saberface",
+        "standardClassServant",
+        "weakToEnumaElish"
+      ],
+      "releasedJPApprox": true
+    },
+    {
+      "id": 489,
+      "name": "天草四郎〔サンタ〕",
+      "aliases": [
+        "天草四郎サンタ"
+      ],
+      "className": "caster",
+      "classGroup": "caster",
+      "rarity": 4,
+      "attribute": "human",
+      "deck": [
+        "quick",
+        "arts",
+        "arts",
+        "buster",
+        "buster"
+      ],
+      "npCard": "buster",
+      "npTarget": "support",
+      "alignments": [
+        "chaotic",
+        "good"
+      ],
+      "gender": "male",
+      "illustrator": "Ototsugu Konoe",
+      "voice": "Koki Uchiyama",
+      "costumes": [],
+      "image": "https://static.atlasacademy.io/JP/Faces/f_5061000.png",
+      "imageFull": "https://static.atlasacademy.io/JP/CharaGraph/506100/506100a@1.png",
+      "naAvailable": false,
+      "obtain": [],
+      "releasedJP": "2026-12-17",
+      "svtId": 506100,
+      "traits": [
+        "childServant",
+        "hasCostume",
+        "hominidaeServant",
+        "humanoid",
+        "standardClassServant",
+        "weakToEnumaElish"
+      ],
+      "releasedJPApprox": true
     }
   ]
 }
