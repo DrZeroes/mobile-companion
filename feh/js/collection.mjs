@@ -1,7 +1,8 @@
 // js/collection.mjs - forme et dérivés de la collection perso. Pur, sans DOM.
 //
 // `owned[id]` est une LISTE d'unités (exemplaires physiques du même héros).
-// Chaque unité : { merges, ivPlus, ivMinus, support, date, project }.
+// Chaque unité : { merges, ivPlus, ivMinus, support, date, project, build? }.
+// build (absent si vide) : investissement noté par le joueur, voir BUILD_TEXT / REFINES.
 // Un héros est « possédé » dès qu'il a au moins une unité.
 
 const IVS = new Set(['hp', 'atk', 'spd', 'def', 'res']);
@@ -38,6 +39,17 @@ function normProject(p) {
   };
 }
 
+// Investissement d'un exemplaire : arme raffinée (choix) + champs texte libres.
+export const REFINES = ['atk', 'spd', 'def', 'res', 'eff'];
+export const BUILD_TEXT = ['skills', 'seal', 'essence', 'vignette', 'attuned', 'emblem', 'notes'];
+function normBuild(b) {
+  if (!b || typeof b !== 'object') return null;
+  const out = {};
+  if (REFINES.includes(b.refine)) out.refine = b.refine;
+  for (const k of BUILD_TEXT) if (typeof b[k] === 'string' && b[k].trim()) out[k] = b[k].trim().slice(0, 500);
+  return Object.keys(out).length ? out : null;
+}
+
 function normUnit(e) {
   const o = e && typeof e === 'object' ? e : {};
   return {
@@ -50,6 +62,7 @@ function normUnit(e) {
     date: typeof o.date === 'string' && DATE_RE.test(o.date) ? o.date : null,
     project: normProject(o.project),
     ...(o.reserve === true ? { reserve: true } : {}), // mis en réserve dans le jeu ; absent sinon
+    ...(normBuild(o.build) ? { build: normBuild(o.build) } : {}),
   };
 }
 
@@ -240,6 +253,21 @@ export function setProject(col, id, index, patch) {
     project = normProject({ ...base, ...patch });
   }
   next.owned[id] = units.map((u, i) => (i === index ? { ...u, project } : u));
+  next.updated = today();
+  return next;
+}
+
+// Investissement de l'exemplaire `index` : patch partiel ({ refine } ou un champ texte) ; vide → retiré.
+export function setBuild(col, id, index, patch) {
+  const next = migrateCollection(col);
+  const units = next.owned[id];
+  if (!units || index < 0 || index >= units.length) return col;
+  const build = normBuild({ ...(units[index].build || {}), ...patch });
+  next.owned[id] = units.map((u, i) => {
+    if (i !== index) return u;
+    const { build: _old, ...rest } = u;
+    return build ? { ...rest, build } : rest;
+  });
   next.updated = today();
   return next;
 }

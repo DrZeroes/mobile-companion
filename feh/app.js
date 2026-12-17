@@ -22,6 +22,7 @@ import {
   addUnit, removeUnit, setUnit, setWanted, wantedIdSet,
   setManualCount, manualsTotal, manualsByRarity,
   setWantedPriority, setWantedNote, setProject, localToday, inPlace,
+  setBuild, REFINES, BUILD_TEXT,
 } from './js/collection.mjs';
 import {
   distribution, topCopies, wishlistSummary,
@@ -839,6 +840,7 @@ function caserneCard(hero, unit, idx, total) {
   addBadge('cc-b-sup', unit.support ? state.t(`support.${unit.support}`) : '');
   addBadge('cc-b-res', unit.reserve ? `📦 ${state.t('place.badge')}` : '');
   addBadge('cc-b-df', unit.dragonflowers > 0 ? `🌸${unit.dragonflowers}` : '');
+  addBadge('cc-b-build', unit.build ? '🛠' : '');
   if (state.caserne.sort.startsWith('obtained') && unit.date) {
     addBadge('', new Date(`${unit.date}T00:00`).toLocaleDateString(state.lang === 'fr' ? 'fr-FR' : 'en-GB'));
   }
@@ -1753,6 +1755,39 @@ function openDetail(hero, unitIndex = 0) {
         saveCollection();
       });
       addRow('project.notes', pn);
+    }
+
+    // Investissement : arme raffinée + champs libres (compétences héritées, sceau, etc.).
+    const bh = document.createElement('h4');
+    bh.className = 'build-title';
+    bh.textContent = `🛠 ${state.t('build.title')}`;
+    ed.appendChild(bh);
+    const saveBuild = (p) => {
+      state.collection = setBuild(state.collection, hero.id, idx, p);
+      saveCollection();
+      refreshCard(hero.id);
+    };
+    const build = unit.build || {};
+    const refine = document.createElement('select');
+    for (const v of ['', ...REFINES]) {
+      const o = document.createElement('option');
+      o.value = v;
+      o.textContent = state.t(v ? `build.refine.${v}` : 'build.refine.none');
+      o.selected = (build.refine || '') === v;
+      refine.appendChild(o);
+    }
+    refine.addEventListener('change', () => saveBuild({ refine: refine.value }));
+    addRow('build.refine', refine);
+    for (const k of BUILD_TEXT) {
+      const long = k === 'skills' || k === 'notes';
+      const inp = document.createElement(long ? 'textarea' : 'input');
+      if (long) inp.rows = 2; else inp.type = 'text';
+      inp.className = 'build-in';
+      inp.maxLength = 500;
+      inp.value = build[k] || '';
+      if (['skills', 'seal', 'emblem', 'notes'].includes(k)) inp.placeholder = state.t(`build.${k}Hint`);
+      inp.addEventListener('change', () => saveBuild({ [k]: inp.value }));
+      addRow(`build.${k}`, inp);
     }
   }
 
