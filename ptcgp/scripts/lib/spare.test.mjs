@@ -68,6 +68,9 @@ test('borrowRates: taux de la dernière extension comparable, signalés', () => 
   const m = mergeSpare({ sets, cards }, found());
   const r = borrowRates(m.sets, m.cards);
   assert.deepEqual([r[1].pullRates, r[1].pullRatesFrom, r[2].pullRates], [{ r: 1 }, 'C1', undefined]);
+  // Extension venue de la source principale, mais sans ses taux : empruntés aussi.
+  const main = borrowRates(m.sets.map(({ via, ...s }) => s), m.cards);
+  assert.equal(main[1].pullRatesFrom, 'C1');
 });
 
 test('incomplete: total dépassé, promos en cours, extension complète laissée en paix', () => {

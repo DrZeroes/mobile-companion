@@ -142,10 +142,11 @@ export function previousFound(prevSets = [], prevCards = []) {
 }
 
 // Taux provisoires d'une extension toute neuve : ceux de la dernière extension de même série aux mêmes raretés.
+// Quelle que soit la source des cartes : la source principale ajoute parfois une extension avant ses taux.
 export function borrowRates(sets, cards) {
   const rarities = (code) => [...new Set(cards.filter((c) => c.set === code).map((c) => c.rarity))].sort().join();
   return sets.map((s) => {
-    if (s.pullRates || s.via !== VIA || isPromoSet(s.code)) return s;
+    if (s.pullRates || isPromoSet(s.code)) return s;
     const like = sets.filter((x) => x.pullRates && !x.pullRatesFrom && x.series === s.series && rarities(x.code) === rarities(s.code))
       .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate))[0];
     return like ? { ...s, pullRates: like.pullRates, pullRatesFrom: like.code } : s;
