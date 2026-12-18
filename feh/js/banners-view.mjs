@@ -1,0 +1,98 @@
+// feh/js/banners-view.mjs - onglet Bannières : en cours / à venir, héros possédés ou manquants.
+// api (fourni par app.js) : { t, lang, heroById, copies(id), nameFor, epithetFor, openDetail, prefs, savePrefs, nowIso }.
+import { bannerGroups, bannerHeroes, daysUntil } from './banners.mjs';
+
+let data = null;
+export function loadBanners() {
+  if (!data) data = fetch('data/banners.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  return data;
+}
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+const fmt = (iso, lang) => new Date(iso).toLocaleDateString(lang === 'fr' ? 'fr-FR' : 'en-US', { day: 'numeric', month: 'short' });
+
+// Vignette d'un héros : portrait, nom, ✓ ×n ou « manquant ». Un héros absent du catalogue garde son nom wiki.
+function heroTile(id, api) {
+  const hero = api.heroById.get(id);
+  const n = api.copies(id);
+  const tile = el(hero ? 'button' : 'div', `ban-hero ${n ? 'is-owned' : 'is-missing'}`);
+  if (hero) {
+    tile.type = 'button';
+    tile.addEventListener('click', () => api.openDetail(hero));
+    const img = el('img', 'ban-portrait');
+    img.loading = 'lazy'; img.alt = ''; img.src = hero.image || '';
+    tile.append(img, el('b', null, api.nameFor(hero)), el('span', 'ban-epithet', api.epithetFor(hero)));
+  } else {
+    tile.append(el('b', null, id));
+  }
+  tile.append(el('span', `ban-mark ${n ? 'ok' : 'ko'}`, n ? (n > 1 ? `✓ ×${n}` : '✓') : api.t('banners.missing')));
+  return tile;
+}
+
+function bannerCard(b, api, ownedIds, upcoming) {
+  const { t, lang, nowIso } = api;
+  const { ids, owned, missing, isPool } = bannerHeroes(b, api.data?.pools, ownedIds);
+  const card = el('article', `ban-card${missing.length ? '' : ' is-complete'}`);
+  const head = el('header', 'ban-head');
+  head.append(el('h3', null, b.name));
+  const when = upcoming
+    ? t('banners.from', { date: fmt(b.start, lang), n: daysUntil(b.start, nowIso) })
+    : t('banners.until', { date: fmt(b.end, lang), n: daysUntil(b.end, nowIso) });
+  const type = t(`banners.type.${b.type}`) === `banners.type.${b.type}` ? b.type : t(`banners.type.${b.type}`);
+  head.append(el('p', 'ban-when', [type, when].filter(Boolean).join(' · ')));
+  const score = el('p', `ban-score ${missing.length ? 'ko' : 'ok'}`,
+    !ids.length ? t('banners.noHeroes') : missing.length ? t('banners.score', { owned: owned.length, total: ids.length }) : t('banners.complete', { total: ids.length }));
+  head.append(score);
+  card.append(head);
+  if (!ids.length) return card;
+  if (!isPool) {
+    const row = el('div', 'ban-heroes');
+    for (const id of ids) row.append(heroTile(id, api));
+    card.append(row);
+    return card;
+  }
+  // Invocation gratuite : on ne liste que ce qui manque (la liste complète est longue).
+  if (missing.length) {
+    const det = el('details', 'ban-pool');
+    det.open = missing.length <= 30;
+    det.append(el('summary', null, t('banners.poolMissing', { n: missing.length })));
+    const row = el('div', 'ban-heroes');
+    for (const id of missing) row.append(heroTile(id, api));
+    det.append(row);
+    card.append(det);
+  }
+  return card;
+}
+
+export async function renderBanners(box, api) {
+  box.replaceChildren(el('p', 'empty-note', api.t('banners.loading')));
+  const d = await loadBanners();
+  api.data = d;
+  if (!d?.banners?.length) { box.replaceChildren(el('p', 'empty-note', api.t('banners.none'))); return; }
+  const ownedIds = new Set([...api.heroById.keys()].filter((id) => api.copies(id) > 0));
+  const draw = () => {
+    const { current, upcoming } = bannerGroups(d, api.nowIso);
+    const keep = (b) => !api.prefs.missingOnly || bannerHeroes(b, d.pools, ownedIds).missing.length;
+    const parts = [];
+    const bar = el('label', 'status ban-bar');
+    const only = el('input'); only.type = 'checkbox'; only.checked = !!api.prefs.missingOnly;
+    only.addEventListener('change', () => { api.prefs.missingOnly = only.checked; api.savePrefs(); draw(); });
+    bar.append(only, document.createTextNode(` ${api.t('banners.missingOnly')}`));
+    parts.push(bar, el('p', 'ban-hint', api.t('banners.hint')));
+    for (const [key, list, up] of [['banners.current', current, false], ['banners.upcoming', upcoming, true]]) {
+      const shown = list.filter(keep);
+      parts.push(el('h2', 'ban-section', `${api.t(key)} (${shown.length})`));
+      if (!shown.length) parts.push(el('p', 'empty-note', api.t(up ? 'banners.noneUpcoming' : 'banners.noneCurrent')));
+      for (const b of shown) parts.push(bannerCard(b, api, ownedIds, up));
+    }
+    parts.push(el('p', 'ban-source', api.t('banners.source', { date: fmt(d.generatedAt, api.lang) })));
+    box.replaceChildren(...parts);
+  };
+  draw();
+}
