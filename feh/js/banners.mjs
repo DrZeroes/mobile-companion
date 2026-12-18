@@ -22,7 +22,8 @@ export const GAME_TABS = ['new', 'recommended', 'revival'];
 const NEW_TYPES = new Set(['New Heroes', 'Special', 'New Power', 'Celebratory', 'Legendary', 'Mythic', 'Legendary Heroes', 'Mythic Heroes', 'Double Special Heroes']);
 export function gameTab(b) {
   if (GAME_TABS.includes(b.tab)) return b.tab;
-  if (/Revival/i.test(b.type || '')) return 'revival';
+  // Retours : les rediffusions, et la tour de l'éveil (rangée dans « Retours » dans le jeu).
+  if (/Revival|Hall of Forms/i.test(b.type || '')) return 'revival';
   return NEW_TYPES.has(b.type) ? 'new' : 'recommended';
 }
 
