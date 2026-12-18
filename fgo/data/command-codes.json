@@ -1,0 +1,7176 @@
+{
+ "generatedAt": "2026-12-18T14:32:37.493Z",
+ "source": "Atlas Academy exports (JP/nice_command_code_lang_en.json + NA/nice_command_code.json)",
+ "count": 239,
+ "commandCodes": [
+  {
+   "id": 8400010,
+   "no": 1,
+   "name": "Code: Mortal",
+   "rarity": 1,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400010.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400010a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Apply 5% Special Attack [Human] effect to the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Human",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400020,
+   "no": 2,
+   "name": "Code: Brute",
+   "rarity": 1,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400020.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400020a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Apply 5% Special Attack [Wild Beasts] effect to the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Wild Beasts)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400030,
+   "no": 3,
+   "name": "Code: Corpse",
+   "rarity": 1,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400030.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400030a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Apply 5% Special Attack [Undead] effect to the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Undead",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400040,
+   "no": 4,
+   "name": "Code: Evil",
+   "rarity": 1,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400040.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400040a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Apply 5% Special Attack [Demonic] effect to the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Demonic",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400050,
+   "no": 5,
+   "name": "Code: Nimbus",
+   "rarity": 1,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400050.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400050a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Apply 5% Special Attack [Divine] effect to the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Divine",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400060,
+   "no": 6,
+   "name": "Code: Bless",
+   "rarity": 2,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400060.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400060a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Recover 100 HP for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99137.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400070,
+   "no": 7,
+   "name": "Code: Glitter",
+   "rarity": 2,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400070.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400070a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase C. Star Drop Rate by 20% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addState",
+     "buff": "C. Star Drop Rate Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400080,
+   "no": 8,
+   "name": "Code: Burst",
+   "rarity": 2,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400080.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400080a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 3% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400090,
+   "no": 9,
+   "name": "Code: Focus",
+   "rarity": 2,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400090.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400090a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 25% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400100,
+   "no": 10,
+   "name": "Code: Cure",
+   "rarity": 2,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400100.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400100a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Remove one Poison, Curse, or Burn status effect from yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99138.3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400110,
+   "no": 11,
+   "name": "Lucky Beast",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400110.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400110a.png",
+   "illustrator": "BLACK",
+   "naAvailable": true,
+   "detail": "Recover 200 HP for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99138.5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400140,
+   "no": 12,
+   "name": "Crest of Humanity",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400140.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400140a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase C. Star Drop Rate by 30% on the Card that is engraved",
+   "fx": [
+    {
+     "fn": "addState",
+     "buff": "C. Star Drop Rate Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      30
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400130,
+   "no": 13,
+   "name": "Armament of Victory",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400130.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400130a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 100% on the Card that is engraved",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      100
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400120,
+   "no": 14,
+   "name": "First Servant",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400120.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400120a.png",
+   "illustrator": "Satoshi Watabe",
+   "naAvailable": true,
+   "detail": "Apply Damage Cut 300 (1 time, 1 turn) for yourself when the engraved Card is used to attack",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99144.4
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400150,
+   "no": 15,
+   "name": "Red Gem Lady's Command Seal",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400150.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400150a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 10% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400160,
+   "no": 16,
+   "name": "God-Binding Chain",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400160.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400160a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Apply 15% Special Attack [Divine] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Divine",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400170,
+   "no": 17,
+   "name": "Wedge of the Heavens",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400170.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400170a.png",
+   "illustrator": "Satoshi Watabe",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Servant] effect to the engraved Card (Servants with Power of the Star are immune to the Special Attack)",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Servant)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400180,
+   "no": 18,
+   "name": "White Vessel's Command Seal",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400180.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400180a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Remove 1 Debuff from yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99151.6
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400190,
+   "no": 19,
+   "name": "Dragon-Slayer's Sword",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400190.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400190a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's Critical Strength against [Dragon] enemies by 25% ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up [Dragon]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400200,
+   "no": 20,
+   "name": "Demonic Dragon of Twilight",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400200.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400200a.png",
+   "illustrator": "Satoshi Watabe",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Dragon] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Dragon",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400210,
+   "no": 21,
+   "name": "Love Hunter",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400210.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400210a.png",
+   "illustrator": "SHIMO AONO",
+   "naAvailable": true,
+   "detail": "Apply Sure Hit to the engraved Card ",
+   "fx": [
+    {
+     "fn": "addState",
+     "buff": "Sure Hit",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400220,
+   "no": 22,
+   "name": "The Dark Disciple's Command Seal",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400220.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400220a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Remove one DEF Up buff on a single enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99156.4
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400230,
+   "no": 23,
+   "name": "Sword of Beginning and End",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400230.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400230a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase damage by 1000 when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Damage Plus",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      100
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400240,
+   "no": 24,
+   "name": "The Holy Night's Aurora",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400240.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400240a.png",
+   "illustrator": "Nekotawawa",
+   "naAvailable": true,
+   "detail": "Gain 4 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99157
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400250,
+   "no": 25,
+   "name": "Demonic Beast of the Forest",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400250.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400250a.png",
+   "illustrator": "SHIMO AONO",
+   "naAvailable": true,
+   "detail": "Inflict Curse (500 damage, 3 turns) to a single enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99159.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400260,
+   "no": 26,
+   "name": "Mirror of Eight Leaves",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400260.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400260a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Apply Immobilize Immune (1 time, 2 turns) to yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99160
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400270,
+   "no": 27,
+   "name": "Good Wife, Wise Fox",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400270.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400270a.png",
+   "illustrator": "moryo",
+   "naAvailable": true,
+   "detail": "Increase HP Recovery amount by 50% (1 time, 2 turns) for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99160.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400280,
+   "no": 28,
+   "name": "The Disillusioned Blossom's Command Seal",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400280.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400280a.png",
+   "illustrator": "Hayosena",
+   "naAvailable": true,
+   "detail": "Remove one ATK Up buff on a single enemy + Recover 100 HP for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99160.3
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99425.6
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400290,
+   "no": 29,
+   "name": "Dove Report",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400290.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400290a.png",
+   "illustrator": "Hayosena",
+   "naAvailable": true,
+   "detail": "Remove one Critical Strength Up state & when successfully removed, decrease Critical Rate by 10% (3 turns) for one enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99168
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400300,
+   "no": 30,
+   "name": "Star-Severing Evil Sacred Sword",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400300.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400300a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength against [Saber] class by 25% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up (Saber)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400310,
+   "no": 31,
+   "name": "Bride of the White Rose",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400310.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400310a.png",
+   "illustrator": "Inako",
+   "naAvailable": true,
+   "detail": "Recover 200 HP for all allies when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99172.5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400320,
+   "no": 32,
+   "name": "BB Slots",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400320.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400320a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Activate various random effects <Gain 5 C. Stars, Restore 500 HP, or Increase Debuff Resist by 10% (1 turn) for yourself> when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99168.6
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400330,
+   "no": 33,
+   "name": "Coffin of the Fall",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400330.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400330a.png",
+   "illustrator": "Hayosena",
+   "naAvailable": true,
+   "detail": "Remove 1 Debuff Immune from one enemy when attacking with the engraved Card + Increase the engraved Card's Critical Strength against [Good] enemies by 20% ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up vs. Good",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99175.3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400340,
+   "no": 34,
+   "name": "Faint Black Delusion's Command Seal",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400340.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400340a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Inflict Poison (600 damage, 3 turns) to a single enemy + Decrease HP by 100 (cannot reduce below 1) [Demerit] for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99174.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400350,
+   "no": 35,
+   "name": "Spear of Love, Action, and Wisdom",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400350.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400350a.png",
+   "illustrator": "Hayosena",
+   "naAvailable": true,
+   "detail": "Gain 2 C. Stars when attacking with the engraved Card + Apply 20% Special Attack [Charm] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Charm)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99175.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400360,
+   "no": 36,
+   "name": "The Nun with a Bodhisattva's Merciful Gaze",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400360.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400360a.png",
+   "illustrator": "Azusa",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Lawful] & 20% Special Attack [Ruler] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Lawful)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Ruler",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400370,
+   "no": 37,
+   "name": "The Crimson-Hearted Liege's Command Seal",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400370.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400370a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's Critical Strength by 15% only if the engraved Card is a Buster Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400380,
+   "no": 38,
+   "name": "Spiritual Cube",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400380.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400380a.png",
+   "illustrator": "Hayosena",
+   "naAvailable": true,
+   "detail": "Apply 15% Special Attack [Undead] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Undead",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400390,
+   "no": 39,
+   "name": "Da Vinci",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400390.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400390a.png",
+   "illustrator": "Sumisu",
+   "naAvailable": true,
+   "detail": "Increase your NP Strength by 15% (1 turn) when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99179.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400400,
+   "no": 40,
+   "name": "The Inexperienced Fantasy's Command Seal ",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400400.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400400a.png",
+   "illustrator": "Hayosena",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's C. Star Gather Rate by 100% only if the engraved Card is an Arts Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      100
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400410,
+   "no": 41,
+   "name": "Fine Sword",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400410.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400410a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Apply Ignore Invincible to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore Invincible",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400420,
+   "no": 42,
+   "name": "The Great Fool of Owari",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400420.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400420a.png",
+   "illustrator": "Namie",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's Critical Strength against [Divine] enemies by 30% ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up [Divine]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      30
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400430,
+   "no": 43,
+   "name": "Crest of the Stone Bird",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400430.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400430a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 5% (1 time, 1 turn) for all allies when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      96291.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400440,
+   "no": 44,
+   "name": "Ukiyoctopus",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400440.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400440a.png",
+   "illustrator": "Rena Kamekichi",
+   "naAvailable": true,
+   "detail": "Remove 1 NP Strength Up state & when removal is successful, decrease DEF against Arts attacks by 10% (3 turns) for one enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99187.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400450,
+   "no": 45,
+   "name": "Brush of a Mad Painter",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400450.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400450a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 20% only for the engraved Arts Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400460,
+   "no": 46,
+   "name": "Mage of Flowers",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400460.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400460a.png",
+   "illustrator": "Fuyuomi",
+   "naAvailable": true,
+   "detail": "Increase NP Gauge by 10% for yourself when attacking with the engraved Card (Requires 3 turns to reuse once it's used)",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99187.4
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400470,
+   "no": 47,
+   "name": "Your Faithful Sheep",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400470.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400470a.png",
+   "illustrator": "Rena Kamekichi",
+   "naAvailable": true,
+   "detail": "Remove one Poison, Curse, or Burn status effect from yourself & restore 100 HP for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99194.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400480,
+   "no": 48,
+   "name": "Law of Creation",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400480.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400480a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Remove one DEF Up buff on a single enemy when attacking with the engraved Card + Increase the engraved Card's Critical Strength by 10%",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99194.3
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400490,
+   "no": 49,
+   "name": "Chain of the Heavens",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400490.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400490a.png",
+   "illustrator": "Mo",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Divine] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Divine",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400500,
+   "no": 50,
+   "name": "The Bearded Scarlet Gentleman's Command Seal",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400500.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400500a.png",
+   "illustrator": "Rena Kamekichi",
+   "naAvailable": true,
+   "detail": "Inflict Burn (500 damage, 3 turns) to one enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99197.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400510,
+   "no": 51,
+   "name": "Balance Scale of the Universe",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400510.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400510a.png",
+   "illustrator": "Akita Inu",
+   "naAvailable": true,
+   "detail": "Apply 10% Special Attack [Threat to Humanity] effect & apply 10% Special Attack [Saber] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Threat to Humanity)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Saber",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400520,
+   "no": 52,
+   "name": "Mistress of the Heavens",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400520.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400520a.png",
+   "illustrator": "ainezu",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 25% for the engraved Card only if the engraved Card is a Buster Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400530,
+   "no": 53,
+   "name": "Angel's Bed",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400530.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400530a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Remove one Critical Rate Up state for one enemy when attacking with the engraved Card + Recover 100 HP for yourself",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99197.9
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99425.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400540,
+   "no": 54,
+   "name": "The Improbable Phantasmal Horse",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400540.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400540a.png",
+   "illustrator": "Rena Kamekichi",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 20% for the engraved Quick Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400550,
+   "no": 55,
+   "name": "Maiden of Orleans",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400550.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400550a.png",
+   "illustrator": "Imigimuru",
+   "naAvailable": true,
+   "detail": "Recover your HP by 1000 when attacking with the engraved Card (Requires 3 turns cooldown)",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99198.2
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400560,
+   "no": 56,
+   "name": "The One Bearing Fortune",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400560.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400560a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's C. Star Gather Rate by 100% only if the engraved Card is a Quick Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      100
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400570,
+   "no": 57,
+   "name": "Himeji Bat",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400570.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400570a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Remove one Critical Strength Up state for one enemy + Recover 100 HP for yourself when the engraved Card is used to attack",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99207.3
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99425.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400580,
+   "no": 58,
+   "name": "Lamp of the Djinn",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400580.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400580a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Inflict Burn (300 damage, 3 turns) to a single enemy + Gain 2 C. Stars when the engraved Card is used to attack",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99207.2
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99425.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400590,
+   "no": 59,
+   "name": "Wisteria-Scented Lady of the Court",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400590.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400590a.png",
+   "illustrator": "CanceR",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Demonic] effect to the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Demonic",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400600,
+   "no": 60,
+   "name": "The Queen Witch's Barley Drink",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400600.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400600a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Recover 300 HP for a single enemy [Demerit] & inflict poison (1000 damage, 3 turns) when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99217.6
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400640,
+   "no": 61,
+   "name": "Blades of Niten Douraku",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400640.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400640a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 20% only for the engraved Buster Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400610,
+   "no": 62,
+   "name": "The Pale Blue Elysian's Command Spell",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400610.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400610a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Apply 10% [Undead] Special Attack for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Undead",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400620,
+   "no": 63,
+   "name": "Starry Sea Voyage Certificate",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400620.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400620a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Gain 2 C. Stars when attacking with the engraved Card + Remove one Poison, Curse, or Burn status effect from yourself",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99222.2
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400630,
+   "no": 64,
+   "name": "Vive la France",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400630.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400630a.png",
+   "illustrator": "Hanagata",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 100% for the engraved Card + Recover 100 HP for all allies when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      100
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99222.3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400650,
+   "no": 65,
+   "name": "Crest of the Titan's Pit ",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400650.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400650a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Increase NP Gain by 5% to the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400660,
+   "no": 66,
+   "name": "The Crimson Fairy's Command Seal",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400660.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400660a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Inflict Burn (300 damage, 3 turns) to a single enemy when attacking with the engraved Card +  Increase Critical Strength by 5% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99234.3
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400670,
+   "no": 67,
+   "name": "Luo Long Mask",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400670.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400670a.png",
+   "illustrator": "Yamaneko",
+   "naAvailable": true,
+   "detail": "Increase Buff Success Rate when receiving a Buff by 20% (1 time, 2 turns) for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99234.4
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400680,
+   "no": 68,
+   "name": "Royal Bunny",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400680.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400680a.png",
+   "illustrator": "Hana Amano",
+   "naAvailable": true,
+   "detail": "Increase Quick Card effectiveness by 10% (1 turn) or Arts Card effectiveness by 10% (1 turn) or Buster Card effectiveness by 10% (1 turn) for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99234.5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400690,
+   "no": 69,
+   "name": "Mini Cú",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400690.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400690a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Remove one Critical Rate Up state for one enemy when attacking with the engraved Card + Increase Critical Strength by 5% of the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99237.9
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400700,
+   "no": 70,
+   "name": "The Nautilus Traveling Twenty Thousand Leagues",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400700.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400700a.png",
+   "illustrator": "Yamaneko",
+   "naAvailable": true,
+   "detail": "Gain 2 C. Stars when attacking with the engraved Card +  Remove one DEF Debuff for yourself",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99238
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400710,
+   "no": 71,
+   "name": "Everyone's Girl, Da Vinci",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400710.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400710a.png",
+   "illustrator": "Arutera",
+   "naAvailable": true,
+   "detail": "Increase NP Strength by 8% (1 turn) for all allies when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99238.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400720,
+   "no": 72,
+   "name": "Mini Nobu",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400720.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400720a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 5% to the engraved Card + Gain 1 C. Star when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99241.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400730,
+   "no": 73,
+   "name": "Demon King's Gun",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400730.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400730a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "When on a [Burning] field, increase Critical Strength by 25% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400740,
+   "no": 74,
+   "name": "Miss Majin",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400740.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400740a.png",
+   "illustrator": "Eiri Iwamoto",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 100% & increase Critical Strength by 10% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      100
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400750,
+   "no": 75,
+   "name": "Leviathan",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400750.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400750a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Recover HP by 100 for yourself + Gain 1 C. Star when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99242.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400760,
+   "no": 76,
+   "name": "Vajra that Annihilates Desire",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400760.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400760a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 10% & apply a DEF-ignore state for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore DEF",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400770,
+   "no": 77,
+   "name": "Imperial Consort of the Heavenly Emperor",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400770.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400770a.png",
+   "illustrator": "Chocoan",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength against enemies with the [Burn] status by 30% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up (Burn)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      30
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400780,
+   "no": 78,
+   "name": "Tragic Dragonkin Who Knew Naught of Love",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400780.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400780a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Inflict Poison (300 damage, 3 turns) to a single enemy when attacking with the engraved Card + Increase Critical Strength by 5% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99247.9
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400790,
+   "no": 79,
+   "name": "Staff of the Dragon Holy Maiden",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400790.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400790a.png",
+   "illustrator": "Yamaneko",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's Critical Strength against [Dragon] by 30% only if the engraved Card is a Buster Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up [Dragon]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      30
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400800,
+   "no": 80,
+   "name": "Hero of the Endowed",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400800.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400800a.png",
+   "illustrator": "Hanagata",
+   "naAvailable": true,
+   "detail": "Gain 3 C. Stars when attacking with the engraved Card + Recover 200 HP for yourself ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99248
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400810,
+   "no": 81,
+   "name": "One Who Shoulders the Mother Goddess",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400810.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400810a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 5% for the engraved Card + Recover HP by 100 when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99251.4
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400820,
+   "no": 82,
+   "name": "Mini Ushiwaka",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400820.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400820a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Gain 1 C. Star when attacking with the engraved Card + Remove 1 ATK Debuff for yourself",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99256.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400830,
+   "no": 83,
+   "name": "Tengu's Fan",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400830.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400830a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Remove 1 ATK Up buff on a single enemy when attacking with the engraved Card + Increase the engraved Card's Critical Strength by 10%",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99256.8
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400840,
+   "no": 84,
+   "name": "Heaven-Sent Kurama Child",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400840.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400840a.png",
+   "illustrator": "POKImari",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 20% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400850,
+   "no": 85,
+   "name": "The Aconite Witch's Command Seal",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400850.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400850a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Remove one ATK Up buff & remove one DEF Up buff on a single enemy when attacking with the engraved Card only if the engraved Card is an Arts Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99260.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400860,
+   "no": 86,
+   "name": "Holy Shroud of Lovers",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400860.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400860a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Remove one DEF Debuff for yourself & recover 200 HP for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99261
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400870,
+   "no": 87,
+   "name": "The Moon Goddess in Love",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400870.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400870a.png",
+   "illustrator": "Kohaku Sumeragi",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Male] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Male",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400880,
+   "no": 88,
+   "name": "Elegant Phantom Thief Hat",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400880.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400880a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Remove 1 NP Strength Up state & when removal is successful, decrease DEF against Buster attacks by 10% (3 turns) for one enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99263
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400890,
+   "no": 89,
+   "name": "Idora☆Hat",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400890.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400890a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Remove one Critical Rate Up state for one enemy + Gain 1 C. Star when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99265.7
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99426.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400900,
+   "no": 90,
+   "name": "Meteor Iron Bellows",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400900.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400900a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Inflict Burn (500 damage, 3 turns) to one enemy when attacking with the engraved Card + Increase C. Star Gather Rate by 50% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99265.8
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400910,
+   "no": 91,
+   "name": "Anti-Saber Weapon",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400910.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400910a.png",
+   "illustrator": "Mashimasaki",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Saber] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Saber",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400950,
+   "no": 92,
+   "name": "Mysterious Mask",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400950.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400950a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Gain 1 C. Star when attacking with the engraved Card + Decrease Critical Rate by 10% for a single enemy (1 turn)",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99426
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99280.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400920,
+   "no": 93,
+   "name": "Bestial Talisman",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400920.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400920a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Inflict Curse (300 damage, 3 turns) to a single enemy + Gain 1 C. Star when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99281.2
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99426.2
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400930,
+   "no": 94,
+   "name": "Mini Border",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400930.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400930a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Gain 2 C. Stars when attacking with the engraved Card + Remove 1 DEF Up buff on a single enemy",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99426.1
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99281
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400940,
+   "no": 95,
+   "name": "Chiyogami Commander",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400940.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400940a.png",
+   "illustrator": "Pochi Iida。",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 15% (1 time, 1 turn) for all allies when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99280.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8400990,
+   "no": 96,
+   "name": "Matching Teddy Bear",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8400990.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8400990a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Remove one DEF Debuff for yourself & recover 100 HP for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99288
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401000,
+   "no": 97,
+   "name": "Phantom Maiden",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401000.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401000a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Apply 15% Special Attack [Female] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Female",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401010,
+   "no": 98,
+   "name": "Priestess of the Silver Key",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401010.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401010a.png",
+   "illustrator": "Bukurote",
+   "naAvailable": true,
+   "detail": "Gain 3 C. Stars when attacking with the engraved Card + Remove 1 ATK Up buff on a single enemy",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99426.3
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99287.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401020,
+   "no": 99,
+   "name": "Nobusengumi",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401020.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401020a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's Critical Strength by 15% only if the engraved Card is a Quick Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401030,
+   "no": 100,
+   "name": "A Kind Wish",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401030.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401030a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's C. Star Gather Rate by 150% only if the engraved Card is an Arts Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      150
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401040,
+   "no": 101,
+   "name": "Demon Vice Commander",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401040.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401040a.png",
+   "illustrator": "Raita Kazama",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 10-30% for the engraved Card <Strength increases with less HP>",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401050,
+   "no": 102,
+   "name": "Enma-tei's Appren-chirps",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401050.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401050a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Remove one DEF Debuff for yourself when attacking with the engraved Card + Gain 1 C. Star",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      96705.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401060,
+   "no": 103,
+   "name": "Pain Breaker",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401060.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401060a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Recover 150 HP for all allies when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      96706
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401070,
+   "no": 104,
+   "name": "Sparrow's Inn's Proprietress",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401070.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401070a.png",
+   "illustrator": "Sino",
+   "naAvailable": true,
+   "detail": "Apply 15% Special Attack [Chaotic] effect & 15% Special Attack [Evil] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up [Chaotic]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Evil",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401080,
+   "no": 105,
+   "name": "Jaguar's Warrior",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401080.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401080a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Remove 1 NP Strength Up state on a single enemy when attacking with the engraved Card + Increase the engraved Card's Critical Strength by 5%",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      96720.4
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401090,
+   "no": 106,
+   "name": "Buddy Ring [Gold]",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401090.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401090a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Gain 1 C. Star when attacking with the engraved Card + Increase Debuff Resist by 10% (1 turn) for yourself",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99308.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401100,
+   "no": 107,
+   "name": "Demonic Lance of Reverse Causality",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401100.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401100a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Apply Sure Hit & increase Critical Strength by 10% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addState",
+     "buff": "Sure Hit",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401110,
+   "no": 108,
+   "name": "Flower of the Underworld",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401110.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401110a.png",
+   "illustrator": "Shirabii",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Undead] for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Undead",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401120,
+   "no": 109,
+   "name": "Buddy Ring [Silver]",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401120.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401120a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Gain 1 C. Star when attacking with the engraved Card + Increase Buff Removal Resist by 10% (1 turn) for yourself",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99312.2
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401130,
+   "no": 110,
+   "name": "Colonel Automaton",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401130.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401130a.png",
+   "illustrator": "Yamaneko",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 50% & Critical Strength by 10% only for the engraved Arts Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401140,
+   "no": 111,
+   "name": "Troia Híppos",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401140.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401140a.png",
+   "illustrator": "logA",
+   "naAvailable": true,
+   "detail": "Gain 2 C. Stars when attacking with the engraved Card + Remove 1 ATK Up buff on a single enemy",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99426.4
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99315.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401150,
+   "no": 112,
+   "name": "Wizard of Menlo Park",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401150.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401150a.png",
+   "illustrator": "DAI-XT.",
+   "naAvailable": true,
+   "detail": "Increase your NP Strength by 10% (1 turn) when attacking with the engraved Card + Increase NP Gain by 5% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99315.8
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401160,
+   "no": 113,
+   "name": "Ton",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401160.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401160a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Remove one Critical Rate Up state & one Critical Strength Up buff for one enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99316.2
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401170,
+   "no": 114,
+   "name": "A Fairy Tale of Rain and Stars",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401170.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401170a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Increase NP Gain by 5% & C. Star Gather Rate by 50% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401180,
+   "no": 115,
+   "name": "Empress of the Hanging Gardens",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401180.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401180a.png",
+   "illustrator": "CanceR",
+   "naAvailable": true,
+   "detail": "Increase your NP Strength by 10% (1 turn) when attacking with the engraved Card + Gain 2 C. Stars",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99316.3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401190,
+   "no": 116,
+   "name": "Big Blue Ox",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401190.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401190a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Apply a DEF-ignore state for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore DEF",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401200,
+   "no": 117,
+   "name": "Delightful Companions",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401200.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401200a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Remove one Critical Rate Up state for one enemy when attacking with the engraved Card + Increase Critical Strength by 10% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99316
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401210,
+   "no": 118,
+   "name": "The Destructive Star",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401210.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401210a.png",
+   "illustrator": "Mo",
+   "naAvailable": true,
+   "detail": "Increase NP Strength by 10% (1 turn) for yourself when attacking with the engraved Card + Apply 10% Special Attack against enemies with the [Heaven Attribute] for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99316.4
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Heaven attribute)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401220,
+   "no": 119,
+   "name": "Cavall II",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401220.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401220a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 50% & Critical Strength by 10% only for the engraved Buster Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401230,
+   "no": 120,
+   "name": "Sunflower Paintbrush",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401230.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401230a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Gain 2 C. Stars when attacking with the engraved Card + Recover 300 HP & inflict Curse (100 damage, 3 turns) [Demerit] to yourself",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99331.5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401240,
+   "no": 121,
+   "name": "Aimless Blade of Love",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401240.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401240a.png",
+   "illustrator": "Inooka",
+   "naAvailable": true,
+   "detail": "Apply 15% Special Attack [Demonic] effect & 15% Special Attack [Servants with Heaven or Earth attributes (except Pseudo-Servants and Demi-Servants)] effect to the engraved card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Demonic",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Heaven/Earth Servant",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401280,
+   "no": 122,
+   "name": "Necoco Neco-light",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401280.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401280a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Gain 1 C. Star when attacking with the engraved Card + Remove one Poison, Curse, or Burn status effect from yourself",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99331.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401250,
+   "no": 123,
+   "name": "Goodnight, Viy",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401250.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401250a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Remove 1 Critical Rate Up state & when removal is successful, decrease DEF against Arts attacks by 10% (3 turns) for one enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99331.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401260,
+   "no": 124,
+   "name": "Sword of Mishirushi",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401260.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401260a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 50% & apply a DEF-ignore state to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore DEF",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401270,
+   "no": 125,
+   "name": "Child of the Tundra",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401270.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401270a.png",
+   "illustrator": "en",
+   "naAvailable": true,
+   "detail": "Remove one Debuff for yourself & recover 250 HP for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99332
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401290,
+   "no": 126,
+   "name": "Nobbu Tea",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401290.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401290a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Remove one Poison, Curse, or Burn status effect from yourself & increase maximum HP by 100 (1 turn) when attacking with the engraved Card only if the engraved Card is a Quick Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99338.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401300,
+   "no": 127,
+   "name": "Mirror of Eternity",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401300.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401300a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Apply Seal Immune (1 time, 2 turns) to yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99338.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401310,
+   "no": 128,
+   "name": "Consort of the Sun",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401310.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401310a.png",
+   "illustrator": "NyataBE",
+   "naAvailable": true,
+   "detail": "Inflict Burn (500 damage, 3 turns) to a single enemy when attacking with the engraved Card + Increase Critical Strength by 15% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99338.9
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401320,
+   "no": 129,
+   "name": "Sì Bú Xiàng",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401320.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401320a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Increase Buff Removal Resist by 10% (1 turn) & recover 100 HP for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99341.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401330,
+   "no": 130,
+   "name": "Nine-Sectioned Staff of the Azure Dragon",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401330.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401330a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 50% to the engraved Card + Remove one Critical Rate Up state for one enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99342
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401340,
+   "no": 131,
+   "name": "Knight Templar of the Abyss",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401340.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401340a.png",
+   "illustrator": "Oniku",
+   "naAvailable": true,
+   "detail": "Inflict Curse (500 damage, 3 turns) to a single enemy + Gain 3 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99342.1
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99426.5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401350,
+   "no": 132,
+   "name": "Heel Princess",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401350.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401350a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Absorb 100 HP & inflict Curse (300 damage, 3 turns) to a single enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99343.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401360,
+   "no": 133,
+   "name": "Dragon Claws Like the Lake's Light",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401360.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401360a.png",
+   "illustrator": "Hayabusamaru Tanpopo",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 10% to the engraved Card + Gain 2 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99344
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401370,
+   "no": 134,
+   "name": "Lady Justice",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401370.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401370a.png",
+   "illustrator": "Ban!",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's C. Star Gather Rate by 100% + Gain 2 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      100
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99344.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401380,
+   "no": 135,
+   "name": "Innovator Ears",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401380.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401380a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Apply 10% Special Attack [Human] to the engraved card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Human",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401390,
+   "no": 136,
+   "name": "Holy Paper Bag",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401390.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401390a.png",
+   "illustrator": "Hayabusamaru Tanpopo",
+   "naAvailable": true,
+   "detail": "Remove 1 ATK Up buff on a single enemy when attacking with the engraved Card + Increase Critical Strength by 5% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99348.6
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401400,
+   "no": 137,
+   "name": "Ticktock Bomb",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401400.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401400a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Apply a DEF-ignore state for the engraved Card + Inflict Curse (500 damage, 3 turns) to a single enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore DEF",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99348.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401410,
+   "no": 138,
+   "name": "Preacher of Unconditional Love",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401410.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401410a.png",
+   "illustrator": "Hinaco Hino",
+   "naAvailable": true,
+   "detail": "Apply 25% Special Attack [Chaotic] to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up [Chaotic]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401420,
+   "no": 139,
+   "name": "Electromagnetic Shamisen",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401420.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401420a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 50% for the engraved Card + Gain 2 C. Stars when attacking with the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99362.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401430,
+   "no": 140,
+   "name": "Azure Spiritron Command Spell",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401430.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401430a.png",
+   "illustrator": "Hayabusamaru Tanpopo",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 5% for the engraved Card + Decrease Critical Rate by 10% (1 turn) for a single enemy when attacking with the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99365.3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401440,
+   "no": 141,
+   "name": "Omniscient Clay Tablet",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401440.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401440a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Increase NP Gain by 5% & increase C. Star Drop Rate by 30% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addState",
+     "buff": "C. Star Drop Rate Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      30
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401450,
+   "no": 142,
+   "name": "Spear of Romance",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401450.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401450a.png",
+   "illustrator": "en",
+   "naAvailable": true,
+   "detail": "Apply 15% Special Attack [Roman] effect to the engraved Card + Apply [Roman] trait (5 turns) to a single enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Roman",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99365.4
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401460,
+   "no": 143,
+   "name": "Comrade of the Snow Child",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401460.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401460a.png",
+   "illustrator": "Hayabusamaru Tanpopo",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 15% when attacking with the engraved Card only if the engraved Card is an Arts Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401470,
+   "no": 144,
+   "name": "Pygmalion Chisel-Out",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401470.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401470a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 10% for the engraved Card + Restore 200 HP for yourself when attacking with the Engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99367.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401480,
+   "no": 145,
+   "name": "Artificial Kunoichi",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401480.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401480a.png",
+   "illustrator": "Tsuuhan",
+   "naAvailable": true,
+   "detail": "Apply 15% Special Attack [Demonic] to the engraved Card + Gain 2 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Demonic",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99367.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401520,
+   "no": 146,
+   "name": "Zero Compass",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401520.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401520a.png",
+   "illustrator": "Hayabusamaru Tanpopo",
+   "naAvailable": true,
+   "detail": "Increase NP Gain by 3% to the engraved Card  + Gain 1 C. Star when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      3
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99382.3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401530,
+   "no": 147,
+   "name": "Big Sister Holy Maiden's Squire",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401530.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401530a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's Critical Strength by 10% only if the engraved Card is an Arts Card + Gain 1 C. Star when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99382.5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401540,
+   "no": 148,
+   "name": "Prydwen",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401540.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401540a.png",
+   "illustrator": "Hayabusamaru Tanpopo",
+   "naAvailable": true,
+   "detail": "Apply Ignore DEF to the engraved Card + Gain 2 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore DEF",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99382.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401550,
+   "no": 149,
+   "name": "She-Wolf of the Sun",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401550.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401550a.png",
+   "illustrator": "Tadadi Tamori",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 30% for the engraved Card when on a [Sunlight] field",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical STR Up (Sunlight)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      30
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401490,
+   "no": 150,
+   "name": "Dominator's Cap",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401490.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401490a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Apply 10% Special Attack [Wild Beast] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Wild Beasts)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401500,
+   "no": 151,
+   "name": "God-Striking Whip",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401500.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401500a.png",
+   "illustrator": "Mai",
+   "naAvailable": true,
+   "detail": "Apply 10% Special Attack [Divine] effect to the engraved Card + Gain 2 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Divine",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99380.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401510,
+   "no": 152,
+   "name": "Great King Who Seeks the World's End",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401510.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401510a.png",
+   "illustrator": "Azusa",
+   "naAvailable": true,
+   "detail": "Increase Buster Card effectiveness by 10% (1 time, 1 turn) for all allies when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99381
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401560,
+   "no": 153,
+   "name": "Nobbu Drive",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401560.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401560a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Gain 3 C. Stars when attacking with the engraved Card only if the engraved Card is a Quick Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99401.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401570,
+   "no": 154,
+   "name": "Houshou Tsukige",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401570.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401570a.png",
+   "illustrator": "Mai",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 50% & Critical Strength by 10% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401580,
+   "no": 155,
+   "name": "Invincible Hajime",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401580.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401580a.png",
+   "illustrator": "Touco Shino",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 15% to the engraved Card + Gain 2 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99400.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401590,
+   "no": 156,
+   "name": "Holy Night Reindeer Cap",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401590.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401590a.png",
+   "illustrator": "Mai",
+   "naAvailable": true,
+   "detail": "Gain 1 C. Star when attacking with the engraved Card + Remove 1 Seal state for yourself",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99404.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401600,
+   "no": 157,
+   "name": "Golden Trident",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401600.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401600a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Remove one Critical Strength Up state from one enemy when attacking with the engraved Card + Increase Critical Strength by 10% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99403.9
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401610,
+   "no": 158,
+   "name": "Crane's Vow and Love Poetry",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401610.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401610a.png",
+   "illustrator": "henken",
+   "naAvailable": true,
+   "detail": "Gain 3 C. Stars when attacking with the engraved Card + Increase NP Gain by 5% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99407.7
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401620,
+   "no": 159,
+   "name": "Capsule Saber Dragon",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401620.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401620a.png",
+   "illustrator": "Yukio Hirai",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's C. Star Gather Rate by 100% only if the engraved Card is a Buster Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      100
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401630,
+   "no": 160,
+   "name": "Companion during Adversity",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401630.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401630a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Remove one ATK Debuff & recover 100 HP for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99410
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401640,
+   "no": 161,
+   "name": "Crimson Codex",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401640.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401640a.png",
+   "illustrator": "Mai",
+   "naAvailable": true,
+   "detail": "Inflict Burn (500 damage, 3 turns) to a single enemy when attacking with the engraved Card + Increase NP Gain by 5% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99409.9
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401650,
+   "no": 162,
+   "name": "Flower at the Apex of Heaven Crossing the Sky",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401650.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401650a.png",
+   "illustrator": "murakaruki",
+   "naAvailable": true,
+   "detail": "Apply Ignore Invincible & increase Critical Strength by 10% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore Invincible",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401660,
+   "no": 163,
+   "name": "Heavenly Thundering Steed",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401660.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401660a.png",
+   "illustrator": "Mai",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 25% to the engraved Card + Gain 1 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99420.6
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401670,
+   "no": 164,
+   "name": "Santa María Volante",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401670.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401670a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Gain 2 C. Stars when attacking with the engraved Card + Remove one Critical Rate Up state for one enemy",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99426.6
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99420.5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401680,
+   "no": 165,
+   "name": "Mirage in the Sea of Sand",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401680.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401680a.png",
+   "illustrator": "Wantan Meo",
+   "naAvailable": true,
+   "detail": "Increase NP Strength by 10% (1 turn) for yourself when attacking with the engraved Card + Increase Critical Strength by 10% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99420.4
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401690,
+   "no": 166,
+   "name": "King's Radiant Sword",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401690.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401690a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Increase the engraved Card's Critical Strength against [Evil] enemies by 25%",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up [Evil]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401700,
+   "no": 167,
+   "name": "Lucky Bluebird",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401700.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401700a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 25% & NP Gain by 3% to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401710,
+   "no": 168,
+   "name": "Anti-Magecraft Armor Rocket Launcher",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401710.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401710a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Evil] effect to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Evil",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401720,
+   "no": 169,
+   "name": "Karakuri Sorcerer",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401720.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401720a.png",
+   "illustrator": "Shie Nanahara",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Bind, Stun, Petrify] effect to the engraved Card + Gain 3 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up (Bind, Stun, Petrify)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99426.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401730,
+   "no": 170,
+   "name": "Mr. Smartphone",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401730.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401730a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Increase NP Gain by 3% & C. Star Drop Rate by 20% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      3
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addState",
+     "buff": "C. Star Drop Rate Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401740,
+   "no": 171,
+   "name": "Demonic Bone Blade",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401740.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401740a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Inflict Burn (500 damage, 3 turns) to a single enemy when attacking with the engraved Card + increase Critical Strength by 10% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99434.2
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401750,
+   "no": 172,
+   "name": "Hound of Ulster",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401750.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401750a.png",
+   "illustrator": "en",
+   "naAvailable": true,
+   "detail": "Apply Sure Hit & increase Critical Strength by 15% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addState",
+     "buff": "Sure Hit",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401790,
+   "no": 173,
+   "name": "Spear-Cage of the Underworld",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401790.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401790a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Apply 10% Special Attack [Undead] & increase NP Gain by 5% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Undead",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401760,
+   "no": 174,
+   "name": "Lady Yu Doll",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401760.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401760a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Inflict Curse (300 damage, 3 turns) to a single enemy + Recover 100 HP for yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99440.2
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99440.3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401770,
+   "no": 175,
+   "name": "KMR3000-MH",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401770.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401770a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Gain 3 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99440.4
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401780,
+   "no": 176,
+   "name": "Funny Vamp",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401780.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401780a.png",
+   "illustrator": "Hanagata",
+   "naAvailable": true,
+   "detail": "Apply 20% Special Attack [Chaotic] & increase NP Gain by 5% for the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up [Chaotic]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401830,
+   "no": 177,
+   "name": "Fairy King's Crown",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401830.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401830a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Apply 15% Special Attack [Lawful] & increase NP Gain by 5% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Lawful)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401800,
+   "no": 178,
+   "name": "Chidori Parasol",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401800.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401800a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Increase Critical Strength by 10% only when the engraved Card is a Quick Card + Gain 1 C. Star when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99446.4
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401810,
+   "no": 179,
+   "name": "The Crossbow That Saved the Child",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401810.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401810a.png",
+   "illustrator": "Mai",
+   "naAvailable": true,
+   "detail": "Apply Sure Hit to the engraved Card + Gain 2 C. Stars when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addState",
+     "buff": "Sure Hit",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99446.5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401820,
+   "no": 180,
+   "name": "Prince Wucheng",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401820.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401820a.png",
+   "illustrator": "Isshiki",
+   "naAvailable": true,
+   "detail": "Gain 3 C. Stars when attacking with the engraved Card + If you are [Lawful], increase Critical Strength by 10% to the engraved Card & if you are [Chaotic], NP Gain by 5% to the engraved Card ",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99446.6
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up: Lawful",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up: Chaotic",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401840,
+   "no": 181,
+   "name": "Empress's Helmet",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401840.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401840a.png",
+   "illustrator": "---",
+   "naAvailable": true,
+   "detail": "Apply DEF Down Immune (1 time, 2 turns) to yourself when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99449
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401850,
+   "no": 182,
+   "name": "Crashing Crafting Pickaxe",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401850.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401850a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 50% for the engraved Card + Remove 1 DEF Up on a single enemy when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99448.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401860,
+   "no": 183,
+   "name": "First Lady Isis",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401860.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401860a.png",
+   "illustrator": "Susumu Kuroi",
+   "naAvailable": true,
+   "detail": "Increase HP Recovery amount by 30% (1 time, 2 turns) for yourself when attacking with the engraved Card + Increase NP Gain by 5% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99448.8
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401870,
+   "no": 184,
+   "name": "Hardworking Elves",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401870.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401870a.png",
+   "illustrator": "Mai",
+   "naAvailable": true,
+   "detail": "Remove one DEF Debuff for yourself when attacking with the engraved Card + Increase NP Gain by 3% for the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99455.1
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401880,
+   "no": 185,
+   "name": "Candy Star Cane",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401880.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401880a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": true,
+   "detail": "Increase C. Star Gather Rate by 75% for the engraved Card + Gain 1 C. Star when attacking with the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      75
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99455
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401890,
+   "no": 186,
+   "name": "Residents of Mouse Paradise",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401890.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401890a.png",
+   "illustrator": "SOREYU",
+   "naAvailable": true,
+   "detail": "Increase NP Strength by 10% (1 turn) for yourself when attacking with the engraved Card + Apply 10% Special Attack [Enemies with Earth Attribute] to the engraved Card",
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99454.9
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Earth Attribute)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401900,
+   "no": 187,
+   "name": "Mount Ibuki’s child",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401900.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401900a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Undead",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401910,
+   "no": 188,
+   "name": "Snake Charmer Mask",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401910.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401910a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99138.3
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401920,
+   "no": 189,
+   "name": "Immortal Slaying Blade",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401920.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401920a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99460.6
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401930,
+   "no": 190,
+   "name": "The Obstructive Serpent Dragon",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401930.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401930a.png",
+   "illustrator": "Heiro",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Divine",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401940,
+   "no": 191,
+   "name": "Red Karakasa",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401940.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401940a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical STR Up (Human Attribute)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401950,
+   "no": 192,
+   "name": "Sparrow Crest Wicker Basket",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401950.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401950a.png",
+   "illustrator": "Mai",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99465.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401960,
+   "no": 193,
+   "name": "Sparking Heian Girl",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401960.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401960a.png",
+   "illustrator": "Suzume Somemiya",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up [Human Attribute]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up [Neutral Servant]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up [Shadow Servant]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401970,
+   "no": 194,
+   "name": "Angel's Sword",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401970.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401970a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99465.5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401980,
+   "no": 195,
+   "name": "Red Leather Jacket",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401980.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401980a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99472.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8401990,
+   "no": 196,
+   "name": "Conqueror's Chariot",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401990.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8401990a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99472.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402000,
+   "no": 197,
+   "name": "King of the Library",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402000.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402000a.png",
+   "illustrator": "K Akagishi",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addState",
+     "buff": "C. Star Drop Rate Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402010,
+   "no": 198,
+   "name": "Elixir of the Naga King",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402010.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402010a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99475.1
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402020,
+   "no": 199,
+   "name": "Demon Slaying Blade",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402020.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402020a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Demonic",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402030,
+   "no": 200,
+   "name": "Son of the Wind God",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402030.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402030a.png",
+   "illustrator": "鴨NEGI",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99475.2
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402040,
+   "no": 201,
+   "name": "Chaldea's Sword and Shield",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402040.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402040a.png",
+   "illustrator": "Hanagata",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      100
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402050,
+   "no": 202,
+   "name": "Commemorative Presidential Badge",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402050.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402050a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99499.7
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402060,
+   "no": 203,
+   "name": "Wand of the North Queen",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402060.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402060a.png",
+   "illustrator": "---",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99499.8
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402070,
+   "no": 204,
+   "name": "Splash Rainbow Girl",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402070.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402070a.png",
+   "illustrator": "ERIMO",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99499.9
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addState",
+     "buff": "C. Star Drop Rate Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      30
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402080,
+   "no": 205,
+   "name": "ボンバーノッブ",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402080.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402080a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99502.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402090,
+   "no": 206,
+   "name": "戦鬼の証",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402090.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402090a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402100,
+   "no": 207,
+   "name": "沖田さん大勝利！",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402100.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402100a.png",
+   "illustrator": "rioka",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore DEF",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402110,
+   "no": 208,
+   "name": "告死の剣",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402110.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402110a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99506.5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402150,
+   "no": 209,
+   "name": "ハロウィンハット",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402150.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402150a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99507.2
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99507.3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402130,
+   "no": 210,
+   "name": "ロケットパンチ",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402130.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402130a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99507.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402140,
+   "no": 211,
+   "name": "ロケットパンチ（Ⅱ号機）",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402140.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402140a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99507
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402120,
+   "no": 212,
+   "name": "鮮血魔嬢系アイドル",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402120.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402120a.png",
+   "illustrator": "Ganaha Gatoh",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99506.9
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore DEF",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402190,
+   "no": 213,
+   "name": "千里疾走",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402190.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402190a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402160,
+   "no": 214,
+   "name": "白き咆哮",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402160.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402160a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402170,
+   "no": 215,
+   "name": "キングメイカーの杖",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402170.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402170a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99519.8
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402180,
+   "no": 216,
+   "name": "森の守り手",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402180.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402180a.png",
+   "illustrator": "Meiji",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Poison)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402210,
+   "no": 217,
+   "name": "守護鳥",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402210.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402210a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99522.4
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Evil",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402220,
+   "no": 218,
+   "name": "神妃の竪琴",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402220.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402220a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Charm)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402230,
+   "no": 219,
+   "name": "乙女の英雄",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402230.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402230a.png",
+   "illustrator": "Susumu Kuroi",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "威力アップ〔封印〕",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402200,
+   "no": 220,
+   "name": "修道騎士の盾",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402200.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402200a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99523.5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402240,
+   "no": 221,
+   "name": "禁忌の書",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402240.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402240a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99527.4
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402250,
+   "no": 222,
+   "name": "母を求める刃",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402250.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402250a.png",
+   "illustrator": "Mai",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Female",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402260,
+   "no": 223,
+   "name": "聖槍の主",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402260.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402260a.png",
+   "illustrator": "Ban!",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up [Chaotic]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Evil",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402270,
+   "no": 224,
+   "name": "魔女に愛された豚",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402270.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402270a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99536.4
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99536.3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402280,
+   "no": 225,
+   "name": "レディズ・メイド",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402280.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402280a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "C. Star Gather Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      50
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99536.2
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402290,
+   "no": 226,
+   "name": "魔眼の妖女",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402290.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402290a.png",
+   "illustrator": "Takeshi Kojima",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "威力アップ〔行動不能〕",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      25
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402300,
+   "no": 227,
+   "name": "人理保障の長",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402300.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402300a.png",
+   "illustrator": "Kaoruisi",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99542.5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402310,
+   "no": 228,
+   "name": "南国の守護神獣",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402310.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402310a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99542.9
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402320,
+   "no": 229,
+   "name": "童子の槍",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402320.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402320a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore DEF",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99543
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402330,
+   "no": 230,
+   "name": "箱庭の幼き姫",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402330.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402330a.png",
+   "illustrator": "Iwasaki Takashi",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "威力アップ〔行動不能〕",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99543.1
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402340,
+   "no": 231,
+   "name": "パンプキンヘッズ",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402340.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402340a.png",
+   "illustrator": "Zap. (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99547.1
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402350,
+   "no": 232,
+   "name": "青銅の巨人",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402350.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402350a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Ignore DEF",
+     "target": "self",
+     "unit": null,
+     "values": null,
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99547.2
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402360,
+   "no": 233,
+   "name": "韜晦の幼君",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402360.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402360a.png",
+   "illustrator": "Inooka",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99547.3
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up (Curse)",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402370,
+   "no": 234,
+   "name": "スラノッブ",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402370.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402370a.png",
+   "illustrator": "Mai Ishikura (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99552.4
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99552.3
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402380,
+   "no": 235,
+   "name": "ロックな天魔王のギター",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402380.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402380a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99552.5
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Divine",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402390,
+   "no": 236,
+   "name": "天下一の千両役者",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402390.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402390a.png",
+   "illustrator": "冨月一乃",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "STR Up vs. Demonic",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      15
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402400,
+   "no": 237,
+   "name": "救済の令印",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402400.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402400a.png",
+   "illustrator": "山崎晴信",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "クリティカル威力アップ〔死霊と悪魔〕",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402410,
+   "no": 238,
+   "name": "聖夜のカトラリー",
+   "rarity": 4,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402410.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402410a.png",
+   "illustrator": "角田空",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99554.9
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "NP Gain Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      5
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402420,
+   "no": 239,
+   "name": "The Dragon Witch",
+   "rarity": 5,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402420.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402420a.png",
+   "illustrator": "lack",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Critical Strength Up",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      20
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99555
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  }
+ ]
+}

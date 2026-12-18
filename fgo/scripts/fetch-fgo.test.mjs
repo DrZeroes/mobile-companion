@@ -19,7 +19,7 @@ const fetchImpl = async (url) => {
 const tmpDir = async () => pathToFileURL(`${await mkdtemp(path.join(os.tmpdir(), 'fgo-'))}${path.sep}`);
 const base = (outDir, extra = {}) => ({
   fetchImpl, sleepImpl: async () => {}, now: () => new Date('2026-12-01T06:00:00Z'),
-  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadWikiNames: async () => new Map(), loadServantDates: async () => new Map(), loadMysticCodes: async () => null, ...extra,
+  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadWikiNames: async () => new Map(), loadServantDates: async () => new Map(), loadMysticCodes: async () => null, loadCommandCodes: async () => null, ...extra,
 });
 
 test('EXPORTS : les 4 exports Atlas', () => {
@@ -232,4 +232,20 @@ test('Mystic Codes : écrits dans mystic-codes.json ; liste trop courte ou panne
   await run(base(outDir, { warn: (m) => warnings.push(m), loadMysticCodes: async () => { throw new Error('HTTP 502'); } }));
   assert.equal(JSON.parse(await readFile(file, 'utf8')).count, 3);
   assert.match(warnings.join('\n'), /Mystic Codes indisponibles \(HTTP 502\)/);
+});
+
+test('Command Codes : écrits dans command-codes.json ; liste trop courte ou panne → fichier gardé', async () => {
+  const outDir = await tmpDir();
+  const cc = (id) => ({ id, collectionNo: id, name: `CC ${id}`, rarity: 5, extraAssets: {}, skills: [] });
+  const jp = Array.from({ length: 3 }, (_, i) => cc(i + 1));
+  await run(base(outDir, { minCommandCodes: 2, loadCommandCodes: async () => ({ jp, na: [jp[0]] }) }));
+  const file = new URL('command-codes.json', outDir);
+  assert.deepEqual(JSON.parse(await readFile(file, 'utf8')).commandCodes.map((c) => c.naAvailable), [true, false, false]);
+  const warnings = [];
+  await run(base(outDir, { minCommandCodes: 2, warn: (m) => warnings.push(m), loadCommandCodes: async () => ({ jp: jp.slice(0, 2), na: [] }) }));
+  assert.equal(JSON.parse(await readFile(file, 'utf8')).count, 3);
+  assert.match(warnings.join('\n'), /seulement 2 Command Codes/);
+  await run(base(outDir, { warn: (m) => warnings.push(m), loadCommandCodes: async () => { throw new Error('HTTP 502'); } }));
+  assert.equal(JSON.parse(await readFile(file, 'utf8')).count, 3);
+  assert.match(warnings.join('\n'), /Command Codes indisponibles \(HTTP 502\)/);
 });

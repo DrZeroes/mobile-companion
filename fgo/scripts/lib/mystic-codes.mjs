@@ -15,7 +15,7 @@ function unitOf(fn) {
 
 const conv = { pct: (v) => v / 10, np: (v) => v / 100, raw: (v) => v };
 
-function effect(fn) {
+export function effect(fn) {
   const unit = unitOf(fn);
   const svals = fn.svals || [];
   const has = svals.some((s) => typeof s.Value === 'number');

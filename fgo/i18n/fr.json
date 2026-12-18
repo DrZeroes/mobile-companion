@@ -621,5 +621,22 @@
   "mc.target.ptAll": "tous les alliés",
   "mc.target.enemy": "un ennemi",
   "mc.target.ptselectOneSub": "remplaçant",
-  "project.embers4": "Braises 4★"
+  "project.embers4": "Braises 4★",
+  "nav.cc": "Command Codes",
+  "cc.open": "Voir l'effet",
+  "cc.copies": "Exemplaires",
+  "cc.confirmRemove": "Retirer « {name} » de tes Command Codes ?",
+  "cc.count": "{n} Command Codes affichés · {owned} / {total} possédés",
+  "cc.noData": "Liste des Command Codes indisponible pour le moment.",
+  "cc.sortLabel": "Tri",
+  "cc.sort.new": "Sortie : plus récents d'abord",
+  "cc.sort.old": "Sortie : plus anciens d'abord",
+  "cc.sort.rarity": "Rareté",
+  "cc.sort.copies": "Mes exemplaires",
+  "cc.rarity": "Rareté",
+  "cc.anyRarity": "Toutes raretés",
+  "cc.hint": "Coche les Command Codes que tu as et note combien d'exemplaires ; touche-en un pour voir son effet.",
+  "cc.effect": "Effet",
+  "cc.jpEffect": "Pas encore sorti en NA : effet résumé depuis les données JP.",
+  "cc.illustrator": "Illustration"
 }

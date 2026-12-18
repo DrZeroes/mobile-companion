@@ -10,6 +10,7 @@ import { fetchTierlists, mergeRanks, APPMEDIA_URL, GAMEPRESS_URL } from './lib/t
 import { fetchWikiNames, applyWikiNames, isJapanese } from './lib/wiki-names.mjs';
 import { servantDates } from './lib/servant-dates.mjs';
 import { buildMysticCodes, MC_EXPORTS } from './lib/mystic-codes.mjs';
+import { buildCommandCodes, CC_EXPORTS } from './lib/command-codes.mjs';
 import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, gssrList, gachaRates, statsMap, materialsData } from './lib/normalize.mjs';
 
 export const EXPORTS = {
@@ -144,6 +145,8 @@ export async function run({
   loadTierlists = null,
   loadMysticCodes = null,
   minMysticCodes = 20,
+  loadCommandCodes = null,
+  minCommandCodes = 50,
   loadWikiNames = (kind, ids) => fetchWikiNames(kind, ids, { fetchImpl }),
 } = {}) {
   const opts = { fetchImpl };
@@ -283,6 +286,21 @@ export async function run({
       }
     }
   } catch (err) { warn(`[fetch-fgo] Mystic Codes indisponibles (${err.message}) — mystic-codes.json gardé`); }
+  // Command Codes : même principe (ancien fichier gardé si échec ou liste trop courte).
+  const ccUrl = new URL('command-codes.json', outDir);
+  try {
+    const prevCc = (await readFile(ccUrl, 'utf8').then(JSON.parse, () => null))?.commandCodes || null;
+    const ccRaw = await (loadCommandCodes || (async () => ({ jp: await fetchExport(CC_EXPORTS.jp, opts), na: await fetchExport(CC_EXPORTS.na, opts) })))();
+    if (ccRaw) {
+      const list = buildCommandCodes(ccRaw.jp, ccRaw.na);
+      if (list.length < Math.max(minCommandCodes, (prevCc?.length || 0) * maxDropRatio)) {
+        warn(`[fetch-fgo] seulement ${list.length} Command Codes — command-codes.json gardé`);
+      } else {
+        const out = { generatedAt, source: `Atlas Academy exports (${CC_EXPORTS.jp} + ${CC_EXPORTS.na})`, count: list.length, commandCodes: list };
+        await writeFile(ccUrl, `${JSON.stringify(out, null, 1)}\n`, 'utf8');
+      }
+    }
+  } catch (err) { warn(`[fetch-fgo] Command Codes indisponibles (${err.message}) — command-codes.json gardé`); }
   return { servants: servantsCatalog, ces: cesCatalog };
 }
 
