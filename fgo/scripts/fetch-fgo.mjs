@@ -9,6 +9,7 @@ import { ceDetails, svtIdMap, eventAnchors, shopAnchors, dataTimes, releaseDates
 import { fetchTierlists, mergeRanks, APPMEDIA_URL, GAMEPRESS_URL } from './lib/tierlists.mjs';
 import { fetchWikiNames, applyWikiNames, isJapanese } from './lib/wiki-names.mjs';
 import { servantDates } from './lib/servant-dates.mjs';
+import { buildMysticCodes, MC_EXPORTS } from './lib/mystic-codes.mjs';
 import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, gssrList, gachaRates, statsMap, materialsData } from './lib/normalize.mjs';
 
 export const EXPORTS = {
@@ -141,6 +142,8 @@ export async function run({
   loadCeDetails = null,
   loadServantDates = null,
   loadTierlists = null,
+  loadMysticCodes = null,
+  minMysticCodes = 20,
   loadWikiNames = (kind, ids) => fetchWikiNames(kind, ids, { fetchImpl }),
 } = {}) {
   const opts = { fetchImpl };
@@ -265,6 +268,21 @@ export async function run({
       await writeFile(tlUrl, `${JSON.stringify(out, null, 1)}\n`, 'utf8');
     }
   }
+  // Mystic Codes (« uniformes ») : en cas d'échec ou de liste trop courte, l'ancien fichier est gardé.
+  const mcUrl = new URL('mystic-codes.json', outDir);
+  try {
+    const prevMc = (await readFile(mcUrl, 'utf8').then(JSON.parse, () => null))?.mysticCodes || null;
+    const mcRaw = await (loadMysticCodes || (async () => ({ jp: await fetchExport(MC_EXPORTS.jp, opts), na: await fetchExport(MC_EXPORTS.na, opts) })))();
+    if (mcRaw) {
+      const list = buildMysticCodes(mcRaw.jp, mcRaw.na, { prev: prevMc, today: generatedAt.slice(0, 10) });
+      if (list.length < Math.max(minMysticCodes, (prevMc?.length || 0) * maxDropRatio)) {
+        warn(`[fetch-fgo] seulement ${list.length} Mystic Codes — mystic-codes.json gardé`);
+      } else {
+        const out = { generatedAt, source: `Atlas Academy exports (${MC_EXPORTS.jp} + ${MC_EXPORTS.na})`, count: list.length, mysticCodes: list };
+        await writeFile(mcUrl, `${JSON.stringify(out, null, 1)}\n`, 'utf8');
+      }
+    }
+  } catch (err) { warn(`[fetch-fgo] Mystic Codes indisponibles (${err.message}) — mystic-codes.json gardé`); }
   return { servants: servantsCatalog, ces: cesCatalog };
 }
 

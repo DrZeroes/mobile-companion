@@ -19,7 +19,7 @@ const fetchImpl = async (url) => {
 const tmpDir = async () => pathToFileURL(`${await mkdtemp(path.join(os.tmpdir(), 'fgo-'))}${path.sep}`);
 const base = (outDir, extra = {}) => ({
   fetchImpl, sleepImpl: async () => {}, now: () => new Date('2026-12-01T06:00:00Z'),
-  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadWikiNames: async () => new Map(), loadServantDates: async () => new Map(), ...extra,
+  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadWikiNames: async () => new Map(), loadServantDates: async () => new Map(), loadMysticCodes: async () => null, ...extra,
 });
 
 test('EXPORTS : les 4 exports Atlas', () => {
@@ -214,4 +214,22 @@ test('run : dates de sortie des servants ; source KO → celles du fichier préc
   await run(base(outDir, { loadServantDates: async () => { throw new Error('HTTP 502'); }, warn: (m) => warnings.push(m) }));
   assert.equal((await read()).releasedNA, '2026-03-30');
   assert.match(warnings[0], /dates de sortie/);
+});
+
+test('Mystic Codes : écrits dans mystic-codes.json ; liste trop courte ou panne → fichier gardé', async () => {
+  const outDir = await tmpDir();
+  const mc = (id) => ({ id, name: `MC ${id}`, maxLv: 10, extraAssets: {}, skills: [] });
+  const jp = Array.from({ length: 3 }, (_, i) => mc(i + 1));
+  await run(base(outDir, { minMysticCodes: 2, loadMysticCodes: async () => ({ jp, na: [jp[0]] }) }));
+  const file = new URL('mystic-codes.json', outDir);
+  const first = JSON.parse(await readFile(file, 'utf8'));
+  assert.equal(first.count, 3);
+  assert.deepEqual(first.mysticCodes.map((m) => m.naAvailable), [true, false, false]);
+  const warnings = [];
+  await run(base(outDir, { minMysticCodes: 2, warn: (m) => warnings.push(m), loadMysticCodes: async () => ({ jp: jp.slice(0, 2), na: [] }) }));
+  assert.equal(JSON.parse(await readFile(file, 'utf8')).count, 3);
+  assert.match(warnings.join('\n'), /seulement 2 Mystic Codes/);
+  await run(base(outDir, { warn: (m) => warnings.push(m), loadMysticCodes: async () => { throw new Error('HTTP 502'); } }));
+  assert.equal(JSON.parse(await readFile(file, 'utf8')).count, 3);
+  assert.match(warnings.join('\n'), /Mystic Codes indisponibles \(HTTP 502\)/);
 });

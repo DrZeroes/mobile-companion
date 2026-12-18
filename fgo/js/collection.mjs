@@ -29,7 +29,7 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
 const key = (id) => String(id);
 
 export function emptyCollection(today = todayIso()) {
-  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, fategc: null };
+  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, mysticCodes: {}, fategc: null };
 }
 
 export function clampField(field, value) {
@@ -140,6 +140,14 @@ function normDuels(duels) {
   }));
 }
 
+// Mystic Codes possédés : { id: { level: 1-10 } }.
+export const MC_MAX_LEVEL = 10;
+const mcLevel = (v) => { const n = Math.floor(Number(v)); return Number.isFinite(n) ? Math.min(MC_MAX_LEVEL, Math.max(1, n)) : 1; };
+function normMysticCodes(raw) {
+  const o = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
+  return Object.fromEntries(Object.entries(o).filter(([k, v]) => /^[1-9]\d*$/.test(k) && v).map(([k, v]) => [k, { level: mcLevel(v.level) }]));
+}
+
 export function migrateFgoCollection(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
   const servants = mapValues(r.servants, normServant);
@@ -154,6 +162,7 @@ export function migrateFgoCollection(raw) {
     projects: mapValues(r.projects, normProject),
     items: normItems(r.items),
     duels: normDuels(r.duels),
+    mysticCodes: normMysticCodes(r.mysticCodes),
     fategc: r.fategc && typeof r.fategc === 'object' ? r.fategc : null,
   };
 }
@@ -295,6 +304,13 @@ export function addCe(col, id, today = todayIso()) {
 
 export function removeCe(col, id) {
   return withSection(col, 'ces', without(col.ces, key(id)));
+}
+
+// level null = retiré ; sinon possédé à ce niveau (1-10).
+export function setMysticCode(col, id, level) {
+  const mcs = col.mysticCodes || {};
+  if (level === null) return withSection(col, 'mysticCodes', without(mcs, key(id)));
+  return withSection(col, 'mysticCodes', { ...mcs, [key(id)]: { level: mcLevel(level) } });
 }
 
 export function ownedIds(col) {

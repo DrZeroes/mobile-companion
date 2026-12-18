@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {
   FATEGC_FIELDS, SERVANT_DEFAULTS, emptyCollection, clampField, normGoal, normServant,
   migrateFgoCollection, addServant, removeServant, setServantField, setGoal,
-  setWanted, setWantedPriority, setWantedNote, setCe, removeCe, ownedIds,
+  setWanted, setWantedPriority, setWantedNote, setCe, removeCe, ownedIds, setMysticCode,
 } from './collection.mjs';
 
 test('FATEGC_FIELDS : 18 champs dans l\'ordre fategc', () => {
@@ -14,7 +14,7 @@ test('FATEGC_FIELDS : 18 champs dans l\'ordre fategc', () => {
 });
 test('emptyCollection', () => {
   assert.deepEqual(emptyCollection('2026-12-01'), {
-    version: 1, updated: '2026-12-01', servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, fategc: null,
+    version: 1, updated: '2026-12-01', servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, mysticCodes: {}, fategc: null,
   });
 });
 test('clampField : bornes, défauts, pas de 20 pour les cartes', () => {
@@ -51,7 +51,7 @@ test('normServant : défauts + champs propres', () => {
 });
 test('migrateFgoCollection : tolère null et formes partielles', () => {
   const empty = migrateFgoCollection(null);
-  assert.deepEqual(Object.keys(empty), ['version', 'updated', 'servants', 'wanted', 'ces', 'grands', 'grandIdeas', 'projects', 'items', 'duels', 'fategc']);
+  assert.deepEqual(Object.keys(empty), ['version', 'updated', 'servants', 'wanted', 'ces', 'grands', 'grandIdeas', 'projects', 'items', 'duels', 'mysticCodes', 'fategc']);
   const m = migrateFgoCollection({
     servants: { 413: { npLevel: 3, skill1: 12 } },
     wanted: { 444: { priority: 'urgent', note: 5 }, 10: true },
@@ -220,4 +220,17 @@ test('projet : objectif jamais sous l’état actuel ; retrait annulable', async
   assert.equal(projectTarget(c, 68).skill2, 10);
   assert.equal(setProjectField(setProject(emptyCollection(), 108, true), 108, 'skill1', 1).projects['108'].skill1, 1, 'non possédé : libre');
   assert.equal(projectTarget(c, 999), null);
+});
+
+test('Mystic Codes : niveau borné 1-10, retrait, migration', () => {
+  let c = setMysticCode(emptyCollection(), 20, 7);
+  assert.deepEqual(c.mysticCodes, { 20: { level: 7 } });
+  c = setMysticCode(c, 20, 42);
+  assert.equal(c.mysticCodes['20'].level, 10);
+  c = setMysticCode(c, 30, 'x');
+  assert.equal(c.mysticCodes['30'].level, 1);
+  c = setMysticCode(c, 20, null);
+  assert.deepEqual(Object.keys(c.mysticCodes), ['30']);
+  assert.deepEqual(migrateFgoCollection({ mysticCodes: { 20: { level: 0 }, abc: { level: 3 }, 40: null } }).mysticCodes, { 20: { level: 1 } });
+  assert.deepEqual(migrateFgoCollection({}).mysticCodes, {});
 });

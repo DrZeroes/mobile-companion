@@ -28,6 +28,7 @@ const VIEW_MODULES = {
   wishlist: './js/ui/wishlist.mjs',
   banners: './js/ui/banners.mjs',
   ces: './js/ui/ces.mjs',
+  mc: './js/ui/mystic-codes.mjs',
   about: './js/ui/about.mjs',
 };
 const VIEWS = Object.keys(VIEW_MODULES);
@@ -41,6 +42,7 @@ const defaultPrefs = () => ({
   wishlist: { missingOnly: false, view: 'tiers', withOwned: false },
   resources: { show: 'needed', folded: {} },
   banners: { interestingOnly: false, newOnly: false, tab: 'list', svts: [], svtsAll: false, pick: { open: true, source: null, rarity: '5', cls: null } },
+  mc: { status: 'all', naOnly: true, sort: 'new' },
   gssr: { id: null, sort: 'duel' },
   duel: { scope: 'ssr', naOnly: true, rounds: 7 },
   sim: { id: null, pool: 0, target: null, sq: 300, tickets: 0, limit: true },
@@ -96,37 +98,34 @@ const ctx = {
   },
   savePrefs() { writeLs(LS_PREFS, JSON.stringify(state.prefs)); },
   rerender: () => renderView(),
-  // Le panneau #detail sert aux fiches servant et CE : detailKind dit laquelle est ouverte.
+  // Le panneau #detail sert aux fiches servant, CE et Mystic Code : detailKind dit laquelle est ouverte.
   detailKind: 'servant',
-  async openDetail(id) {
-    try {
-      if (ctx.detailKind === 'ce' && !$('#detail').hidden) (await import('./js/ui/ce-detail.mjs')).closeCeDetail(ctx, { quiet: true });
-      ctx.detailKind = 'servant';
-      (await import('./js/ui/detail.mjs')).openDetail(id, ctx);
-    } catch (err) { console.error(err); }
-  },
-  async openCeDetail(id) {
-    try {
-      if (ctx.detailKind === 'servant' && !$('#detail').hidden) (await import('./js/ui/detail.mjs')).closeDetail(ctx);
-      ctx.detailKind = 'ce';
-      (await import('./js/ui/ce-detail.mjs')).openCeDetail(id, ctx);
-    } catch (err) { console.error(err); }
-  },
+  async openDetail(id) { await openKind('servant', id); },
+  async openCeDetail(id) { await openKind('ce', id); },
+  async openMcDetail(id) { await openKind('mc', id); },
   async refreshDetail(id) {
     if ($('#detail').hidden) return;
-    try {
-      if (ctx.detailKind === 'ce') (await import('./js/ui/ce-detail.mjs')).refreshCeDetail(ctx);
-      else (await import('./js/ui/detail.mjs')).refreshDetail(ctx, id);
-    } catch (err) { console.error(err); }
+    try { const k = DETAIL[ctx.detailKind]; k.refresh(await import(k.path), id); } catch (err) { console.error(err); }
   },
   async closeDetail() {
     if ($('#detail').hidden) return;
-    try {
-      if (ctx.detailKind === 'ce') (await import('./js/ui/ce-detail.mjs')).closeCeDetail(ctx);
-      else (await import('./js/ui/detail.mjs')).closeDetail(ctx);
-    } catch (err) { console.error(err); }
+    try { const k = DETAIL[ctx.detailKind]; k.close(await import(k.path), false); } catch (err) { console.error(err); }
   },
 };
+
+const DETAIL = {
+  servant: { path: './js/ui/detail.mjs', open: (m, id) => m.openDetail(id, ctx), close: (m) => m.closeDetail(ctx), refresh: (m, id) => m.refreshDetail(ctx, id) },
+  ce: { path: './js/ui/ce-detail.mjs', open: (m, id) => m.openCeDetail(id, ctx), close: (m, quiet) => m.closeCeDetail(ctx, { quiet }), refresh: (m) => m.refreshCeDetail(ctx) },
+  mc: { path: './js/ui/mc-detail.mjs', open: (m, id) => m.openMcDetail(id, ctx), close: (m, quiet) => m.closeMcDetail(ctx, { quiet }), refresh: (m) => m.refreshMcDetail(ctx) },
+};
+// Ouvre une fiche ; une fiche d'un autre type déjà ouverte est fermée d'abord (sans redessiner l'onglet pour CE / MC).
+async function openKind(kind, id) {
+  try {
+    if (ctx.detailKind !== kind && !$('#detail').hidden) { const k = DETAIL[ctx.detailKind]; k.close(await import(k.path), true); }
+    ctx.detailKind = kind;
+    DETAIL[kind].open(await import(DETAIL[kind].path), id);
+  } catch (err) { console.error(err); }
+}
 
 function applyStaticI18n() {
   document.documentElement.lang = state.lang;
@@ -219,8 +218,9 @@ async function main() {
   $('#export-btn').addEventListener('click', () => downloadJson(withUpdated(state.collection), 'ma-collection-fgo.json'));
   $('#export-fategc-btn').addEventListener('click', () => downloadJson(toFategc(state.collection), 'fategc-user-data.json'));
   $('#export-ai-btn').addEventListener('click', async () => {
-    const d = await fetch('data/ce-details.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
-    downloadText(toAiMarkdown(state.collection, state.servants, state.ces, { details: d?.details || {} }), 'ma-collection-fgo-ia.md', 'text/markdown');
+    const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const [d, mc] = await Promise.all([get('data/ce-details.json'), get('data/mystic-codes.json')]);
+    downloadText(toAiMarkdown(state.collection, state.servants, state.ces, { details: d?.details || {}, mysticCodes: mc?.mysticCodes || [] }), 'ma-collection-fgo-ia.md', 'text/markdown');
   });
   $('#import-btn').addEventListener('click', () => $('#import-file').click());
   $('#import-file').addEventListener('change', (e) => {

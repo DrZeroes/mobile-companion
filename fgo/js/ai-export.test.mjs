@@ -26,3 +26,12 @@ test('toAiMarkdown : noms, classes, NP, skills, CE avec texte selon le LB ; inco
   assert.match(md, /\| Tenacity \| 1 \| LB0 \|  \| 1 \| defense \| 1 \|/);
   assert.doesNotMatch(md, /Not Owned/);
 });
+
+test('toAiMarkdown : section Mystic Codes avec niveau et compétences', () => {
+  const col = { servants: {}, ces: {}, mysticCodes: { 20: { level: 7 } } };
+  const mcs = [{ id: 20, name: 'Combat Uniform', skills: [{ name: 'Gandr', detail: 'Stun one enemy' }, { name: 'Order Change', detail: null }] }, { id: 30, name: 'Other', skills: [] }];
+  const md = toAiMarkdown(col, [], [], { mysticCodes: mcs, today: '2026-12-18' });
+  assert.match(md, /## Mystic Codes \(1\)/);
+  assert.match(md, /\| Combat Uniform \| 7 \| Gandr: Stun one enemy; Order Change \|/);
+  assert.doesNotMatch(toAiMarkdown(col, [], [], { today: '2026-12-18' }), /Mystic Codes/);
+});
