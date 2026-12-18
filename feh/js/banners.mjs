@@ -63,3 +63,13 @@ export function sortByColor(ids, heroById) {
       || String(x.name).localeCompare(String(y.name));
   });
 }
+
+// Noms de bannières en français : le wiki n'a que l'anglais. On ne traduit que les noms vérifiés
+// dans le jeu ; le reste garde son nom anglais.
+const NAME_FR = { 'Hall of Forms': "tour de l'éveil" };
+export function bannerTitle(b, lang) {
+  if (lang !== 'fr' || b.manual) return b.name;
+  const m = /^Focus:\s*(.+?)(\s+Revival)?$/.exec(b.name || '');
+  if (!m || !NAME_FR[m[1]]) return b.name;
+  return `Focus : ${NAME_FR[m[1]]}${m[2] ? ' (retour)' : ''}`;
+}

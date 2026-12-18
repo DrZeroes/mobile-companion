@@ -2,7 +2,7 @@
 // api (fourni par app.js) : { t, lang, heroById, copies(id), nameFor, epithetFor, openDetail, prefs, savePrefs, nowIso }.
 import { summonPanel, canSimulate } from './summon-view.mjs';
 import { colorHex, classIconPath } from './hero-media.mjs';
-import { bannerGroups, bannerHeroes, daysUntil, gameTab, GAME_TABS, mergeManual, sortByColor, bannerKey } from './banners.mjs';
+import { bannerGroups, bannerHeroes, daysUntil, gameTab, GAME_TABS, mergeManual, sortByColor, bannerKey, bannerTitle } from './banners.mjs';
 
 let data = null;
 export function loadBanners() {
@@ -57,13 +57,27 @@ function bannerCard(b, api, ownedIds, upcoming, redraw) {
     img.loading = 'lazy'; img.alt = ''; img.src = b.image;
     img.addEventListener('error', () => img.remove(), { once: true });
     card.append(img);
+  } else if (b.focus?.length && b.focus.length <= 8) {
+    // Pas encore d'image sur le wiki : les visages des héros en focus, pour reconnaître la bannière.
+    const faces = el('div', 'ban-faces');
+    for (const id of sortByColor(b.focus, api.heroById)) {
+      const src = api.heroById.get(id)?.image;
+      if (!src) continue;
+      const img = el('img');
+      img.loading = 'lazy'; img.alt = ''; img.src = src;
+      img.addEventListener('error', () => img.remove(), { once: true });
+      faces.append(img);
+    }
+    if (faces.children.length) card.append(faces);
   }
   const head = el('header', 'ban-head');
   const hide = el('button', 'ban-hide', api.isHidden(bannerKey(b)) ? t('banners.unhide') : t('banners.hide'));
   hide.type = 'button';
   hide.title = t('banners.hideHelp');
   hide.addEventListener('click', () => { api.setHidden(bannerKey(b), !api.isHidden(bannerKey(b))); redraw(); });
-  head.append(hide, el('h3', null, b.name));
+  const title = el('h3', null, bannerTitle(b, lang));
+  if (title.textContent !== b.name) title.title = b.name;
+  head.append(hide, title);
   if (b.manual) head.append(el('p', 'ban-manual', t('banners.manual')));
   const when = upcoming
     ? t('banners.from', { date: fmt(b.start, lang), n: daysUntil(b.start, nowIso) })

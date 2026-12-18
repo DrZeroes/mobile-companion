@@ -464,3 +464,5 @@ textarea.build-in { resize: vertical; }
 .ban-hidden summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
 .ban-hidden-row { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .3rem 0; border-bottom: 1px solid var(--border); font-size: .82rem; }
 .ban-hidden-row .ban-hide { float: none; }
+.ban-faces { display: flex; gap: 2px; margin-bottom: .4rem; border-radius: 8px; overflow: hidden; background: var(--bg); }
+.ban-faces img { flex: 1 1 0; min-width: 0; aspect-ratio: 1; object-fit: cover; }

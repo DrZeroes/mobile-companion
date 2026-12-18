@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { bannerGroups, bannerHeroes, daysUntil } from './banners.mjs';
+import { bannerGroups, bannerHeroes, daysUntil, bannerTitle } from './banners.mjs';
 
 const b = (name, start, end, extra = {}) => ({ name, start, end, focus: [], pool: null, ...extra });
 const data = { banners: [
@@ -71,4 +71,11 @@ test('bannerKey / mergeManual : même bannière à la main puis sur le wiki (aut
   const manual = { banners: [{ name: 'Cadeau', hideIf: 'Fortuna', start: 'a', end: 'b', focus: ['A', 'B'] }] };
   assert.equal(mergeManual({ banners: [{ name: 'Winter Gift', focus: ['B', 'A'] }] }, manual).banners.length, 1);
   assert.equal(mergeManual({ banners: [{ name: 'Winter Gift', focus: ['A'] }] }, manual).banners.length, 2);
+});
+
+test('bannerTitle : traduit les noms connus en français, garde l\'anglais sinon', () => {
+  assert.equal(bannerTitle({ name: 'Focus: Hall of Forms' }, 'fr'), "Focus : tour de l'éveil");
+  assert.equal(bannerTitle({ name: 'Focus: Hall of Forms Revival' }, 'fr'), "Focus : tour de l'éveil (retour)");
+  assert.equal(bannerTitle({ name: 'Focus: Hall of Forms' }, 'en'), 'Focus: Hall of Forms');
+  assert.equal(bannerTitle({ name: 'Focus: Weekly Revival 133' }, 'fr'), 'Focus: Weekly Revival 133');
 });
