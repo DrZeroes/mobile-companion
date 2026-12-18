@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  buildFacetOptions, applyFilters, sortHeroes, sortUnitsByObtained, groupByPerson, orderedBy, poolTier, isDancer,
+  buildFacetOptions, applyFilters, filterValues, toggleFilterValue, sortHeroes, sortUnitsByObtained, groupByPerson, orderedBy, poolTier, isDancer,
   foldText, CATEGORY_ORDER,
 } from './catalog-view.mjs';
 
@@ -248,4 +248,23 @@ test('sortHeroes : même date de sortie → ordre d\'ajout au jeu', () => {
 test('groupByPerson keepOrder : garde l\'ordre de la liste reçue', () => {
   const d = [H({ name: 'Vieux', releaseDate: '2018-01-01' }), H({ name: 'Neuf', releaseDate: '2026-12-08' })];
   assert.deepEqual(groupByPerson(d, { keepOrder: true }).map((g) => g.person), ['Vieux', 'Neuf']);
+});
+
+test('applyFilters : plusieurs valeurs = OU dans une facette, ET entre facettes', () => {
+  const heroes = [
+    { name: 'A', color: 'r', weapon: 'sword' }, { name: 'B', color: 'b', weapon: 'lance' },
+    { name: 'C', color: 'r', weapon: 'lance' }, { name: 'D', color: 'v', weapon: 'sword' },
+  ];
+  const names = (f) => applyFilters(heroes, f, '').map((h) => h.name);
+  assert.deepEqual(names({ color: ['r', 'b'] }), ['A', 'B', 'C']);
+  assert.deepEqual(names({ color: ['r', 'b'], weapon: ['lance'] }), ['B', 'C']);
+  assert.deepEqual(names({ color: 'r' }), ['A', 'C']); // ancien réglage (une seule valeur)
+  assert.deepEqual(names({ color: [] }), ['A', 'B', 'C', 'D']);
+});
+test('toggleFilterValue / filterValues', () => {
+  assert.deepEqual(toggleFilterValue(null, 'r'), ['r']);
+  assert.deepEqual(toggleFilterValue(['r'], 'b'), ['r', 'b']);
+  assert.equal(toggleFilterValue(['r'], 'r'), null);
+  assert.deepEqual(toggleFilterValue('r', 'b'), ['r', 'b']);
+  assert.deepEqual(filterValues(''), []);
 });

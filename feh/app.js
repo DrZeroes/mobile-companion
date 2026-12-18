@@ -12,7 +12,7 @@ import {
   colorHex, classIconPath, moveIconPath, imageCandidates, shortOrigin, displayRarity,
 } from './js/hero-media.mjs';
 import {
-  buildFacetOptions, applyFilters, sortHeroes, sortUnitsByObtained, groupByPerson, orderedBy, poolTier, isDancer,
+  buildFacetOptions, applyFilters, filterValues, toggleFilterValue, sortHeroes, sortUnitsByObtained, groupByPerson, orderedBy, poolTier, isDancer,
   originGroup, GAME_GROUPS,
   CATEGORY_ORDER, BLESSING_ORDER, COLOR_ORDER, WEAPON_ORDER, MOVE_ORDER,
 } from './js/catalog-view.mjs';
@@ -115,13 +115,16 @@ function partnerFor(hero) {
     .join(', ');
 }
 
+// Réglage d'une facette : null ou liste non vide (les anciens réglages n'avaient qu'une valeur).
+const normFilter = (v) => { const l = filterValues(v); return l.length ? l : null; };
+
 function readPrefs() {
   try {
     const p = JSON.parse(localStorage.getItem(LS_PREFS) || '{}');
     if (p && typeof p === 'object') {
       Object.assign(state.filters, p.filters || {});
       for (const f of FACETS) {
-        if (state.filters[f] === '') state.filters[f] = null;
+        state.filters[f] = normFilter(state.filters[f]);
       }
       if (typeof p.query === 'string') state.query = p.query;
       // « Obtenu » n'existe plus que dans la caserne.
@@ -131,7 +134,7 @@ function readPrefs() {
       if (STATUSES.includes(p.status)) state.status = p.status;
       if (p.caserne && typeof p.caserne === 'object') {
         Object.assign(state.caserne.filters, p.caserne.filters || {});
-        for (const f of FACETS) if (state.caserne.filters[f] === '') state.caserne.filters[f] = null;
+        for (const f of FACETS) state.caserne.filters[f] = normFilter(state.caserne.filters[f]);
         if (typeof p.caserne.query === 'string') state.caserne.query = p.caserne.query;
         if (p.caserne.sort) state.caserne.sort = String(p.caserne.sort);
         state.caserne.edit = !!p.caserne.edit;
@@ -144,7 +147,7 @@ function readPrefs() {
       if (Array.isArray(p.statsClosed)) state.statsClosed = p.statsClosed.filter((x) => typeof x === 'string');
       if (p.manuels && typeof p.manuels === 'object') {
         Object.assign(state.manuels.filters, p.manuels.filters || {});
-        for (const f of FACETS) if (state.manuels.filters[f] === '') state.manuels.filters[f] = null;
+        for (const f of FACETS) state.manuels.filters[f] = normFilter(state.manuels.filters[f]);
         if (typeof p.manuels.query === 'string') state.manuels.query = p.manuels.query;
         if (p.manuels.sort) state.manuels.sort = p.manuels.sort;
         if ([3, 4, 5].includes(p.manuels.rarity)) state.manuels.rarity = p.manuels.rarity;
@@ -188,35 +191,54 @@ function buildFilterControls() {
   const facets = buildFacetOptions(state.heroes);
   const box = $('#filters');
   box.innerHTML = '';
-  for (const f of FACETS) {
-    const sel = document.createElement('select');
-    sel.dataset.facet = f;
-    const any = document.createElement('option');
-    any.value = '';
-    any.textContent = `${state.t(`filter.${f}`)}: ${state.t('filter.any')}`;
-    sel.appendChild(any);
-    for (const v of facets[f]) {
-      const opt = document.createElement('option');
-      opt.value = v;
-      opt.textContent = f === 'origin' ? shortOrigin(v) : labelFor(f, v);
-      if (state.filters[f] === v) opt.selected = true;
-      sel.appendChild(opt);
-    }
-    sel.addEventListener('change', () => {
-      state.filters[f] = sel.value || null;
-      syncFilterControls();
-      writePrefs();
-      recompute();
-    });
-    box.appendChild(sel);
-  }
+  box.append(...facetChipRows(state.filters, facets, () => {
+    syncFilterControls();
+    writePrefs();
+    recompute();
+  }));
   syncFilterControls();
 }
 
-function syncFilterControls() {
-  for (const sel of document.querySelectorAll('#filters select')) {
-    sel.classList.toggle('is-active', sel.value !== '');
+// Rangées de boutons à cocher, une par facette (comme FGO) : plusieurs choix possibles dans une rangée.
+function facetChipRows(filters, facets, onChange) {
+  const rows = [];
+  for (const f of FACETS) {
+    if (!facets[f]?.length) continue;
+    const row = document.createElement('div');
+    row.className = 'facet-row';
+    row.dataset.facet = f;
+    const lab = document.createElement('span');
+    lab.className = 'facet-label';
+    lab.textContent = state.t(`filter.${f}`);
+    const chips = document.createElement('div');
+    chips.className = 'facet-chips';
+    const sync = () => {
+      const on = filterValues(filters[f]);
+      row.classList.toggle('is-active', on.length > 0);
+      for (const b of chips.children) b.setAttribute('aria-pressed', String(on.includes(b.dataset.value)));
+    };
+    for (const v of facets[f]) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'facet-chip';
+      b.dataset.value = v;
+      if (f === 'color') b.style.setProperty('--chip-color', colorHex(v));
+      b.textContent = f === 'origin' ? shortOrigin(v) : labelFor(f, v);
+      b.addEventListener('click', () => {
+        filters[f] = toggleFilterValue(filters[f], v);
+        sync();
+        onChange();
+      });
+      chips.appendChild(b);
+    }
+    row.append(lab, chips);
+    sync();
+    rows.push(row);
   }
+  return rows;
+}
+
+function syncFilterControls() {
   const n = FACETS.filter((f) => state.filters[f]).length;
   const panel = $('#filter-panel');
   const badge = $('#filter-count');
@@ -619,32 +641,14 @@ function buildControlsBar(ns, pool, onChange, onFullRender) {
   bodyEl.className = 'filter-panel-body';
   const filtersBox = document.createElement('div');
   filtersBox.className = 'filters';
-  for (const f of FACETS) {
-    const sel = document.createElement('select');
-    const any = document.createElement('option');
-    any.value = '';
-    any.textContent = `${state.t(`filter.${f}`)}: ${state.t('filter.any')}`;
-    sel.appendChild(any);
-    for (const v of facets[f]) {
-      const opt = document.createElement('option');
-      opt.value = v;
-      opt.textContent = f === 'origin' ? shortOrigin(v) : labelFor(f, v);
-      if (ns.filters[f] === v) opt.selected = true;
-      sel.appendChild(opt);
-    }
-    sel.classList.toggle('is-active', !!ns.filters[f]);
-    sel.addEventListener('change', () => {
-      ns.filters[f] = sel.value || null;
-      sel.classList.toggle('is-active', !!ns.filters[f]);
-      const n = FACETS.filter((x) => ns.filters[x]).length;
-      badge.hidden = !n;
-      badge.textContent = n || '';
-      panel.classList.toggle('is-active', n > 0);
-      writePrefs();
-      onChange();
-    });
-    filtersBox.appendChild(sel);
-  }
+  filtersBox.append(...facetChipRows(ns.filters, facets, () => {
+    const n = FACETS.filter((x) => ns.filters[x]).length;
+    badge.hidden = !n;
+    badge.textContent = n || '';
+    panel.classList.toggle('is-active', n > 0);
+    writePrefs();
+    onChange();
+  }));
   const reset = document.createElement('button');
   reset.type = 'button';
   reset.className = 'reset';
@@ -2047,8 +2051,7 @@ async function main() {
     $('#quick-add').setAttribute('aria-pressed', 'false');
     $('#search').value = '';
     $('#group-toggle').checked = false;
-    for (const sel of document.querySelectorAll('#filters select')) sel.value = '';
-    syncFilterControls();
+    buildFilterControls();
     syncSortButtons();
     writePrefs();
     recompute();

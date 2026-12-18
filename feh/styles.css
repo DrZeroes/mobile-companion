@@ -466,3 +466,15 @@ textarea.build-in { resize: vertical; }
 .ban-hidden-row .ban-hide { float: none; }
 .ban-faces { display: flex; gap: 2px; margin-bottom: .4rem; border-radius: 8px; overflow: hidden; background: var(--bg); }
 .ban-faces img { flex: 1 1 0; min-width: 0; aspect-ratio: 1; object-fit: cover; }
+/* Filtres : une rangée de boutons à cocher par facette (plusieurs choix possibles). */
+.filters { flex-direction: column; flex-wrap: nowrap; gap: .45rem; width: 100%; }
+.facet-row { display: flex; align-items: baseline; gap: .5rem; }
+.facet-label { flex: 0 0 6.5rem; font-size: .8rem; color: var(--muted); font-weight: 600; }
+.facet-row.is-active .facet-label { color: var(--accent); }
+.facet-chips { display: flex; flex-wrap: wrap; gap: .3rem; }
+.facet-chip { border: 1px solid var(--border); background: var(--card); color: var(--fg); border-radius: 999px;
+  padding: .2rem .6rem; font: inherit; font-size: .8rem; cursor: pointer; }
+.facet-chip[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 15%, var(--card));
+  color: var(--accent); font-weight: 600; }
+.facet-row[data-facet="color"] .facet-chip { border-left: 4px solid var(--chip-color); }
+@media (max-width: 520px) { .facet-row { flex-direction: column; gap: .2rem; } .facet-label { flex: none; } }

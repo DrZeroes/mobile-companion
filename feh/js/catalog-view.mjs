@@ -123,28 +123,37 @@ export function foldText(s) {
     .replace(/[ðþøæœßłđħı]/g, (c) => LETTER_FOLD[c] ?? c);
 }
 
+// Valeurs choisies d'une facette : null (aucune), une valeur (anciens réglages) ou une liste.
+export function filterValues(v) {
+  if (v == null || v === '') return [];
+  return Array.isArray(v) ? v.filter((x) => x != null && x !== '') : [v];
+}
+// Coche / décoche une valeur ; renvoie la nouvelle liste, ou null si plus rien n'est choisi.
+export function toggleFilterValue(cur, value) {
+  const list = filterValues(cur);
+  const next = list.includes(value) ? list.filter((x) => x !== value) : [...list, value];
+  return next.length ? next : null;
+}
+// Une valeur d'une facette correspond-elle au héros ?
+function matchOne(h, f, v) {
+  if (SCALAR_FACETS.includes(f)) return h[f] === v;
+  if (f === 'category') return v === 'refresher' ? isDancer(h) : h.category === v; // Danse : transverse
+  if (f === 'origin') {
+    const raws = GROUP_RAWS.get(v) ?? [v];
+    return (h.origins ?? []).some((o) => o === v || raws.includes(o));
+  }
+  if (f === 'blessing') return v === 'none' ? h.blessing == null : v === 'any' ? h.blessing != null : h.blessing === v;
+  if (f === 'poolRarity') return poolTier(h) === v;
+  return true;
+}
+const ALL_FACETS = [...SCALAR_FACETS, 'category', 'origin', 'blessing', 'poolRarity'];
+
+// Plusieurs valeurs d'une même facette = OU (rouge ou bleu) ; facettes différentes = ET.
 export function applyFilters(heroes, filters = {}, query = '') {
   const terms = foldText(query).split(/\s+/).filter(Boolean);
+  const active = ALL_FACETS.map((f) => [f, filterValues(filters[f])]).filter(([, vs]) => vs.length);
   return heroes.filter((h) => {
-    for (const f of SCALAR_FACETS) {
-      if (filters[f] && h[f] !== filters[f]) return false;
-    }
-    if (filters.category) {
-      // « refresher » (Danse) est transverse : match sur la propriété, pas la catégorie.
-      if (filters.category === 'refresher') { if (!isDancer(h)) return false; }
-      else if (h.category !== filters.category) return false;
-    }
-    if (filters.origin) {
-      const raws = GROUP_RAWS.get(filters.origin) ?? [filters.origin];
-      const ok = (h.origins ?? []).some((o) => o === filters.origin || raws.includes(o));
-      if (!ok) return false;
-    }
-    if (filters.blessing) {
-      if (filters.blessing === 'none') { if (h.blessing != null) return false; }
-      else if (filters.blessing === 'any') { if (h.blessing == null) return false; }
-      else if (h.blessing !== filters.blessing) return false;
-    }
-    if (filters.poolRarity && poolTier(h) !== filters.poolRarity) return false;
+    for (const [f, vs] of active) if (!vs.some((v) => matchOne(h, f, v))) return false;
     if (terms.length) {
       const hay = foldText([
         h.name, h.nameFr, h.title, h.titleFr, h.artist,
