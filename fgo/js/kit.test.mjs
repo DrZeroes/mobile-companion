@@ -64,3 +64,15 @@ test('fetchKit: serveur NA ou JP, gardé en mémoire, erreur signalée', async (
   assert.equal(n, 1);
   await assert.rejects(fetchKit({ id: 6 }, async () => ({ ok: false, status: 500 })));
 });
+
+test('effectRows : nombre d\'utilisations qui varie avec le niveau (Append 5 Skill Reload)', () => {
+  const counts = [1, 1, 1, 1, 1, 2, 2, 2, 2, 3];
+  const f = fn({ buffs: [{ type: 'skillReload', name: 'Reduce Cooldown after Skill Use' }], funcTargetType: 'self', svals: counts.map((Count) => ({ Rate: 1000, Turn: -1, Count, Value: 1 })) });
+  const e = effectRows(f)[0];
+  assert.equal(e.count, null);
+  assert.equal(e.fixed, null);
+  assert.equal(e.levels.length, 10);
+  assert.match(e.levels[0], /× 1$/);
+  assert.match(e.levels[5], /× 2$/);
+  assert.match(e.levels[9], /× 3$/);
+});

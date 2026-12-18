@@ -94,6 +94,14 @@ export function effectRows(f, { np = false } = {}) {
   // Nombre d'utilisations qui augmente avec l'Overcharge (« 1 fois » → « 5 fois »).
   const uses = ocs.map((x) => x[0]?.Count ?? -1);
   if (!main.oc && uses[0] > 0 && varies(uses)) { main.oc = uses.map((n) => `× ${n}`); main.count = null; }
+  // Nombre d'utilisations qui augmente avec le niveau (Append 5 « Skill Reload » : 1 fois, 2 au Nv 6-9, 3 au Nv 10).
+  const lvUses = svals.map((v) => v?.Count ?? -1);
+  if (main.count && lvUses.every((n) => n > 0) && varies(lvUses)) {
+    const base = main.levels; // valeur constante (ex. 1 tour de recharge en moins) : seul le nombre change
+    main.levels = lvUses.map((n, i) => (base?.[i] ? `${base[i]} × ${n}` : `× ${n}`));
+    main.fixed = null;
+    main.count = null;
+  }
   const rows = [main];
   if (SPECIAL.has(f.funcType) && first.Correction) rows.push(row((v) => (v?.Correction ? `× ${num(v.Correction / 1000)}` : ''), { kind: 'special', label: '' }));
   return rows;
