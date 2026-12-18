@@ -8,6 +8,9 @@ const CAPS = {
 };
 // Braise 5★ (Tous / même classe : +20 %).
 export const EMBER_EXP = 97200;
+export const EMBER4_EXP = 32400; // braise 4★ de la même classe
+// Braises 5★ encore nécessaires pour {exp} EXP, une fois comptées les braises 4★ en stock.
+export const embersNeeded = (exp, have4 = 0) => Math.ceil(Math.max(0, exp - have4 * EMBER4_EXP) / EMBER_EXP);
 export const APPEND_COINS = 120; // pièces du servant pour débloquer un append
 const START = { level: 1, skill1: 1, skill2: 1, skill3: 1 };
 
@@ -72,7 +75,7 @@ export function parseAmount(text) {
 export const RESOURCE_GROUPS = ['main', 'summon', 'ap', 'enhance', 'gems', 'bronze', 'silver', 'gold', 'pieces', 'event'];
 export function resourceGroup({ id, order, group }) {
   if (group) return group;
-  if (['qp', 'embers', 'grails', '6999'].includes(String(id))) return 'main'; // 6999 = Crystallized Lore, rangée avec les ressources rares
+  if (['qp', 'embers', 'embers4', 'grails', '6999'].includes(String(id))) return 'main'; // 6999 = Crystallized Lore, rangée avec les ressources rares
   if (id >= 6001 && id <= 6299) return 'gems';
   if (order >= 2e5) return 'event';
   if (order >= 1e5) return 'pieces';

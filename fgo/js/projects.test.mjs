@@ -104,3 +104,11 @@ test('Crystallized Lore rangée avec QP, braises et graals', () => {
   assert.equal(groupOf({ id: '6999', order: 30299 }), 'main');
   assert.equal(groupOf({ id: 6999, order: 30299 }), 'main');
 });
+
+test('braises 5★ nécessaires, moins les braises 4★ en stock', async () => {
+  const { embersNeeded } = await import('./projects.mjs');
+  assert.equal(embersNeeded(97200 * 3), 3);
+  assert.equal(embersNeeded(97200 * 3, 3), 2); // 3 braises 4★ = 1 braise 5★
+  assert.equal(embersNeeded(97200, 10), 0);
+  assert.equal(embersNeeded(100000, 0), 2);
+});

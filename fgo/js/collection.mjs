@@ -111,8 +111,8 @@ function normProject(raw) {
   }));
 }
 
-// Inventaire : { idObjet | 'qp' | 'embers' | 'grails': quantité } ; 0 = absent.
-const ITEM_KEY = /^([1-9]\d*|qp|embers|grails)$/;
+// Inventaire : { idObjet | 'qp' | 'embers' | 'embers4' | 'grails': quantité } ; 0 = absent.
+const ITEM_KEY = /^([1-9]\d*|qp|embers|embers4|grails)$/;
 const itemCount = (v) => { const n = Math.floor(Number(v)); return Number.isFinite(n) && n > 0 ? Math.min(n, 1e12) : 0; };
 function normItems(raw) {
   const o = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
