@@ -1,0 +1,23 @@
+{
+ "_note": "Bannières ajoutées à la main en attendant le wiki. Champs : name, hideIf (motif du nom wiki qui la remplace), start, end (ISO), focus (ids de heroes.json), tab (new | recommended | revival).",
+ "banners": [
+  {
+   "name": "Invocation gratuite : cadeau de Fortuna",
+   "hideIf": "Fortuna",
+   "type": "Free Summon",
+   "tab": "recommended",
+   "start": "2026-12-18T07:00:00Z",
+   "end": "2027-01-02T07:00:00Z",
+   "focus": [
+    "Alear Gifted Dragons",
+    "Lysithea Gifted Students",
+    "Fomortiis Dark of Night",
+    "Hilda Holiday Layabout",
+    "Black Knight The Nights Blade",
+    "Sothis Silver Specter",
+    "Yunaka Spirited Envoy",
+    "Gatekeeper Midwinter Toil"
+   ]
+  }
+ ]
+}

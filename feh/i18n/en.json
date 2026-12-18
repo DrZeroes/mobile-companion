@@ -266,5 +266,9 @@
   "banners.type.Tempest Trials": "Tempest Trials",
   "banners.type.New Power": "New Power",
   "banners.type.Celebratory": "Celebratory",
-  "banners.type.Other": "Other"
+  "banners.type.Other": "Other",
+  "banners.tab.new": "New",
+  "banners.tab.recommended": "Recommended",
+  "banners.tab.revival": "Revivals",
+  "banners.manual": "Added by hand until the wiki lists it"
 }
