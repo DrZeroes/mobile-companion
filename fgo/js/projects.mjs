@@ -72,7 +72,7 @@ export function parseAmount(text) {
 export const RESOURCE_GROUPS = ['main', 'summon', 'ap', 'enhance', 'gems', 'bronze', 'silver', 'gold', 'pieces', 'event'];
 export function resourceGroup({ id, order, group }) {
   if (group) return group;
-  if (['qp', 'embers', 'grails'].includes(id)) return 'main';
+  if (['qp', 'embers', 'grails', '6999'].includes(String(id))) return 'main'; // 6999 = Crystallized Lore, rangée avec les ressources rares
   if (id >= 6001 && id <= 6299) return 'gems';
   if (order >= 2e5) return 'event';
   if (order >= 1e5) return 'pieces';
@@ -83,7 +83,7 @@ export function resourceGroup({ id, order, group }) {
 // [id Atlas, nom en jeu, n° d'icône si différent]. Leyline Stone et Teapot changent d'id à chaque
 // distribution (durée limitée) : un seul compteur chacun, sous l'id de leur icône.
 const OTHER_ITEMS = {
-  summon: [[2, 'Saint Quartz (Free)', 6], [11, 'Saint Quartz Fragment', 16], [4001, 'Summon Ticket'], [3, 'Mana Prism', 7], [46, 'Pure Prism'],
+  summon: [[2, 'Saint Quartz (Free)', 6], [11, 'Saint Quartz Fragment', 16], [4001, 'Summon Ticket'], [4, 'Friend Point', 12], [3, 'Mana Prism', 7], [46, 'Pure Prism'],
     [18, 'Rare Prism'], [94137703, 'Pure Prism Exchange Restock Ticket'], [48, 'Leaf of Evocation']],
   ap: [[103, 'Bronze Sapling'], [102, 'Bronze Fruit'], [104, 'Bronzed Cobalt Fruit'], [101, 'Silver Fruit'], [100, 'Golden Fruit'],
     [94054401, 'Leyline Stone'], [94065901, "Stargazer's Teapot"]],

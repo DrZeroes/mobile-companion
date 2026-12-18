@@ -86,7 +86,7 @@ test('projectCost : Mash s\'arrête au Nv 90, sans graal ; aucun servant ne donn
 test('resourceGroup : chaque objet a son groupe', async () => {
   const { resourceGroup } = await import('./projects.mjs');
   const g = (id) => resourceGroup({ id: String(id), order: data.items[id]?.[2] });
-  assert.deepEqual(['qp', 6003, 6512, 6501, 6999, 7003, 94000505].map(g), ['main', 'gems', 'bronze', 'silver', 'gold', 'pieces', 'event']);
+  assert.deepEqual(['qp', 6999, 6003, 6512, 6501, 6506, 7003, 94000505].map(g), ['main', 'main', 'gems', 'bronze', 'silver', 'gold', 'pieces', 'event']);
 });
 
 test('ressources hors matériaux : sans doublon, rangées dans un groupe, enregistrables', () => {
@@ -98,4 +98,9 @@ test('ressources hors matériaux : sans doublon, rangées dans un groupe, enregi
     assert.ok(GROUPS.includes(groupOf(x)));
     assert.equal(putItem({ items: {} }, x.id, 31540).items[x.id], 31540);
   }
+});
+
+test('Crystallized Lore rangée avec QP, braises et graals', () => {
+  assert.equal(groupOf({ id: '6999', order: 30299 }), 'main');
+  assert.equal(groupOf({ id: 6999, order: 30299 }), 'main');
 });
