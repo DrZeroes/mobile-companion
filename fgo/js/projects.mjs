@@ -83,7 +83,7 @@ export function resourceGroup({ id, order, group }) {
 // [id Atlas, nom en jeu, n° d'icône si différent]. Leyline Stone et Teapot changent d'id à chaque
 // distribution (durée limitée) : un seul compteur chacun, sous l'id de leur icône.
 const OTHER_ITEMS = {
-  summon: [[2, 'Saint Quartz (Free)', 6], [11, 'Saint Quartz Fragment', 16], [4001, 'Summon Ticket'], [3, 'Mana Prism', 7], [46, 'Pure Prism'],
+  summon: [[2, 'Saint Quartz (Free)', 6], [11, 'Saint Quartz Fragment', 16], [4001, 'Summon Ticket'], [4, 'Friend Point', 12], [3, 'Mana Prism', 7], [46, 'Pure Prism'],
     [18, 'Rare Prism'], [94137703, 'Pure Prism Exchange Restock Ticket'], [48, 'Leaf of Evocation']],
   ap: [[103, 'Bronze Sapling'], [102, 'Bronze Fruit'], [104, 'Bronzed Cobalt Fruit'], [101, 'Silver Fruit'], [100, 'Golden Fruit'],
     [94054401, 'Leyline Stone'], [94065901, "Stargazer's Teapot"]],
