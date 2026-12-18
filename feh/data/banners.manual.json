@@ -1,0 +1,4 @@
+{
+ "_note": "Bannières ajoutées à la main en attendant le wiki. Champs : name, hideIf (motif du nom wiki qui la remplace), start, end (ISO), focus (ids de heroes.json), tab (new | recommended | revival).",
+ "banners": []
+}

@@ -29,3 +29,25 @@ test('daysUntil', () => {
   assert.equal(daysUntil('2026-12-20T06:59:59Z', '2026-12-18T10:00:00Z'), 2);
   assert.equal(daysUntil('2026-12-01T00:00:00Z', '2026-12-18T10:00:00Z'), 0);
 });
+
+import { gameTab, mergeManual } from './banners.mjs';
+
+test('gameTab : Nouveautés / Recommandés / Retours', () => {
+  assert.equal(gameTab({ type: 'Weekly Revival' }), 'revival');
+  assert.equal(gameTab({ type: 'Hall of Forms Revival' }), 'revival');
+  assert.equal(gameTab({ type: 'New Heroes' }), 'new');
+  assert.equal(gameTab({ type: 'Special' }), 'new');
+  assert.equal(gameTab({ type: 'Free Summon' }), 'recommended');
+  assert.equal(gameTab({ type: 'Tempest Trials' }), 'recommended');
+  assert.equal(gameTab({ type: 'Weekly Revival', tab: 'new' }), 'new');
+});
+
+test('mergeManual : ajoute les bannières à la main, retirées quand le wiki les liste', () => {
+  const manual = { banners: [{ name: 'Cadeau de Fortuna', hideIf: 'Fortuna', start: 'a', end: 'b', focus: ['X'] }, { name: 'incomplète' }] };
+  const merged = mergeManual({ banners: [{ name: 'Weekly' }], pools: { p: [] } }, manual);
+  assert.deepEqual(merged.banners.map((b) => b.name), ['Weekly', 'Cadeau de Fortuna']);
+  assert.equal(merged.banners[1].manual, true);
+  assert.equal(merged.banners[1].type, 'Free Summon');
+  assert.deepEqual(mergeManual({ banners: [{ name: "Free Summon: Fortuna's Gift" }] }, manual).banners.length, 1);
+  assert.deepEqual(mergeManual(null, null), { banners: [], pools: {} });
+});

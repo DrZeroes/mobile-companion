@@ -406,3 +406,5 @@ textarea.build-in { resize: vertical; }
 .ban-mark.ok { color: var(--owned, #3fae52); }
 .ban-mark.ko { color: #d9534f; }
 .ban-pool summary { cursor: pointer; font-weight: 600; font-size: .85rem; margin: .2rem 0; }
+.ban-tab { font-size: .9rem; margin: .8rem 0 .3rem; color: var(--accent); }
+.ban-manual { margin: .1rem 0; font-size: .72rem; font-style: italic; color: var(--muted); }

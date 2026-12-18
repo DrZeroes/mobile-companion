@@ -1,10 +1,11 @@
 // feh/js/banners-view.mjs - onglet Bannières : en cours / à venir, héros possédés ou manquants.
 // api (fourni par app.js) : { t, lang, heroById, copies(id), nameFor, epithetFor, openDetail, prefs, savePrefs, nowIso }.
-import { bannerGroups, bannerHeroes, daysUntil } from './banners.mjs';
+import { bannerGroups, bannerHeroes, daysUntil, gameTab, GAME_TABS, mergeManual } from './banners.mjs';
 
 let data = null;
 export function loadBanners() {
-  if (!data) data = fetch('data/banners.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  if (!data) data = Promise.all([get('data/banners.json'), get('data/banners.manual.json')]).then(([d, m]) => (d || m ? mergeManual(d, m) : null));
   return data;
 }
 
@@ -41,11 +42,12 @@ function bannerCard(b, api, ownedIds, upcoming) {
   const card = el('article', `ban-card${missing.length ? '' : ' is-complete'}`);
   const head = el('header', 'ban-head');
   head.append(el('h3', null, b.name));
+  if (b.manual) head.append(el('p', 'ban-manual', t('banners.manual')));
   const when = upcoming
     ? t('banners.from', { date: fmt(b.start, lang), n: daysUntil(b.start, nowIso) })
     : t('banners.until', { date: fmt(b.end, lang), n: daysUntil(b.end, nowIso) });
   const type = t(`banners.type.${b.type}`) === `banners.type.${b.type}` ? b.type : t(`banners.type.${b.type}`);
-  head.append(el('p', 'ban-when', [type, when].filter(Boolean).join(' · ')));
+  head.append(el('p', 'ban-when', [upcoming ? t(`banners.tab.${gameTab(b)}`) : null, type, when].filter(Boolean).join(' · ')));
   const score = el('p', `ban-score ${missing.length ? 'ko' : 'ok'}`,
     !ids.length ? t('banners.noHeroes') : missing.length ? t('banners.score', { owned: owned.length, total: ids.length }) : t('banners.complete', { total: ids.length }));
   head.append(score);
@@ -85,12 +87,20 @@ export async function renderBanners(box, api) {
     only.addEventListener('change', () => { api.prefs.missingOnly = only.checked; api.savePrefs(); draw(); });
     bar.append(only, document.createTextNode(` ${api.t('banners.missingOnly')}`));
     parts.push(bar, el('p', 'ban-hint', api.t('banners.hint')));
-    for (const [key, list, up] of [['banners.current', current, false], ['banners.upcoming', upcoming, true]]) {
-      const shown = list.filter(keep);
-      parts.push(el('h2', 'ban-section', `${api.t(key)} (${shown.length})`));
-      if (!shown.length) parts.push(el('p', 'empty-note', api.t(up ? 'banners.noneUpcoming' : 'banners.noneCurrent')));
-      for (const b of shown) parts.push(bannerCard(b, api, ownedIds, up));
+    // En cours : rangées comme dans le jeu (Nouveautés / Recommandés / Retours).
+    const now = current.filter(keep);
+    parts.push(el('h2', 'ban-section', `${api.t('banners.current')} (${now.length})`));
+    if (!now.length) parts.push(el('p', 'empty-note', api.t('banners.noneCurrent')));
+    for (const tab of GAME_TABS) {
+      const list = now.filter((b) => gameTab(b) === tab);
+      if (!list.length) continue;
+      parts.push(el('h3', 'ban-tab', `${api.t(`banners.tab.${tab}`)} (${list.length})`));
+      for (const b of list) parts.push(bannerCard(b, api, ownedIds, false));
     }
+    const soon = upcoming.filter(keep);
+    parts.push(el('h2', 'ban-section', `${api.t('banners.upcoming')} (${soon.length})`));
+    if (!soon.length) parts.push(el('p', 'empty-note', api.t('banners.noneUpcoming')));
+    for (const b of soon) parts.push(bannerCard(b, api, ownedIds, true));
     parts.push(el('p', 'ban-source', api.t('banners.source', { date: fmt(d.generatedAt, api.lang) })));
     box.replaceChildren(...parts);
   };

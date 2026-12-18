@@ -17,5 +17,27 @@ export function bannerHeroes(b, pools, ownedIds) {
   return { ids, owned, missing, isPool: !b.focus?.length && !!b.pool };
 }
 
+// Onglet du jeu (Nouveautés / Recommandés / Retours) d'après le type wiki ; une bannière ajoutée à la main peut le donner (tab).
+export const GAME_TABS = ['new', 'recommended', 'revival'];
+const NEW_TYPES = new Set(['New Heroes', 'Special', 'New Power', 'Celebratory', 'Legendary', 'Mythic', 'Legendary Heroes', 'Mythic Heroes', 'Double Special Heroes']);
+export function gameTab(b) {
+  if (GAME_TABS.includes(b.tab)) return b.tab;
+  if (/Revival/i.test(b.type || '')) return 'revival';
+  return NEW_TYPES.has(b.type) ? 'new' : 'recommended';
+}
+
+// Bannières ajoutées à la main (data/banners.manual.json) : en attendant le wiki. Chacune disparaît
+// dès qu'une bannière du wiki correspond à son motif `hideIf` (nom de bannière, sans casse).
+export function mergeManual(data, manual) {
+  const wiki = data?.banners || [];
+  const extra = (manual?.banners || []).filter((m) => {
+    if (!m?.name || !m.start || !m.end) return false;
+    let re = null;
+    try { re = m.hideIf ? new RegExp(m.hideIf, 'i') : null; } catch { re = null; }
+    return !re || !wiki.some((b) => re.test(b.name) || re.test(b.page || ''));
+  }).map((m) => ({ focus: [], pool: null, type: 'Free Summon', ...m, manual: true }));
+  return { ...(data || {}), banners: [...wiki, ...extra], pools: data?.pools || {} };
+}
+
 // Jours entiers restants avant une date (0 = aujourd'hui).
 export const daysUntil = (iso, nowIso) => Math.max(0, Math.ceil((Date.parse(iso) - Date.parse(nowIso)) / 86400000));

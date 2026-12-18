@@ -266,5 +266,9 @@
   "banners.type.Tempest Trials": "Épreuves de la tempête",
   "banners.type.New Power": "Nouveaux pouvoirs",
   "banners.type.Celebratory": "Célébration",
-  "banners.type.Other": "Autre"
+  "banners.type.Other": "Autre",
+  "banners.tab.new": "Nouveautés",
+  "banners.tab.recommended": "Recommandés",
+  "banners.tab.revival": "Retours",
+  "banners.manual": "Ajoutée à la main en attendant le wiki"
 }
