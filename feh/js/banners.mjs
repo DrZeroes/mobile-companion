@@ -19,11 +19,12 @@ export function bannerHeroes(b, pools, ownedIds) {
 
 // Onglet du jeu (Nouveautés / Recommandés / Retours) d'après le type wiki ; une bannière ajoutée à la main peut le donner (tab).
 export const GAME_TABS = ['new', 'recommended', 'revival'];
-const NEW_TYPES = new Set(['New Heroes', 'Special', 'New Power', 'Celebratory', 'Legendary', 'Mythic', 'Legendary Heroes', 'Mythic Heroes', 'Double Special Heroes']);
+const NEW_TYPES = new Set(['New Heroes', 'Special', 'Celebratory', 'Legendary', 'Mythic', 'Legendary Heroes', 'Mythic Heroes', 'Double Special Heroes']);
 export function gameTab(b) {
   if (GAME_TABS.includes(b.tab)) return b.tab;
-  // Retours : les rediffusions, et la tour de l'éveil (rangée dans « Retours » dans le jeu).
-  if (/Revival|Hall of Forms/i.test(b.type || '')) return 'revival';
+  // Retours : les rediffusions, et les bannières que le jeu range aussi dans « Retours »
+  // (tour de l'éveil, tourmente, nouveau pouvoir).
+  if (/Revival|Hall of Forms|Tempest Trials|New Power/i.test(b.type || '')) return 'revival';
   return NEW_TYPES.has(b.type) ? 'new' : 'recommended';
 }
 
@@ -67,7 +68,7 @@ export function sortByColor(ids, heroById) {
 
 // Noms de bannières en français : le wiki n'a que l'anglais. On ne traduit que les noms vérifiés
 // dans le jeu ; le reste garde son nom anglais.
-const NAME_FR = { 'Hall of Forms': "tour de l'éveil" };
+const NAME_FR = { 'Hall of Forms': "tour de l'éveil", 'Tempest Trials': 'tourmente', 'New Power': 'nouveau pouvoir' };
 export function bannerTitle(b, lang) {
   if (lang !== 'fr' || b.manual) return b.name;
   const m = /^Focus:\s*(.+?)(\s+Revival)?$/.exec(b.name || '');
