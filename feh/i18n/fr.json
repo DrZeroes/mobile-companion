@@ -305,5 +305,6 @@
   "sim.cls.shsp4": "4★ héros spéciaux",
   "sim.cls.r4": "4★",
   "sim.cls.r3": "3★",
-  "sim.none5": "Pas encore de héros 5★."
+  "sim.none5": "Pas encore de héros 5★.",
+  "banners.tabHelp": "{n} en cours, {m} à venir"
 }

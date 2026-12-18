@@ -11,24 +11,56 @@ const API = 'https://feheroes.fandom.com/api.php';
 const UA = 'mobile-companion/1.0 (+https://github.com/DrZeroes/mobile-companion) feh banners updater';
 const defaultSleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// Texte des pages (50 par requête), pour les taux de chaque bannière. Le wiki limite parfois : on patiente.
-export async function fetchWikitexts(titles, { fetchImpl = globalThis.fetch, sleepImpl = defaultSleep, pauseMs = 2500, maxRetries = 5 } = {}) {
-  const out = new Map();
+// Requête « query » du wiki sur des titres (50 par requête, suites comprises) ; le wiki limite parfois : on patiente.
+// Renvoie toutes les pages reçues (formatversion 2).
+async function queryPages(titles, extra, { fetchImpl = globalThis.fetch, sleepImpl = defaultSleep, pauseMs = 2500, maxRetries = 5 } = {}) {
+  const pages = [];
   for (let i = 0; i < titles.length; i += 50) {
-    const params = new URLSearchParams({ action: 'query', prop: 'revisions', rvprop: 'content', rvslots: 'main', format: 'json', formatversion: '2', titles: titles.slice(i, i + 50).join('|') });
-    for (let attempt = 0; ; attempt += 1) {
-      const res = await fetchImpl(`${API}?${params}`, { headers: { 'User-Agent': UA } });
-      const json = res.ok ? await res.json() : null;
-      if (json?.query?.pages) {
-        for (const p of json.query.pages) out.set(p.title, p.revisions?.[0]?.slots?.main?.content || '');
-        break;
+    let cont = {};
+    for (;;) {
+      const params = new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', titles: titles.slice(i, i + 50).join('|'), ...extra, ...cont });
+      let json = null;
+      for (let attempt = 0; ; attempt += 1) {
+        const res = await fetchImpl(`${API}?${params}`, { headers: { 'User-Agent': UA } });
+        json = res.ok ? await res.json() : null;
+        if (json?.query?.pages) break;
+        if (attempt >= maxRetries) throw new Error(`wiki pages unavailable (${res.status}${json?.error ? ` ${json.error.code}` : ''})`);
+        await sleepImpl(pauseMs * 2 ** (attempt + 1));
       }
-      if (attempt >= maxRetries) throw new Error(`wiki pages unavailable (${res.status}${json?.error ? ` ${json.error.code}` : ''})`);
-      await sleepImpl(pauseMs * 2 ** (attempt + 1));
+      pages.push(...json.query.pages);
+      if (!json.continue) break;
+      cont = json.continue;
+      await sleepImpl(pauseMs);
     }
     if (i + 50 < titles.length) await sleepImpl(pauseMs);
   }
+  return pages;
+}
+
+// Texte des pages, pour les taux de chaque bannière.
+export async function fetchWikitexts(titles, opts) {
+  const out = new Map();
+  for (const p of await queryPages(titles, { prop: 'revisions', rvprop: 'content', rvslots: 'main' }, opts)) {
+    const text = p.revisions?.[0]?.slots?.main?.content;
+    if (text) out.set(p.title, text);
+  }
   return out;
+}
+
+// Image de chaque bannière (« Banner Focus … » de sa page), en vignette de 640 px.
+export async function fetchBannerImages(titles, opts) {
+  const fileOf = new Map();
+  for (const p of await queryPages(titles, { prop: 'images', imlimit: 'max' }, opts)) {
+    const imgs = (p.images || []).map((i) => i.title).filter((x) => /^File:Banner Focus .+\.(png|webp)$/i.test(x));
+    const f = imgs.find((x) => /\.png$/i.test(x)) || imgs[0];
+    if (f && !fileOf.has(p.title)) fileOf.set(p.title, f);
+  }
+  const urls = new Map();
+  for (const p of await queryPages([...new Set(fileOf.values())], { prop: 'imageinfo', iiprop: 'url', iiurlwidth: '640' }, opts)) {
+    const u = p.imageinfo?.[0]?.thumburl || p.imageinfo?.[0]?.url;
+    if (u) urls.set(p.title, u);
+  }
+  return new Map([...fileOf].filter(([, f]) => urls.has(f)).map(([page, f]) => [page, urls.get(f)]));
 }
 
 export async function run({
@@ -41,6 +73,7 @@ export async function run({
   minPool = 50,
   warn = (m) => console.warn(m),
   loadWikitexts = null,
+  loadImages = null,
 } = {}) {
   const common = { fetchImpl };
   if (sleepImpl) common.sleepImpl = sleepImpl;
@@ -77,6 +110,11 @@ export async function run({
     const r = texts ? parseRates(texts.get(b.page), b.start) : null;
     b.rates = r || prevRates.get(`${b.page}|${b.start}`) || null;
   }
+  // Images des bannières : en cas d'échec, celles du fichier précédent.
+  let images = null;
+  try { images = await (loadImages || ((t) => fetchBannerImages(t, common)))(banners.map((b) => b.page)); } catch (err) { warn(`[fetch-banners] images indisponibles (${err.message}) — images précédentes gardées`); }
+  const prevImages = new Map((prev?.banners || []).filter((b) => b.image).map((b) => [b.page, b.image]));
+  for (const b of banners) b.image = images?.get(b.page) || prevImages.get(b.page) || null;
   for (const k of ['SHSpecialRate', 'specialRate', 'r5', 'r4', 'r3']) {
     const floor = k === 'r5' ? Math.ceil(minPool / 5) : minPool; // peu de 5★ hors vedette (une vingtaine)
     if (pools[k].length < floor) throw new Error(`[fetch-banners] refusing to write: only ${pools[k].length} heroes in pool ${k} (floor ${floor})`);

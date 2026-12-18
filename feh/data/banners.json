@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T10:53:01.197Z",
+ "generatedAt": "2026-12-18T11:19:17.363Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -13,7 +13,8 @@
    "pool": "SHSpecialRate",
    "rates": {
     "shsp4": 100
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/ad/Banner_Focus_Guaranteed_4SHSR_1.webp/revision/latest/scale-to-width-down/640?cb=20260802095316"
   },
   {
    "page": "Free Summon: Arena Reward 9",
@@ -25,7 +26,8 @@
    "pool": "specialRate",
    "rates": {
     "sp4": 100
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/50/Banner_Focus_Free_Summon_Arena_Reward_9.webp/revision/latest/scale-to-width-down/640?cb=20260811180814"
   },
   {
    "page": "Focus: Chosen Heroes",
@@ -45,7 +47,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/75/Banner_Focus_Focus_Chosen_Heroes.webp/revision/latest/scale-to-width-down/640?cb=20261121111224"
   },
   {
    "page": "Double Legends: Dimitri & Edelgard",
@@ -65,7 +68,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2e/Banner_Focus_Double_Legends_Dimitri_Edelgard.webp/revision/latest/scale-to-width-down/640?cb=20261127160127"
   },
   {
    "page": "Focus: Hall of Forms (Mar 2025)",
@@ -86,7 +90,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e5/Banner_Focus_Focus_Hall_of_Forms_Mar_2025.webp/revision/latest/scale-to-width-down/640?cb=20250326192640"
   },
   {
    "page": "Cho. Veronica, Att. & Rea. Heroes",
@@ -107,7 +112,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/0/0a/Banner_Focus_Cho._Veronica_Att._Rea._Heroes.webp/revision/latest/scale-to-width-down/640?cb=20261208192957"
   },
   {
    "page": "Focus: New Power (Dec 2026)",
@@ -128,7 +134,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/be/Banner_Focus_Focus_New_Power_Dec_2026.webp/revision/latest/scale-to-width-down/640?cb=20261213083718"
   },
   {
    "page": "Focus: Legendary Revival 6",
@@ -148,7 +155,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a1/Banner_Focus_Focus_Legendary_Revival_6.webp/revision/latest/scale-to-width-down/640?cb=20260308141904"
   },
   {
    "page": "Focus: Mythic Revival 6",
@@ -168,7 +176,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/8c/Banner_Focus_Focus_Mythic_Revival_6.webp/revision/latest/scale-to-width-down/640?cb=20261213083728"
   },
   {
    "page": "Focus: Weekly Revival 138",
@@ -188,7 +197,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2a/Banner_Focus_Focus_Weekly_Revival_138.webp/revision/latest/scale-to-width-down/640?cb=20261213083738"
   },
   {
    "page": "Focus: Weekly Revival 51",
@@ -208,7 +218,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c2/Banner_Focus_Focus_Weekly_Revival_51.webp/revision/latest/scale-to-width-down/640?cb=20230225102641"
   },
   {
    "page": "Focus: Weekly Revival 94",
@@ -228,7 +239,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/86/Banner_Focus_Focus_Weekly_Revival_94.webp/revision/latest/scale-to-width-down/640?cb=20241006082819"
   },
   {
    "page": "Focus: Tempest Trials (Daughters Finale)",
@@ -248,7 +260,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/7c/Banner_Focus_Focus_Tempest_Trials_Daughters_Finale.webp/revision/latest/scale-to-width-down/640?cb=20261215164919"
   },
   {
    "page": "Festival Roots (Focus)",
@@ -269,7 +282,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d7/Banner_Focus_Festival_Roots.webp/revision/latest/scale-to-width-down/640?cb=20261215164939"
   },
   {
    "page": "Focus: Hall of Forms (Dec 2026)",
@@ -290,7 +304,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": null
   },
   {
    "page": "Focus: Weekly Revival 133",
@@ -310,7 +325,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/85/Banner_Focus_Focus_Weekly_Revival_133.webp/revision/latest/scale-to-width-down/640?cb=20261004073926"
   },
   {
    "page": "Focus: Weekly Revival 52",
@@ -330,7 +346,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e2/Banner_Focus_Focus_Weekly_Revival_52.webp/revision/latest/scale-to-width-down/640?cb=20230305212936"
   },
   {
    "page": "Focus: Weekly Revival 95",
@@ -350,7 +367,8 @@
     "sp4": 3,
     "r4": 55,
     "r3": 36
-   }
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/de/Banner_Focus_Focus_Weekly_Revival_95.webp/revision/latest/scale-to-width-down/640?cb=20241020073931"
   }
  ],
  "pools": {

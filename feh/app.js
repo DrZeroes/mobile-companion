@@ -54,7 +54,7 @@ const state = {
   query: '', sort: 'release-desc', group: false, quickAdd: false,
   list: [], shown: 0, view: 'catalogue',
   collection: emptyCollection(), status: 'all', wishMissingOnly: false, detailCtx: null,
-  statsClosed: [], frManual: {}, banners: { missingOnly: false },
+  statsClosed: [], frManual: {}, banners: { missingOnly: false, tab: 'new' },
   caserne: {
     filters: Object.fromEntries(FACETS.map((f) => [f, null])), query: '', sort: 'obtained-desc', edit: false, place: 'all',
   },
@@ -137,7 +137,10 @@ function readPrefs() {
         state.caserne.edit = !!p.caserne.edit;
         if (PLACES.includes(p.caserne.place)) state.caserne.place = p.caserne.place;
       }
-      if (p.banners && typeof p.banners === 'object') state.banners.missingOnly = !!p.banners.missingOnly;
+      if (p.banners && typeof p.banners === 'object') {
+        state.banners.missingOnly = !!p.banners.missingOnly;
+        if (['new', 'recommended', 'revival'].includes(p.banners.tab)) state.banners.tab = p.banners.tab;
+      }
       if (Array.isArray(p.statsClosed)) state.statsClosed = p.statsClosed.filter((x) => typeof x === 'string');
       if (p.manuels && typeof p.manuels === 'object') {
         Object.assign(state.manuels.filters, p.manuels.filters || {});
