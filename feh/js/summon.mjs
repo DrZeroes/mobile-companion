@@ -55,7 +55,7 @@ export function newSession(classes, st, rng, colorOf) {
     stones: Array.from({ length: 5 }, () => {
       const c = classes[pickIndex(rates, rng)];
       const id = c.ids[Math.floor(rng() * c.ids.length)];
-      return { key: c.key, stars: c.stars, focus: c.focus, id, color: colorOf(id) || 'c', open: false };
+      return { key: c.key, stars: c.stars, focus: c.focus, id, color: colorOf(id) || 'g', open: false };
     }),
   };
 }
@@ -80,7 +80,7 @@ export function openStone(st, session, i) {
 // Renvoie le nombre d'orbes dépensés au moment où on l'a (choix gratuit compris si useSpark), au plus `cap`.
 export function orbsUntil(classes, targetId, colorOf, { rng, useSpark = true, cap = 5000 }) {
   const st = newState();
-  const color = colorOf(targetId) || 'c';
+  const color = colorOf(targetId) || 'g';
   while (st.orbs < cap) {
     const ses = newSession(classes, st, rng, colorOf);
     let idx = ses.stones.map((s, i) => (s.color === color ? i : -1)).filter((i) => i >= 0);

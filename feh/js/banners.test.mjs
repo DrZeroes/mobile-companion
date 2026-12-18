@@ -51,3 +51,15 @@ test('mergeManual : ajoute les bannières à la main, retirées quand le wiki le
   assert.deepEqual(mergeManual({ banners: [{ name: "Free Summon: Fortuna's Gift" }] }, manual).banners.length, 1);
   assert.deepEqual(mergeManual(null, null), { banners: [], pools: {} });
 });
+
+import { sortByColor } from './banners.mjs';
+test('sortByColor : couleur, arme, nom ; inconnus à la fin', () => {
+  const heroes = new Map([
+    ['G1', { name: 'Zed', color: 'v', weapon: 'axe' }],
+    ['R2', { name: 'Bea', color: 'r', weapon: 'tome' }],
+    ['R1', { name: 'Ann', color: 'r', weapon: 'sword' }],
+    ['V1', { name: 'Al', color: 'g', weapon: 'bow' }],
+    ['B1', { name: 'Cy', color: 'b', weapon: 'lance' }],
+  ]);
+  assert.deepEqual(sortByColor(['?', 'G1', 'V1', 'R2', 'B1', 'R1'], heroes), ['R1', 'R2', 'B1', 'G1', 'V1', '?']);
+});

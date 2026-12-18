@@ -2,7 +2,7 @@
 // api (fourni par app.js) : { t, lang, heroById, copies(id), nameFor, epithetFor, openDetail, prefs, savePrefs, nowIso }.
 import { summonPanel, canSimulate } from './summon-view.mjs';
 import { colorHex, classIconPath } from './hero-media.mjs';
-import { bannerGroups, bannerHeroes, daysUntil, gameTab, GAME_TABS, mergeManual } from './banners.mjs';
+import { bannerGroups, bannerHeroes, daysUntil, gameTab, GAME_TABS, mergeManual, sortByColor } from './banners.mjs';
 
 let data = null;
 export function loadBanners() {
@@ -73,7 +73,7 @@ function bannerCard(b, api, ownedIds, upcoming) {
   if (!ids.length) return card;
   if (!isPool) {
     const row = el('div', 'ban-heroes');
-    for (const id of ids) row.append(heroTile(id, api));
+    for (const id of sortByColor(ids, api.heroById)) row.append(heroTile(id, api));
     card.append(row);
     // Simulateur : seulement avec des taux connus (pas pour les bannières ajoutées à la main).
     if (canSimulate(b, api.data?.pools)) {
@@ -90,7 +90,7 @@ function bannerCard(b, api, ownedIds, upcoming) {
     det.open = missing.length <= 30;
     det.append(el('summary', null, t('banners.poolMissing', { n: missing.length })));
     const row = el('div', 'ban-heroes');
-    for (const id of missing) row.append(heroTile(id, api));
+    for (const id of sortByColor(missing, api.heroById)) row.append(heroTile(id, api));
     det.append(row);
     card.append(det);
   }

@@ -1,6 +1,7 @@
 // feh/js/summon-view.mjs - simulateur sous une bannière : tirage pour de faux (sessions de 5 pierres) et
 // « mes chances » (Monte-Carlo). Ne touche jamais à la collection.
 import { colorHex, classIconPath } from './hero-media.mjs';
+import { sortByColor } from './banners.mjs';
 import { classesFor, newState, currentRates, newSession, openStone, chanceStats, COSTS, SPARK } from './summon.mjs';
 
 function el(tag, cls, text) {
@@ -17,7 +18,7 @@ export const canSimulate = (b, pools) => !!b.rates && classesFor(b, pools).some(
 export function summonPanel(b, pools, api) {
   const { t, lang } = api;
   const classes = classesFor(b, pools);
-  const colorOf = (id) => api.heroById.get(id)?.color || 'c';
+  const colorOf = (id) => api.heroById.get(id)?.color || 'g'; // r rouge, b bleu, v vert, g incolore
   const name = (id) => { const h = api.heroById.get(id); return h ? `${api.nameFor(h)} · ${api.epithetFor(h)}` : id; };
   const box = el('div', 'sum-panel');
 
@@ -78,7 +79,7 @@ export function summonPanel(b, pools, api) {
     const left = st.sparks - st.sparkUsed;
     sparkBox.replaceChildren(el('span', null, left > 0 ? t('sim.sparkReady', { n: left }) : t('sim.sparkIn', { n: SPARK - (st.pulls % SPARK) })));
     if (left > 0) {
-      for (const id of b.focus) {
+      for (const id of sortByColor(b.focus, api.heroById)) {
         const pick = el('button', 'sum-btn', name(id));
         pick.type = 'button';
         pick.addEventListener('click', () => { st.sparkUsed += 1; pulled.unshift({ id, stars: 5, focus: true, spark: true }); draw(); });
@@ -89,7 +90,7 @@ export function summonPanel(b, pools, api) {
   };
 
   // --- Mes chances ---
-  const ownedFocus = b.focus.filter((id) => api.heroById.has(id));
+  const ownedFocus = sortByColor(b.focus.filter((id) => api.heroById.has(id)), api.heroById);
   const target = el('select', 'sum-select');
   for (const id of ownedFocus) {
     const o = el('option', null, `${name(id)}${api.copies(id) ? ' ✓' : ''}`);

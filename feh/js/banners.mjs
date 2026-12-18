@@ -41,3 +41,19 @@ export function mergeManual(data, manual) {
 
 // Jours entiers restants avant une date (0 = aujourd'hui).
 export const daysUntil = (iso, nowIso) => Math.max(0, Math.ceil((Date.parse(iso) - Date.parse(nowIso)) / 86400000));
+
+// Tri comme dans le jeu : couleur (rouge, bleu, vert, incolore), puis arme, puis nom. Héros inconnus à la fin.
+// Codes du catalogue : r rouge, b bleu, v vert, g gris (incolore).
+const COLOR_ORDER = ['r', 'b', 'v', 'g'];
+const WEAPON_ORDER = ['sword', 'lance', 'axe', 'tome', 'bow', 'dagger', 'staff', 'breath', 'beast'];
+const rank = (list, x) => { const i = list.indexOf(x); return i < 0 ? list.length : i; };
+export function sortByColor(ids, heroById) {
+  return [...ids].sort((a, b) => {
+    const x = heroById.get(a);
+    const y = heroById.get(b);
+    if (!x || !y) return (x ? 0 : 1) - (y ? 0 : 1) || String(a).localeCompare(String(b));
+    return rank(COLOR_ORDER, x.color) - rank(COLOR_ORDER, y.color)
+      || rank(WEAPON_ORDER, x.weapon) - rank(WEAPON_ORDER, y.weapon)
+      || String(x.name).localeCompare(String(y.name));
+  });
+}
