@@ -293,8 +293,7 @@
   "sim.result": "{p} chance to get it with {orbs} orbs, opening {color} stones. It takes {median} orbs half the time, {p90} orbs 9 times out of 10.",
   "sim.color.r": "red",
   "sim.color.b": "blue",
-  "sim.color.g": "green",
-  "sim.color.c": "colorless",
+  "sim.color.g": "colorless",
   "sim.chanceTitle": "My chances",
   "sim.playTitle": "Practice summons",
   "sim.playHint": "Stones show the hidden hero's color. Nothing is added to your collection.",
@@ -306,5 +305,6 @@
   "sim.cls.r4": "4★",
   "sim.cls.r3": "3★",
   "sim.none5": "No 5★ hero yet.",
-  "banners.tabHelp": "{n} now, {m} upcoming"
+  "banners.tabHelp": "{n} now, {m} upcoming",
+  "sim.color.v": "green"
 }

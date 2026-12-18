@@ -293,8 +293,7 @@
   "sim.result": "{p} de chances de l'avoir avec {orbs} orbes, en ouvrant les pierres {color}. Il faut {median} orbes une fois sur deux, {p90} orbes 9 fois sur 10.",
   "sim.color.r": "rouges",
   "sim.color.b": "bleues",
-  "sim.color.g": "vertes",
-  "sim.color.c": "incolores",
+  "sim.color.g": "incolores",
   "sim.chanceTitle": "Mes chances",
   "sim.playTitle": "Tirage pour de faux",
   "sim.playHint": "Les pierres ont la couleur du héros caché. Rien n'est ajouté à ta collection.",
@@ -306,5 +305,6 @@
   "sim.cls.r4": "4★",
   "sim.cls.r3": "3★",
   "sim.none5": "Pas encore de héros 5★.",
-  "banners.tabHelp": "{n} en cours, {m} à venir"
+  "banners.tabHelp": "{n} en cours, {m} à venir",
+  "sim.color.v": "vertes"
 }
