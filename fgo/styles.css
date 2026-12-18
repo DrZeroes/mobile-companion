@@ -478,3 +478,8 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .mc-cd { margin-left: auto; font-size: .78rem; color: var(--muted); }
 .mc-skill .sub { margin: .3rem 0; }
 .mc-target, .mc-dur { color: var(--muted); font-size: .85em; }
+/* Command Codes */
+.card.cc .portrait, .card.cc .fallback { object-fit: contain; background: var(--bg); }
+.cc-art { display: flex; justify-content: center; }
+.cc-art .big { width: min(70%, 260px); height: auto; object-fit: contain; }
+.cc-detail-text { white-space: pre-line; }

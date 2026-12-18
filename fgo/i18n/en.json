@@ -621,5 +621,22 @@
   "mc.target.ptAll": "all allies",
   "mc.target.enemy": "one enemy",
   "mc.target.ptselectOneSub": "backup",
-  "project.embers4": "4★ embers"
+  "project.embers4": "4★ embers",
+  "nav.cc": "Command Codes",
+  "cc.open": "See the effect",
+  "cc.copies": "Copies",
+  "cc.confirmRemove": "Remove “{name}” from your Command Codes?",
+  "cc.count": "{n} Command Codes shown · {owned} / {total} owned",
+  "cc.noData": "Command Code list unavailable for now.",
+  "cc.sortLabel": "Sort",
+  "cc.sort.new": "Release: newest first",
+  "cc.sort.old": "Release: oldest first",
+  "cc.sort.rarity": "Rarity",
+  "cc.sort.copies": "My copies",
+  "cc.rarity": "Rarity",
+  "cc.anyRarity": "Any rarity",
+  "cc.hint": "Tick the Command Codes you own and how many copies; tap one to see its effect.",
+  "cc.effect": "Effect",
+  "cc.jpEffect": "Not on NA yet: effect summarised from JP data.",
+  "cc.illustrator": "Illustrator"
 }

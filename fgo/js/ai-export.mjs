@@ -31,7 +31,7 @@ export function ceRows(collection, ces) {
 
 // details : { [ceId]: { text: { base: [], mlb: [] } } } (ce-details.json), facultatif.
 // mysticCodes : liste de mystic-codes.json, facultative (section omise sans elle).
-export function toAiMarkdown(collection, servants, ces, { details = {}, mysticCodes = [], today = new Date().toISOString().slice(0, 10) } = {}) {
+export function toAiMarkdown(collection, servants, ces, { details = {}, mysticCodes = [], commandCodes = [], today = new Date().toISOString().slice(0, 10) } = {}) {
   const sv = servantRows(collection, servants);
   const ce = ceRows(collection, ces);
   const out = [
@@ -69,6 +69,11 @@ export function toAiMarkdown(collection, servants, ces, { details = {}, mysticCo
   if (mcs.length) {
     out.push('', `## Mystic Codes (${mcs.length})`, '', row(['Mystic Code', 'Lv', 'Skills']), row(['---', '---', '---']));
     for (const m of mcs) out.push(row([m.name, collection.mysticCodes[String(m.id)].level, m.skills.map((s) => (s.detail ? `${s.name}: ${s.detail}` : s.name)).join('; ')]));
+  }
+  const ccs = commandCodes.filter((c) => collection.commandCodes?.[String(c.id)]);
+  if (ccs.length) {
+    out.push('', `## Command Codes (${ccs.length})`, '', row(['Command Code', '★', 'Copies', 'Effect']), row(['---', '---', '---', '---']));
+    for (const c of ccs) out.push(row([c.name, c.rarity, collection.commandCodes[String(c.id)], c.detail || (c.fx || []).map((f) => f.buff).filter(Boolean).join(', ')]));
   }
   return `${out.join('\n')}\n`;
 }

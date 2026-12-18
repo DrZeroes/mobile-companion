@@ -29,7 +29,7 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
 const key = (id) => String(id);
 
 export function emptyCollection(today = todayIso()) {
-  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, mysticCodes: {}, fategc: null };
+  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, mysticCodes: {}, commandCodes: {}, fategc: null };
 }
 
 export function clampField(field, value) {
@@ -143,6 +143,14 @@ function normDuels(duels) {
 // Mystic Codes possédés : { id: { level: 1-10 } }.
 export const MC_MAX_LEVEL = 10;
 const mcLevel = (v) => { const n = Math.floor(Number(v)); return Number.isFinite(n) ? Math.min(MC_MAX_LEVEL, Math.max(1, n)) : 1; };
+// Command Codes : { id: exemplaires (1-99) }.
+export const CC_MAX_COPIES = 99;
+const ccCopies = (v) => { const n = Math.floor(Number(v)); return Number.isFinite(n) ? Math.min(CC_MAX_COPIES, Math.max(0, n)) : 0; };
+function normCommandCodes(raw) {
+  const o = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
+  return Object.fromEntries(Object.entries(o).filter(([k]) => /^[1-9]\d*$/.test(k)).map(([k, v]) => [k, ccCopies(v)]).filter(([, n]) => n > 0));
+}
+
 function normMysticCodes(raw) {
   const o = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
   return Object.fromEntries(Object.entries(o).filter(([k, v]) => /^[1-9]\d*$/.test(k) && v).map(([k, v]) => [k, { level: mcLevel(v.level) }]));
@@ -163,6 +171,7 @@ export function migrateFgoCollection(raw) {
     items: normItems(r.items),
     duels: normDuels(r.duels),
     mysticCodes: normMysticCodes(r.mysticCodes),
+    commandCodes: normCommandCodes(r.commandCodes),
     fategc: r.fategc && typeof r.fategc === 'object' ? r.fategc : null,
   };
 }
@@ -307,6 +316,13 @@ export function removeCe(col, id) {
 }
 
 // level null = retiré ; sinon possédé à ce niveau (1-10).
+// copies : nombre d'exemplaires ; 0 ou null = retiré.
+export function setCommandCode(col, id, copies) {
+  const ccs = col.commandCodes || {};
+  const n = copies == null ? 0 : ccCopies(copies);
+  return withSection(col, 'commandCodes', n ? { ...ccs, [key(id)]: n } : without(ccs, key(id)));
+}
+
 export function setMysticCode(col, id, level) {
   const mcs = col.mysticCodes || {};
   if (level === null) return withSection(col, 'mysticCodes', without(mcs, key(id)));

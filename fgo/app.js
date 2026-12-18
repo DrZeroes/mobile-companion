@@ -29,6 +29,7 @@ const VIEW_MODULES = {
   banners: './js/ui/banners.mjs',
   ces: './js/ui/ces.mjs',
   mc: './js/ui/mystic-codes.mjs',
+  cc: './js/ui/command-codes.mjs',
   about: './js/ui/about.mjs',
 };
 const VIEWS = Object.keys(VIEW_MODULES);
@@ -43,6 +44,7 @@ const defaultPrefs = () => ({
   resources: { show: 'needed', folded: {} },
   banners: { interestingOnly: false, newOnly: false, tab: 'list', svts: [], svtsAll: false, pick: { open: true, source: null, rarity: '5', cls: null } },
   mc: { status: 'all', naOnly: true, sort: 'new' },
+  cc: { status: 'all', naOnly: true, rarity: null, sort: 'new' },
   gssr: { id: null, sort: 'duel' },
   duel: { scope: 'ssr', naOnly: true, rounds: 7 },
   sim: { id: null, pool: 0, target: null, sq: 300, tickets: 0, limit: true },
@@ -103,6 +105,7 @@ const ctx = {
   async openDetail(id) { await openKind('servant', id); },
   async openCeDetail(id) { await openKind('ce', id); },
   async openMcDetail(id) { await openKind('mc', id); },
+  async openCcDetail(id) { await openKind('cc', id); },
   async refreshDetail(id) {
     if ($('#detail').hidden) return;
     try { const k = DETAIL[ctx.detailKind]; k.refresh(await import(k.path), id); } catch (err) { console.error(err); }
@@ -117,6 +120,7 @@ const DETAIL = {
   servant: { path: './js/ui/detail.mjs', open: (m, id) => m.openDetail(id, ctx), close: (m) => m.closeDetail(ctx), refresh: (m, id) => m.refreshDetail(ctx, id) },
   ce: { path: './js/ui/ce-detail.mjs', open: (m, id) => m.openCeDetail(id, ctx), close: (m, quiet) => m.closeCeDetail(ctx, { quiet }), refresh: (m) => m.refreshCeDetail(ctx) },
   mc: { path: './js/ui/mc-detail.mjs', open: (m, id) => m.openMcDetail(id, ctx), close: (m, quiet) => m.closeMcDetail(ctx, { quiet }), refresh: (m) => m.refreshMcDetail(ctx) },
+  cc: { path: './js/ui/cc-detail.mjs', open: (m, id) => m.openCcDetail(id, ctx), close: (m, quiet) => m.closeCcDetail(ctx, { quiet }), refresh: (m) => m.refreshCcDetail(ctx) },
 };
 // Ouvre une fiche ; une fiche d'un autre type déjà ouverte est fermée d'abord (sans redessiner l'onglet pour CE / MC).
 async function openKind(kind, id) {
@@ -219,8 +223,8 @@ async function main() {
   $('#export-fategc-btn').addEventListener('click', () => downloadJson(toFategc(state.collection), 'fategc-user-data.json'));
   $('#export-ai-btn').addEventListener('click', async () => {
     const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-    const [d, mc] = await Promise.all([get('data/ce-details.json'), get('data/mystic-codes.json')]);
-    downloadText(toAiMarkdown(state.collection, state.servants, state.ces, { details: d?.details || {}, mysticCodes: mc?.mysticCodes || [] }), 'ma-collection-fgo-ia.md', 'text/markdown');
+    const [d, mc, cc] = await Promise.all([get('data/ce-details.json'), get('data/mystic-codes.json'), get('data/command-codes.json')]);
+    downloadText(toAiMarkdown(state.collection, state.servants, state.ces, { details: d?.details || {}, mysticCodes: mc?.mysticCodes || [], commandCodes: cc?.commandCodes || [] }), 'ma-collection-fgo-ia.md', 'text/markdown');
   });
   $('#import-btn').addEventListener('click', () => $('#import-file').click());
   $('#import-file').addEventListener('change', (e) => {
