@@ -40,7 +40,7 @@ function heroTile(id, api) {
     const img = el('img', 'ban-portrait');
     img.loading = 'lazy'; img.alt = ''; img.src = hero.image || '';
     tile.style.setProperty('--hero-color', colorHex(hero.color));
-    tile.append(img, classIcon(hero), el('b', null, api.nameFor(hero)), el('span', 'ban-epithet', api.epithetFor(hero)));
+    tile.append(img, classIcon(hero), api.bookTag?.(hero) || '', el('b', null, api.nameFor(hero)), el('span', 'ban-epithet', api.epithetFor(hero)));
   } else {
     tile.append(el('b', null, id));
   }
