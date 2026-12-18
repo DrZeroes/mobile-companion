@@ -35,6 +35,7 @@ import { gameTab, mergeManual } from './banners.mjs';
 test('gameTab : Nouveautés / Recommandés / Retours', () => {
   assert.equal(gameTab({ type: 'Weekly Revival' }), 'revival');
   assert.equal(gameTab({ type: 'Hall of Forms Revival' }), 'revival');
+  assert.equal(gameTab({ type: 'Hall of Forms' }), 'revival');
   assert.equal(gameTab({ type: 'New Heroes' }), 'new');
   assert.equal(gameTab({ type: 'Special' }), 'new');
   assert.equal(gameTab({ type: 'Free Summon' }), 'recommended');
