@@ -4,9 +4,32 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { cargoQuery } from './lib/cargo.mjs';
 import { normalizePageName, pageNameFor } from './lib/normalize.mjs';
-import { buildBanners } from './lib/banners.mjs';
+import { buildBanners, parseRates } from './lib/banners.mjs';
 
 const cargoTime = (iso) => iso.slice(0, 19).replace('T', ' ');
+const API = 'https://feheroes.fandom.com/api.php';
+const UA = 'mobile-companion/1.0 (+https://github.com/DrZeroes/mobile-companion) feh banners updater';
+const defaultSleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Texte des pages (50 par requête), pour les taux de chaque bannière. Le wiki limite parfois : on patiente.
+export async function fetchWikitexts(titles, { fetchImpl = globalThis.fetch, sleepImpl = defaultSleep, pauseMs = 2500, maxRetries = 5 } = {}) {
+  const out = new Map();
+  for (let i = 0; i < titles.length; i += 50) {
+    const params = new URLSearchParams({ action: 'query', prop: 'revisions', rvprop: 'content', rvslots: 'main', format: 'json', formatversion: '2', titles: titles.slice(i, i + 50).join('|') });
+    for (let attempt = 0; ; attempt += 1) {
+      const res = await fetchImpl(`${API}?${params}`, { headers: { 'User-Agent': UA } });
+      const json = res.ok ? await res.json() : null;
+      if (json?.query?.pages) {
+        for (const p of json.query.pages) out.set(p.title, p.revisions?.[0]?.slots?.main?.content || '');
+        break;
+      }
+      if (attempt >= maxRetries) throw new Error(`wiki pages unavailable (${res.status}${json?.error ? ` ${json.error.code}` : ''})`);
+      await sleepImpl(pauseMs * 2 ** (attempt + 1));
+    }
+    if (i + 50 < titles.length) await sleepImpl(pauseMs);
+  }
+  return out;
+}
 
 export async function run({
   fetchImpl = globalThis.fetch,
@@ -16,6 +39,8 @@ export async function run({
   heroesPath = new URL('../data/heroes.json', import.meta.url),
   outPath = new URL('../data/banners.json', import.meta.url),
   minPool = 50,
+  warn = (m) => console.warn(m),
+  loadWikitexts = null,
 } = {}) {
   const common = { fetchImpl };
   if (sleepImpl) common.sleepImpl = sleepImpl;
@@ -38,13 +63,23 @@ export async function run({
   const poolRows = await cargoQuery({
     ...common, table: 'SummoningAvailability',
     fields: '_pageName=Page,Rarity,Property',
-    where: `EndTime > '${since}' AND Rarity = 5 AND Property IN ('specialRate','SHSpecialRate')`,
+    where: `EndTime > '${since}'`,
   });
   const { banners, pools } = buildBanners(events, poolRows, { nowIso, idOfPage: (p) => idByPage.get(normalizePageName(p)) || null });
   // Héros en vedette absents du catalogue (sortis après le dernier passage) : gardés, l'appli les affiche par leur nom.
   const unknown = [...new Set(banners.flatMap((b) => b.focus).filter((id) => !ids.has(id)))];
-  for (const [k, list] of Object.entries(pools)) {
-    if (list.length < minPool) throw new Error(`[fetch-banners] refusing to write: only ${list.length} heroes in pool ${k} (floor ${minPool})`);
+  // Taux de chaque bannière (simulateur) : en cas d'échec, ceux du fichier précédent.
+  let texts = null;
+  try { texts = await (loadWikitexts || ((t) => fetchWikitexts(t, common)))(banners.map((b) => b.page)); } catch (err) { warn(`[fetch-banners] taux indisponibles (${err.message}) — taux précédents gardés`); }
+  const prev = await readFile(outPath, 'utf8').then(JSON.parse, () => null);
+  const prevRates = new Map((prev?.banners || []).filter((b) => b.rates).map((b) => [`${b.page}|${b.start}`, b.rates]));
+  for (const b of banners) {
+    const r = texts ? parseRates(texts.get(b.page), b.start) : null;
+    b.rates = r || prevRates.get(`${b.page}|${b.start}`) || null;
+  }
+  for (const k of ['SHSpecialRate', 'specialRate', 'r5', 'r4', 'r3']) {
+    const floor = k === 'r5' ? Math.ceil(minPool / 5) : minPool; // peu de 5★ hors vedette (une vingtaine)
+    if (pools[k].length < floor) throw new Error(`[fetch-banners] refusing to write: only ${pools[k].length} heroes in pool ${k} (floor ${floor})`);
   }
   const out = { generatedAt: nowIso, source: 'feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)', unknown, banners, pools };
   await writeFile(outPath, `${JSON.stringify(out, null, 1)}\n`, 'utf8');

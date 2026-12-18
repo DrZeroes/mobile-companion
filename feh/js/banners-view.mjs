@@ -1,5 +1,6 @@
 // feh/js/banners-view.mjs - onglet Bannières : en cours / à venir, héros possédés ou manquants.
 // api (fourni par app.js) : { t, lang, heroById, copies(id), nameFor, epithetFor, openDetail, prefs, savePrefs, nowIso }.
+import { summonPanel, canSimulate } from './summon-view.mjs';
 import { bannerGroups, bannerHeroes, daysUntil, gameTab, GAME_TABS, mergeManual } from './banners.mjs';
 
 let data = null;
@@ -57,6 +58,13 @@ function bannerCard(b, api, ownedIds, upcoming) {
     const row = el('div', 'ban-heroes');
     for (const id of ids) row.append(heroTile(id, api));
     card.append(row);
+    // Simulateur : seulement avec des taux connus (pas pour les bannières ajoutées à la main).
+    if (canSimulate(b, api.data?.pools)) {
+      const det = el('details', 'ban-sim');
+      det.append(el('summary', null, t('sim.open')));
+      det.addEventListener('toggle', () => { if (det.open && det.children.length === 1) det.append(summonPanel(b, api.data.pools, api)); });
+      card.append(det);
+    }
     return card;
   }
   // Invocation gratuite : on ne liste que ce qui manque (la liste complète est longue).
