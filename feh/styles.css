@@ -408,3 +408,36 @@ textarea.build-in { resize: vertical; }
 .ban-pool summary { cursor: pointer; font-weight: 600; font-size: .85rem; margin: .2rem 0; }
 .ban-tab { font-size: .9rem; margin: .8rem 0 .3rem; color: var(--accent); }
 .ban-manual { margin: .1rem 0; font-size: .72rem; font-style: italic; color: var(--muted); }
+
+/* Simulateur */
+.ban-sim > summary { cursor: pointer; font-weight: 600; font-size: .85rem; margin: .5rem 0 .2rem; color: var(--accent); }
+.sum-panel { border-top: 1px dashed var(--border); padding-top: .4rem; }
+.sum-panel h4 { margin: .6rem 0 .3rem; font-size: .9rem; }
+.sum-panel h5 { margin: .5rem 0 .3rem; font-size: .8rem; }
+.sum-rates { font-size: .74rem; color: var(--muted); margin: .2rem 0; }
+.sum-form { display: flex; flex-wrap: wrap; gap: .4rem .7rem; align-items: flex-end; }
+.sum-field { display: flex; flex-direction: column; font-size: .75rem; gap: .15rem; }
+.sum-field:has(input[type=checkbox]) { flex-direction: row; align-items: center; }
+.sum-select { max-width: 100%; }
+.sum-orbs { width: 5.5rem; }
+.sum-out { font-size: .85rem; font-weight: 600; margin: .4rem 0; }
+.sum-status { font-size: .78rem; margin: .3rem 0; }
+.sum-actions, .sum-spark { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; margin: .3rem 0; font-size: .78rem; }
+.sum-btn { border: 1px solid var(--border); background: var(--card); color: var(--fg); border-radius: 8px; padding: .3rem .6rem; font: inherit; font-size: .8rem; cursor: pointer; }
+.sum-btn.ghost { background: none; color: var(--muted); }
+.sum-btn:disabled { opacity: .5; cursor: not-allowed; }
+.sum-stones { display: grid; grid-template-columns: repeat(5, 1fr); gap: .3rem; }
+.sum-stone { min-height: 5.2rem; border-radius: 12px; border: 2px solid var(--border); font: inherit; font-size: .68rem; font-weight: 700; color: #fff; cursor: pointer; padding: .2rem; }
+.sum-stone.c-r { background: #c9302c; } .sum-stone.c-b { background: #2f6fd1; } .sum-stone.c-g { background: #2e9b4a; } .sum-stone.c-c { background: #7d7d7d; }
+.sum-stone.is-open { background: var(--bg); color: var(--fg); cursor: default; padding: 0; }
+.sum-stone.is-open.c-r { border-color: #c9302c; } .sum-stone.is-open.c-b { border-color: #2f6fd1; } .sum-stone.is-open.c-g { border-color: #2e9b4a; }
+.sum-log { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: .3rem; }
+.sum-log h5 { grid-column: 1 / -1; }
+.sum-hero { display: flex; flex-direction: column; align-items: center; gap: .05rem; width: 100%; border: 0; background: none; color: inherit; font: inherit; font-size: .64rem; text-align: center; padding: .2rem 0; cursor: pointer; }
+.sum-hero img { width: 44px; height: 44px; border-radius: 8px; object-fit: cover; }
+.sum-hero.s5 b { color: #d4a017; }
+.sum-hero.is-focus { outline: 2px solid #d4a017; border-radius: 8px; }
+.sum-stars { color: var(--muted); }
+.sum-mark { font-weight: 700; }
+.sum-mark.new { color: var(--owned, #3fae52); }
+.sum-mark.ok { color: var(--muted); }
