@@ -384,3 +384,25 @@ img { max-width: 100%; }
 .build-in { width: 100%; box-sizing: border-box; font: inherit; }
 textarea.build-in { resize: vertical; }
 .cc-b-build { border-color: var(--border); }
+
+/* Bannières */
+.ban-bar { display: block; margin: .3rem 0; }
+.ban-hint, .ban-source { font-size: .78rem; color: var(--muted); margin: .3rem 0 .6rem; }
+.ban-section { font-size: 1.05rem; margin: 1rem 0 .4rem; }
+.ban-card { background: var(--card); border: 1px solid var(--border); border-left: 4px solid #d9534f; border-radius: 12px; padding: .6rem .75rem; margin: .5rem 0; }
+.ban-card.is-complete { border-left-color: var(--owned, #3fae52); }
+.ban-head h3 { margin: 0; font-size: .95rem; }
+.ban-when { margin: .15rem 0; font-size: .78rem; color: var(--muted); }
+.ban-score { margin: .15rem 0 .3rem; font-size: .82rem; font-weight: 700; }
+.ban-score.ok { color: var(--owned, #3fae52); }
+.ban-score.ko { color: #d9534f; }
+.ban-heroes { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: .4rem; margin-top: .3rem; }
+.ban-hero { display: flex; flex-direction: column; align-items: center; gap: .1rem; padding: .3rem .2rem; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--fg); font: inherit; font-size: .72rem; text-align: center; cursor: pointer; }
+.ban-hero.is-missing { opacity: .85; border-style: dashed; }
+.ban-portrait { width: 56px; height: 56px; border-radius: 8px; object-fit: cover; }
+.ban-hero b { font-size: .74rem; line-height: 1.1; }
+.ban-epithet { color: var(--muted); font-size: .64rem; line-height: 1.1; }
+.ban-mark { font-weight: 700; font-size: .7rem; }
+.ban-mark.ok { color: var(--owned, #3fae52); }
+.ban-mark.ko { color: #d9534f; }
+.ban-pool summary { cursor: pointer; font-weight: 600; font-size: .85rem; margin: .2rem 0; }

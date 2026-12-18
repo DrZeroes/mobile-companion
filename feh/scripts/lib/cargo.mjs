@@ -5,7 +5,7 @@ const API = 'https://feheroes.fandom.com/api.php';
 const DEFAULT_UA = 'feh-collection-tracker/1.0 (+https://github.com/) catalog updater';
 const defaultSleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-function buildUrl({ table, fields, orderBy, where, limit, offset }) {
+function buildUrl({ table, fields, orderBy, where, joinOn, limit, offset }) {
   const parts = [
     'action=cargoquery',
     'format=json',
@@ -16,6 +16,7 @@ function buildUrl({ table, fields, orderBy, where, limit, offset }) {
   ];
   if (orderBy) parts.push(`order_by=${encodeURIComponent(orderBy)}`);
   if (where) parts.push(`where=${encodeURIComponent(where)}`);
+  if (joinOn) parts.push(`join_on=${encodeURIComponent(joinOn)}`);
   return `${API}?${parts.join('&')}`;
 }
 
@@ -33,6 +34,7 @@ export async function cargoQuery({
   fields,
   orderBy = '',
   where = '',
+  joinOn = '',
   limit = 500,
   fetchImpl = globalThis.fetch,
   sleepImpl = defaultSleep,
@@ -44,7 +46,7 @@ export async function cargoQuery({
   const all = [];
   let offset = 0;
   for (;;) {
-    const url = buildUrl({ table, fields, orderBy, where, limit, offset });
+    const url = buildUrl({ table, fields, orderBy, where, joinOn, limit, offset });
     let page = null;
     let attempt = 0;
     for (;;) {

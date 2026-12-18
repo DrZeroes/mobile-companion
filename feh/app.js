@@ -29,6 +29,7 @@ import {
   wishlistByPriority, projectProgress,
 } from './js/stats.mjs';
 import { lv40Stats, STAT_KEYS } from './js/unit-stats.mjs';
+import { renderBanners } from './js/banners-view.mjs';
 
 const SUPPORTED = ['en', 'fr'];
 const FACETS = ['color', 'weapon', 'move', 'category', 'book', 'origin', 'gender', 'blessing', 'poolRarity'];
@@ -39,7 +40,7 @@ const LS_THEME = 'feh-theme';
 const LS_COLLECTION = 'feh-collection-v1';
 const COLLECTION_SECTIONS = ['owned', 'wanted', 'manuals'];
 const LS_VIEW = 'feh-view';
-const VIEWS = ['catalogue', 'caserne', 'stats', 'wishlist', 'manuels', 'about'];
+const VIEWS = ['catalogue', 'caserne', 'stats', 'wishlist', 'manuels', 'banners', 'about'];
 const PLACES = ['all', 'active', 'reserve'];
 const STATUSES = ['all', 'owned', 'missing', 'wanted'];
 const GH_REPO = 'DrZeroes/mobile-companion';
@@ -53,7 +54,7 @@ const state = {
   query: '', sort: 'release-desc', group: false, quickAdd: false,
   list: [], shown: 0, view: 'catalogue',
   collection: emptyCollection(), status: 'all', wishMissingOnly: false, detailCtx: null,
-  statsClosed: [], frManual: {},
+  statsClosed: [], frManual: {}, banners: { missingOnly: false },
   caserne: {
     filters: Object.fromEntries(FACETS.map((f) => [f, null])), query: '', sort: 'obtained-desc', edit: false, place: 'all',
   },
@@ -136,6 +137,7 @@ function readPrefs() {
         state.caserne.edit = !!p.caserne.edit;
         if (PLACES.includes(p.caserne.place)) state.caserne.place = p.caserne.place;
       }
+      if (p.banners && typeof p.banners === 'object') state.banners.missingOnly = !!p.banners.missingOnly;
       if (Array.isArray(p.statsClosed)) state.statsClosed = p.statsClosed.filter((x) => typeof x === 'string');
       if (p.manuels && typeof p.manuels === 'object') {
         Object.assign(state.manuels.filters, p.manuels.filters || {});
@@ -152,7 +154,7 @@ function writePrefs() {
     localStorage.setItem(LS_PREFS, JSON.stringify({
       filters: state.filters, query: state.query, sort: state.sort, group: state.group,
       status: state.status, quickAdd: state.quickAdd, caserne: state.caserne, manuels: state.manuels,
-      statsClosed: state.statsClosed,
+      statsClosed: state.statsClosed, banners: state.banners,
     }));
   } catch { /* ignore */ }
 }
@@ -498,7 +500,18 @@ function renderView() {
   else if (v === 'stats') renderStats();
   else if (v === 'wishlist') renderWishlist();
   else if (v === 'manuels') renderManuels();
+  else if (v === 'banners') renderBannersView();
   else if (v === 'about') renderAbout();
+}
+
+// Onglet Bannières (js/banners-view.mjs) : vedettes en cours / à venir, possédées ou manquantes.
+function renderBannersView() {
+  renderBanners($('#view-banners'), {
+    t: state.t, lang: state.lang, heroById: new Map(state.heroes.map((h) => [h.id, h])),
+    copies: (id) => (state.collection.owned[id] || []).length,
+    nameFor, epithetFor, openDetail: (hero) => openDetail(hero),
+    prefs: state.banners, savePrefs: writePrefs, nowIso: new Date().toISOString(),
+  });
 }
 
 function setView(v, { push = true } = {}) {
