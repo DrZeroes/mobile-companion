@@ -1,10 +1,10 @@
 // feh/js/banners.mjs - bannières en cours / à venir et ce qu'il me manque dedans. Pur, sans DOM.
 // data : data/banners.json ({ banners: [{ name, type, start, end, focus: [id], pool }], pools: { clé: [id] } }).
 
-// En cours : commencée et pas finie (la plus proche de la fin d'abord) ; à venir : par date de début.
+// En cours : commencée et pas finie (la plus récente d'abord) ; à venir : par date de début.
 export function bannerGroups(data, nowIso) {
   const list = data?.banners || [];
-  const current = list.filter((b) => b.start <= nowIso && b.end > nowIso).sort((a, b) => a.end.localeCompare(b.end) || a.name.localeCompare(b.name));
+  const current = list.filter((b) => b.start <= nowIso && b.end > nowIso).sort((a, b) => b.start.localeCompare(a.start) || a.name.localeCompare(b.name));
   const upcoming = list.filter((b) => b.start > nowIso).sort((a, b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name));
   return { current, upcoming };
 }
@@ -26,6 +26,10 @@ export function gameTab(b) {
   return NEW_TYPES.has(b.type) ? 'new' : 'recommended';
 }
 
+// Clé d'une bannière (masquage) : ses héros en vedette s'il y en a — la même bannière ajoutée à la main puis
+// publiée par le wiki garde ainsi sa clé —, sinon sa page.
+export const bannerKey = (b) => (b.focus?.length ? `focus:${[...b.focus].sort().join('|')}` : `page:${b.page || b.name}`);
+
 // Bannières ajoutées à la main (data/banners.manual.json) : en attendant le wiki. Chacune disparaît
 // dès qu'une bannière du wiki correspond à son motif `hideIf` (nom de bannière, sans casse).
 export function mergeManual(data, manual) {
@@ -34,7 +38,9 @@ export function mergeManual(data, manual) {
     if (!m?.name || !m.start || !m.end) return false;
     let re = null;
     try { re = m.hideIf ? new RegExp(m.hideIf, 'i') : null; } catch { re = null; }
-    return !re || !wiki.some((b) => re.test(b.name) || re.test(b.page || ''));
+    // Remplacée dès que le wiki publie une bannière au nom correspondant ou avec les mêmes héros.
+    const key = bannerKey({ focus: m.focus || [], name: m.name });
+    return !wiki.some((b) => (re && (re.test(b.name) || re.test(b.page || ''))) || (m.focus?.length && bannerKey(b) === key));
   }).map((m) => ({ focus: [], pool: null, type: 'Free Summon', ...m, manual: true }));
   return { ...(data || {}), banners: [...wiki, ...extra], pools: data?.pools || {} };
 }

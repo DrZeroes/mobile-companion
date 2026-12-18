@@ -2,7 +2,7 @@
 // api (fourni par app.js) : { t, lang, heroById, copies(id), nameFor, epithetFor, openDetail, prefs, savePrefs, nowIso }.
 import { summonPanel, canSimulate } from './summon-view.mjs';
 import { colorHex, classIconPath } from './hero-media.mjs';
-import { bannerGroups, bannerHeroes, daysUntil, gameTab, GAME_TABS, mergeManual, sortByColor } from './banners.mjs';
+import { bannerGroups, bannerHeroes, daysUntil, gameTab, GAME_TABS, mergeManual, sortByColor, bannerKey } from './banners.mjs';
 
 let data = null;
 export function loadBanners() {
@@ -48,7 +48,7 @@ function heroTile(id, api) {
   return tile;
 }
 
-function bannerCard(b, api, ownedIds, upcoming) {
+function bannerCard(b, api, ownedIds, upcoming, redraw) {
   const { t, lang, nowIso } = api;
   const { ids, owned, missing, isPool } = bannerHeroes(b, api.data?.pools, ownedIds);
   const card = el('article', `ban-card${missing.length ? '' : ' is-complete'}`);
@@ -59,7 +59,11 @@ function bannerCard(b, api, ownedIds, upcoming) {
     card.append(img);
   }
   const head = el('header', 'ban-head');
-  head.append(el('h3', null, b.name));
+  const hide = el('button', 'ban-hide', api.isHidden(bannerKey(b)) ? t('banners.unhide') : t('banners.hide'));
+  hide.type = 'button';
+  hide.title = t('banners.hideHelp');
+  hide.addEventListener('click', () => { api.setHidden(bannerKey(b), !api.isHidden(bannerKey(b))); redraw(); });
+  head.append(hide, el('h3', null, b.name));
   if (b.manual) head.append(el('p', 'ban-manual', t('banners.manual')));
   const when = upcoming
     ? t('banners.from', { date: fmt(b.start, lang), n: daysUntil(b.start, nowIso) })
@@ -113,8 +117,10 @@ export async function renderBanners(box, api) {
     bar.append(only, document.createTextNode(` ${api.t('banners.missingOnly')}`));
     parts.push(bar, el('p', 'ban-hint', api.t('banners.hint')));
     // Onglets comme dans le jeu (Nouveautés / Recommandés / Retours) : en cours, puis à venir.
-    const now = current.filter(keep);
-    const soon = upcoming.filter(keep);
+    const shown = (b) => keep(b) && !api.isHidden(bannerKey(b));
+    const now = current.filter(shown);
+    const soon = upcoming.filter(shown);
+    const hiddenList = [...current, ...upcoming].filter((b) => api.isHidden(bannerKey(b)));
     if (!GAME_TABS.includes(api.prefs.tab)) api.prefs.tab = 'new';
     const tabs = el('div', 'ban-tabs');
     tabs.setAttribute('role', 'tablist');
@@ -135,10 +141,24 @@ export async function renderBanners(box, api) {
     const soonTab = inTab(soon);
     parts.push(el('h2', 'ban-section', `${api.t('banners.current')} (${nowTab.length})`));
     if (!nowTab.length) parts.push(el('p', 'empty-note', api.t('banners.noneCurrent')));
-    for (const b of nowTab) parts.push(bannerCard(b, api, ownedIds, false));
+    for (const b of nowTab) parts.push(bannerCard(b, api, ownedIds, false, draw));
     if (soonTab.length) {
       parts.push(el('h2', 'ban-section', `${api.t('banners.upcoming')} (${soonTab.length})`));
-      for (const b of soonTab) parts.push(bannerCard(b, api, ownedIds, true));
+      for (const b of soonTab) parts.push(bannerCard(b, api, ownedIds, true, draw));
+    }
+    // Bannières masquées (tous onglets) : repliées en bas, chacune peut être réaffichée.
+    if (hiddenList.length) {
+      const det = el('details', 'ban-hidden');
+      det.append(el('summary', null, api.t('banners.hiddenList', { n: hiddenList.length })));
+      for (const b of hiddenList) {
+        const row = el('div', 'ban-hidden-row');
+        const back = el('button', 'ban-hide', api.t('banners.unhide'));
+        back.type = 'button';
+        back.addEventListener('click', () => { api.setHidden(bannerKey(b), false); draw(); });
+        row.append(el('span', null, b.name), back);
+        det.append(row);
+      }
+      parts.push(det);
     }
     parts.push(el('p', 'ban-source', api.t('banners.source', { date: fmt(d.generatedAt, api.lang) })));
     box.replaceChildren(...parts);

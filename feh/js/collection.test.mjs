@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  emptyCollection, clampMerges, clampCount, migrateCollection,
+  emptyCollection, clampMerges, clampCount, migrateCollection, setBannerHidden,
   setOwned, localToday, inPlace, addUnit, removeUnit, setUnit, setSupport, setProject,
   ownedIdSet, unitCount, collectionStats, filterByStatus,
   setWanted, wantedIdSet, setWantedPriority, setWantedNote,
@@ -19,6 +19,7 @@ test('emptyCollection', () => {
   assert.deepEqual(c.owned, {});
   assert.deepEqual(c.wanted, {});
   assert.deepEqual(c.manuals, {});
+  assert.deepEqual(c.hiddenBanners, {});
   assert.match(c.updated, /^\d{4}-\d{2}-\d{2}$/);
 });
 
@@ -238,4 +239,13 @@ test('setBuild : investissement noté, nettoyé, retiré quand vide ; conservé 
   c = setBuild(c, 'X', 0, { skills: '', seal: ' ' });
   assert.equal('build' in c.owned.X[0], false);
   assert.equal(setBuild(c, 'Y', 0, { notes: 'x' }), c);
+});
+
+test('bannières masquées : migration et bascule', () => {
+  assert.deepEqual(migrateCollection({ hiddenBanners: { 'page:A': '2026-12-18', '': 'x', B: true, C: 0 } }).hiddenBanners, { 'page:A': '2026-12-18', B: migrateCollection({}).updated });
+  assert.deepEqual(migrateCollection({ hiddenBanners: [] }).hiddenBanners, {});
+  let c = setBannerHidden(emptyCollection(), 'page:A', true);
+  assert.deepEqual(Object.keys(c.hiddenBanners), ['page:A']);
+  c = setBannerHidden(c, 'page:A', false);
+  assert.deepEqual(c.hiddenBanners, {});
 });

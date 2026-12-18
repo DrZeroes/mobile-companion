@@ -14,7 +14,7 @@ const star = (v) => (STARS.includes(Number(v)) ? Number(v) : null);
 const today = () => new Date().toISOString().slice(0, 10);
 
 export function emptyCollection() {
-  return { version: 2, updated: today(), owned: {}, wanted: {}, manuals: {} };
+  return { version: 2, updated: today(), owned: {}, wanted: {}, manuals: {}, hiddenBanners: {} };
 }
 
 export function clampMerges(n) {
@@ -138,13 +138,27 @@ export function migrateCollection(raw) {
       if (rec) manuals[id] = rec;
     }
   }
+  // Bannières masquées (déjà faites, invisibles dans mon jeu) : { clé de bannière: date }.
+  const hiddenBanners = {};
+  if (src.hiddenBanners && typeof src.hiddenBanners === 'object' && !Array.isArray(src.hiddenBanners)) {
+    for (const [k, v] of Object.entries(src.hiddenBanners)) {
+      if (k && v) hiddenBanners[k] = typeof v === 'string' ? v : today();
+    }
+  }
   return {
     version: 2,
     updated: typeof src.updated === 'string' ? src.updated : today(),
     owned,
     wanted,
     manuals,
+    hiddenBanners,
   };
+}
+
+export function setBannerHidden(col, key, on) {
+  const cur = { ...(col.hiddenBanners || {}) };
+  if (on) cur[key] = localToday(); else delete cur[key];
+  return { ...col, hiddenBanners: cur };
 }
 
 // Date du jour au fuseau de l'appareil (toISOString donnerait la veille entre minuit et 1 h ou 2 h).
