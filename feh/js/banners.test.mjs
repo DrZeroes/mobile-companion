@@ -42,6 +42,7 @@ test('gameTab : Nouveautés / Recommandés / Retours', () => {
   assert.equal(gameTab({ type: 'Tempest Trials' }), 'revival');
   assert.equal(gameTab({ type: 'New Power' }), 'revival');
   assert.equal(gameTab({ type: 'Other' }), 'recommended');
+  assert.equal(gameTab({ type: 'Free Summon', name: 'Free Summon: Arena Reward 9' }), 'revival');
   assert.equal(gameTab({ type: 'Weekly Revival', tab: 'new' }), 'new');
 });
 
@@ -80,6 +81,7 @@ test('bannerTitle : traduit les noms connus en français, garde l\'anglais sinon
   assert.equal(bannerTitle({ name: 'Focus: Hall of Forms' }, 'fr'), "Focus : tour de l'éveil");
   assert.equal(bannerTitle({ name: 'Focus: Hall of Forms Revival' }, 'fr'), "Focus : tour de l'éveil (retour)");
   assert.equal(bannerTitle({ name: 'Focus: Tempest Trials' }, 'fr'), 'Focus : tourmente');
+  assert.equal(bannerTitle({ name: 'Free Summon: Arena Reward 9' }, 'fr'), "Invocation gratuite : récompense d'arène 9");
   assert.equal(bannerTitle({ name: 'Focus: New Power' }, 'fr'), 'Focus : nouveau pouvoir');
   assert.equal(bannerTitle({ name: 'Focus: Hall of Forms' }, 'en'), 'Focus: Hall of Forms');
   assert.equal(bannerTitle({ name: 'Focus: Weekly Revival 133' }, 'fr'), 'Focus: Weekly Revival 133');
