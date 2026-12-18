@@ -466,3 +466,15 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .grand-date { margin-top: .35rem; text-align: center; font-size: .68rem; line-height: 1.25; color: var(--muted); }
 .grand-date strong { display: block; color: #b8860b; }
 .grand-date.is-out { color: var(--fg); }
+
+/* Uniformes (Mystic Codes) */
+.card.mc .portrait, .card.mc .fallback { object-fit: contain; background: var(--bg); }
+.mc-art { display: flex; gap: .5rem; justify-content: center; }
+.mc-art .big { width: min(42%, 160px); height: auto; aspect-ratio: 1/1; object-fit: contain; }
+.mc-lv { margin: .3rem 0 .6rem; }
+.mc-skill { border: 1px solid var(--border); border-radius: 10px; padding: .5rem .7rem; margin: .5rem 0; }
+.mc-skill-head { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+.mc-skill-head img { width: 32px; height: 32px; }
+.mc-cd { margin-left: auto; font-size: .78rem; color: var(--muted); }
+.mc-skill .sub { margin: .3rem 0; }
+.mc-target, .mc-dur { color: var(--muted); font-size: .85em; }
