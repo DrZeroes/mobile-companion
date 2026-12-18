@@ -620,5 +620,6 @@
   "mc.target.ptOne": "one ally",
   "mc.target.ptAll": "all allies",
   "mc.target.enemy": "one enemy",
-  "mc.target.ptselectOneSub": "backup"
+  "mc.target.ptselectOneSub": "backup",
+  "project.embers4": "4★ embers"
 }

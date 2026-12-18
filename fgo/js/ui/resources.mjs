@@ -1,13 +1,15 @@
 // fgo/js/ui/resources.mjs - onglet Ressources : inventaire, besoins de tous les projets et ce qui manque.
 import { h } from './dom.mjs';
-import { itemList, commonItems, otherItems, parseAmount, resourceGroup, RESOURCE_GROUPS } from '../projects.mjs';
+import { itemList, commonItems, otherItems, parseAmount, resourceGroup, RESOURCE_GROUPS, embersNeeded } from '../projects.mjs';
 import { setItem } from '../collection.mjs';
 import { loadMats, projectTotals, fmt, fmtQp, MAIN_ICONS } from './projects.mjs';
 
 const SHOWS = ['missing', 'needed', 'all'];
 
 // Ligne d'inventaire : « j'en ai [ ] / besoin → manque ». need = 0 : aucun projet n'en demande.
-function stockRow({ id, name, icon, n: need }, ctx, sync) {
+// n peut être une fonction (braises 5★ : le besoin baisse avec les braises 4★ en stock).
+function stockRow({ id, name, icon, n: needOf }, ctx, sync) {
+  const needFn = typeof needOf === 'function' ? needOf : () => needOf;
   const { t } = ctx;
   const big = id === 'qp';
   const show = (n) => (big ? fmtQp(n) : fmt(n));
@@ -19,15 +21,16 @@ function stockRow({ id, name, icon, n: need }, ctx, sync) {
     h('span', { class: 'stock-name', text: name }), input, state);
   row.sync = () => {
     const n = have();
+    const need = needFn();
+    row.need = need;
     input.value = n ? (big ? fmtQp(n) : String(n)) : '';
-    if (!need) return;
+    if (!need) { state.replaceChildren(); row.classList.remove('is-ok'); return; }
     const miss = Math.max(0, need - n);
     row.classList.toggle('is-ok', !miss);
     state.replaceChildren(`/ ${show(need)} `, h('strong', { text: miss ? t('project.missing', { n: show(miss) }) : '✓' }));
   };
   input.addEventListener('change', () => { ctx.save(setItem(ctx.state.collection, id, parseAmount(input.value))); row.sync(); sync(); });
   row.sync();
-  row.need = need;
   row.dataset.name = name;
   return row;
 }
@@ -82,12 +85,15 @@ export function render(root, ctx) {
 
   loadMats().then((data) => {
     const { sum } = projectTotals(ctx, data);
-    const main = ['qp', 'embers', 'grails'].map((id) => ({ id, name: t(`project.${id}`), icon: MAIN_ICONS[id], n: sum[id] }));
+    const have4 = () => state.collection.items?.embers4 || 0;
+    const main = ['qp', 'embers', 'embers4', 'grails'].map((id) => ({ id, name: t(`project.${id}`), icon: MAIN_ICONS[id],
+      n: id === 'embers' ? () => embersNeeded(sum.exp, have4()) : id === 'embers4' ? 0 : sum[id] }));
     const needed = itemList(data, sum.items);
     const ids = new Set(needed.map((x) => x.id));
     const items = [...main, ...otherItems(), ...[...needed, ...commonItems(data).filter((x) => !ids.has(x.id))].sort((a, b) => a.order - b.order || a.id - b.id)];
     groups = RESOURCE_GROUPS.map((key) => {
-      const rows = items.filter((x) => resourceGroup(x) === key).map((x) => stockRow(x, ctx, syncCounts));
+      // Une saisie peut changer le besoin d'une autre ligne (braises 4★ → braises 5★) : on resynchronise le groupe.
+      const rows = items.filter((x) => resourceGroup(x) === key).map((x) => stockRow(x, ctx, () => { for (const r of rows) r.sync(); syncCounts(); }));
       const count = h('span', { class: 'facet-count' });
       const el = h('details', { class: 'resource-group', open: prefs.folded?.[key] !== true },
         h('summary', {}, h('span', { text: t(`resources.group.${key}`) }), ' ', count), h('div', { class: 'stocks' }, rows));

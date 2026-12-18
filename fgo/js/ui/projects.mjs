@@ -18,6 +18,7 @@ export function loadMats() {
 export const MAIN_ICONS = {
   qp: 'https://static.atlasacademy.io/NA/Items/5.png',
   embers: 'https://static.atlasacademy.io/NA/Faces/f_97705000.png',
+  embers4: 'https://static.atlasacademy.io/NA/Faces/f_97704000.png',
   grails: 'https://static.atlasacademy.io/NA/Items/7999.png',
 };
 export const fmt = (n) => n.toLocaleString('en-US');
