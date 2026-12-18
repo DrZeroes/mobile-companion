@@ -152,7 +152,7 @@
   "resources.count": "({ok} / {n} complets)",
   "resources.empty": "Aucune ressource à afficher. Ajoute un projet, ou choisis « Tout l'inventaire ».",
   "resources.allGood": "✓ Tu as tout ce qu'il faut pour tes projets.",
-  "resources.group.main": "QP, braises, graals",
+  "resources.group.main": "QP, braises, graals, lore",
   "resources.group.summon": "Invocation et prismes",
   "resources.group.ap": "Fruits et PA",
   "resources.group.enhance": "Renforcement et codes",

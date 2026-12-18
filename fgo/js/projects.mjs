@@ -72,7 +72,7 @@ export function parseAmount(text) {
 export const RESOURCE_GROUPS = ['main', 'summon', 'ap', 'enhance', 'gems', 'bronze', 'silver', 'gold', 'pieces', 'event'];
 export function resourceGroup({ id, order, group }) {
   if (group) return group;
-  if (['qp', 'embers', 'grails'].includes(id)) return 'main';
+  if (['qp', 'embers', 'grails', '6999'].includes(String(id))) return 'main'; // 6999 = Crystallized Lore, rangée avec les ressources rares
   if (id >= 6001 && id <= 6299) return 'gems';
   if (order >= 2e5) return 'event';
   if (order >= 1e5) return 'pieces';
