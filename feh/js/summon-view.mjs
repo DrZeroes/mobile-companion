@@ -1,5 +1,6 @@
 // feh/js/summon-view.mjs - simulateur sous une bannière : tirage pour de faux (sessions de 5 pierres) et
 // « mes chances » (Monte-Carlo). Ne touche jamais à la collection.
+import { colorHex, classIconPath } from './hero-media.mjs';
 import { classesFor, newState, currentRates, newSession, openStone, chanceStats, COSTS, SPARK } from './summon.mjs';
 
 function el(tag, cls, text) {
@@ -37,7 +38,10 @@ export function summonPanel(b, pools, api) {
       d.type = 'button';
       d.addEventListener('click', () => api.openDetail(h));
       const img = el('img'); img.loading = 'lazy'; img.alt = ''; img.src = h.image || '';
+      d.style.setProperty('--hero-color', colorHex(h.color));
       d.append(img);
+      const p = classIconPath(h);
+      if (p) { const i = el('img', 'ban-class'); i.src = p; i.alt = ''; i.loading = 'lazy'; d.append(i); }
     }
     d.append(el('b', null, h ? api.nameFor(h) : p.id), el('span', 'sum-stars', `${p.stars}★${p.focus ? ` · ${t('sim.focus')}` : ''}${p.spark ? ` · ${t('sim.sparkTag')}` : ''}`),
       el('span', `sum-mark ${n ? 'ok' : 'new'}`, n ? t('sim.owned') : t('sim.new')));

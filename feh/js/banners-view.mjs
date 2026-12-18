@@ -1,6 +1,7 @@
 // feh/js/banners-view.mjs - onglet Bannières : en cours / à venir, héros possédés ou manquants.
 // api (fourni par app.js) : { t, lang, heroById, copies(id), nameFor, epithetFor, openDetail, prefs, savePrefs, nowIso }.
 import { summonPanel, canSimulate } from './summon-view.mjs';
+import { colorHex, classIconPath } from './hero-media.mjs';
 import { bannerGroups, bannerHeroes, daysUntil, gameTab, GAME_TABS, mergeManual } from './banners.mjs';
 
 let data = null;
@@ -19,6 +20,15 @@ function el(tag, cls, text) {
 
 const fmt = (iso, lang) => new Date(iso).toLocaleDateString(lang === 'fr' ? 'fr-FR' : 'en-US', { day: 'numeric', month: 'short' });
 
+// Icône arme / couleur du héros (coin de la vignette).
+export function classIcon(hero) {
+  const p = classIconPath(hero);
+  if (!p) return null;
+  const i = el('img', 'ban-class');
+  i.src = p; i.alt = ''; i.loading = 'lazy';
+  return i;
+}
+
 // Vignette d'un héros : portrait, nom, ✓ ×n ou « manquant ». Un héros absent du catalogue garde son nom wiki.
 function heroTile(id, api) {
   const hero = api.heroById.get(id);
@@ -29,7 +39,8 @@ function heroTile(id, api) {
     tile.addEventListener('click', () => api.openDetail(hero));
     const img = el('img', 'ban-portrait');
     img.loading = 'lazy'; img.alt = ''; img.src = hero.image || '';
-    tile.append(img, el('b', null, api.nameFor(hero)), el('span', 'ban-epithet', api.epithetFor(hero)));
+    tile.style.setProperty('--hero-color', colorHex(hero.color));
+    tile.append(img, classIcon(hero), el('b', null, api.nameFor(hero)), el('span', 'ban-epithet', api.epithetFor(hero)));
   } else {
     tile.append(el('b', null, id));
   }
