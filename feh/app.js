@@ -17,7 +17,7 @@ import {
   CATEGORY_ORDER, BLESSING_ORDER, COLOR_ORDER, WEAPON_ORDER, MOVE_ORDER,
 } from './js/catalog-view.mjs';
 import {
-  migrateCollection, emptyCollection, setOwned, setSupport, clampMerges,
+  migrateCollection, emptyCollection, setOwned, setSupport, clampMerges, setBannerHidden,
   ownedIdSet, collectionStats, filterByStatus,
   addUnit, removeUnit, setUnit, setWanted, wantedIdSet,
   setManualCount, manualsTotal, manualsByRarity,
@@ -529,6 +529,8 @@ function renderBannersView() {
     t: state.t, lang: state.lang, heroById: new Map(state.heroes.map((h) => [h.id, h])),
     copies: (id) => (state.collection.owned[id] || []).length,
     nameFor, epithetFor, bookTag, openDetail: (hero) => openDetail(hero),
+    isHidden: (key) => !!state.collection.hiddenBanners?.[key],
+    setHidden: (key, on) => { state.collection = setBannerHidden(state.collection, key, on); saveCollection(); },
     prefs: state.banners, savePrefs: writePrefs, nowIso: new Date().toISOString(),
   });
 }
@@ -2077,7 +2079,7 @@ async function main() {
     if (!mode) return; // annulé : rien n'est importé
     const merge = mode === 'merge';
     state.collection = merge
-      ? migrateCollection(mergeSections(state.collection, incoming, COLLECTION_SECTIONS))
+      ? migrateCollection(mergeSections(state.collection, incoming, [...COLLECTION_SECTIONS, 'hiddenBanners']))
       : incoming;
     saveCollection();
     const catalogIds = new Set(state.heroes.map((h) => h.id));

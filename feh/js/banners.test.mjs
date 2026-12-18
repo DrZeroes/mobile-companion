@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { bannerGroups, bannerHeroes, daysUntil } from './banners.mjs';
+import { bannerGroups, bannerHeroes, daysUntil, bannerTitle } from './banners.mjs';
 
 const b = (name, start, end, extra = {}) => ({ name, start, end, focus: [], pool: null, ...extra });
 const data = { banners: [
@@ -10,9 +10,9 @@ const data = { banners: [
   b('Soon over', '2026-12-13T07:00:00Z', '2026-12-20T06:59:59Z'),
 ] };
 
-test('bannerGroups : en cours (fin la plus proche d\'abord) et à venir', () => {
+test('bannerGroups : en cours (la plus récente d\'abord) et à venir', () => {
   const { current, upcoming } = bannerGroups(data, '2026-12-18T10:00:00Z');
-  assert.deepEqual(current.map((x) => x.name), ['Soon over', 'Festival']);
+  assert.deepEqual(current.map((x) => x.name), ['Festival', 'Soon over']); // la plus récente d'abord
   assert.deepEqual(upcoming.map((x) => x.name), ['Weekly']);
   assert.deepEqual(bannerGroups(null, '2026-12-18T10:00:00Z'), { current: [], upcoming: [] });
 });
@@ -62,4 +62,20 @@ test('sortByColor : couleur, arme, nom ; inconnus à la fin', () => {
     ['B1', { name: 'Cy', color: 'b', weapon: 'lance' }],
   ]);
   assert.deepEqual(sortByColor(['?', 'G1', 'V1', 'R2', 'B1', 'R1'], heroes), ['R1', 'R2', 'B1', 'G1', 'V1', '?']);
+});
+
+import { bannerKey } from './banners.mjs';
+test('bannerKey / mergeManual : même bannière à la main puis sur le wiki (autre nom, mêmes héros)', () => {
+  assert.equal(bannerKey({ focus: ['B', 'A'], page: 'x' }), 'focus:A|B');
+  assert.equal(bannerKey({ focus: [], page: 'Free 1' }), 'page:Free 1');
+  const manual = { banners: [{ name: 'Cadeau', hideIf: 'Fortuna', start: 'a', end: 'b', focus: ['A', 'B'] }] };
+  assert.equal(mergeManual({ banners: [{ name: 'Winter Gift', focus: ['B', 'A'] }] }, manual).banners.length, 1);
+  assert.equal(mergeManual({ banners: [{ name: 'Winter Gift', focus: ['A'] }] }, manual).banners.length, 2);
+});
+
+test('bannerTitle : traduit les noms connus en français, garde l\'anglais sinon', () => {
+  assert.equal(bannerTitle({ name: 'Focus: Hall of Forms' }, 'fr'), "Focus : tour de l'éveil");
+  assert.equal(bannerTitle({ name: 'Focus: Hall of Forms Revival' }, 'fr'), "Focus : tour de l'éveil (retour)");
+  assert.equal(bannerTitle({ name: 'Focus: Hall of Forms' }, 'en'), 'Focus: Hall of Forms');
+  assert.equal(bannerTitle({ name: 'Focus: Weekly Revival 133' }, 'fr'), 'Focus: Weekly Revival 133');
 });

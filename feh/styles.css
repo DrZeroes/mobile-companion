@@ -457,3 +457,12 @@ textarea.build-in { resize: vertical; }
 .icons .book-tag { margin-left: .15rem; }
 .ban-hero > .book-tag, .sum-hero > .book-tag { position: absolute; top: .2rem; right: .2rem; }
 .card .icons { align-items: center; }
+/* Masquer une bannière */
+.ban-head { position: relative; }
+.ban-hide { float: right; margin-left: .4rem; border: 1px solid var(--border); background: var(--bg); color: var(--muted); border-radius: 8px; font: inherit; font-size: .72rem; padding: .15rem .45rem; cursor: pointer; }
+.ban-hidden { margin: 1rem 0; }
+.ban-hidden summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
+.ban-hidden-row { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .3rem 0; border-bottom: 1px solid var(--border); font-size: .82rem; }
+.ban-hidden-row .ban-hide { float: none; }
+.ban-faces { display: flex; gap: 2px; margin-bottom: .4rem; border-radius: 8px; overflow: hidden; background: var(--bg); }
+.ban-faces img { flex: 1 1 0; min-width: 0; aspect-ratio: 1; object-fit: cover; }

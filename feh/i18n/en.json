@@ -306,5 +306,9 @@
   "sim.cls.r3": "3★",
   "sim.none5": "No 5★ hero yet.",
   "banners.tabHelp": "{n} now, {m} upcoming",
-  "sim.color.v": "green"
+  "sim.color.v": "green",
+  "banners.hide": "Hide",
+  "banners.unhide": "Show again",
+  "banners.hideHelp": "Hide this banner (already done, or not in my game). Saved with your collection, on all your devices.",
+  "banners.hiddenList": "Hidden banners ({n})"
 }
