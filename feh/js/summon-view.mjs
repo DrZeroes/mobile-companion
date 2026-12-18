@@ -42,6 +42,8 @@ export function summonPanel(b, pools, api) {
       d.append(img);
       const p = classIconPath(h);
       if (p) { const i = el('img', 'ban-class'); i.src = p; i.alt = ''; i.loading = 'lazy'; d.append(i); }
+      const bk = api.bookTag?.(h);
+      if (bk) d.append(bk);
     }
     d.append(el('b', null, h ? api.nameFor(h) : p.id), el('span', 'sum-stars', `${p.stars}★${p.focus ? ` · ${t('sim.focus')}` : ''}${p.spark ? ` · ${t('sim.sparkTag')}` : ''}`),
       el('span', `sum-mark ${n ? 'ok' : 'new'}`, n ? t('sim.owned') : t('sim.new')));

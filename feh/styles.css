@@ -451,3 +451,9 @@ textarea.build-in { resize: vertical; }
 .ban-hero.is-missing { border-top-style: solid; }
 .ban-class { position: absolute; top: .2rem; left: .2rem; width: 20px !important; height: 20px !important; border-radius: 0 !important; }
 .sum-hero .ban-class { top: .1rem; left: .1rem; width: 16px !important; height: 16px !important; }
+/* Livre du héros */
+.book-tag { display: inline-block; font-size: .62rem; font-weight: 700; line-height: 1; padding: .12rem .28rem; border-radius: 6px; border: 1px solid var(--border); color: var(--muted); background: var(--bg); vertical-align: middle; }
+.book-tag.is-latest { color: #fff; background: var(--accent); border-color: var(--accent); }
+.icons .book-tag { margin-left: .15rem; }
+.ban-hero > .book-tag, .sum-hero > .book-tag { position: absolute; top: .2rem; right: .2rem; }
+.card .icons { align-items: center; }

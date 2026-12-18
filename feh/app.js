@@ -261,6 +261,20 @@ function portrait(hero, cls, srcs) {
   return img;
 }
 
+let latestBook = null; // livre le plus récent du catalogue (calculé une fois)
+// Petit repère du livre (« IX ») sur les cartes ; le livre en cours est mis en avant.
+function bookTag(hero) {
+  if (!hero.book) return null;
+  const label = state.t(`book.${hero.book}`);
+  const s = document.createElement('span');
+  s.className = 'book-tag';
+  latestBook ??= state.heroes.reduce((m, h) => Math.max(m, h.book || 0), 0) || null;
+  s.classList.toggle('is-latest', hero.book === latestBook);
+  s.textContent = label.split(' ').pop();
+  s.title = label;
+  return s;
+}
+
 function card(hero) {
   const el = document.createElement('article');
   el.className = 'card';
@@ -331,6 +345,8 @@ function card(hero) {
     i.src = p; i.alt = ''; i.loading = 'lazy';
     icons.appendChild(i);
   }
+  const bk = bookTag(hero);
+  if (bk) icons.appendChild(bk);
   el.appendChild(icons);
 
   const rarity = displayRarity(hero);
@@ -512,7 +528,7 @@ function renderBannersView() {
   renderBanners($('#view-banners'), {
     t: state.t, lang: state.lang, heroById: new Map(state.heroes.map((h) => [h.id, h])),
     copies: (id) => (state.collection.owned[id] || []).length,
-    nameFor, epithetFor, openDetail: (hero) => openDetail(hero),
+    nameFor, epithetFor, bookTag, openDetail: (hero) => openDetail(hero),
     prefs: state.banners, savePrefs: writePrefs, nowIso: new Date().toISOString(),
   });
 }
@@ -835,6 +851,8 @@ function caserneCard(hero, unit, idx, total) {
     i.src = p; i.alt = ''; i.loading = 'lazy';
     icons.appendChild(i);
   }
+  const bk = bookTag(hero);
+  if (bk) icons.appendChild(bk);
   if (icons.childElementCount) el.appendChild(icons);
 
   // résumé lecture seule (masqué en mode édition)
