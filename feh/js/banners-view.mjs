@@ -41,6 +41,12 @@ function bannerCard(b, api, ownedIds, upcoming) {
   const { t, lang, nowIso } = api;
   const { ids, owned, missing, isPool } = bannerHeroes(b, api.data?.pools, ownedIds);
   const card = el('article', `ban-card${missing.length ? '' : ' is-complete'}`);
+  if (b.image) {
+    const img = el('img', 'ban-img');
+    img.loading = 'lazy'; img.alt = ''; img.src = b.image;
+    img.addEventListener('error', () => img.remove(), { once: true });
+    card.append(img);
+  }
   const head = el('header', 'ban-head');
   head.append(el('h3', null, b.name));
   if (b.manual) head.append(el('p', 'ban-manual', t('banners.manual')));
@@ -48,7 +54,7 @@ function bannerCard(b, api, ownedIds, upcoming) {
     ? t('banners.from', { date: fmt(b.start, lang), n: daysUntil(b.start, nowIso) })
     : t('banners.until', { date: fmt(b.end, lang), n: daysUntil(b.end, nowIso) });
   const type = t(`banners.type.${b.type}`) === `banners.type.${b.type}` ? b.type : t(`banners.type.${b.type}`);
-  head.append(el('p', 'ban-when', [upcoming ? t(`banners.tab.${gameTab(b)}`) : null, type, when].filter(Boolean).join(' · ')));
+  head.append(el('p', 'ban-when', [type, when].filter(Boolean).join(' · ')));
   const score = el('p', `ban-score ${missing.length ? 'ko' : 'ok'}`,
     !ids.length ? t('banners.noHeroes') : missing.length ? t('banners.score', { owned: owned.length, total: ids.length }) : t('banners.complete', { total: ids.length }));
   head.append(score);
@@ -95,20 +101,34 @@ export async function renderBanners(box, api) {
     only.addEventListener('change', () => { api.prefs.missingOnly = only.checked; api.savePrefs(); draw(); });
     bar.append(only, document.createTextNode(` ${api.t('banners.missingOnly')}`));
     parts.push(bar, el('p', 'ban-hint', api.t('banners.hint')));
-    // En cours : rangées comme dans le jeu (Nouveautés / Recommandés / Retours).
+    // Onglets comme dans le jeu (Nouveautés / Recommandés / Retours) : en cours, puis à venir.
     const now = current.filter(keep);
-    parts.push(el('h2', 'ban-section', `${api.t('banners.current')} (${now.length})`));
-    if (!now.length) parts.push(el('p', 'empty-note', api.t('banners.noneCurrent')));
-    for (const tab of GAME_TABS) {
-      const list = now.filter((b) => gameTab(b) === tab);
-      if (!list.length) continue;
-      parts.push(el('h3', 'ban-tab', `${api.t(`banners.tab.${tab}`)} (${list.length})`));
-      for (const b of list) parts.push(bannerCard(b, api, ownedIds, false));
-    }
     const soon = upcoming.filter(keep);
-    parts.push(el('h2', 'ban-section', `${api.t('banners.upcoming')} (${soon.length})`));
-    if (!soon.length) parts.push(el('p', 'empty-note', api.t('banners.noneUpcoming')));
-    for (const b of soon) parts.push(bannerCard(b, api, ownedIds, true));
+    if (!GAME_TABS.includes(api.prefs.tab)) api.prefs.tab = 'new';
+    const tabs = el('div', 'ban-tabs');
+    tabs.setAttribute('role', 'tablist');
+    for (const tab of GAME_TABS) {
+      const n = now.filter((b) => gameTab(b) === tab).length;
+      const m = soon.filter((b) => gameTab(b) === tab).length;
+      const btn = el('button', 'ban-tabbtn', `${api.t(`banners.tab.${tab}`)} (${n}${m ? ` + ${m}` : ''})`);
+      btn.type = 'button';
+      btn.setAttribute('role', 'tab');
+      btn.setAttribute('aria-selected', String(api.prefs.tab === tab));
+      if (m) btn.title = api.t('banners.tabHelp', { n, m });
+      btn.addEventListener('click', () => { api.prefs.tab = tab; api.savePrefs(); draw(); });
+      tabs.append(btn);
+    }
+    parts.push(tabs);
+    const inTab = (list) => list.filter((b) => gameTab(b) === api.prefs.tab);
+    const nowTab = inTab(now);
+    const soonTab = inTab(soon);
+    parts.push(el('h2', 'ban-section', `${api.t('banners.current')} (${nowTab.length})`));
+    if (!nowTab.length) parts.push(el('p', 'empty-note', api.t('banners.noneCurrent')));
+    for (const b of nowTab) parts.push(bannerCard(b, api, ownedIds, false));
+    if (soonTab.length) {
+      parts.push(el('h2', 'ban-section', `${api.t('banners.upcoming')} (${soonTab.length})`));
+      for (const b of soonTab) parts.push(bannerCard(b, api, ownedIds, true));
+    }
     parts.push(el('p', 'ban-source', api.t('banners.source', { date: fmt(d.generatedAt, api.lang) })));
     box.replaceChildren(...parts);
   };

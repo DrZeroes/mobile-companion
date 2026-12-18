@@ -441,3 +441,7 @@ textarea.build-in { resize: vertical; }
 .sum-mark { font-weight: 700; }
 .sum-mark.new { color: var(--owned, #3fae52); }
 .sum-mark.ok { color: var(--muted); }
+.ban-tabs { display: flex; gap: .3rem; margin: .5rem 0; border-bottom: 1px solid var(--border); overflow-x: auto; }
+.ban-tabbtn { border: 1px solid var(--border); border-bottom: 0; border-radius: 10px 10px 0 0; background: var(--bg); color: var(--fg); font: inherit; font-size: .85rem; padding: .4rem .7rem; cursor: pointer; white-space: nowrap; }
+.ban-tabbtn[aria-selected="true"] { background: var(--card); font-weight: 700; color: var(--accent); }
+.ban-img { display: block; width: 100%; max-width: 640px; height: auto; border-radius: 8px; margin-bottom: .4rem; background: var(--bg); }
