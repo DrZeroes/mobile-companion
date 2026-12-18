@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:47:00.638Z",
+  "generatedAt": "2026-12-18T11:27:33.284Z",
   "source": "Atlas Academy exports (JP basic_equip_lang_en + NA basic_equip)",
   "count": 2737,
   "ces": [
@@ -47468,7 +47468,7 @@
     },
     {
       "id": 2725,
-      "name": "アーチ・スマイリング",
+      "name": "Arch Smiling",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94098000.png",
@@ -47483,11 +47483,12 @@
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "アーチ・スマイリング"
     },
     {
       "id": 2726,
-      "name": "聖夜の一頁",
+      "name": "A Page of the Holy Night",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94098100.png",
@@ -47504,11 +47505,12 @@
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "聖夜の一頁"
     },
     {
       "id": 2727,
-      "name": "嗤う傍聴者",
+      "name": "The Sneering Listener",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94098200.png",
@@ -47522,11 +47524,12 @@
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "嗤う傍聴者"
     },
     {
       "id": 2728,
-      "name": "白雪と共に",
+      "name": "Together with Snow White",
       "rarity": 5,
       "ceType": "svtEquipEventReward",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94098300.png",
@@ -47542,11 +47545,12 @@
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "白雪と共に"
     },
     {
       "id": 2729,
-      "name": "背を押してくれたもの",
+      "name": "What Gave Me a Push",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93127200.png",
@@ -47560,11 +47564,12 @@
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "背を押してくれたもの"
     },
     {
       "id": 2730,
-      "name": "悪い子用プレゼント袋",
+      "name": "Present Bag for Bad Kids",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93127300.png",
@@ -47578,7 +47583,8 @@
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNAApprox": null,
+      "nameJP": "悪い子用プレゼント袋"
     },
     {
       "id": 402020,

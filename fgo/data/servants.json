@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:47:00.638Z",
+  "generatedAt": "2026-12-18T11:27:33.284Z",
   "source": "Atlas Academy exports (JP nice_servant_lore_lang_en + NA basic_servant) + Chaldea (chaldea-center/chaldea-data, obtain)",
   "count": 477,
   "naLagDays": 720,
@@ -22790,7 +22790,7 @@
     },
     {
       "id": 488,
-      "name": "ジャンヌ・ダルク・オルタ・サンタ",
+      "name": "Jeanne d'Arc Alter Santa",
       "aliases": [
         "ジャンヌオルタサンタ"
       ],
@@ -22834,11 +22834,12 @@
         "standardClassServant",
         "weakToEnumaElish"
       ],
-      "releasedJPApprox": true
+      "releasedJPApprox": true,
+      "nameJP": "ジャンヌ・ダルク・オルタ・サンタ"
     },
     {
       "id": 489,
-      "name": "天草四郎〔サンタ〕",
+      "name": "Amakusa Shirō (Santa)",
       "aliases": [
         "天草四郎サンタ"
       ],
@@ -22877,7 +22878,8 @@
         "standardClassServant",
         "weakToEnumaElish"
       ],
-      "releasedJPApprox": true
+      "releasedJPApprox": true,
+      "nameJP": "天草四郎〔サンタ〕"
     }
   ]
 }
