@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:27:33.284Z",
+  "generatedAt": "2026-12-19T10:52:29.377Z",
   "source": "Atlas Academy exports (JP basic_equip_lang_en + NA basic_equip)",
   "count": 2737,
   "ces": [
@@ -47560,7 +47560,7 @@
         "npDamage",
         "damage"
       ],
-      "obtain": null,
+      "obtain": "bond",
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
@@ -47579,7 +47579,7 @@
         "damage",
         "starRegen"
       ],
-      "obtain": null,
+      "obtain": "bond",
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,

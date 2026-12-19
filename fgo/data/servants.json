@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:27:33.284Z",
+  "generatedAt": "2026-12-19T10:52:29.377Z",
   "source": "Atlas Academy exports (JP nice_servant_lore_lang_en + NA basic_servant) + Chaldea (chaldea-center/chaldea-data, obtain)",
   "count": 477,
   "naLagDays": 720,
@@ -22823,7 +22823,9 @@
       "image": "https://static.atlasacademy.io/JP/Faces/f_3065000.png",
       "imageFull": "https://static.atlasacademy.io/JP/CharaGraph/306500/306500a@1.png",
       "naAvailable": false,
-      "obtain": [],
+      "obtain": [
+        "limited"
+      ],
       "releasedJP": "2026-12-17",
       "svtId": 306500,
       "traits": [
@@ -22834,7 +22836,7 @@
         "standardClassServant",
         "weakToEnumaElish"
       ],
-      "releasedJPApprox": true,
+      "releasedJPApprox": false,
       "nameJP": "ジャンヌ・ダルク・オルタ・サンタ"
     },
     {
@@ -22867,7 +22869,9 @@
       "image": "https://static.atlasacademy.io/JP/Faces/f_5061000.png",
       "imageFull": "https://static.atlasacademy.io/JP/CharaGraph/506100/506100a@1.png",
       "naAvailable": false,
-      "obtain": [],
+      "obtain": [
+        "eventReward"
+      ],
       "releasedJP": "2026-12-17",
       "svtId": 506100,
       "traits": [

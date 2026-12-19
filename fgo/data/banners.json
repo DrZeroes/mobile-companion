@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T11:27:33.284Z",
+  "generatedAt": "2026-12-19T10:52:29.377Z",
   "source": "https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/summons.json",
-  "count": 196,
+  "count": 197,
   "banners": [
     {
       "id": "2024_dragon_castle_pu2",
@@ -4781,6 +4781,19 @@
         85,
         463,
         13
+      ]
+    },
+    {
+      "id": "2026_12_christmas2026_pu",
+      "name": "清麗の夜は仄かな淡雪のようで ジャンヌ･ダルク･オルタ･サンタピックアップ召喚",
+      "type": "limited",
+      "startJP": "2026-12-17",
+      "endJP": "2026-12-31",
+      "image": "https://news.fate-go.jp/wp-content/uploads/2026/12/christmas2026_pu_lfyvy/top_banner.png",
+      "imageAlt": "https://media.fgo.wiki/e/e7/清丽之夜犹如飘渺烟雪_贞德·Alter·Santa推荐召唤_jp.png",
+      "link": "https://news.fate-go.jp/2026/12/christmas2026_pu/",
+      "servants": [
+        488
       ]
     }
   ]
