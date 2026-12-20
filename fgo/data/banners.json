@@ -1,23 +1,8 @@
 {
-  "generatedAt": "2026-12-19T10:52:29.377Z",
+  "generatedAt": "2026-12-20T10:56:08.982Z",
   "source": "https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/summons.json",
-  "count": 197,
+  "count": 196,
   "banners": [
-    {
-      "id": "2024_dragon_castle_pu2",
-      "name": "踊るドラゴン･キャッスル！ 諸葛孔明〔エルメロイⅡ世〕ピックアップ召喚",
-      "type": "limited",
-      "startJP": "2024-07-03",
-      "endJP": "2024-07-19",
-      "image": "https://news.fate-go.jp/wp-content/uploads/2024/dragon_castle_pu2_jiqou/top_banner.png",
-      "imageAlt": "https://media.fgo.wiki/c/c3/舞动龙宫城！_诸葛孔明〔埃尔梅罗Ⅱ世〕推荐召唤_jp.png",
-      "link": "https://news.fate-go.jp/2024/dragon_castle_pu2/",
-      "servants": [
-        37,
-        56,
-        134
-      ]
-    },
     {
       "id": "2024_dragon_castle_pu3",
       "name": "踊るドラゴン･キャッスル！ 清少納言(アーチャー)ピックアップ召喚",
