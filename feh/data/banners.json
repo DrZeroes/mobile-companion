@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:19:17.363Z",
+ "generatedAt": "2026-12-20T13:38:19.163Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -70,28 +70,6 @@
     "r3": 36
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2e/Banner_Focus_Double_Legends_Dimitri_Edelgard.webp/revision/latest/scale-to-width-down/640?cb=20261127160127"
-  },
-  {
-   "page": "Focus: Hall of Forms (Mar 2025)",
-   "name": "Focus: Hall of Forms Revival",
-   "type": "Hall of Forms Revival",
-   "start": "2026-12-05T07:00:00Z",
-   "end": "2026-12-20T06:59:59Z",
-   "focus": [
-    "Robin Exalts Other Half",
-    "Chrom Fated Honor",
-    "Tiki Fated Divinity",
-    "Panne Welcoming Dawn"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 3,
-    "r5": 3,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e5/Banner_Focus_Focus_Hall_of_Forms_Mar_2025.webp/revision/latest/scale-to-width-down/640?cb=20250326192640"
   },
   {
    "page": "Cho. Veronica, Att. & Rea. Heroes",
@@ -180,69 +158,6 @@
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/8c/Banner_Focus_Focus_Mythic_Revival_6.webp/revision/latest/scale-to-width-down/640?cb=20261213083728"
   },
   {
-   "page": "Focus: Weekly Revival 138",
-   "name": "Focus: Weekly Revival 138",
-   "type": "Weekly Revival",
-   "start": "2026-12-13T07:00:00Z",
-   "end": "2026-12-20T06:59:59Z",
-   "focus": [
-    "Azura Songs Reflection",
-    "Triandra Reverent Dream",
-    "Hortensia Little Charmer"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 4,
-    "r5": 2,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2a/Banner_Focus_Focus_Weekly_Revival_138.webp/revision/latest/scale-to-width-down/640?cb=20261213083738"
-  },
-  {
-   "page": "Focus: Weekly Revival 51",
-   "name": "Focus: Weekly Revival 51",
-   "type": "Weekly Revival",
-   "start": "2026-12-13T07:00:00Z",
-   "end": "2026-12-20T06:59:59Z",
-   "focus": [
-    "Tiki Torpid Dragon",
-    "Berkut Purgatorial Prince",
-    "Mareeta The Blades Pawn"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 4,
-    "r5": 2,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c2/Banner_Focus_Focus_Weekly_Revival_51.webp/revision/latest/scale-to-width-down/640?cb=20230225102641"
-  },
-  {
-   "page": "Focus: Weekly Revival 94",
-   "name": "Focus: Weekly Revival 94",
-   "type": "Weekly Revival",
-   "start": "2026-12-13T07:00:00Z",
-   "end": "2026-12-20T06:59:59Z",
-   "focus": [
-    "Fjorm Ice Ascendant",
-    "Malice Deft Sellsword",
-    "Wolf Coyotes Loyal"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 4,
-    "r5": 2,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/86/Banner_Focus_Focus_Weekly_Revival_94.webp/revision/latest/scale-to-width-down/640?cb=20241006082819"
-  },
-  {
    "page": "Focus: Tempest Trials (Daughters Finale)",
    "name": "Focus: Tempest Trials",
    "type": "Tempest Trials",
@@ -302,10 +217,32 @@
     "focus5": 3,
     "r5": 3,
     "sp4": 3,
-    "r4": 55,
+    "r4": 52,
     "r3": 36
    },
-   "image": null
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/7d/Banner_Focus_Focus_Hall_of_Forms_Dec_2026.webp/revision/latest/scale-to-width-down/640?cb=20261220110546"
+  },
+  {
+   "page": "Free Summon: Fortuna's Gift",
+   "name": "Free Summon: Fortuna's Gift",
+   "type": "Free Summon",
+   "start": "2026-12-18T07:00:00Z",
+   "end": "2027-01-02T06:59:59Z",
+   "focus": [
+    "Fomortiis Dark of Night",
+    "Alear Gifted Dragons",
+    "Hilda Holiday Layabout",
+    "Black Knight The Nights Blade",
+    "Sothis Silver Specter",
+    "Lysithea Gifted Students",
+    "Gatekeeper Midwinter Toil",
+    "Yunaka Spirited Envoy"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 100
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c5/Banner_Focus_Free_Summon_Fortunas_Gift.webp/revision/latest/scale-to-width-down/640?cb=20261220110555"
   },
   {
    "page": "Focus: Weekly Revival 133",
