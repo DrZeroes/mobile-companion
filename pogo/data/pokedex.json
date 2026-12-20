@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:36:39.088Z",
+ "generatedAt": "2026-12-20T11:47:36.717Z",
  "source": "https://pokemon-go-api.github.io/pokemon-go-api/api/pokedex.json",
  "wiki": "https://pokemongo.fandom.com",
  "count": 1690,
@@ -35122,11 +35122,12 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": null,
+    "released": "2027-01-19",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
-    "gmax": null
+    "gmax": null,
+    "event": "Gone Fishing"
    }
   },
   {
@@ -35147,11 +35148,12 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": null,
+    "released": "2027-01-19",
     "shiny": null,
     "shadow": null,
     "dynamax": null,
-    "gmax": null
+    "gmax": null,
+    "event": "Gone Fishing"
    }
   },
   {
@@ -43075,7 +43077,7 @@
    "gmax": false,
    "rel": {
     "released": "2025-07-15",
-    "shiny": null,
+    "shiny": "2027-01-19",
     "shadow": null,
     "dynamax": null,
     "gmax": null,
@@ -43102,7 +43104,7 @@
    "gmax": false,
    "rel": {
     "released": "2025-07-15",
-    "shiny": null,
+    "shiny": "2027-01-19",
     "shadow": null,
     "dynamax": null,
     "gmax": null,
@@ -43129,7 +43131,7 @@
    "gmax": false,
    "rel": {
     "released": "2025-07-15",
-    "shiny": null,
+    "shiny": "2027-01-19",
     "shadow": null,
     "dynamax": null,
     "gmax": null,
@@ -43156,7 +43158,7 @@
    "gmax": false,
    "rel": {
     "released": "2025-07-15",
-    "shiny": null,
+    "shiny": "2027-01-19",
     "shadow": null,
     "dynamax": null,
     "gmax": null,
