@@ -621,7 +621,7 @@
     "titleFr": "Attaque féline"
   },
   "Tibarn Storm King": {
-    "titleFr": "Roi des tempêtes"
+    "titleFr": "Roi tempétueux"
   },
   "Tormod Indomitable Will": {
     "titleFr": "Volonté Sauvage"
@@ -1120,5 +1120,11 @@
   },
   "Sylvain Ladies Knight": {
     "titleFr": "Preux Chevalier"
+  },
+  "Leila Superb Shadow": {
+    "titleFr": "Ombre splendide"
+  },
+  "Alear And Sommie": {
+    "titleFr": "Et Sommie !"
   }
 }

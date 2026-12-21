@@ -310,5 +310,6 @@
   "banners.hide": "Masquer",
   "banners.unhide": "Réafficher",
   "banners.hideHelp": "Masquer cette bannière (déjà faite, ou absente de mon jeu). Retenu avec ta collection, sur tous tes appareils.",
-  "banners.hiddenList": "Bannières masquées ({n})"
+  "banners.hiddenList": "Bannières masquées ({n})",
+  "banners.type.New Heroes Revival": "Nouveaux héros, le retour"
 }
