@@ -478,3 +478,23 @@ textarea.build-in { resize: vertical; }
   color: var(--accent); font-weight: 600; }
 .facet-row[data-facet="color"] .facet-chip { border-left: 4px solid var(--chip-color); }
 @media (max-width: 520px) { .facet-row { flex-direction: column; gap: .2rem; } .facet-label { flex: none; } }
+/* Bannières compactes : résumé sur une ligne, détail à l'ouverture. */
+.ban-card { padding: .45rem .6rem; margin: .4rem 0; }
+.ban-card > summary.ban-sum { display: block; cursor: pointer; list-style: none; }
+.ban-top { display: flex; gap: .6rem; align-items: center; }
+.ban-card > summary.ban-sum::-webkit-details-marker { display: none; }
+.ban-top::after { content: "▸"; margin-left: auto; color: var(--muted); font-size: .9rem; }
+.ban-card[open] .ban-top::after { content: "▾"; }
+.ban-thumb { flex: 0 0 96px; height: 54px; border-radius: 6px; overflow: hidden; background: var(--bg); }
+.ban-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ban-info { display: flex; flex-direction: column; min-width: 0; gap: .05rem; }
+.ban-title { font-size: .9rem; line-height: 1.2; }
+.ban-info .ban-when, .ban-info .ban-score { margin: 0; }
+.ban-mini { display: flex; flex-wrap: wrap; gap: .25rem; margin-top: .35rem; }
+.ban-mini-face { position: relative; width: 36px; height: 36px; border-radius: 50%; overflow: hidden; border: 2px solid var(--hero-color, var(--border)); background: var(--bg); }
+.ban-mini-face img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ban-mini-face.is-owned img { filter: grayscale(1); opacity: .45; }
+.ban-mini-ok { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-weight: 800; color: var(--owned, #3fae52); font-size: 1rem; }
+.ban-mini-txt { font-size: .65rem; display: flex; height: 100%; align-items: center; justify-content: center; }
+.ban-body { margin-top: .5rem; }
+.ban-head .ban-when { margin: .1rem 0 .3rem; }
