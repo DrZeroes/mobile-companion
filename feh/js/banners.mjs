@@ -74,6 +74,8 @@ export function bannerTitle(b, lang) {
   if (lang !== 'fr' || b.manual) return b.name;
   const arena = /^Free Summon:\s*Arena Reward\s*(\d+)$/.exec(b.name || '');
   if (arena) return `Invocation gratuite : récompense d'arène ${arena[1]}`;
+  const weekly = /^Focus:\s*Weekly Revival\s*(\d+)$/.exec(b.name || '');
+  if (weekly) return `Focus : retour hebdomadaire ${weekly[1]}`;
   const m = /^Focus:\s*(.+?)(\s+Revival)?$/.exec(b.name || '');
   if (!m || !NAME_FR[m[1]]) return b.name;
   return `Focus : ${NAME_FR[m[1]]}${m[2] ? ' (retour)' : ''}`;

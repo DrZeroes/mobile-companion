@@ -83,6 +83,6 @@ test('bannerTitle : traduit les noms connus en français, garde l\'anglais sinon
   assert.equal(bannerTitle({ name: 'Focus: Tempest Trials' }, 'fr'), 'Focus : tourmente');
   assert.equal(bannerTitle({ name: 'Free Summon: Arena Reward 9' }, 'fr'), "Invocation gratuite : récompense d'arène 9");
   assert.equal(bannerTitle({ name: 'Focus: New Power' }, 'fr'), 'Focus : nouveau pouvoir');
+  assert.equal(bannerTitle({ name: 'Focus: Weekly Revival 52' }, 'fr'), 'Focus : retour hebdomadaire 52');
   assert.equal(bannerTitle({ name: 'Focus: Hall of Forms' }, 'en'), 'Focus: Hall of Forms');
-  assert.equal(bannerTitle({ name: 'Focus: Weekly Revival 133' }, 'fr'), 'Focus: Weekly Revival 133');
 });

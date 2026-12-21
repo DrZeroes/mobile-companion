@@ -18,6 +18,24 @@
     "Yunaka Spirited Envoy",
     "Gatekeeper Midwinter Toil"
    ]
+  },
+  {
+   "name": "Nouveaux héros, le retour",
+   "hideIf": "New Heroes Revival",
+   "type": "New Heroes Revival",
+   "tab": "recommended",
+   "start": "2026-12-21T07:00:00Z",
+   "end": "2027-01-04T07:00:00Z",
+   "focus": [
+    "Alm For Others Sake",
+    "Tibarn Storm King",
+    "Leila Superb Shadow",
+    "Tiki Dragons Progeny",
+    "Tharja Gloomy Mage",
+    "Alear And Sommie",
+    "Yunaka Hidden Mask",
+    "Sharena Borrowed Divinity"
+   ]
   }
  ]
 }
