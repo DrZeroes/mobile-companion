@@ -48,57 +48,91 @@ function heroTile(id, api) {
   return tile;
 }
 
+// Cartes ouvertes (gardées pendant la visite, pour qu'un redessin ne les referme pas).
+const openCards = new Set();
+
+// Petits visages des héros en focus, sous le titre : en couleur s'il manque, grisé avec ✓ si possédé.
+function miniFaces(ids, api) {
+  const row = el('div', 'ban-mini');
+  for (const id of sortByColor(ids, api.heroById)) {
+    const hero = api.heroById.get(id);
+    const n = api.copies(id);
+    const f = el('span', `ban-mini-face ${n ? 'is-owned' : 'is-missing'}`);
+    f.title = `${hero ? api.nameFor(hero) : id}${n ? ' ✓' : ` · ${api.t('banners.missing')}`}`;
+    if (hero) f.style.setProperty('--hero-color', colorHex(hero.color));
+    if (hero?.image) {
+      const img = el('img');
+      img.loading = 'lazy'; img.alt = ''; img.src = hero.image;
+      f.append(img);
+    } else f.append(el('span', 'ban-mini-txt', (hero ? api.nameFor(hero) : id).slice(0, 2)));
+    if (n) f.append(el('span', 'ban-mini-ok', '✓'));
+    row.append(f);
+  }
+  return row;
+}
+
+// Carte repliable : résumé compact (vignette, nom, date, score, visages) ; le détail s'ouvre au toucher.
 function bannerCard(b, api, ownedIds, upcoming, redraw) {
   const { t, lang, nowIso } = api;
   const { ids, owned, missing, isPool } = bannerHeroes(b, api.data?.pools, ownedIds);
-  const card = el('article', `ban-card${missing.length ? '' : ' is-complete'}`);
+  const key = bannerKey(b);
+  const card = el('details', `ban-card${missing.length ? '' : ' is-complete'}`);
+  card.open = openCards.has(key);
+  card.addEventListener('toggle', () => { if (card.open) openCards.add(key); else openCards.delete(key); });
+
+  const sum = el('summary', 'ban-sum');
+  const thumb = el('span', 'ban-thumb');
+  const thumbSrc = b.image || api.heroById.get(sortByColor(b.focus || [], api.heroById)[0])?.image;
+  if (thumbSrc) {
+    const img = el('img');
+    img.loading = 'lazy'; img.alt = ''; img.src = thumbSrc;
+    img.addEventListener('error', () => img.remove(), { once: true });
+    thumb.append(img);
+  }
+  const info = el('span', 'ban-info');
+  const title = el('b', 'ban-title', bannerTitle(b, lang));
+  if (title.textContent !== b.name) title.title = b.name;
+  const when = upcoming
+    ? t('banners.from', { date: fmt(b.start, lang), n: daysUntil(b.start, nowIso) })
+    : t('banners.until', { date: fmt(b.end, lang), n: daysUntil(b.end, nowIso) });
+  const score = el('span', `ban-score ${missing.length ? 'ko' : 'ok'}`,
+    !ids.length ? t('banners.noHeroes') : missing.length ? t('banners.score', { owned: owned.length, total: ids.length }) : t('banners.complete', { total: ids.length }));
+  info.append(title, el('span', 'ban-when', when), score);
+  const top = el('span', 'ban-top');
+  top.append(thumb, info);
+  sum.append(top);
+  if (ids.length && !isPool) sum.append(miniFaces(ids, api));
+  card.append(sum);
+
+  // Détail (ouvert) : grande image, type, masquer, héros complets, simulateur.
+  const body = el('div', 'ban-body');
   if (b.image) {
     const img = el('img', 'ban-img');
     img.loading = 'lazy'; img.alt = ''; img.src = b.image;
     img.addEventListener('error', () => img.remove(), { once: true });
-    card.append(img);
-  } else if (b.focus?.length && b.focus.length <= 8) {
-    // Pas encore d'image sur le wiki : les visages des héros en focus, pour reconnaître la bannière.
-    const faces = el('div', 'ban-faces');
-    for (const id of sortByColor(b.focus, api.heroById)) {
-      const src = api.heroById.get(id)?.image;
-      if (!src) continue;
-      const img = el('img');
-      img.loading = 'lazy'; img.alt = ''; img.src = src;
-      img.addEventListener('error', () => img.remove(), { once: true });
-      faces.append(img);
-    }
-    if (faces.children.length) card.append(faces);
+    body.append(img);
   }
-  const head = el('header', 'ban-head');
-  const hide = el('button', 'ban-hide', api.isHidden(bannerKey(b)) ? t('banners.unhide') : t('banners.hide'));
+  const head = el('div', 'ban-head');
+  const hide = el('button', 'ban-hide', api.isHidden(key) ? t('banners.unhide') : t('banners.hide'));
   hide.type = 'button';
   hide.title = t('banners.hideHelp');
-  hide.addEventListener('click', () => { api.setHidden(bannerKey(b), !api.isHidden(bannerKey(b))); redraw(); });
-  const title = el('h3', null, bannerTitle(b, lang));
-  if (title.textContent !== b.name) title.title = b.name;
-  head.append(hide, title);
-  if (b.manual) head.append(el('p', 'ban-manual', t('banners.manual')));
-  const when = upcoming
-    ? t('banners.from', { date: fmt(b.start, lang), n: daysUntil(b.start, nowIso) })
-    : t('banners.until', { date: fmt(b.end, lang), n: daysUntil(b.end, nowIso) });
+  hide.addEventListener('click', () => { api.setHidden(key, !api.isHidden(key)); redraw(); });
   const type = t(`banners.type.${b.type}`) === `banners.type.${b.type}` ? b.type : t(`banners.type.${b.type}`);
-  head.append(el('p', 'ban-when', [type, when].filter(Boolean).join(' · ')));
-  const score = el('p', `ban-score ${missing.length ? 'ko' : 'ok'}`,
-    !ids.length ? t('banners.noHeroes') : missing.length ? t('banners.score', { owned: owned.length, total: ids.length }) : t('banners.complete', { total: ids.length }));
-  head.append(score);
-  card.append(head);
+  head.append(hide, el('p', 'ban-when', [type, when].filter(Boolean).join(' · ')));
+  if (b.manual) head.append(el('p', 'ban-manual', t('banners.manual')));
+  body.append(head);
+  card.append(body);
   if (!ids.length) return card;
   if (!isPool) {
     const row = el('div', 'ban-heroes');
     for (const id of sortByColor(ids, api.heroById)) row.append(heroTile(id, api));
-    card.append(row);
+    body.append(row);
     // Simulateur : seulement avec des taux connus (pas pour les bannières ajoutées à la main).
     if (canSimulate(b, api.data?.pools)) {
       const det = el('details', 'ban-sim');
       det.append(el('summary', null, t('sim.open')));
       det.addEventListener('toggle', () => { if (det.open && det.children.length === 1) det.append(summonPanel(b, api.data.pools, api)); });
-      card.append(det);
+      body.append(det);
     }
     return card;
   }
@@ -110,7 +144,7 @@ function bannerCard(b, api, ownedIds, upcoming, redraw) {
     const row = el('div', 'ban-heroes');
     for (const id of sortByColor(missing, api.heroById)) row.append(heroTile(id, api));
     det.append(row);
-    card.append(det);
+    body.append(det);
   }
   return card;
 }
@@ -169,7 +203,7 @@ export async function renderBanners(box, api) {
         const back = el('button', 'ban-hide', api.t('banners.unhide'));
         back.type = 'button';
         back.addEventListener('click', () => { api.setHidden(bannerKey(b), false); draw(); });
-        row.append(el('span', null, b.name), back);
+        row.append(el('span', null, bannerTitle(b, api.lang)), back);
         det.append(row);
       }
       parts.push(det);
