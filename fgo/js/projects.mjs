@@ -52,6 +52,14 @@ export function projectCost(data, servant, unit, target) {
   return out;
 }
 
+// Ressources dépensées entre deux états d'un même servant (avant → après : niveau, compétences, appends).
+const SPENT_FIELDS = ['level', 'skill1', 'skill2', 'skill3', 'append1', 'append2', 'append3', 'append4', 'append5'];
+export function spentCost(data, servant, before, after) {
+  if (!before || !after) return null;
+  const target = Object.fromEntries(SPENT_FIELDS.map((f) => [f, after[f] || 0]));
+  return projectCost(data, servant, before, target);
+}
+
 // Total de plusieurs projets. Les pièces de servant ne se partagent pas : elles ne sont pas additionnées.
 export function sumCosts(costs) {
   const out = { qp: 0, items: {}, exp: 0, embers: 0, grails: 0 };

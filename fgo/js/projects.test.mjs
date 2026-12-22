@@ -112,3 +112,24 @@ test('braises 5★ nécessaires, moins les braises 4★ en stock', async () => {
   assert.equal(embersNeeded(97200, 10), 0);
   assert.equal(embersNeeded(100000, 0), 2);
 });
+
+test('spentCost + spendItems : retirer du stock ce qui a été dépensé', async () => {
+  const { spentCost } = await import('./projects.mjs');
+  const { spendItems } = await import('./collection.mjs');
+  const before = { level: 90, skill1: 6, skill2: 6, skill3: 6 };
+  const after = { ...before, skill1: 9 };
+  const c = spentCost(data, M, before, after);
+  const ref = projectCost(data, M, before, { level: 90, skill1: 9, skill2: 6, skill3: 6 });
+  assert.deepEqual(c, ref);
+  assert.ok(c.qp > 0 && Object.keys(c.items).length);
+  assert.equal(spentCost(data, M, after, after).done, true, 'rien de dépensé');
+  assert.equal(spentCost(data, M, after, before).done, true, 'baisser ne dépense rien');
+  const [id, n] = Object.entries(c.items)[0];
+  let col = emptyCollection();
+  col = putItem(col, 'qp', c.qp + 5);
+  col = putItem(col, id, n - 1);
+  const next = spendItems(col, c);
+  assert.equal(next.items.qp, 5);
+  assert.equal(next.items[id], undefined, 'pas sous 0');
+  assert.equal(spendItems(col, null), col);
+});

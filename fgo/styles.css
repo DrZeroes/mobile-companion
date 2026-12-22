@@ -274,6 +274,7 @@ button.grand-main { color: var(--fg); cursor: pointer; }
 .project-line { margin: .4rem 0; font-size: .85rem; }
 .project-done { margin: .4rem 0; color: var(--owned); font-weight: 600; }
 .mats { display: flex; flex-wrap: wrap; gap: .3rem; }
+.spent:not(:empty) { margin: .6rem 0; padding: .5rem .6rem; border: 1px dashed var(--border); border-radius: 8px; }
 .mat { display: inline-flex; align-items: center; gap: .25rem; padding: .1rem .4rem .1rem .15rem; border: 1px solid var(--border); border-radius: 8px; font-size: .78rem; }
 .mat img { width: 1.9rem; height: 1.9rem; object-fit: contain; }
 .mat-name { color: var(--muted); font-size: .72rem; }
