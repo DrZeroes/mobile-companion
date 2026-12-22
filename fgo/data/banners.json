@@ -1,23 +1,8 @@
 {
-  "generatedAt": "2026-12-20T10:56:08.982Z",
+  "generatedAt": "2026-12-22T12:49:29.185Z",
   "source": "https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/summons.json",
   "count": 196,
   "banners": [
-    {
-      "id": "2024_dragon_castle_pu3",
-      "name": "踊るドラゴン･キャッスル！ 清少納言(アーチャー)ピックアップ召喚",
-      "type": "limited",
-      "startJP": "2024-07-05",
-      "endJP": "2024-07-19",
-      "image": "https://news.fate-go.jp/wp-content/uploads/2024/dragon_castle_pu3_twsqh/top_banner.png",
-      "imageAlt": "https://media.fgo.wiki/b/bb/舞动龙宫城！_清少纳言推荐召唤_jp.png",
-      "link": "https://news.fate-go.jp/2024/dragon_castle_pu3/",
-      "servants": [
-        276,
-        56,
-        134
-      ]
-    },
     {
       "id": "2024_2024summer_participation_cp2_pu",
       "name": "「水着イベント2024」参加条件クリア応援キャンペーン 第2弾ピックアップ召喚",
@@ -4779,6 +4764,21 @@
       "link": "https://news.fate-go.jp/2026/12/christmas2026_pu/",
       "servants": [
         488
+      ]
+    },
+    {
+      "id": "2026_12_christmas2026_pu2",
+      "name": "清麗の夜は仄かな淡雪のようでピックアップ2召喚",
+      "type": "limited",
+      "startJP": "2026-12-19",
+      "endJP": "2026-12-31",
+      "image": "https://news.fate-go.jp/wp-content/uploads/2026/12/christmas2026_pu2_vucas/top_banner.png",
+      "imageAlt": "https://media.fgo.wiki/7/77/清丽之夜犹如飘渺烟雪推荐召唤2_jp.png",
+      "link": "https://news.fate-go.jp/2026/12/christmas2026_pu2/",
+      "servants": [
+        276,
+        350,
+        199
       ]
     }
   ]
