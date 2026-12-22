@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:44:11.613Z",
+ "generatedAt": "2026-12-22T20:03:41.972Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -285,6 +285,31 @@
     "r3": 36
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/de/Banner_Focus_Focus_Weekly_Revival_95.webp/revision/latest/scale-to-width-down/640?cb=20241020073931"
+  },
+  {
+   "page": "New Heroes Return (Dec 21, 2026)",
+   "name": "New Heroes Return",
+   "type": "Returning",
+   "start": "2026-12-21T07:00:00Z",
+   "end": "2027-01-04T06:59:59Z",
+   "focus": [
+    "Alm For Others Sake",
+    "Alear And Sommie",
+    "Sharena Borrowed Divinity",
+    "Tibarn Storm King",
+    "Tharja Gloomy Mage",
+    "Tiki Dragons Progeny",
+    "Yunaka Hidden Mask",
+    "Leila Superb Shadow"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 6,
+    "sp4": 3,
+    "r4": 57,
+    "r3": 34
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/3/34/Banner_Focus_New_Heroes_Return_Dec_21_2026.webp/revision/latest/scale-to-width-down/640?cb=20261222090316"
   }
  ],
  "pools": {
