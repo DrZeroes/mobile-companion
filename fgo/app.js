@@ -106,6 +106,7 @@ const ctx = {
   async openCeDetail(id) { await openKind('ce', id); },
   async openMcDetail(id) { await openKind('mc', id); },
   async openCcDetail(id) { await openKind('cc', id); },
+  async openFarmDetail(id) { await openKind('farm', id); },
   async refreshDetail(id) {
     if ($('#detail').hidden) return;
     try { const k = DETAIL[ctx.detailKind]; k.refresh(await import(k.path), id); } catch (err) { console.error(err); }
@@ -120,6 +121,7 @@ const DETAIL = {
   servant: { path: './js/ui/detail.mjs', open: (m, id) => m.openDetail(id, ctx), close: (m) => m.closeDetail(ctx), refresh: (m, id) => m.refreshDetail(ctx, id) },
   ce: { path: './js/ui/ce-detail.mjs', open: (m, id) => m.openCeDetail(id, ctx), close: (m, quiet) => m.closeCeDetail(ctx, { quiet }), refresh: (m) => m.refreshCeDetail(ctx) },
   mc: { path: './js/ui/mc-detail.mjs', open: (m, id) => m.openMcDetail(id, ctx), close: (m, quiet) => m.closeMcDetail(ctx, { quiet }), refresh: (m) => m.refreshMcDetail(ctx) },
+  farm: { path: './js/ui/farm-detail.mjs', open: (m, id) => m.openFarmDetail(id, ctx), close: (m) => m.closeFarmDetail(ctx), refresh: (m) => m.refreshFarmDetail(ctx) },
   cc: { path: './js/ui/cc-detail.mjs', open: (m, id) => m.openCcDetail(id, ctx), close: (m, quiet) => m.closeCcDetail(ctx, { quiet }), refresh: (m) => m.refreshCcDetail(ctx) },
 };
 // Ouvre une fiche ; une fiche d'un autre type déjà ouverte est fermée d'abord (sans redessiner l'onglet pour CE / MC).

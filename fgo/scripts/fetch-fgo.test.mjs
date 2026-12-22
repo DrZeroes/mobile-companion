@@ -19,7 +19,7 @@ const fetchImpl = async (url) => {
 const tmpDir = async () => pathToFileURL(`${await mkdtemp(path.join(os.tmpdir(), 'fgo-'))}${path.sep}`);
 const base = (outDir, extra = {}) => ({
   fetchImpl, sleepImpl: async () => {}, now: () => new Date('2026-12-01T06:00:00Z'),
-  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadWikiNames: async () => new Map(), loadServantDates: async () => new Map(), loadMysticCodes: async () => null, loadCommandCodes: async () => null, ...extra,
+  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadWikiNames: async () => new Map(), loadServantDates: async () => new Map(), loadMysticCodes: async () => null, loadCommandCodes: async () => null, loadFarming: async () => null, ...extra,
 });
 
 test('EXPORTS : les 4 exports Atlas', () => {
@@ -248,4 +248,20 @@ test('Command Codes : écrits dans command-codes.json ; liste trop courte ou pan
   await run(base(outDir, { warn: (m) => warnings.push(m), loadCommandCodes: async () => { throw new Error('HTTP 502'); } }));
   assert.equal(JSON.parse(await readFile(file, 'utf8')).count, 3);
   assert.match(warnings.join('\n'), /Command Codes indisponibles \(HTTP 502\)/);
+});
+
+test('run : lieux de farm écrits, gardés si trop peu ou en échec', async () => {
+  const outDir = await tmpDir();
+  const farm = { quests: { 1: ['A', 's', 'w', 40, 1] }, items: { 6503: [[1, 50]], 6516: [[1, 20]] } };
+  await run(base(outDir, { minFarmItems: 2, loadFarming: async () => farm }));
+  const url = new URL('farming.json', outDir);
+  const written = JSON.parse(await readFile(url, 'utf8'));
+  assert.equal(written.count, 2);
+  assert.deepEqual(written.items[6503], [[1, 50]]);
+  const warnings = [];
+  await run(base(outDir, { minFarmItems: 2, warn: (m) => warnings.push(m), loadFarming: async () => ({ quests: {}, items: { 6503: [[1, 50]] } }) }));
+  assert.equal(JSON.parse(await readFile(url, 'utf8')).count, 2);
+  await run(base(outDir, { warn: (m) => warnings.push(m), loadFarming: async () => { throw new Error('HTTP 502'); } }));
+  assert.equal(JSON.parse(await readFile(url, 'utf8')).count, 2);
+  assert.ok(warnings.some((m) => m.includes('farming.json gardé')));
 });
