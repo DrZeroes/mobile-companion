@@ -492,3 +492,5 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .farm-list li.farm-jp { opacity: .7; }
 .farm-where { color: var(--muted); font-size: .8rem; }
 .farm-num { font-size: .85rem; }
+.farm-ce { display: flex; gap: .6rem; align-items: center; width: 100%; text-align: left; margin: .3rem 0; padding: .4rem; border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--fg); cursor: pointer; }
+.farm-ce .thumb { flex: none; }

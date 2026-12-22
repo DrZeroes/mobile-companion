@@ -1,7 +1,7 @@
 // fgo/js/ui/farm-detail.mjs - fiche d'une ressource : stock, manque, meilleures quêtes où la farmer.
 // Partage le panneau #detail des servants.
-import { h } from './dom.mjs';
-import { farmSpots, apFor } from '../farming.mjs';
+import { h, portrait } from './dom.mjs';
+import { farmSpots, apFor, dropCes, withBonus, CE_DROP_BONUS } from '../farming.mjs';
 import { loadMats, projectTotals, fmt } from './projects.mjs';
 
 let farmP = null;
@@ -43,8 +43,22 @@ function draw(ctx, data, farm) {
         ` · ${t('farm.run', { ap: s.ap, rate: s.rate })}`,
         s.daily ? ` · ${t('farm.daily')}` : '')))));
   }
+  // CE qui augmentent le drop de ce matériau (nom anglais = champ drop des CE).
+  const ces = dropCes(ctx.state.ces, item?.[0]);
+  parts.push(h('h3', { text: t('farm.ceTitle') }));
+  if (!ces.length) parts.push(h('p', { class: 'sub', text: t('farm.ceNone') }));
+  for (const c of ces) {
+    const own = ctx.state.collection.ces?.[String(c.id)];
+    const mlb = own && own.lb >= 4;
+    parts.push(h('button', { type: 'button', class: 'farm-ce', onclick: () => ctx.openCeDetail(c.id) },
+      portrait(c.image, c.name, 'CE', 'thumb'),
+      h('span', {},
+        h('strong', { text: c.name }), c.naAvailable ? null : h('span', { class: 'chip', text: ` ${t('card.jpOnly')}` }),
+        h('div', { class: 'farm-num', text: t('farm.ceBonus', CE_DROP_BONUS) }),
+        h('div', { class: 'farm-where', text: own ? (mlb ? t('farm.ceOwnedMlb') : t('farm.ceOwned', { lb: own.lb || 0 })) : t('farm.ceNotOwned') }),
+        best ? h('div', { class: 'farm-num', text: t('farm.ceWith', { n: withBonus(best, CE_DROP_BONUS.mlb).toFixed(1), quest: best.name }) }) : null)));
+  }
   parts.push(
-    h('h3', { text: t('farm.ceTitle') }),
     h('p', { class: 'sub', text: t('farm.ceHelp') }),
     h('p', { class: 'grid-count', text: t('farm.source') }),
   );

@@ -14,3 +14,9 @@ export function farmSpots(farm, itemId, limit = 6) {
 
 // PA estimés pour obtenir n objets à cet endroit.
 export const apFor = (n, spot) => Math.ceil(Math.max(0, n) * spot.apPerDrop);
+
+// CE qui augmentent le drop d'un matériau : +5 %, +25 % à MLB (appliqué au taux d'origine).
+export const CE_DROP_BONUS = { base: 5, mlb: 25 };
+export const dropCes = (ces, itemName) => (itemName ? (ces || []).filter((c) => c.drop === itemName) : []);
+// PA par objet avec un bonus de drop (en %), ex. 25 → taux × 1,25.
+export const withBonus = (spot, bonus) => spot.apPerDrop / (1 + bonus / 100);
