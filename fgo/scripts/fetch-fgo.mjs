@@ -11,6 +11,7 @@ import { fetchWikiNames, applyWikiNames, isJapanese } from './lib/wiki-names.mjs
 import { servantDates } from './lib/servant-dates.mjs';
 import { buildMysticCodes, MC_EXPORTS } from './lib/mystic-codes.mjs';
 import { buildCommandCodes, CC_EXPORTS } from './lib/command-codes.mjs';
+import { DROP_URL, bestQuests, fetchQuests, buildFarming } from './lib/farming.mjs';
 import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, gssrList, gachaRates, statsMap, materialsData } from './lib/normalize.mjs';
 
 export const EXPORTS = {
@@ -147,6 +148,8 @@ export async function run({
   minMysticCodes = 20,
   loadCommandCodes = null,
   minCommandCodes = 50,
+  loadFarming = null,
+  minFarmItems = 50,
   loadWikiNames = (kind, ids) => fetchWikiNames(kind, ids, { fetchImpl }),
 } = {}) {
   const opts = { fetchImpl };
@@ -301,6 +304,25 @@ export async function run({
       }
     }
   } catch (err) { warn(`[fetch-fgo] Command Codes indisponibles (${err.message}) — command-codes.json gardé`); }
+  // Où farmer : taux de drop (Chaldea) + noms des quêtes (Atlas). Ancien fichier gardé si échec.
+  const farmUrl = new URL('farming.json', outDir);
+  try {
+    const prevFarm = await readFile(farmUrl, 'utf8').then(JSON.parse, () => null);
+    const farm = await (loadFarming || (async () => {
+      const domus = (await fetchExport(DROP_URL, { ...opts, expect: 'object' }))?.domusAurea;
+      const ids = [...new Set(Object.values(bestQuests(domus)).flat().map(([q]) => q))];
+      return buildFarming(domus, await fetchQuests(ids, prevFarm?.quests || {}, opts));
+    }))(prevFarm);
+    if (farm) {
+      const n = Object.keys(farm.items).length;
+      if (n < Math.max(minFarmItems, Object.keys(prevFarm?.items || {}).length * maxDropRatio)) {
+        warn(`[fetch-fgo] seulement ${n} matériaux à farmer — farming.json gardé`);
+      } else {
+        const out = { generatedAt, source: 'Chaldea dropData (Domus Aurea) + Atlas Academy quests', count: n, ...farm };
+        await writeFile(farmUrl, `${JSON.stringify(out, null, 1)}\n`, 'utf8');
+      }
+    }
+  } catch (err) { warn(`[fetch-fgo] lieux de farm indisponibles (${err.message}) — farming.json gardé`); }
   return { servants: servantsCatalog, ces: cesCatalog };
 }
 

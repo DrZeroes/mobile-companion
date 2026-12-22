@@ -18,7 +18,8 @@ function stockRow({ id, name, icon, n: needOf }, ctx, sync) {
   const state = h('span', { class: 'stock-state' });
   const row = h('label', { class: 'stock' },
     icon ? h('img', { src: icon, alt: '', loading: 'lazy' }) : null,
-    h('span', { class: 'stock-name', text: name }), input, state);
+    h('span', { class: 'stock-name', text: name }), input, state,
+    /^\d+$/.test(id) ? h('button', { type: 'button', class: 'stock-farm', text: '📍', title: t('farm.open', { name }), 'aria-label': t('farm.open', { name }), onclick: (e) => { e.preventDefault(); ctx.openFarmDetail(id); } }) : null);
   row.sync = () => {
     const n = have();
     const need = needFn();
