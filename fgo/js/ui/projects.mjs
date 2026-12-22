@@ -35,7 +35,7 @@ function mainChips(cost, ctx) {
   }, h('img', { src: MAIN_ICONS[k], alt: t(`project.${k}`), loading: 'lazy' }), h('strong', { text: `${k === 'qp' ? '' : '×'}${f(cost[k])}` })));
 }
 
-function costView(cost, data, ctx) {
+export function costView(cost, data, ctx) {
   const { t } = ctx;
   const stock = ctx.state.collection.items || {};
   const chip = (id, icon, n, label) => h('span', { class: `mat${(stock[id] || 0) >= n ? ' is-ok' : ''}`, title: `${label} × ${n}${stock[id] ? ` (${t('project.inStock', { n: stock[id] })})` : ''}` },

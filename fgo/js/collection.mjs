@@ -232,6 +232,22 @@ export function setItem(col, id, value) {
   return withSection(col, 'items', n ? { ...col.items, [key(id)]: n } : without(col.items || {}, key(id)));
 }
 
+// Retire du stock ce qui a été dépensé (QP, braises 5★, graals, matériaux), sans descendre sous 0.
+export function spendItems(col, cost) {
+  if (!cost) return col;
+  const items = { ...(col.items || {}) };
+  const take = (k, n) => {
+    if (!n) return;
+    const left = (items[k] || 0) - n;
+    if (left > 0) items[k] = left; else delete items[k];
+  };
+  take('qp', cost.qp);
+  take('embers', cost.embers);
+  take('grails', cost.grails);
+  for (const [id, n] of Object.entries(cost.items || {})) take(String(id), n);
+  return withSection(col, 'items', items);
+}
+
 export const isGrandIdea = (col, id) => !!col.grandIdeas?.[key(id)];
 
 export function setGrandIdea(col, id, on) {

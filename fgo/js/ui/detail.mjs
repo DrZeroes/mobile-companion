@@ -2,16 +2,18 @@
 import { h, portrait, selectEl, fieldInput, quickFill, boundsOf, stars, formatDate, tierBadges } from './dom.mjs';
 import {
   FATEGC_FIELDS, addServant, removeServant, setServantField, setGoal,
-  setWanted, setWantedPriority, TIERS, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel, isGrand, setGrand, isGrandIdea, setGrandIdea, setProject } from '../collection.mjs';
+  setWanted, setWantedPriority, TIERS, setWantedNote, setFields, SKILL_FIELDS, APPEND_FIELDS, maxLevel, isGrand, setGrand, isGrandIdea, setGrandIdea, setProject, spendItems } from '../collection.mjs';
 import { jpReleaseText, naReleaseText, grandSlotDate } from './release.mjs';
 import { GRAND_SLOTS, extraSlotOf, costumeOptions, traitLabel } from '../catalog-view.mjs';
 import { servantCard } from './cards.mjs';
-import { projectBox } from './projects.mjs';
+import { projectBox, costView, loadMats } from './projects.mjs';
+import { spentCost } from '../projects.mjs';
 import { kitBlock } from './svt-kit.mjs';
 
 let currentId = null;
 let dirty = false;
 let wide = false; // « Plus de détails » : fiche agrandie avec compétences et NP
+let baseline = null; // état du servant à l'ouverture (ou au dernier retrait) : ce qui a été dépensé depuis
 let touched = new Set(); // cartes à redessiner à la fermeture (fiches ouvertes + ancien Grand remplacé)
 
 export function openDetail(id, ctx) {
@@ -19,6 +21,7 @@ export function openDetail(id, ctx) {
   dirty = false;
   wide = false;
   touched = new Set([currentId]);
+  baseline = ctx.state.collection.servants[currentId] ? { ...ctx.state.collection.servants[currentId] } : null;
   draw(ctx);
   document.getElementById('detail').hidden = false;
 }
@@ -74,7 +77,36 @@ function draw(ctx) {
   const own = col().servants[id];
   const want = col().wanted[id];
   let projectEl = null;
-  const save = (next) => { dirty = true; ctx.save(next); projectEl?.refresh(); };
+  if (!own) baseline = null; else if (!baseline) baseline = { ...own };
+  // Ressources dépensées depuis l'ouverture de la fiche : on ne les retire du stock que sur demande.
+  const spentEl = h('div', { class: 'spent' });
+  let spentMsg = '';
+  const drawSpent = () => {
+    const cur = col().servants[id];
+    if (!cur || !baseline) { spentEl.replaceChildren(); return; }
+    loadMats().then((data) => {
+      const cost = spentCost(data, s, baseline, cur);
+      if (!cost || cost.done) { spentEl.replaceChildren(spentMsg ? h('p', { class: 'grid-count', text: spentMsg }) : ''); return; }
+      spentEl.replaceChildren(
+        h('p', { class: 'project-line' }, h('strong', { text: t('detail.spent') })),
+        costView(cost, data, ctx),
+        h('p', { class: 'grid-count', text: t('detail.spentHelp') }),
+        h('button', {
+          type: 'button', class: 'lang', text: `🎒 ${t('detail.spend')}`,
+          onclick: () => {
+            const now = col().servants[id];
+            if (!now) return;
+            ctx.save(spendItems(col(), cost));
+            dirty = true;
+            baseline = { ...now };
+            spentMsg = `✓ ${t('detail.spentDone')}`;
+            drawSpent();
+            projectEl?.refresh();
+          },
+        }));
+    }, () => spentEl.replaceChildren());
+  };
+  const save = (next) => { dirty = true; spentMsg = ''; ctx.save(next); projectEl?.refresh(); drawSpent(); };
   const redraw = (next) => { save(next); draw(ctx); };
   // Le servant a pu être retiré ailleurs (carte, import) pendant que la fiche est ouverte.
   const live = () => {
@@ -205,6 +237,7 @@ function draw(ctx) {
       h('h3', { text: t('detail.skills') }),
       withBulk(group(SKILL_FIELDS), SKILL_FIELDS),
       withBulk(group(APPEND_FIELDS), APPEND_FIELDS),
+      spentEl,
       h('h3', { text: t('detail.cards') }),
       group(['card1', 'card2', 'card3', 'card4', 'card5'], (f) => `${t(`field.${f}`)} · ${deckLabel(s.deck[Number(f.slice(4)) - 1])}`),
     );
@@ -261,5 +294,6 @@ function draw(ctx) {
   body.replaceChildren(...(wide
     ? [h('div', { class: 'detail-top' }, parts.slice(0, cut)), kitBlock(s, ctx), h('div', { class: 'detail-rest' }, parts.slice(cut))]
     : parts));
+  drawSpent();
 }
 
