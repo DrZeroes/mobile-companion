@@ -311,5 +311,7 @@
   "banners.unhide": "Show again",
   "banners.hideHelp": "Hide this banner (already done, or not in my game). Saved with your collection, on all your devices.",
   "banners.hiddenList": "Hidden banners ({n})",
-  "banners.type.New Heroes Revival": "New Heroes Revival"
+  "banners.type.New Heroes Revival": "New Heroes Revival",
+  "banners.periodNow": "{start} – {end} ({n} d left)",
+  "banners.periodSoon": "{start} – {end} (in {n} d)"
 }

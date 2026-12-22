@@ -92,9 +92,10 @@ function bannerCard(b, api, ownedIds, upcoming, redraw) {
   const info = el('span', 'ban-info');
   const title = el('b', 'ban-title', bannerTitle(b, lang));
   if (title.textContent !== b.name) title.title = b.name;
-  const when = upcoming
-    ? t('banners.from', { date: fmt(b.start, lang), n: daysUntil(b.start, nowIso) })
-    : t('banners.until', { date: fmt(b.end, lang), n: daysUntil(b.end, nowIso) });
+  // Période complète : date d'arrivée et date de fin.
+  const when = t(upcoming ? 'banners.periodSoon' : 'banners.periodNow', {
+    start: fmt(b.start, lang), end: fmt(b.end, lang), n: daysUntil(upcoming ? b.start : b.end, nowIso),
+  });
   const score = el('span', `ban-score ${missing.length ? 'ko' : 'ok'}`,
     !ids.length ? t('banners.noHeroes') : missing.length ? t('banners.score', { owned: owned.length, total: ids.length }) : t('banners.complete', { total: ids.length }));
   info.append(title, el('span', 'ban-when', when), score);
