@@ -29,3 +29,13 @@ test('farming.json : matériaux courants présents', async () => {
   assert.ok(data.count >= 50);
   assert.ok(farmSpots(data, 6503).length > 0, 'Proof of Hero');
 });
+
+test('dropCes + withBonus : CE de drop du matériau', async () => {
+  const { dropCes, withBonus } = await import('./farming.mjs');
+  const ces = [{ id: 1, drop: 'Claw of Chaos' }, { id: 2 }, { id: 3, drop: 'Dragon Fang' }];
+  assert.deepEqual(dropCes(ces, 'Claw of Chaos').map((c) => c.id), [1]);
+  assert.deepEqual(dropCes(ces, null), []);
+  assert.equal(withBonus({ apPerDrop: 25 }, 25), 20);
+  const real = JSON.parse(await readFile(new URL('../data/ces.json', import.meta.url), 'utf8')).ces;
+  assert.ok(dropCes(real, 'Claw of Chaos').length >= 1);
+});
