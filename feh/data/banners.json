@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:38:19.163Z",
+ "generatedAt": "2026-12-22T07:44:11.613Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -49,27 +49,6 @@
     "r3": 36
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/75/Banner_Focus_Focus_Chosen_Heroes.webp/revision/latest/scale-to-width-down/640?cb=20261121111224"
-  },
-  {
-   "page": "Double Legends: Dimitri & Edelgard",
-   "name": "Double Legends: Dimitri & Edelgard",
-   "type": "Celebratory",
-   "start": "2026-11-27T07:00:00Z",
-   "end": "2026-12-22T06:59:59Z",
-   "focus": [
-    "Dimitri Echoing Roar",
-    "Edelgard Sharpest Claws",
-    "Alvig Past-Trekker"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 3,
-    "r5": 3,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2e/Banner_Focus_Double_Legends_Dimitri_Edelgard.webp/revision/latest/scale-to-width-down/640?cb=20261127160127"
   },
   {
    "page": "Cho. Veronica, Att. & Rea. Heroes",
