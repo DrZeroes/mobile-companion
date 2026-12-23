@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T20:03:41.972Z",
+ "generatedAt": "2026-12-23T19:45:04.602Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -310,6 +310,31 @@
     "r3": 34
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/3/34/Banner_Focus_New_Heroes_Return_Dec_21_2026.webp/revision/latest/scale-to-width-down/640?cb=20261222090316"
+  },
+  {
+   "page": "Focus: Double Special Heroes (Dec 2026)",
+   "name": "Focus: Double Special Heroes",
+   "type": "Double Special Heroes",
+   "start": "2026-12-23T07:00:00Z",
+   "end": "2027-01-06T06:59:59Z",
+   "focus": [
+    "Marth Timeless Warmth",
+    "Ike Full-Tilt Merc",
+    "Shamir Snipers Path",
+    "Chrom Revitalized Fate",
+    "Caeda Cleansed Princess",
+    "Eikthyrnir Chiseled Trainer",
+    "Ash Divergent Brides",
+    "Robin Onsen Tactician"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 6,
+    "sp4": 3,
+    "r4": 54,
+    "r3": 34
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/4a/Banner_Focus_Focus_Double_Special_Heroes_Dec_2026.webp/revision/latest/scale-to-width-down/640?cb=20261223101931"
   }
  ],
  "pools": {
