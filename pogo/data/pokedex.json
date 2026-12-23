@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T11:47:36.717Z",
+ "generatedAt": "2026-12-23T13:19:11.901Z",
  "source": "https://pokemon-go-api.github.io/pokemon-go-api/api/pokedex.json",
  "wiki": "https://pokemongo.fandom.com",
  "count": 1690,
@@ -38563,7 +38563,7 @@
    "gmax": false,
    "rel": {
     "released": "2025-12-24",
-    "shiny": null,
+    "shiny": "2026-12-22",
     "shadow": null,
     "dynamax": null,
     "gmax": null,
@@ -38590,7 +38590,7 @@
    "gmax": false,
    "rel": {
     "released": "2025-12-24",
-    "shiny": null,
+    "shiny": "2026-12-22",
     "shadow": null,
     "dynamax": null,
     "gmax": null,
@@ -38617,7 +38617,7 @@
    "gmax": false,
    "rel": {
     "released": "2025-12-24",
-    "shiny": null,
+    "shiny": "2026-12-22",
     "shadow": null,
     "dynamax": null,
     "gmax": null,
