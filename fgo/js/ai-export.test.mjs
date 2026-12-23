@@ -35,3 +35,20 @@ test('toAiMarkdown : section Mystic Codes avec niveau et compétences', () => {
   assert.match(md, /\| Combat Uniform \| 7 \| Gandr: Stun one enemy; Order Change \|/);
   assert.doesNotMatch(toAiMarkdown(col, [], [], { today: '2026-12-18' }), /Mystic Codes/);
 });
+
+test('toAiMarkdown : section Class Score avec les bonus, omise sans plateau commencé', () => {
+  const board = {
+    id: 1, name: 'Saber', classes: ['saber'],
+    squares: [
+      { id: 1, x: 0, y: 0, start: true, effect: { kind: 'card', name: 'Buster Card Strength Up', detail: '', value: 2 }, cost: [1, []] },
+      { id: 2, x: 1, y: 0, effect: { kind: 'spell', name: 'Command Spell Excitation', detail: '', value: null }, cost: [1, []] },
+    ],
+    lines: [[1, 2]],
+  };
+  const col = { servants: {}, ces: {}, classScore: { 1: { unlocked: [1, 2], target: [] } } };
+  const md = toAiMarkdown(col, [], [], { classBoards: [board], today: '2026-12-23' });
+  assert.match(md, /## Class Score \(1\)/);
+  assert.match(md, /\| Saber \| Saber \| 2\/2 \| Buster Card Strength Up \+2% \| 1\/1 upgraded \|/);
+  assert.match(md, /apply to every servant of the board's classes/);
+  assert.doesNotMatch(toAiMarkdown({ servants: {}, ces: {} }, [], [], { classBoards: [board] }), /Class Score/);
+});

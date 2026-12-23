@@ -1,6 +1,7 @@
 // fgo/js/ai-export.mjs - export « pour IA » : texte Markdown lisible (noms, classes, rareté, NP, skills, CE + effets),
 // à coller dans Gemini / ChatGPT / Claude pour demander une compo. En anglais : noms officiels NA, mieux compris des IA.
 // Pur, sans DOM.
+import { bonuses } from './class-score.mjs';
 
 const CLASS = {
   saber: 'Saber', archer: 'Archer', lancer: 'Lancer', rider: 'Rider', caster: 'Caster', assassin: 'Assassin',
@@ -31,7 +32,7 @@ export function ceRows(collection, ces) {
 
 // details : { [ceId]: { text: { base: [], mlb: [] } } } (ce-details.json), facultatif.
 // mysticCodes : liste de mystic-codes.json, facultative (section omise sans elle).
-export function toAiMarkdown(collection, servants, ces, { details = {}, mysticCodes = [], commandCodes = [], today = new Date().toISOString().slice(0, 10) } = {}) {
+export function toAiMarkdown(collection, servants, ces, { details = {}, mysticCodes = [], commandCodes = [], classBoards = [], today = new Date().toISOString().slice(0, 10) } = {}) {
   const sv = servantRows(collection, servants);
   const ce = ceRows(collection, ces);
   const out = [
@@ -74,6 +75,16 @@ export function toAiMarkdown(collection, servants, ces, { details = {}, mysticCo
   if (ccs.length) {
     out.push('', `## Command Codes (${ccs.length})`, '', row(['Command Code', '★', 'Copies', 'Effect']), row(['---', '---', '---', '---']));
     for (const c of ccs) out.push(row([c.name, c.rarity, collection.commandCodes[String(c.id)], c.detail || (c.fx || []).map((f) => f.buff).filter(Boolean).join(', ')]));
+  }
+  const started = classBoards.filter((b) => collection.classScore?.[String(b.id)]?.unlocked?.length);
+  if (started.length) {
+    out.push('', `## Class Score (${started.length})`, '', row(['Board', 'Classes', 'Squares', 'Bonuses', 'Command spells']), row(['---', '---', '---', '---', '---']));
+    for (const b of started) {
+      const r = bonuses(b, collection.classScore[String(b.id)].unlocked);
+      out.push(row([b.name, b.classes.map((c) => CLASS[c] || cap(c)).join(', '), `${r.done}/${r.total}`,
+        r.list.map((x) => `${x.label} +${x.value}%`).join(', ') || '-', `${r.spells}/${r.spellTotal} upgraded`]));
+    }
+    out.push('', "Class Score bonuses apply to every servant of the board's classes (and command spell upgrades to every battle).");
   }
   return `${out.join('\n')}\n`;
 }
