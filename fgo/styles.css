@@ -534,3 +534,4 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .cs-pct.is-max { font-weight: 600; }
 .cs-chips { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .5rem; }
 .cs-chip { border: 1px solid var(--border); border-radius: 999px; padding: .1rem .6rem; font-size: .82rem; }
+.cs-moon { fill: #d9dbe6; stroke: #b9bccb; stroke-width: 4; opacity: .7; }

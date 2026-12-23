@@ -99,28 +99,34 @@ export function render(root, ctx) {
 
       // Plateau.
       const xs = board.squares.map((s) => s.x);
-      const ys = board.squares.map((s) => s.y);
+      // Atlas compte y vers le haut, le SVG vers le bas : on retourne l'axe pour coller au jeu.
+      const Y = (s) => -s.y;
+      const ys = board.squares.map(Y);
       const pad = R + 6;
       const vb = [Math.min(...xs) - pad, Math.min(...ys) - pad, Math.max(...xs) - Math.min(...xs) + 2 * pad, Math.max(...ys) - Math.min(...ys) + 2 * pad];
       const open = new Set(board.squares.filter((s) => !done.has(s.id) && pathTo(board, unlocked, s.id)?.length === 1).map((s) => s.id));
       const lines = board.lines.map(([a, b]) => {
         const A = byId.get(a);
         const B = byId.get(b);
-        return A && B ? svg('line', { x1: A.x, y1: A.y, x2: B.x, y2: B.y, class: done.has(a) && done.has(b) ? 'cs-line is-done' : 'cs-line' }) : null;
+        return A && B ? svg('line', { x1: A.x, y1: Y(A), x2: B.x, y2: Y(B), class: done.has(a) && done.has(b) ? 'cs-line is-done' : 'cs-line' }) : null;
       });
       const nodes = board.squares.map((s) => {
-        if (isFree(s)) return svg('circle', { cx: s.x, cy: s.y, r: 6, class: `cs-free${done.has(s.id) ? ' is-done' : ''}` });
+        if (isFree(s)) return svg('circle', { cx: s.x, cy: Y(s), r: 6, class: `cs-free${done.has(s.id) ? ' is-done' : ''}` });
         const st = done.has(s.id) ? 'is-done' : aimed.has(s.id) ? 'is-target' : open.has(s.id) || (s.start && !done.has(s.id)) ? 'is-open' : 'is-locked';
         const g = svg('g', { class: `cs-node ${st}${selected === s.id ? ' is-selected' : ''}`, tabindex: 0, role: 'button', 'aria-label': s.effect?.detail || s.effect?.name || String(s.id) },
-          svg('circle', { cx: s.x, cy: s.y, r: R }),
-          s.icon ? svg('image', { href: s.icon, x: s.x - R * 0.75, y: s.y - R * 0.75, width: R * 1.5, height: R * 1.5 }) : null,
+          svg('circle', { cx: s.x, cy: Y(s), r: R }),
+          s.icon ? svg('image', { href: s.icon, x: s.x - R * 0.75, y: Y(s) - R * 0.75, width: R * 1.5, height: R * 1.5 }) : null,
           svg('title', {}, document.createTextNode(s.effect?.detail || s.effect?.name || '')));
         const pick = () => { selected = s.id; draw(); };
         g.addEventListener('click', pick);
         g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
         return g;
       });
-      const plate = svg('svg', { class: 'cs-board', viewBox: vb.join(' '), role: 'img', 'aria-label': board.name }, lines, nodes);
+      // La lune du jeu, entre les deux cases de départ.
+      const starts = board.squares.filter((q) => q.start);
+      const moon = starts.length === 2 ? svg('circle', { class: 'cs-moon', cx: (starts[0].x + starts[1].x) / 2, cy: (Y(starts[0]) + Y(starts[1])) / 2,
+        r: Math.hypot(starts[0].x - starts[1].x, Y(starts[0]) - Y(starts[1])) * 0.3 }) : null;
+      const plate = svg('svg', { class: 'cs-board', viewBox: vb.join(' '), role: 'img', 'aria-label': board.name }, moon, lines, nodes);
 
       // Case choisie.
       let panel = null;
