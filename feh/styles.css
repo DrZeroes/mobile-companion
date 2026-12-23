@@ -498,3 +498,11 @@ textarea.build-in { resize: vertical; }
 .ban-mini-txt { font-size: .65rem; display: flex; height: 100%; align-items: center; justify-content: center; }
 .ban-body { margin-top: .5rem; }
 .ban-head .ban-when { margin: .1rem 0 .3rem; }
+/* Catégorie du héros sur les vignettes des bannières */
+.ban-cat { font-size: .6rem; line-height: 1; padding: .12rem .35rem; border-radius: 999px; background: var(--border); color: var(--fg); white-space: nowrap; }
+.ban-cat.cat-standard { background: transparent; border: 1px solid var(--border); color: var(--muted); }
+.ban-cat.cat-special { background: #f3d9a4; color: #5a3d00; }
+.ban-cat.cat-legendary { background: #f0c64a; color: #3d2b00; }
+.ban-cat.cat-mythic { background: #b79cf0; color: #24104d; }
+.ban-cat.cat-rearmed, .ban-cat.cat-attuned, .ban-cat.cat-ascended, .ban-cat.cat-emblem, .ban-cat.cat-aided, .ban-cat.cat-entwined, .ban-cat.cat-chosen { background: #9fd3e8; color: #08303f; }
+.ban-cat.cat-duo, .ban-cat.cat-harmonized { background: #f4a9c0; color: #4a0e22; }

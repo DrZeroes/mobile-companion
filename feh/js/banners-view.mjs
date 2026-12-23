@@ -40,7 +40,9 @@ function heroTile(id, api) {
     const img = el('img', 'ban-portrait');
     img.loading = 'lazy'; img.alt = ''; img.src = hero.image || '';
     tile.style.setProperty('--hero-color', colorHex(hero.color));
-    tile.append(img, classIcon(hero), api.bookTag?.(hero) || '', el('b', null, api.nameFor(hero)), el('span', 'ban-epithet', api.epithetFor(hero)));
+    // Catégorie (Standard, Spécial, Légendaire, Mythique, Mystérieux…), mêmes libellés que le catalogue.
+    const cat = hero.category || 'standard';
+    tile.append(img, classIcon(hero), api.bookTag?.(hero) || '', el('span', `ban-cat cat-${cat}`, api.t(`category.${cat}`)), el('b', null, api.nameFor(hero)), el('span', 'ban-epithet', api.epithetFor(hero)));
   } else {
     tile.append(el('b', null, id));
   }
