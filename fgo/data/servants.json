@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:49:29.185Z",
+  "generatedAt": "2026-12-23T12:28:39.690Z",
   "source": "Atlas Academy exports (JP nice_servant_lore_lang_en + NA basic_servant) + Chaldea (chaldea-center/chaldea-data, obtain)",
   "count": 477,
   "naLagDays": 720,
@@ -22865,7 +22865,12 @@
       "gender": "male",
       "illustrator": "Ototsugu Konoe",
       "voice": "Koki Uchiyama",
-      "costumes": [],
+      "costumes": [
+        {
+          "id": 506130,
+          "name": "ローブ・オフ"
+        }
+      ],
       "image": "https://static.atlasacademy.io/JP/Faces/f_5061000.png",
       "imageFull": "https://static.atlasacademy.io/JP/CharaGraph/506100/506100a@1.png",
       "naAvailable": false,
