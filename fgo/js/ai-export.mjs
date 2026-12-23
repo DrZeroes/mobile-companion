@@ -1,7 +1,8 @@
 // fgo/js/ai-export.mjs - export « pour IA » : texte Markdown lisible (noms, classes, rareté, NP, skills, CE + effets),
 // à coller dans Gemini / ChatGPT / Claude pour demander une compo. En anglais : noms officiels NA, mieux compris des IA.
 // Pur, sans DOM.
-import { bonuses } from './class-score.mjs';
+import { bonuses, classScoreCosts } from './class-score.mjs';
+import { projectCost, sumCosts, itemList, otherItems, embersNeeded } from './projects.mjs';
 
 const CLASS = {
   saber: 'Saber', archer: 'Archer', lancer: 'Lancer', rider: 'Rider', caster: 'Caster', assassin: 'Assassin',
@@ -17,6 +18,69 @@ const row = (cells) => `| ${cells.map(cell).join(' | ')} |`;
 // Renforcements de cartes : « B+100, A+20 » (lettre de la carte du deck), « - » si aucun.
 const cardBoosts = (s, u) => [1, 2, 3, 4, 5].map((i) => [(s.deck?.[i - 1] || '?')[0].toUpperCase(), u[`card${i}`] || 0])
   .filter(([, n]) => n > 0).map(([c, n]) => `${c}+${n}`).join(', ') || '-';
+
+const TIER = { high: 'S', a: 'A', b: 'B', c: 'C', normal: 'unranked' };
+const TIER_ORDER = ['high', 'a', 'b', 'c', 'normal'];
+const servantLine = (s) => `${s.name} (${CLASS[s.classGroup] || cap(s.classGroup)} ${s.rarity}★)`;
+
+// Pour les questions « quoi invoquer / quoi farmer » : wishlist, projets, ce qui manque, stock, bannières à venir.
+export function planSections(collection, servants, { classBoards = [], mats = null, upcoming = [], today = '' } = {}) {
+  const out = [];
+  const byId = new Map(servants.map((s) => [String(s.id), s]));
+  const owned = collection.servants || {};
+
+  const wanted = Object.entries(collection.wanted || {}).map(([id, w]) => ({ s: byId.get(id), w, id })).filter((x) => x.s)
+    .sort((a, b) => TIER_ORDER.indexOf(a.w.priority) - TIER_ORDER.indexOf(b.w.priority) || (a.w.order ?? 1e9) - (b.w.order ?? 1e9) || b.s.rarity - a.s.rarity);
+  if (wanted.length) {
+    out.push('', `## Wishlist (${wanted.length})`, '', 'Servants I want to summon, by priority tier (S = most wanted). Owned = already in my account (I want more copies).', '',
+      row(['Servant', 'Class', '★', 'Tier', 'Owned', 'Note']), row(['---', '---', '---', '---', '---', '---']));
+    for (const { s, w, id } of wanted) out.push(row([s.name, CLASS[s.classGroup] || cap(s.classGroup), s.rarity, TIER[w.priority] || w.priority, owned[id] ? `yes (NP${owned[id].npLevel ?? 1})` : 'no', w.note || '']));
+  }
+
+  const projects = Object.entries(collection.projects || {}).map(([id, p]) => ({ s: byId.get(id), p, u: owned[id] || {}, id })).filter((x) => x.s);
+  if (projects.length) {
+    out.push('', `## Upgrade goals (${projects.length})`, '', 'Servants I am raising: current state → goal (level, skills S1/S2/S3, appends A1-A5).', '',
+      row(['Servant', 'Now', 'Goal']), row(['---', '---', '---']));
+    const fmtState = (o) => `Lv${o.level ?? 1}, ${o.skill1 ?? 1}/${o.skill2 ?? 1}/${o.skill3 ?? 1}, A ${[1, 2, 3, 4, 5].map((i) => o[`append${i}`] ?? 0).join('/')}`;
+    for (const { s, p, u } of projects) out.push(row([servantLine(s), fmtState(u), fmtState({ ...p, level: Math.max(p.level, u.level ?? 1) })]));
+  }
+
+  if (mats) {
+    const costs = projects.map(({ s, p, u }) => projectCost(mats, s, u, p));
+    const sum = sumCosts([...costs, ...classScoreCosts(collection, classBoards)]);
+    const have = collection.items || {};
+    const names = new Map(otherItems().map((x) => [x.id, x.name]));
+    const rows = [
+      ['QP', sum.qp, have.qp || 0],
+      ['Gold Ember (5★, same class)', embersNeeded(sum.exp, have.embers4 || 0), have.embers || 0],
+      ['Holy Grail', sum.grails, have.grails || 0],
+      ...itemList(mats, sum.items).map((x) => [names.get(x.id) || x.name, x.n, have[x.id] || 0]),
+    ].filter(([, need, h]) => need > h);
+    if (rows.length) {
+      out.push('', `## Materials still missing (${rows.length})`, '', 'For all my upgrade goals and targeted Class Score squares, after what I already have. Use it to tell me what to farm.', '',
+        row(['Material', 'Needed', 'Have', 'Missing']), row(['---', '---', '---', '---']));
+      for (const [name, need, h] of rows) out.push(row([name, need, h, need - h]));
+    }
+    const stock = Object.entries(have).filter(([, n]) => n > 0).map(([id, n]) => [
+      id === 'qp' ? 'QP' : id === 'embers' ? 'Gold Ember (5★)' : id === 'embers4' ? 'Silver Ember (4★)' : id === 'grails' ? 'Holy Grail' : (names.get(id) || mats.items?.[id]?.[0] || id), n]);
+    if (stock.length) {
+      out.push('', `## Inventory (${stock.length})`, '', row(['Item', 'Have']), row(['---', '---']));
+      for (const [name, n] of stock) out.push(row([name, n]));
+    }
+  }
+
+  const soon = upcoming.slice(0, 20);
+  if (soon.length) {
+    out.push('', `## Upcoming NA banners (estimated, next ${soon.length})`, '',
+      'Estimated from the JP calendar (JP date + NA delay, adjusted to the wiki\'s NA event calendar). Dates are approximate.', '',
+      row(['Start ≈', 'End ≈', 'Event', 'Featured servants']), row(['---', '---', '---', '---']));
+    for (const b of soon) {
+      const feat = b.servants.map((x) => `${x.s.name} ${x.s.rarity}★${x.owned ? ' (owned)' : x.wanted ? ' (on my wishlist)' : ''}${x.debut ? ' NEW' : ''}`).join(', ');
+      out.push(row([b.naStart, b.naEnd, b.event?.name || '', feat]));
+    }
+  }
+  return out;
+}
 
 export function servantRows(collection, servants) {
   const byId = new Map(servants.map((s) => [String(s.id), s]));
@@ -36,7 +100,7 @@ export function ceRows(collection, ces) {
 
 // details : { [ceId]: { text: { base: [], mlb: [] } } } (ce-details.json), facultatif.
 // mysticCodes : liste de mystic-codes.json, facultative (section omise sans elle).
-export function toAiMarkdown(collection, servants, ces, { details = {}, mysticCodes = [], commandCodes = [], classBoards = [], today = new Date().toISOString().slice(0, 10) } = {}) {
+export function toAiMarkdown(collection, servants, ces, { details = {}, mysticCodes = [], commandCodes = [], classBoards = [], mats = null, upcoming = [], today = new Date().toISOString().slice(0, 10) } = {}) {
   const sv = servantRows(collection, servants);
   const ce = ceRows(collection, ces);
   const out = [
@@ -91,5 +155,6 @@ export function toAiMarkdown(collection, servants, ces, { details = {}, mysticCo
     }
     out.push('', "Class Score bonuses apply to every servant of the board's classes (and command spell upgrades to every battle).");
   }
+  out.push(...planSections(collection, servants, { classBoards, mats, upcoming, today }));
   return `${out.join('\n')}\n`;
 }

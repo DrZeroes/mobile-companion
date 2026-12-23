@@ -52,3 +52,24 @@ test('toAiMarkdown : section Class Score avec les bonus, omise sans plateau comm
   assert.match(md, /apply to every servant of the board's classes/);
   assert.doesNotMatch(toAiMarkdown({ servants: {}, ces: {} }, [], [], { classBoards: [board] }), /Class Score/);
 });
+
+test('planSections : wishlist, objectifs, matériaux manquants, stock, bannières à venir', async () => {
+  const { planSections } = await import('./ai-export.mjs');
+  const svts = [{ id: 2, name: 'Altria Pendragon', classGroup: 'saber', rarity: 5 }, { id: 5, name: 'Scathach', classGroup: 'lancer', rarity: 5 }];
+  const mats = { servants: { 2: { exp: 0, asc: [], skill: [[100, [[6503, 3]]]], append: [] } }, exp: [[0, 10]], grails: {}, items: { 6503: ['Saber Monument', null, 100000] } };
+  const col = {
+    servants: { 2: { level: 1, skill1: 1, skill2: 1, skill3: 1 } },
+    wanted: { 5: { priority: 'high', note: 'for farming' } },
+    projects: { 2: { level: 1, skill1: 2, skill2: 1, skill3: 1, append1: 0, append2: 0, append3: 0, append4: 0, append5: 0 } },
+    items: { 6503: 1, qp: 50 },
+  };
+  const upcoming = [{ naStart: '2026-12-24', naEnd: '2026-12-30', event: { name: 'Space Phantasmoon' }, servants: [{ s: { name: 'Phantasmoon', rarity: 5 }, wanted: true, debut: true }] }];
+  const md = planSections(col, svts, { mats, upcoming }).join('\n');
+  assert.match(md, /\| Scathach \| Lancer \| 5 \| S \| no \| for farming \|/);
+  assert.match(md, /\| Altria Pendragon \(Saber 5★\) \| Lv1, 1\/1\/1, A 0\/0\/0\/0\/0 \| Lv1, 2\/1\/1, A 0\/0\/0\/0\/0 \|/);
+  assert.match(md, /\| QP \| 100 \| 50 \| 50 \|/);
+  assert.match(md, /\| Saber Monument \| 3 \| 1 \| 2 \|/);
+  assert.match(md, /## Inventory \(2\)/);
+  assert.match(md, /\| 2026-12-24 \| 2026-12-30 \| Space Phantasmoon \| Phantasmoon 5★ \(on my wishlist\) NEW \|/);
+  assert.deepEqual(planSections({ servants: {} }, svts, {}), []);
+});

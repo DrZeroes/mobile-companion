@@ -7,6 +7,7 @@ import { downloadJson, downloadText, readJsonFile, withUpdated } from '../shared
 import { collectionFor } from '../shared/backup.mjs';
 import { attachCloud } from '../shared/cloud-game.mjs';
 import { toAiMarkdown } from './js/ai-export.mjs';
+import { upcomingBanners } from './js/banners.mjs';
 import { emptyCollection, migrateFgoCollection } from './js/collection.mjs';
 import { toFategc } from './js/fategc.mjs';
 import { planImport } from './js/io.mjs';
@@ -227,8 +228,12 @@ async function main() {
   $('#export-fategc-btn').addEventListener('click', () => downloadJson(toFategc(state.collection), 'fategc-user-data.json'));
   $('#export-ai-btn').addEventListener('click', async () => {
     const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-    const [d, mc, cc, cb] = await Promise.all([get('data/ce-details.json'), get('data/mystic-codes.json'), get('data/command-codes.json'), get('data/class-boards.json')]);
-    downloadText(toAiMarkdown(state.collection, state.servants, state.ces, { details: d?.details || {}, mysticCodes: mc?.mysticCodes || [], commandCodes: cc?.commandCodes || [], classBoards: cb?.boards || [] }), 'ma-collection-fgo-ia.md', 'text/markdown');
+    const [d, mc, cc, cb, mats, bj, roadmap] = await Promise.all(['ce-details', 'mystic-codes', 'command-codes', 'class-boards', 'servant-mats', 'banners', 'roadmap'].map((f) => get(`data/${f}.json`)));
+    const lag = Number.isFinite(roadmap?.lagDays) ? roadmap.lagDays : state.meta.naLagDays;
+    const upcoming = upcomingBanners(bj?.banners || [], lag, new Date().toISOString(), state.collection, state.byId, roadmap?.events || []);
+    downloadText(toAiMarkdown(state.collection, state.servants, state.ces, {
+      details: d?.details || {}, mysticCodes: mc?.mysticCodes || [], commandCodes: cc?.commandCodes || [], classBoards: cb?.boards || [], mats, upcoming,
+    }), 'ma-collection-fgo-ia.md', 'text/markdown');
   });
   $('#import-btn').addEventListener('click', () => $('#import-file').click());
   $('#import-file').addEventListener('change', (e) => {
