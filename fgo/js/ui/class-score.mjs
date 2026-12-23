@@ -104,14 +104,24 @@ export function render(root, ctx) {
       const ys = board.squares.map(Y);
       const pad = R + 6;
       const vb = [Math.min(...xs) - pad, Math.min(...ys) - pad, Math.max(...xs) - Math.min(...xs) + 2 * pad, Math.max(...ys) - Math.min(...ys) + 2 * pad];
-      const open = new Set(board.squares.filter((s) => !done.has(s.id) && pathTo(board, unlocked, s.id)?.length === 1).map((s) => s.id));
+      // Atteint : débloqué, ou point de liaison (gratuit) au bout d'une case atteinte.
+      const reached = new Set(done);
+      for (let grew = true; grew;) {
+        grew = false;
+        for (const [a, b] of board.lines) if (reached.has(a) && !reached.has(b) && isFree(byId.get(b))) { reached.add(b); grew = true; }
+      }
+      // Débloquable : il ne manque qu'une case payante (les points de liaison ne comptent pas).
+      const open = new Set(board.squares.filter((s) => !done.has(s.id) && !isFree(s)
+        && pathTo(board, unlocked, s.id)?.filter((id) => !isFree(byId.get(id))).length === 1).map((s) => s.id));
       const lines = board.lines.map(([a, b]) => {
         const A = byId.get(a);
         const B = byId.get(b);
-        return A && B ? svg('line', { x1: A.x, y1: Y(A), x2: B.x, y2: Y(B), class: done.has(a) && done.has(b) ? 'cs-line is-done' : 'cs-line' }) : null;
+        if (!A || !B) return null;
+        const st = reached.has(a) && reached.has(b) ? ' is-done' : reached.has(a) && (open.has(b) || isFree(B)) ? ' is-open' : '';
+        return svg('line', { x1: A.x, y1: Y(A), x2: B.x, y2: Y(B), class: `cs-line${st}` });
       });
       const nodes = board.squares.map((s) => {
-        if (isFree(s)) return svg('circle', { cx: s.x, cy: Y(s), r: 6, class: `cs-free${done.has(s.id) ? ' is-done' : ''}` });
+        if (isFree(s)) return svg('circle', { cx: s.x, cy: Y(s), r: 6, class: `cs-free${reached.has(s.id) ? ' is-done' : ''}` });
         const st = done.has(s.id) ? 'is-done' : aimed.has(s.id) ? 'is-target' : open.has(s.id) || (s.start && !done.has(s.id)) ? 'is-open' : 'is-locked';
         const g = svg('g', { class: `cs-node ${st}${selected === s.id ? ' is-selected' : ''}`, tabindex: 0, role: 'button', 'aria-label': s.effect?.detail || s.effect?.name || String(s.id) },
           svg('circle', { cx: s.x, cy: Y(s), r: R }),
