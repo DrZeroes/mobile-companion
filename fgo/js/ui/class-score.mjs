@@ -146,7 +146,8 @@ export function render(root, ctx) {
         h('button', { type: 'button', class: 'lang', text: t('cs.show'), onclick: () => { selected = a.id; draw(); } }),
         aimed.has(a.id) ? null : h('button', { type: 'button', class: 'lang', text: t('cs.target'), onclick: () => save({ unlocked, target: [...target, a.id] }) })))) : null;
 
-      body.replaceChildren(tabs, summary, h('div', { class: 'cs-layout' }, plate, panel), aimedLine, h('div', { class: 'cs-actions' }, adviceBtn), adviceList);
+      // replaceChildren écrirait « null » en texte : on retire les blocs absents.
+      body.replaceChildren(...[tabs, summary, h('div', { class: 'cs-layout' }, plate, panel), aimedLine, h('div', { class: 'cs-actions' }, adviceBtn), adviceList].filter(Boolean));
     };
     draw();
   }, () => body.replaceChildren(h('p', { class: 'empty', text: t('cs.error') })));
