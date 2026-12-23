@@ -669,7 +669,7 @@
   "cs.have": "tu en as {n}",
   "cs.progress": "{done} / {total} cases",
   "cs.noBonus": "aucun bonus pour l'instant",
-  "cs.spells": "sorts de commande améliorés : {n} / {total}",
+  "cs.spells": "Sorts de commande : {n} / {total}",
   "cs.confirmUnlock": "Débloquer {n} case(s) et retirer du stock :\n{cost}",
   "cs.unlocked": "Débloquée.",
   "cs.pathCost": "{n} case(s) à débloquer :",
@@ -685,5 +685,15 @@
   "cs.advice": "Prochaines cases conseillées",
   "cs.steps": "({n} case(s))",
   "cs.short": "il manque des ressources",
-  "cs.show": "Voir"
+  "cs.show": "Voir",
+  "cs.kind.card": "Cartes",
+  "cs.kind.crit": "Critiques",
+  "cs.kind.np": "Dégâts du NP",
+  "cs.kind.star": "Étoiles",
+  "cs.kind.extra": "Carte Extra",
+  "cs.kind.other": "Autre",
+  "cs.color.buster": "Buster",
+  "cs.color.arts": "Arts",
+  "cs.color.quick": "Quick",
+  "cs.color.all": "Toutes"
 }

@@ -100,6 +100,8 @@ export function classScoreCosts(collection, boards) {
   }).filter(Boolean);
 }
 
+const colorOf = (name) => (/buster/i.test(name) ? 'buster' : /arts/i.test(name) ? 'arts' : /quick/i.test(name) ? 'quick' : null);
+
 export function bonuses(board, unlocked) {
   const done = new Set(unlocked);
   const sums = new Map();
@@ -118,11 +120,13 @@ export function bonuses(board, unlocked) {
       if (done.has(s.id)) spells += 1;
       continue;
     }
-    if (!done.has(s.id) || s.effect.value == null) continue;
-    const cur = sums.get(s.effect.name) || { label: s.effect.name, kind: s.effect.kind, value: 0 };
-    cur.value = Math.round((cur.value + s.effect.value) * 100) / 100;
+    if (s.effect.value == null) continue;
+    const cur = sums.get(s.effect.name) || { label: s.effect.name, kind: s.effect.kind, color: colorOf(s.effect.name), value: 0, max: 0 };
+    cur.max = Math.round((cur.max + s.effect.value) * 100) / 100;
+    if (done.has(s.id)) cur.value = Math.round((cur.value + s.effect.value) * 100) / 100;
     sums.set(s.effect.name, cur);
   }
+  // Tous les effets du plateau (value = obtenu, max = tout le plateau), les plus utiles d'abord.
   const list = [...sums.values()].sort((a, b) => WEIGHTS[b.kind] - WEIGHTS[a.kind] || a.label.localeCompare(b.label));
   return { list, spells, spellTotal, done: count, total };
 }

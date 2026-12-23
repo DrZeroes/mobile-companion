@@ -23,6 +23,30 @@ const svg = (tag, attrs = {}, ...children) => {
 };
 const R = 34;
 
+// Résumé lisible : progression, tableau cartes / critiques par couleur, puis les autres bonus.
+const pct = (x) => h('span', { class: `cs-pct${x.value >= x.max ? ' is-max' : ''}`, title: `max +${x.max} %` }, `+${x.value} %`, h('small', { text: ` / ${x.max}` }));
+function summaryView(r, t) {
+  const find = (kind, color) => r.list.find((x) => x.kind === kind && x.color === color);
+  const COLORS = ['buster', 'arts', 'quick'];
+  const row = (kind) => {
+    const all = find(kind, null);
+    if (!COLORS.some((c) => find(kind, c)) && !all) return null;
+    return h('tr', {}, h('th', { scope: 'row', text: t(`cs.kind.${kind}`) }),
+      COLORS.map((c) => h('td', {}, find(kind, c) ? pct(find(kind, c)) : '')), h('td', {}, all ? pct(all) : ''));
+  };
+  const table = h('table', { class: 'cs-table' },
+    h('thead', {}, h('tr', {}, h('th', {}), COLORS.map((c) => h('th', { class: `cs-${c}`, text: t(`cs.color.${c}`) })), h('th', { text: t('cs.color.all') }))),
+    h('tbody', {}, row('card'), row('crit')));
+  const others = r.list.filter((x) => !['card', 'crit'].includes(x.kind) || (x.kind === 'card' && !x.color));
+  return h('div', { class: 'cs-summary' },
+    h('p', { class: 'cs-progress' },
+      h('strong', { text: t('cs.progress', { done: r.done, total: r.total }) }),
+      h('progress', { max: r.total, value: r.done }),
+      h('span', { text: t('cs.spells', { n: r.spells, total: r.spellTotal }) })),
+    table,
+    h('div', { class: 'cs-chips' }, others.map((x) => h('span', { class: 'cs-chip' }, `${t(`cs.kind.${x.kind}`)} `, pct(x)))));
+}
+
 export function render(root, ctx) {
   const { t, state } = ctx;
   const prefs = state.prefs.classScore || (state.prefs.classScore = { board: 1 });
@@ -71,10 +95,7 @@ export function render(root, ctx) {
 
       // Résumé.
       const r = bonuses(board, unlocked);
-      const summary = h('p', { class: 'cs-summary' },
-        h('strong', { text: t('cs.progress', { done: r.done, total: r.total }) }), ' · ',
-        r.list.length ? r.list.map((x) => `${x.label} +${x.value}%`).join(', ') : t('cs.noBonus'),
-        ' · ', t('cs.spells', { n: r.spells, total: r.spellTotal }));
+      const summary = summaryView(r, t);
 
       // Plateau.
       const xs = board.squares.map((s) => s.x);

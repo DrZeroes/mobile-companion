@@ -82,7 +82,7 @@ export function toAiMarkdown(collection, servants, ces, { details = {}, mysticCo
     for (const b of started) {
       const r = bonuses(b, collection.classScore[String(b.id)].unlocked);
       out.push(row([b.name, b.classes.map((c) => CLASS[c] || cap(c)).join(', '), `${r.done}/${r.total}`,
-        r.list.map((x) => `${x.label} +${x.value}%`).join(', ') || '-', `${r.spells}/${r.spellTotal} upgraded`]));
+        r.list.filter((x) => x.value).map((x) => `${x.label} +${x.value}%`).join(', ') || '-', `${r.spells}/${r.spellTotal} upgraded`]));
     }
     out.push('', "Class Score bonuses apply to every servant of the board's classes (and command spell upgrades to every battle).");
   }

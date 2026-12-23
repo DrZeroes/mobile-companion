@@ -41,7 +41,11 @@ test('coût : chemin des cases visées, sans compter deux fois', () => {
 
 test('bonuses : totaux par effet, sorts de commande, progression sur les cases payantes', () => {
   const r = bonuses(board, [1, 2, 3, 32]);
-  assert.deepEqual(r.list, [{ label: 'NP Strength Up', kind: 'np', value: 5 }, { label: 'Buster Card Strength Up', kind: 'card', value: 6 }]);
+  assert.deepEqual(r.list, [
+    { label: 'NP Strength Up', kind: 'np', color: null, value: 5, max: 5 },
+    { label: 'Buster Card Strength Up', kind: 'card', color: 'buster', value: 6, max: 6 },
+    { label: 'C. Star Drop Rate Up', kind: 'star', color: null, value: 0, max: 5 },
+  ]);
   assert.deepEqual([r.spells, r.spellTotal, r.done, r.total], [0, 1, 3, 5]);
 });
 

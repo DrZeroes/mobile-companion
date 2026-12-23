@@ -669,7 +669,7 @@
   "cs.have": "you have {n}",
   "cs.progress": "{done} / {total} squares",
   "cs.noBonus": "no bonus yet",
-  "cs.spells": "command spells upgraded: {n} / {total}",
+  "cs.spells": "Command spells: {n} / {total}",
   "cs.confirmUnlock": "Unlock {n} square(s) and take out of the stock:\n{cost}",
   "cs.unlocked": "Unlocked.",
   "cs.pathCost": "{n} square(s) to unlock:",
@@ -685,5 +685,15 @@
   "cs.advice": "Next suggested squares",
   "cs.steps": "({n} square(s))",
   "cs.short": "resources missing",
-  "cs.show": "Show"
+  "cs.show": "Show",
+  "cs.kind.card": "Cards",
+  "cs.kind.crit": "Critical",
+  "cs.kind.np": "NP damage",
+  "cs.kind.star": "Stars",
+  "cs.kind.extra": "Extra card",
+  "cs.kind.other": "Other",
+  "cs.color.buster": "Buster",
+  "cs.color.arts": "Arts",
+  "cs.color.quick": "Quick",
+  "cs.color.all": "All"
 }
