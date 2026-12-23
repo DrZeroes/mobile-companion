@@ -29,7 +29,7 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
 const key = (id) => String(id);
 
 export function emptyCollection(today = todayIso()) {
-  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, mysticCodes: {}, commandCodes: {}, fategc: null };
+  return { version: 1, updated: today, servants: {}, wanted: {}, ces: {}, grands: {}, grandIdeas: {}, projects: {}, items: {}, duels: {}, mysticCodes: {}, commandCodes: {}, classScore: {}, fategc: null };
 }
 
 export function clampField(field, value) {
@@ -151,6 +151,19 @@ function normCommandCodes(raw) {
   return Object.fromEntries(Object.entries(o).filter(([k]) => /^[1-9]\d*$/.test(k)).map(([k, v]) => [k, ccCopies(v)]).filter(([, n]) => n > 0));
 }
 
+// Class Score : { idPlateau: { unlocked: [ids], target: [ids] } } ; une case débloquée n'est plus visée.
+const squareIds = (a) => [...new Set((Array.isArray(a) ? a : []).map(Number).filter((n) => Number.isInteger(n) && n > 0))].sort((x, y) => x - y);
+function normBoardScore(v) {
+  const unlocked = squareIds(v?.unlocked);
+  const done = new Set(unlocked);
+  return { unlocked, target: squareIds(v?.target).filter((id) => !done.has(id)) };
+}
+function normClassScore(raw) {
+  const o = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
+  return Object.fromEntries(Object.entries(o).filter(([k]) => /^[1-9]\d*$/.test(k)).map(([k, v]) => [k, normBoardScore(v)])
+    .filter(([, v]) => v.unlocked.length || v.target.length));
+}
+
 function normMysticCodes(raw) {
   const o = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
   return Object.fromEntries(Object.entries(o).filter(([k, v]) => /^[1-9]\d*$/.test(k) && v).map(([k, v]) => [k, { level: mcLevel(v.level) }]));
@@ -172,6 +185,7 @@ export function migrateFgoCollection(raw) {
     duels: normDuels(r.duels),
     mysticCodes: normMysticCodes(r.mysticCodes),
     commandCodes: normCommandCodes(r.commandCodes),
+    classScore: normClassScore(r.classScore),
     fategc: r.fategc && typeof r.fategc === 'object' ? r.fategc : null,
   };
 }
@@ -246,6 +260,13 @@ export function spendItems(col, cost) {
   take('grails', cost.grails);
   for (const [id, n] of Object.entries(cost.items || {})) take(String(id), n);
   return withSection(col, 'items', items);
+}
+
+export function setClassScore(col, boardId, value) {
+  const k = key(boardId);
+  const v = normBoardScore(value);
+  const rest = without(col.classScore || {}, k);
+  return withSection(col, 'classScore', v.unlocked.length || v.target.length ? { ...rest, [k]: v } : rest);
 }
 
 export const isGrandIdea = (col, id) => !!col.grandIdeas?.[key(id)];
