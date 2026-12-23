@@ -107,9 +107,11 @@ export function render(root, ctx) {
       if (s && !isFree(s)) {
         const path = pathTo(board, unlocked, s.id);
         const cost = path ? boardCost(board, path) : null;
-        const unlock = () => {
+        // spend = false : déjà fait dans le jeu, stock déjà à jour (rattrapage) : on coche seulement.
+        const unlock = (spend) => {
           const res = unlockWithPath(board, unlocked, s.id);
           if (!res) return;
+          if (!spend) { save({ unlocked: res.unlocked, target }); return; }
           const c = boardCost(board, res.added);
           const lines = [c.qp ? `QP ${fmtQp(c.qp)}` : null, ...Object.entries(c.items).map(([id, n]) => `${itemInfo(id).name} ×${fmt(n)}`)].filter(Boolean);
           if (!window.confirm(t('cs.confirmUnlock', { n: res.added.filter((id) => !isFree(byId.get(id))).length, cost: lines.join('\n') || '-' }))) return;
@@ -123,7 +125,8 @@ export function render(root, ctx) {
             ? h('p', { class: 'cs-state', text: t('cs.unlocked') })
             : path ? h('p', {}, t('cs.pathCost', { n: path.filter((id) => !isFree(byId.get(id))).length }), ' ', costView(cost)) : h('p', { text: t('cs.unreachable') }),
           h('div', { class: 'cs-actions' },
-            !done.has(s.id) && path ? h('button', { type: 'button', class: 'lang', text: t('cs.unlock'), onclick: unlock }) : null,
+            !done.has(s.id) && path ? h('button', { type: 'button', class: 'lang', text: t('cs.unlock'), title: t('cs.unlockHelp'), onclick: () => unlock(true) }) : null,
+            !done.has(s.id) && path ? h('button', { type: 'button', class: 'lang', text: t('cs.already'), title: t('cs.alreadyHelp'), onclick: () => unlock(false) }) : null,
             !done.has(s.id) ? h('button', { type: 'button', class: 'lang', text: t(aimed.has(s.id) ? 'cs.untarget' : 'cs.target'),
               onclick: () => save({ unlocked, target: aimed.has(s.id) ? target.filter((x) => x !== s.id) : [...target, s.id] }) }) : null,
             done.has(s.id) ? h('button', { type: 'button', class: 'lang', text: t('cs.relock'), onclick: () => save({ unlocked: relock(board, unlocked, s.id), target }) }) : null));
