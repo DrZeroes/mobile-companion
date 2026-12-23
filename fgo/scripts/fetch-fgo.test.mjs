@@ -19,7 +19,7 @@ const fetchImpl = async (url) => {
 const tmpDir = async () => pathToFileURL(`${await mkdtemp(path.join(os.tmpdir(), 'fgo-'))}${path.sep}`);
 const base = (outDir, extra = {}) => ({
   fetchImpl, sleepImpl: async () => {}, now: () => new Date('2026-12-01T06:00:00Z'),
-  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadWikiNames: async () => new Map(), loadServantDates: async () => new Map(), loadMysticCodes: async () => null, loadCommandCodes: async () => null, loadFarming: async () => null, ...extra,
+  minServants: 1, minCes: 1, outDir, overridesPath: new URL('no-such-overrides.json', outDir), loadRoadmap: async () => null, loadCeDetails: async () => null, loadTierlists: async () => null, loadWikiNames: async () => new Map(), loadServantDates: async () => new Map(), loadMysticCodes: async () => null, loadCommandCodes: async () => null, loadFarming: async () => null, loadClassBoards: async () => null, ...extra,
 });
 
 test('EXPORTS : les 4 exports Atlas', () => {
@@ -264,4 +264,20 @@ test('run : lieux de farm écrits, gardés si trop peu ou en échec', async () =
   await run(base(outDir, { warn: (m) => warnings.push(m), loadFarming: async () => { throw new Error('HTTP 502'); } }));
   assert.equal(JSON.parse(await readFile(url, 'utf8')).count, 2);
   assert.ok(warnings.some((m) => m.includes('farming.json gardé')));
+});
+
+test('Class Score : écrit dans class-boards.json ; trop peu ou panne → fichier gardé', async () => {
+  const outDir = await tmpDir();
+  const board = (id) => ({ id, name: `B${id}`, classes: [], squares: [{ id: 1, posX: 0, posY: 0, flags: ['start'], items: [{ item: { id: 1, name: 'QP' }, amount: 10 }] }], lines: [] });
+  await run(base(outDir, { minClassBoards: 2, loadClassBoards: async () => [board(1), board(2)] }));
+  const file = new URL('class-boards.json', outDir);
+  const text = await readFile(file, 'utf8');
+  assert.equal(JSON.parse(text).count, 2);
+  assert.match(text, /\n "generatedAt": /, 'generatedAt seul sur sa ligne (git diff -I du workflow)');
+  const warnings = [];
+  await run(base(outDir, { minClassBoards: 2, warn: (m) => warnings.push(m), loadClassBoards: async () => [board(1)] }));
+  assert.equal(JSON.parse(await readFile(file, 'utf8')).count, 2);
+  assert.match(warnings.join('\n'), /seulement 1 plateaux Class Score/);
+  await run(base(outDir, { warn: (m) => warnings.push(m), loadClassBoards: async () => { throw new Error('HTTP 502'); } }));
+  assert.match(warnings.join('\n'), /Class Score indisponible \(HTTP 502\)/);
 });

@@ -12,6 +12,7 @@ import { servantDates } from './lib/servant-dates.mjs';
 import { buildMysticCodes, MC_EXPORTS } from './lib/mystic-codes.mjs';
 import { buildCommandCodes, CC_EXPORTS } from './lib/command-codes.mjs';
 import { DROP_URL, bestQuests, fetchQuests, buildFarming } from './lib/farming.mjs';
+import { CB_EXPORT, buildClassBoards } from './lib/class-boards.mjs';
 import { buildServants, buildCes, obtainMap, releaseMap, naLagDays, bannerList, gssrList, gachaRates, statsMap, materialsData } from './lib/normalize.mjs';
 
 export const EXPORTS = {
@@ -150,6 +151,8 @@ export async function run({
   minCommandCodes = 50,
   loadFarming = null,
   minFarmItems = 50,
+  loadClassBoards = null,
+  minClassBoards = 9,
   loadWikiNames = (kind, ids) => fetchWikiNames(kind, ids, { fetchImpl }),
 } = {}) {
   const opts = { fetchImpl };
@@ -323,6 +326,20 @@ export async function run({
       }
     }
   } catch (err) { warn(`[fetch-fgo] lieux de farm indisponibles (${err.message}) — farming.json gardé`); }
+  // Plateaux Class Score (NA) : ancien fichier gardé si échec ou trop peu de plateaux.
+  const cbUrl = new URL('class-boards.json', outDir);
+  try {
+    const cbRaw = await (loadClassBoards || (() => fetchExport(CB_EXPORT, opts)))();
+    if (cbRaw) {
+      const { boards, items } = buildClassBoards(cbRaw);
+      if (boards.length < minClassBoards) {
+        warn(`[fetch-fgo] seulement ${boards.length} plateaux Class Score : class-boards.json gardé`);
+      } else {
+        const out = { generatedAt, source: `Atlas Academy export ${CB_EXPORT}`, count: boards.length, boards, items };
+        await writeFile(cbUrl, `${JSON.stringify(out, null, 1)}\n`, 'utf8');
+      }
+    }
+  } catch (err) { warn(`[fetch-fgo] Class Score indisponible (${err.message}) : class-boards.json gardé`); }
   return { servants: servantsCatalog, ces: cesCatalog };
 }
 

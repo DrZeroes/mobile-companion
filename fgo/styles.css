@@ -494,3 +494,33 @@ button.duel-art:hover, button.duel-art:focus-visible { outline: 3px solid var(--
 .farm-num { font-size: .85rem; }
 .farm-ce { display: flex; gap: .6rem; align-items: center; width: 100%; text-align: left; margin: .3rem 0; padding: .4rem; border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--fg); cursor: pointer; }
 .farm-ce .thumb { flex: none; }
+
+/* Class Score */
+.cs-boards { flex-wrap: wrap; margin-bottom: .5rem; }
+.cs-summary { font-size: .85rem; margin: .4rem 0; }
+.cs-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+@media (min-width: 900px) { .cs-layout:has(.cs-panel) { grid-template-columns: minmax(0, 1fr) 20rem; } }
+.cs-board { width: 100%; max-height: 72vh; background: var(--surface, rgba(127,127,127,.06)); border: 1px solid var(--border); border-radius: 12px; }
+.cs-line { stroke: var(--border); stroke-width: 6; }
+.cs-line.is-done { stroke: var(--accent, #c9a227); }
+.cs-free { fill: var(--border); }
+.cs-free.is-done { fill: var(--accent, #c9a227); }
+.cs-node { cursor: pointer; }
+.cs-node circle { stroke-width: 6; fill: #1d2330; stroke: #555; }
+.cs-node.is-locked { opacity: .35; }
+.cs-node.is-open circle { stroke: #8ab4f8; }
+.cs-node.is-target circle { stroke: #f28b82; stroke-dasharray: 10 6; }
+.cs-node.is-done circle { stroke: var(--accent, #c9a227); fill: #3a3220; }
+.cs-node.is-selected circle { stroke-width: 12; }
+.cs-node:focus { outline: none; }
+.cs-node:focus-visible circle { stroke: #fff; }
+.cs-panel { border: 1px solid var(--border); border-radius: 12px; padding: .6rem .8rem; font-size: .85rem; align-self: start; }
+.cs-panel h3 { margin: 0 0 .3rem; font-size: 1rem; }
+.cs-actions { display: flex; flex-wrap: wrap; gap: .4rem; margin: .4rem 0; }
+.cs-cost { display: inline-flex; flex-wrap: wrap; gap: .3rem .6rem; align-items: center; }
+.cs-item { display: inline-flex; align-items: center; gap: .15rem; white-space: nowrap; }
+.cs-item img { width: 1.6rem; height: 1.6rem; }
+.cs-item.is-short { color: #f28b82; }
+.cs-advice { font-size: .85rem; padding-left: 1.3rem; }
+.cs-advice li { margin: .35rem 0; }
+.cs-steps { opacity: .7; }

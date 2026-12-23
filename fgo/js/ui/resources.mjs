@@ -1,6 +1,8 @@
 // fgo/js/ui/resources.mjs - onglet Ressources : inventaire, besoins de tous les projets et ce qui manque.
 import { h } from './dom.mjs';
-import { itemList, commonItems, otherItems, parseAmount, resourceGroup, RESOURCE_GROUPS, embersNeeded } from '../projects.mjs';
+import { itemList, commonItems, otherItems, parseAmount, resourceGroup, RESOURCE_GROUPS, embersNeeded, sumCosts } from '../projects.mjs';
+import { classScoreCosts } from '../class-score.mjs';
+import { loadBoards } from './class-score.mjs';
 import { setItem } from '../collection.mjs';
 import { loadMats, projectTotals, fmt, fmtQp, MAIN_ICONS } from './projects.mjs';
 
@@ -84,14 +86,18 @@ export function render(root, ctx) {
     h('button', { type: 'button', class: 'lang', text: t('resources.unfold'), onclick: () => foldAll(true) })),
   h('p', { class: 'grid-count resources-help', text: t('resources.help') }), body, empty);
 
-  loadMats().then((data) => {
-    const { sum } = projectTotals(ctx, data);
+  // Besoins : projets de servants + cases Class Score visées.
+  Promise.all([loadMats(), loadBoards().catch(() => null)]).then(([data, cb]) => {
+    const sum = sumCosts([projectTotals(ctx, data).sum, ...classScoreCosts(state.collection, cb?.boards)]);
     const have4 = () => state.collection.items?.embers4 || 0;
     const main = ['qp', 'embers', 'embers4', 'grails'].map((id) => ({ id, name: t(`project.${id}`), icon: MAIN_ICONS[id],
       n: id === 'embers' ? () => embersNeeded(sum.exp, have4()) : id === 'embers4' ? 0 : sum[id] }));
-    const needed = itemList(data, sum.items);
+    // Sable d'étoiles & co. : déjà une ligne dans « autres objets », elle reçoit son besoin (pas de doublon).
+    const others = otherItems().map((x) => ({ ...x, n: sum.items[x.id] || 0 }));
+    const otherIds = new Set(others.map((x) => x.id));
+    const needed = itemList(data, sum.items).filter((x) => !otherIds.has(x.id));
     const ids = new Set(needed.map((x) => x.id));
-    const items = [...main, ...otherItems(), ...[...needed, ...commonItems(data).filter((x) => !ids.has(x.id))].sort((a, b) => a.order - b.order || a.id - b.id)];
+    const items = [...main, ...others, ...[...needed, ...commonItems(data).filter((x) => !ids.has(x.id))].sort((a, b) => a.order - b.order || a.id - b.id)];
     groups = RESOURCE_GROUPS.map((key) => {
       // Une saisie peut changer le besoin d'une autre ligne (braises 4★ → braises 5★) : on resynchronise le groupe.
       const rows = items.filter((x) => resourceGroup(x) === key).map((x) => stockRow(x, ctx, () => { for (const r of rows) r.sync(); syncCounts(); }));
