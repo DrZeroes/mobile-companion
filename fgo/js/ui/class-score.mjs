@@ -1,0 +1,150 @@
+// fgo/js/ui/class-score.mjs - onglet Class Score : plateau par classe, cases débloquées / visées, coût, conseils.
+import { h } from './dom.mjs';
+import { loadMats, fmt, fmtQp, MAIN_ICONS } from './projects.mjs';
+import { pathTo, unlockWithPath, relock, targetPathIds, boardCost, bonuses, advice, isFree } from '../class-score.mjs';
+import { setClassScore, spendItems } from '../collection.mjs';
+import { otherItems } from '../projects.mjs';
+
+let boardsP = null;
+export function loadBoards() {
+  if (!boardsP) {
+    boardsP = fetch('data/class-boards.json').then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+    boardsP.catch(() => { boardsP = null; });
+  }
+  return boardsP;
+}
+
+const SVG = 'http://www.w3.org/2000/svg';
+const svg = (tag, attrs = {}, ...children) => {
+  const el = document.createElementNS(SVG, tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null) el.setAttribute(k, String(v));
+  for (const c of children.flat()) if (c) el.append(c);
+  return el;
+};
+const R = 34;
+
+export function render(root, ctx) {
+  const { t, state } = ctx;
+  const prefs = state.prefs.classScore || (state.prefs.classScore = { board: 1 });
+  const body = h('div', { class: 'cs' }, h('p', { class: 'empty', text: t('cs.loading') }));
+  root.append(h('p', { class: 'grid-count resources-help', text: t('cs.help') }), body);
+
+  Promise.all([loadBoards(), loadMats().catch(() => ({ items: {} }))]).then(([cb, mats]) => {
+    const others = new Map(otherItems().map((x) => [x.id, x]));
+    const itemInfo = (id) => {
+      const k = String(id);
+      const m = mats.items?.[k];
+      if (m) return { name: m[0], icon: m[1] };
+      const o = others.get(k);
+      if (o) return { name: o.name, icon: o.icon };
+      const c = cb.items?.[k];
+      return { name: c?.[0] ?? k, icon: c?.[1] ?? null };
+    };
+    let selected = null;
+    let showAdvice = false;
+
+    const draw = () => {
+      const board = cb.boards.find((b) => b.id === prefs.board) || cb.boards[0];
+      const score = () => state.collection.classScore?.[board.id] || { unlocked: [], target: [] };
+      const { unlocked, target } = score();
+      const done = new Set(unlocked);
+      const aimed = new Set(target);
+      const byId = new Map(board.squares.map((s) => [s.id, s]));
+      const save = (next) => { ctx.save(setClassScore(state.collection, board.id, next)); draw(); };
+
+      const costView = (cost) => h('span', { class: 'cs-cost' },
+        cost.qp ? h('span', { class: 'cs-item' }, h('img', { src: MAIN_ICONS.qp, alt: '' }), fmtQp(cost.qp)) : null,
+        Object.entries(cost.items).map(([id, n]) => {
+          const it = itemInfo(id);
+          const have = state.collection.items?.[id] || 0;
+          return h('span', { class: `cs-item${have < n ? ' is-short' : ''}`, title: `${it.name} : ${t('cs.have', { n: fmt(have) })}` },
+            it.icon ? h('img', { src: it.icon, alt: it.name, loading: 'lazy' }) : `${it.name} `, `×${fmt(n)}`,
+            have < n ? h('button', { type: 'button', class: 'stock-farm', text: '📍', title: t('farm.open', { name: it.name }), onclick: () => ctx.openFarmDetail(id) }) : null);
+        }));
+
+      // Boutons des plateaux.
+      const tabs = h('div', { class: 'segmented cs-boards', role: 'group' }, cb.boards.map((b) => {
+        const r = bonuses(b, state.collection.classScore?.[b.id]?.unlocked || []);
+        return h('button', { type: 'button', class: 'seg-btn', 'aria-pressed': String(b.id === board.id), text: `${b.name} ${r.done}/${r.total}`,
+          onclick: () => { prefs.board = b.id; ctx.savePrefs(); selected = null; draw(); } });
+      }));
+
+      // Résumé.
+      const r = bonuses(board, unlocked);
+      const summary = h('p', { class: 'cs-summary' },
+        h('strong', { text: t('cs.progress', { done: r.done, total: r.total }) }), ' · ',
+        r.list.length ? r.list.map((x) => `${x.label} +${x.value}%`).join(', ') : t('cs.noBonus'),
+        ' · ', t('cs.spells', { n: r.spells, total: r.spellTotal }));
+
+      // Plateau.
+      const xs = board.squares.map((s) => s.x);
+      const ys = board.squares.map((s) => s.y);
+      const pad = R + 6;
+      const vb = [Math.min(...xs) - pad, Math.min(...ys) - pad, Math.max(...xs) - Math.min(...xs) + 2 * pad, Math.max(...ys) - Math.min(...ys) + 2 * pad];
+      const open = new Set(board.squares.filter((s) => !done.has(s.id) && pathTo(board, unlocked, s.id)?.length === 1).map((s) => s.id));
+      const lines = board.lines.map(([a, b]) => {
+        const A = byId.get(a);
+        const B = byId.get(b);
+        return A && B ? svg('line', { x1: A.x, y1: A.y, x2: B.x, y2: B.y, class: done.has(a) && done.has(b) ? 'cs-line is-done' : 'cs-line' }) : null;
+      });
+      const nodes = board.squares.map((s) => {
+        if (isFree(s)) return svg('circle', { cx: s.x, cy: s.y, r: 6, class: `cs-free${done.has(s.id) ? ' is-done' : ''}` });
+        const st = done.has(s.id) ? 'is-done' : aimed.has(s.id) ? 'is-target' : open.has(s.id) || (s.start && !done.has(s.id)) ? 'is-open' : 'is-locked';
+        const g = svg('g', { class: `cs-node ${st}${selected === s.id ? ' is-selected' : ''}`, tabindex: 0, role: 'button', 'aria-label': s.effect?.detail || s.effect?.name || String(s.id) },
+          svg('circle', { cx: s.x, cy: s.y, r: R }),
+          s.icon ? svg('image', { href: s.icon, x: s.x - R * 0.75, y: s.y - R * 0.75, width: R * 1.5, height: R * 1.5 }) : null,
+          svg('title', {}, document.createTextNode(s.effect?.detail || s.effect?.name || '')));
+        const pick = () => { selected = s.id; draw(); };
+        g.addEventListener('click', pick);
+        g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+        return g;
+      });
+      const plate = svg('svg', { class: 'cs-board', viewBox: vb.join(' '), role: 'img', 'aria-label': board.name }, lines, nodes);
+
+      // Case choisie.
+      let panel = null;
+      const s = byId.get(selected);
+      if (s && !isFree(s)) {
+        const path = pathTo(board, unlocked, s.id);
+        const cost = path ? boardCost(board, path) : null;
+        const unlock = () => {
+          const res = unlockWithPath(board, unlocked, s.id);
+          if (!res) return;
+          const c = boardCost(board, res.added);
+          const lines = [c.qp ? `QP ${fmtQp(c.qp)}` : null, ...Object.entries(c.items).map(([id, n]) => `${itemInfo(id).name} ×${fmt(n)}`)].filter(Boolean);
+          if (!window.confirm(t('cs.confirmUnlock', { n: res.added.filter((id) => !isFree(byId.get(id))).length, cost: lines.join('\n') || '-' }))) return;
+          ctx.save(spendItems(state.collection, c));
+          save({ unlocked: res.unlocked, target });
+        };
+        panel = h('section', { class: 'cs-panel' },
+          h('h3', { text: s.effect?.name || `#${s.id}` }),
+          s.effect?.detail ? h('p', { text: s.effect.detail }) : null,
+          done.has(s.id)
+            ? h('p', { class: 'cs-state', text: t('cs.unlocked') })
+            : path ? h('p', {}, t('cs.pathCost', { n: path.filter((id) => !isFree(byId.get(id))).length }), ' ', costView(cost)) : h('p', { text: t('cs.unreachable') }),
+          h('div', { class: 'cs-actions' },
+            !done.has(s.id) && path ? h('button', { type: 'button', class: 'lang', text: t('cs.unlock'), onclick: unlock }) : null,
+            !done.has(s.id) ? h('button', { type: 'button', class: 'lang', text: t(aimed.has(s.id) ? 'cs.untarget' : 'cs.target'),
+              onclick: () => save({ unlocked, target: aimed.has(s.id) ? target.filter((x) => x !== s.id) : [...target, s.id] }) }) : null,
+            done.has(s.id) ? h('button', { type: 'button', class: 'lang', text: t('cs.relock'), onclick: () => save({ unlocked: relock(board, unlocked, s.id), target }) }) : null));
+      }
+
+      // Cases visées.
+      const aimedCost = target.length ? boardCost(board, targetPathIds(board, unlocked, target)) : null;
+      const aimedLine = aimedCost ? h('p', { class: 'cs-aimed' }, t('cs.aimed', { n: target.length }), ' ', costView(aimedCost)) : null;
+
+      // Conseils.
+      const adviceBtn = h('button', { type: 'button', class: 'lang', 'aria-expanded': String(showAdvice), text: t('cs.advice'), onclick: () => { showAdvice = !showAdvice; draw(); } });
+      const adviceList = showAdvice ? h('ol', { class: 'cs-advice' }, advice(board, unlocked, state.collection.items || {}).map((a) => h('li', {},
+        h('strong', { text: a.square.effect.detail || a.square.effect.name }), ' ',
+        h('span', { class: 'cs-steps', text: t('cs.steps', { n: a.path.filter((id) => !isFree(byId.get(id))).length }) }), ' ',
+        costView(a.cost), ' ',
+        a.ready ? null : h('em', { text: t('cs.short') }), ' ',
+        h('button', { type: 'button', class: 'lang', text: t('cs.show'), onclick: () => { selected = a.id; draw(); } }),
+        aimed.has(a.id) ? null : h('button', { type: 'button', class: 'lang', text: t('cs.target'), onclick: () => save({ unlocked, target: [...target, a.id] }) })))) : null;
+
+      body.replaceChildren(tabs, summary, h('div', { class: 'cs-layout' }, plate, panel), aimedLine, h('div', { class: 'cs-actions' }, adviceBtn), adviceList);
+    };
+    draw();
+  }, () => body.replaceChildren(h('p', { class: 'empty', text: t('cs.error') })));
+}
