@@ -93,3 +93,14 @@ test('filtre par servants : au moins un, tous ensemble, compte par servant', asy
   assert.deepEqual([hasServants([1, 2], []), hasServants([1, 2], ['2', '3']), hasServants([1, 2], ['3']), hasServants([1, 2], ['2', '3'], true), hasServants([1, 2, 3], ['2', '3'], true)], [true, true, false, false, true]);
   assert.deepEqual([...countServants([[1, 2], [2, 2]])], [['1', 1], ['2', 2]]);
 });
+
+test('upcomingBanners : événement du wiki encore à venir, estimation passée → décalée à demain', () => {
+  const svt = new Map([['431', { id: 431, name: 'Phantasmoon', rarity: 5, naAvailable: false }]]);
+  const b = [{ id: 'pm', startJP: '2024-12-25', endJP: '2024-12-31', servants: [431] }];
+  const ev = [{ name: 'Space Phantasmoon', eta: '2026-12', startJP: '2024-12-25', endJP: '2025-01-03' }];
+  const [x] = upcomingBanners(b, 720, '2026-12-23', {}, svt, ev);
+  assert.deepEqual([x.naStart, x.naEnd, x.live], ['2026-12-24', '2026-12-30', false]);
+  assert.deepEqual(upcomingBanners(b, 720, '2027-01-02', {}, svt, ev), [], 'mois annoncé passé : plus affichée');
+  assert.deepEqual(upcomingBanners(b, 720, '2026-12-23', {}, svt, []), [], 'sans événement du wiki : estimation brute');
+});
+

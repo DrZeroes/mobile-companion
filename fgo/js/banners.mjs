@@ -51,6 +51,12 @@ export function upcomingBanners(banners, lagDays, todayIso, col, byId, events = 
     let naStart = addDays(b.startJP, lagDays);
     let naEnd = addDays(b.endJP || b.startJP, lagDays);
     if (event) [naStart, naEnd] = clampToMonth(naStart, naEnd, event.eta);
+    // Événement encore « à venir » sur le wiki, dans son mois annoncé : pas encore commencé en NA,
+    // donc pas fini non plus. L'estimation tombe déjà dans le passé : on la décale à partir de demain.
+    if (event && event.eta >= today.slice(0, 7) && naStart <= today) {
+      const shift = daysBetween(naStart, addDays(today, 1));
+      [naStart, naEnd] = [addDays(naStart, shift), addDays(naEnd, shift)];
+    }
     if (naEnd < today) continue;
     const servants = (b.servants || []).map((n) => {
       const s = byId.get(String(n));
