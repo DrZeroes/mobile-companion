@@ -36,6 +36,24 @@
     "Yunaka Hidden Mask",
     "Sharena Borrowed Divinity"
    ]
+  },
+  {
+   "name": "Focus : héros spéciaux x2",
+   "hideIf": "Double Special Heroes",
+   "type": "Double Special Heroes",
+   "tab": "recommended",
+   "start": "2026-12-23T07:00:00Z",
+   "end": "2027-01-06T07:00:00Z",
+   "focus": [
+    "Marth Timeless Warmth",
+    "Ash Divergent Brides",
+    "Robin Onsen Tactician",
+    "Ike Full-Tilt Merc",
+    "Chrom Revitalized Fate",
+    "Shamir Snipers Path",
+    "Eikthyrnir Chiseled Trainer",
+    "Caeda Cleansed Princess"
+   ]
   }
  ]
 }

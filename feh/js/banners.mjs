@@ -19,7 +19,7 @@ export function bannerHeroes(b, pools, ownedIds) {
 
 // Onglet du jeu (Nouveautés / Recommandés / Retours) d'après le type wiki ; une bannière ajoutée à la main peut le donner (tab).
 export const GAME_TABS = ['new', 'recommended', 'revival'];
-const NEW_TYPES = new Set(['New Heroes', 'Special', 'Celebratory', 'Legendary', 'Mythic', 'Legendary Heroes', 'Mythic Heroes', 'Double Special Heroes']);
+const NEW_TYPES = new Set(['New Heroes', 'Special', 'Celebratory', 'Legendary', 'Mythic', 'Legendary Heroes', 'Mythic Heroes']); // Double Special Heroes : « Recommandés » dans le jeu (vu le 2026-12-23)
 export function gameTab(b) {
   if (GAME_TABS.includes(b.tab)) return b.tab;
   // Retours : les rediffusions, et les bannières que le jeu range aussi dans « Retours »
@@ -69,7 +69,7 @@ export function sortByColor(ids, heroById) {
 
 // Noms de bannières en français : le wiki n'a que l'anglais. On ne traduit que les noms vérifiés
 // dans le jeu ; le reste garde son nom anglais.
-const NAME_FR = { 'Hall of Forms': "tour de l'éveil", 'Tempest Trials': 'tourmente', 'New Power': 'nouveau pouvoir' };
+const NAME_FR = { 'Hall of Forms': "tour de l'éveil", 'Tempest Trials': 'tourmente', 'New Power': 'nouveau pouvoir', 'Double Special Heroes': 'héros spéciaux x2' };
 export function bannerTitle(b, lang) {
   if (lang !== 'fr' || b.manual) return b.name;
   const arena = /^Free Summon:\s*Arena Reward\s*(\d+)$/.exec(b.name || '');
