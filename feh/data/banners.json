@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:36:53.069Z",
+ "generatedAt": "2026-12-24T19:41:18.871Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -313,6 +313,27 @@
     "r3": 34
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/4a/Banner_Focus_Focus_Double_Special_Heroes_Dec_2026.webp/revision/latest/scale-to-width-down/640?cb=20261223101931"
+  },
+  {
+   "page": "Focus: Heroes with Aria Skills (Dec 2026)",
+   "name": "Focus: Heroes with Aria Skills",
+   "type": "Skill",
+   "start": "2026-12-24T07:00:00Z",
+   "end": "2027-01-09T06:59:59Z",
+   "focus": [
+    "Eirika Spring Company",
+    "Byleth Ashen Nightmare",
+    "Celine Loves Aroma"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 3,
+    "r5": 3,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b9/Banner_Focus_Focus_Heroes_with_Aria_Skills_Dec_2026.webp/revision/latest/scale-to-width-down/640?cb=20261224094402"
   }
  ],
  "pools": {
