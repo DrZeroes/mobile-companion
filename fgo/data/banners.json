@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T12:28:39.690Z",
+  "generatedAt": "2026-12-24T12:37:05.301Z",
   "source": "https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/summons.json",
-  "count": 196,
+  "count": 197,
   "banners": [
     {
       "id": "2024_2024summer_participation_cp2_pu",
@@ -4779,6 +4779,19 @@
         276,
         350,
         199
+      ]
+    },
+    {
+      "id": "2026_12_christmas2026_pu3",
+      "name": "清麗の夜は仄かな淡雪のようで 天草四郎ピックアップ召喚",
+      "type": "limited",
+      "startJP": "2026-12-21",
+      "endJP": "2026-12-31",
+      "image": "https://news.fate-go.jp/wp-content/uploads/2026/12/christmas2026_pu3_bldow/top_banner.png",
+      "imageAlt": "https://media.fgo.wiki/5/53/清丽之夜犹如飘渺烟雪_天草四郎推荐召唤_jp.png",
+      "link": "https://news.fate-go.jp/2026/12/christmas2026_pu3/",
+      "servants": [
+        93
       ]
     }
   ]
