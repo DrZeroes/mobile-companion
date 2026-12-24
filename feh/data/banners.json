@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:45:04.602Z",
+ "generatedAt": "2026-12-24T07:36:53.069Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -71,28 +71,6 @@
     "r3": 36
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/0/0a/Banner_Focus_Cho._Veronica_Att._Rea._Heroes.webp/revision/latest/scale-to-width-down/640?cb=20261208192957"
-  },
-  {
-   "page": "Focus: New Power (Dec 2026)",
-   "name": "Focus: New Power",
-   "type": "New Power",
-   "start": "2026-12-09T07:00:00Z",
-   "end": "2026-12-24T06:59:59Z",
-   "focus": [
-    "Freyr Estival Dreams",
-    "Ishtar Echoing Thunder",
-    "Gustav Sovereign Slain",
-    "August Astute Tactician"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 3,
-    "r5": 3,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/be/Banner_Focus_Focus_New_Power_Dec_2026.webp/revision/latest/scale-to-width-down/640?cb=20261213083718"
   },
   {
    "page": "Focus: Legendary Revival 6",
