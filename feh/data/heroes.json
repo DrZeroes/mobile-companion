@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:41:18.791Z",
+  "generatedAt": "2026-12-25T07:51:34.004Z",
   "source": "feheroes.fandom.com Cargo API (Units + UnitStats + LegendaryHero + MythicHero + SummoningAvailability)",
   "count": 1446,
   "heroes": [
@@ -4292,7 +4292,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "Cha Minyi",
       "actorEn": [
@@ -7641,7 +7641,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "スエカネクミコ",
       "actorEn": [
@@ -8551,7 +8551,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "めか",
       "actorEn": [
@@ -9624,7 +9624,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "ayuko",
       "actorEn": [
@@ -10533,7 +10533,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "п猫Ｒ",
       "actorEn": [
@@ -11553,7 +11553,7 @@
         "notRandomized"
       ],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "Daisuke Izuka",
       "actorEn": [
@@ -14546,7 +14546,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "shibayama wankuro",
       "actorEn": [
@@ -14648,7 +14648,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "北千里",
       "actorEn": [
@@ -15549,7 +15549,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "めか",
       "actorEn": [
@@ -15656,7 +15656,7 @@
         "refresher"
       ],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "ekao",
       "actorEn": [
@@ -21440,7 +21440,7 @@
         "tiara"
       ],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "チーコ",
       "actorEn": [
@@ -22258,7 +22258,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "ワダサチコ",
       "actorEn": [
@@ -22312,7 +22312,7 @@
         "tiara"
       ],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "村壱 雀",
       "actorEn": [
@@ -22958,7 +22958,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "みく郎",
       "actorEn": [
@@ -23390,7 +23390,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "鳴瀬うろこ",
       "actorEn": [
@@ -25579,7 +25579,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "茶ちえ",
       "actorEn": [
@@ -26501,7 +26501,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "とよた瑣織",
       "actorEn": [
@@ -28415,7 +28415,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "米子",
       "actorEn": [
@@ -29348,7 +29348,7 @@
         "tiara"
       ],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "Tobi",
       "actorEn": [
@@ -31601,7 +31601,7 @@
         "tiara"
       ],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "えいひ",
       "actorEn": [
@@ -32326,7 +32326,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "とよた瑣織",
       "actorEn": [
@@ -53259,9 +53259,7 @@
       ],
       "blessing": null,
       "poolRarity": 5,
-      "poolFlags": [
-        "specialRate"
-      ],
+      "poolFlags": [],
       "artist": "麻谷知世",
       "actorEn": [
         "Lizzie Freeman"
@@ -54046,7 +54044,9 @@
       ],
       "blessing": null,
       "poolRarity": 5,
-      "poolFlags": [],
+      "poolFlags": [
+        "specialRate"
+      ],
       "artist": "ミヤジマハル",
       "actorEn": [
         "Caitlyn Elizabeth"
@@ -54636,9 +54636,7 @@
       ],
       "blessing": null,
       "poolRarity": 5,
-      "poolFlags": [
-        "specialRate"
-      ],
+      "poolFlags": [],
       "artist": "由良",
       "actorEn": [
         "Chris Cason"
@@ -55831,7 +55829,9 @@
       ],
       "blessing": null,
       "poolRarity": 5,
-      "poolFlags": [],
+      "poolFlags": [
+        "specialRate"
+      ],
       "artist": "岡谷",
       "actorEn": [
         "Colleen O'Shaughnessey"

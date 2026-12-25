@@ -1,7 +1,9 @@
 {
- "generatedAt": "2026-12-24T19:41:18.871Z",
+ "generatedAt": "2026-12-25T07:51:34.115Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
- "unknown": [],
+ "unknown": [
+  "Camilla Of Revelation"
+ ],
  "banners": [
   {
    "page": "Guaranteed 4★SHSR 1",
@@ -28,49 +30,6 @@
     "sp4": 100
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/50/Banner_Focus_Free_Summon_Arena_Reward_9.webp/revision/latest/scale-to-width-down/640?cb=20260811180814"
-  },
-  {
-   "page": "Focus: Chosen Heroes",
-   "name": "Focus: Chosen Heroes",
-   "type": "Other",
-   "start": "2026-11-20T07:00:00Z",
-   "end": "2026-12-25T06:59:59Z",
-   "focus": [
-    "Alfonse Opening Miracle",
-    "Fjorm Icy Miracle",
-    "Laegjarn Flame Miracle"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 4,
-    "r5": 2,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/75/Banner_Focus_Focus_Chosen_Heroes.webp/revision/latest/scale-to-width-down/640?cb=20261121111224"
-  },
-  {
-   "page": "Cho. Veronica, Att. & Rea. Heroes",
-   "name": "Cho. Veronica, Att. & Rea. Heroes",
-   "type": "New Heroes",
-   "start": "2026-12-08T07:00:00Z",
-   "end": "2026-12-25T06:59:59Z",
-   "focus": [
-    "Veronica Closing Miracle",
-    "Olympia Bluest of Roses",
-    "Sirocco The Fiery Wind",
-    "Mu Young Seeker"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 3,
-    "r5": 3,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/0/0a/Banner_Focus_Cho._Veronica_Att._Rea._Heroes.webp/revision/latest/scale-to-width-down/640?cb=20261208192957"
   },
   {
    "page": "Focus: Legendary Revival 6",
@@ -113,27 +72,6 @@
     "r3": 36
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/8c/Banner_Focus_Focus_Mythic_Revival_6.webp/revision/latest/scale-to-width-down/640?cb=20261213083728"
-  },
-  {
-   "page": "Focus: Tempest Trials (Daughters Finale)",
-   "name": "Focus: Tempest Trials",
-   "type": "Tempest Trials",
-   "start": "2026-12-14T07:00:00Z",
-   "end": "2026-12-25T06:59:59Z",
-   "focus": [
-    "Yuri Ashen Valiant",
-    "Elincia Lost Princess",
-    "Lucia Tireless Advisor"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 3,
-    "r5": 3,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/7c/Banner_Focus_Focus_Tempest_Trials_Daughters_Finale.webp/revision/latest/scale-to-width-down/640?cb=20261215164919"
   },
   {
    "page": "Festival Roots (Focus)",
@@ -334,6 +272,79 @@
     "r3": 36
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b9/Banner_Focus_Focus_Heroes_with_Aria_Skills_Dec_2026.webp/revision/latest/scale-to-width-down/640?cb=20261224094402"
+  },
+  {
+   "page": "A Festival Miracle (Focus)",
+   "name": "A Festival Miracle",
+   "type": "Special",
+   "start": "2026-12-25T07:00:00Z",
+   "end": "2027-01-08T06:59:59Z",
+   "focus": [
+    "Hilda Holiday Layabout",
+    "Sephiran Hoary Sovereign",
+    "Bernadetta Frosty Shut-In",
+    "Altina Cross-Time Duo"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 3,
+    "r5": 3,
+    "sp4": 3,
+    "r4": 52,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bd/Banner_Focus_A_Festival_Miracle.webp/revision/latest/scale-to-width-down/640?cb=20231219082454"
+  },
+  {
+   "page": "Emblem Camilla: Of Revelation",
+   "name": "Emblem Camilla: Of Revelation",
+   "type": "Emblem",
+   "start": "2026-12-25T07:00:00Z",
+   "end": "2027-01-18T06:59:59Z",
+   "focus": [
+    "Camilla Of Revelation",
+    "Seidr Hope Reborn",
+    "Dietrich Alluring Killer",
+    "Alear Casual Duelist",
+    "Eshmel Pale Raven Herald",
+    "Cai Child of Ribeira",
+    "Theodora Mighty Queen",
+    "Hector Of Strength",
+    "Edelgard Of Rivals",
+    "Micaiah Of Dawn",
+    "Takumi Divine Bow Prince",
+    "Leda Rose of Caelus"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 8,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 34
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/0/02/Banner_Focus_Emblem_Camilla_Of_Revelation.webp/revision/latest/scale-to-width-down/640?cb=20261225075125"
+  },
+  {
+   "page": "Winter Dreamland (Focus)",
+   "name": "Winter Dreamland",
+   "type": "Special",
+   "start": "2026-12-25T07:00:00Z",
+   "end": "2027-01-08T06:59:59Z",
+   "focus": [
+    "Mirabilis Sugarplum Vision",
+    "Lysithea Gifted Students",
+    "Artur Silver Saint",
+    "Manuela Silver Caroler"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 3,
+    "r5": 3,
+    "sp4": 3,
+    "r4": 52,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/26/Banner_Focus_Winter_Dreamland.webp/revision/latest/scale-to-width-down/640?cb=20231217185611"
   }
  ],
  "pools": {
