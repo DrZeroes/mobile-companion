@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:37:05.301Z",
+  "generatedAt": "2026-12-25T12:23:09.276Z",
   "source": "Atlas Academy exports (JP basic_equip_lang_en + NA basic_equip)",
   "count": 2737,
   "ces": [
@@ -36779,7 +36779,7 @@
       "obtain": "story",
       "releasedJP": "2024-09-20",
       "releasedJPApprox": false,
-      "releasedNA": "2026-08-30",
+      "releasedNA": "2026-09-20",
       "releasedNAApprox": true
     },
     {
@@ -36797,7 +36797,7 @@
       "obtain": "bond",
       "releasedJP": "2024-09-20",
       "releasedJPApprox": false,
-      "releasedNA": "2026-08-30",
+      "releasedNA": "2026-09-20",
       "releasedNAApprox": true
     },
     {
@@ -36815,7 +36815,7 @@
       "obtain": "bond",
       "releasedJP": "2024-09-20",
       "releasedJPApprox": false,
-      "releasedNA": "2026-08-30",
+      "releasedNA": "2026-09-20",
       "releasedNAApprox": true
     },
     {
@@ -36833,7 +36833,7 @@
       "obtain": "permanent",
       "releasedJP": "2024-10-04",
       "releasedJPApprox": false,
-      "releasedNA": "2026-09-13",
+      "releasedNA": "2026-10-04",
       "releasedNAApprox": true
     },
     {
@@ -36853,7 +36853,7 @@
       "obtain": "permanent",
       "releasedJP": "2024-10-04",
       "releasedJPApprox": false,
-      "releasedNA": "2026-09-13",
+      "releasedNA": "2026-10-04",
       "releasedNAApprox": true
     },
     {
@@ -36873,7 +36873,7 @@
       "obtain": "permanent",
       "releasedJP": "2024-10-04",
       "releasedJPApprox": false,
-      "releasedNA": "2026-09-13",
+      "releasedNA": "2026-10-04",
       "releasedNAApprox": true
     },
     {
@@ -36893,7 +36893,7 @@
       "obtain": "limited",
       "releasedJP": "2024-10-16",
       "releasedJPApprox": false,
-      "releasedNA": "2026-09-25",
+      "releasedNA": "2026-10-16",
       "releasedNAApprox": true
     },
     {
@@ -36913,7 +36913,7 @@
       "obtain": "limited",
       "releasedJP": "2024-10-16",
       "releasedJPApprox": false,
-      "releasedNA": "2026-09-25",
+      "releasedNA": "2026-10-16",
       "releasedNAApprox": true
     },
     {
@@ -36932,7 +36932,7 @@
       "obtain": "limited",
       "releasedJP": "2024-10-16",
       "releasedJPApprox": false,
-      "releasedNA": "2026-09-25",
+      "releasedNA": "2026-10-16",
       "releasedNAApprox": true
     },
     {
@@ -36971,7 +36971,7 @@
       "obtain": "bond",
       "releasedJP": "2024-10-16",
       "releasedJPApprox": false,
-      "releasedNA": "2026-09-25",
+      "releasedNA": "2026-10-16",
       "releasedNAApprox": true
     },
     {
@@ -37241,11 +37241,11 @@
     },
     {
       "id": 2150,
-      "name": "Blessed Be the Holy Night",
+      "name": "Blessings on This Holy Night",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94082300.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 100,
       "effects": [
         "buster",
@@ -37256,16 +37256,16 @@
       "obtain": "limited",
       "releasedJP": "2024-12-25",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-25",
+      "releasedNAApprox": true
     },
     {
       "id": 2151,
-      "name": "New Year Present",
+      "name": "End-of-Year Gift",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94082400.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 80,
       "effects": [
         "npGain",
@@ -37276,16 +37276,16 @@
       "obtain": "limited",
       "releasedJP": "2024-12-25",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-25",
+      "releasedNAApprox": true
     },
     {
       "id": 2152,
-      "name": "Mysterious Cat G",
+      "name": "Mysterious Neco G",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94082500.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 60,
       "effects": [
         "quick",
@@ -37296,8 +37296,8 @@
       "obtain": "limited",
       "releasedJP": "2024-12-25",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-25",
+      "releasedNAApprox": true
     },
     {
       "id": 2153,
@@ -37305,7 +37305,7 @@
       "rarity": 5,
       "ceType": "svtEquipEventReward",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94082600.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 100,
       "effects": [
         "npStart",
@@ -37317,16 +37317,16 @@
       "obtain": "eventReward",
       "releasedJP": "2024-12-25",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-25",
+      "releasedNAApprox": false
     },
     {
       "id": 2154,
-      "name": "Phantasm Rod: Grace",
+      "name": "Phantasm Rod Uraraka",
       "rarity": 4,
       "ceType": "svtEquipFriendShip",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93088700.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 80,
       "effects": [
         "npDamage",
@@ -37335,8 +37335,8 @@
       "obtain": "bond",
       "releasedJP": "2024-12-25",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2026-12-25",
+      "releasedNAApprox": true
     },
     {
       "id": 2155,

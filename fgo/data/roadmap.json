@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:37:05.301Z",
+  "generatedAt": "2026-12-25T12:23:09.276Z",
   "source": "https://fategrandorder.fandom.com (Event List (US), CC BY-SA)",
   "lagDays": 720,
   "anchors": [
@@ -131,14 +131,6 @@
     }
   ],
   "events": [
-    {
-      "page": "Space Phantasmoon",
-      "name": "Space Phantasmoon",
-      "eta": "2026-12",
-      "image": "https://fategrandorder.fandom.com/wiki/Special:FilePath/Spacephantasmoon.png",
-      "startJP": "2024-12-25",
-      "endJP": "2025-01-03"
-    },
     {
       "page": "New Year Campaign 2025",
       "name": "New Year Campaign 2027",
