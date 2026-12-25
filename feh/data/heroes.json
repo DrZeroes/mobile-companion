@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:51:34.004Z",
+  "generatedAt": "2026-12-25T19:29:08.336Z",
   "source": "feheroes.fandom.com Cargo API (Units + UnitStats + LegendaryHero + MythicHero + SummoningAvailability)",
   "count": 1446,
   "heroes": [
@@ -6881,7 +6881,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "п猫Ｒ",
       "actorEn": [
@@ -9624,7 +9624,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "ayuko",
       "actorEn": [
@@ -10533,7 +10533,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "п猫Ｒ",
       "actorEn": [
@@ -14546,7 +14546,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "shibayama wankuro",
       "actorEn": [
@@ -14648,7 +14648,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 3,
+      "poolRarity": 4,
       "poolFlags": [],
       "artist": "北千里",
       "actorEn": [
@@ -54636,7 +54636,9 @@
       ],
       "blessing": null,
       "poolRarity": 5,
-      "poolFlags": [],
+      "poolFlags": [
+        "specialRate"
+      ],
       "artist": "由良",
       "actorEn": [
         "Chris Cason"
@@ -55825,7 +55827,9 @@
       ],
       "category": "standard",
       "properties": [
-        "specRate_202208"
+        "specRate_202208",
+        "resplendent",
+        "nifl"
       ],
       "blessing": null,
       "poolRarity": 5,

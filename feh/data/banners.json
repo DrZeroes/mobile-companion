@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T07:51:34.115Z",
+ "generatedAt": "2026-12-25T19:29:08.422Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [
   "Camilla Of Revelation"
@@ -275,7 +275,7 @@
   },
   {
    "page": "A Festival Miracle (Focus)",
-   "name": "A Festival Miracle",
+   "name": "A Festival Miracle (4★SHSR)",
    "type": "Special",
    "start": "2026-12-25T07:00:00Z",
    "end": "2027-01-08T06:59:59Z",
@@ -287,11 +287,12 @@
    ],
    "pool": null,
    "rates": {
-    "focus5": 3,
-    "r5": 3,
+    "focus5": 4,
+    "r5": 2,
+    "shsp4": 6,
     "sp4": 3,
     "r4": 52,
-    "r3": 36
+    "r3": 30
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bd/Banner_Focus_A_Festival_Miracle.webp/revision/latest/scale-to-width-down/640?cb=20231219082454"
   },
@@ -325,8 +326,120 @@
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/0/02/Banner_Focus_Emblem_Camilla_Of_Revelation.webp/revision/latest/scale-to-width-down/640?cb=20261225075125"
   },
   {
+   "page": "Gift I'll Give Again (Focus)",
+   "name": "Gift I'll Give Again",
+   "type": "Special",
+   "start": "2026-12-25T07:00:00Z",
+   "end": "2027-01-08T06:59:59Z",
+   "focus": [
+    "Ivy Flurry Embrace",
+    "Seidr Candlelit Hope",
+    "Alfred Joyous Snowdrop",
+    "Gatekeeper Midwinter Toil"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 3,
+    "r5": 3,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/3/37/Banner_Focus_Gift_Ill_Give_Again.webp/revision/latest/scale-to-width-down/640?cb=20251215164135"
+  },
+  {
+   "page": "Gifts of Winter (Focus)",
+   "name": "Gifts of Winter (4★SHSR)",
+   "type": "Special",
+   "start": "2026-12-25T07:00:00Z",
+   "end": "2027-01-08T06:59:59Z",
+   "focus": [
+    "Eirika Gentle as Snow",
+    "Fae Holiday Dear",
+    "Ephraim Sparkling Gallantly"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "shsp4": 6,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 30
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/0/03/Banner_Focus_Gifts_of_Winter.webp/revision/latest/scale-to-width-down/640?cb=20231229171816"
+  },
+  {
+   "page": "Glorious Gifts (Focus)",
+   "name": "Glorious Gifts (4★SHSR)",
+   "type": "Special",
+   "start": "2026-12-25T07:00:00Z",
+   "end": "2027-01-08T06:59:59Z",
+   "focus": [
+    "Nino Flower of Frost",
+    "Sothis Silver Specter",
+    "Marth Royal Altean Duo",
+    "Zephiel Winters Crown"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "shsp4": 6,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 30
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a9/Banner_Focus_Glorious_Gifts.webp/revision/latest/scale-to-width-down/640?cb=20231221075940"
+  },
+  {
+   "page": "Holiday Handoff (Focus)",
+   "name": "Holiday Handoff (4★SHSR)",
+   "type": "Special",
+   "start": "2026-12-25T07:00:00Z",
+   "end": "2027-01-08T06:59:59Z",
+   "focus": [
+    "Cordelia Unyielding Snow",
+    "Black Knight The Nights Blade",
+    "Annette Festive Helper",
+    "Dorothea Yuletide Dancer"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "shsp4": 6,
+    "sp4": 3,
+    "r4": 52,
+    "r3": 30
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/56/Banner_Focus_Holiday_Handoff.webp/revision/latest/scale-to-width-down/640?cb=20240101073215"
+  },
+  {
+   "page": "Holiday Lessons (Focus)",
+   "name": "Holiday Lessons",
+   "type": "Special",
+   "start": "2026-12-25T07:00:00Z",
+   "end": "2027-01-08T06:59:59Z",
+   "focus": [
+    "Byleth Frosty Professors",
+    "Edelgard Snowfall Future",
+    "Dimitri Blessed Protector",
+    "Yunaka Spirited Envoy"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 3,
+    "r5": 3,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/70/Banner_Focus_Holiday_Lessons.webp/revision/latest/scale-to-width-down/640?cb=20231214072004"
+  },
+  {
    "page": "Winter Dreamland (Focus)",
-   "name": "Winter Dreamland",
+   "name": "Winter Dreamland (4★SHSR)",
    "type": "Special",
    "start": "2026-12-25T07:00:00Z",
    "end": "2027-01-08T06:59:59Z",
@@ -338,13 +451,123 @@
    ],
    "pool": null,
    "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "shsp4": 6,
+    "sp4": 3,
+    "r4": 52,
+    "r3": 30
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/26/Banner_Focus_Winter_Dreamland.webp/revision/latest/scale-to-width-down/640?cb=20231217185611"
+  },
+  {
+   "page": "Winter's Envoy (Focus)",
+   "name": "Winter's Envoy (4★SHSR)",
+   "type": "Special",
+   "start": "2026-12-25T07:00:00Z",
+   "end": "2027-01-08T06:59:59Z",
+   "focus": [
+    "Tharja Normal Girl",
+    "Robin Festive Tactician",
+    "Chrom Gifted Leader",
+    "Lissa Pure Joy"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "shsp4": 6,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 30
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/3/33/Banner_Focus_Winters_Envoy.webp/revision/latest/scale-to-width-down/640?cb=20231229171825"
+  },
+  {
+   "page": "Yearning to Give (Focus)",
+   "name": "Yearning to Give",
+   "type": "Special",
+   "start": "2026-12-25T07:00:00Z",
+   "end": "2027-01-08T06:59:59Z",
+   "focus": [
+    "Alear Gifted Dragons",
+    "Hortensia Winters Dearest",
+    "Shez Snowfield Envoy",
+    "Fomortiis Dark of Night"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 3,
+    "r5": 3,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/48/Banner_Focus_Yearning_to_Give.webp/revision/latest/scale-to-width-down/640?cb=20241214155127"
+  },
+  {
+   "page": "Focus: Weekly Revival 53",
+   "name": "Focus: Weekly Revival 53",
+   "type": "Weekly Revival",
+   "start": "2026-12-27T07:00:00Z",
+   "end": "2027-01-03T06:59:59Z",
+   "focus": [
+    "Byleth Proven Professor",
+    "Hilda Idle Maiden",
+    "Dimitri The Protector"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/71/Banner_Focus_Focus_Weekly_Revival_53.webp/revision/latest/scale-to-width-down/640?cb=20230319083305"
+  },
+  {
+   "page": "Focus: Weekly Revival 96",
+   "name": "Focus: Weekly Revival 96",
+   "type": "Weekly Revival",
+   "start": "2026-12-27T07:00:00Z",
+   "end": "2027-01-03T06:59:59Z",
+   "focus": [
+    "Idunn Divine Demon",
+    "Priam Radiant Hero",
+    "Yuri Ashen Valiant"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/44/Banner_Focus_Focus_Weekly_Revival_96.webp/revision/latest/scale-to-width-down/640?cb=20241105170034"
+  },
+  {
+   "page": "Rearmed L'Arachel & Aided Lute",
+   "name": "Revival: Rea. L'Arachel & Aid. Lute",
+   "type": "New Heroes",
+   "start": "2026-12-30T07:00:00Z",
+   "end": "2027-01-07T06:59:59Z",
+   "focus": [
+    "LArachel Justice-Armed",
+    "Lute Limitless Curiosity",
+    "Morva Darkling Warden",
+    "Franz The Faithful"
+   ],
+   "pool": null,
+   "rates": {
     "focus5": 3,
     "r5": 3,
     "sp4": 3,
     "r4": 52,
     "r3": 36
    },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/26/Banner_Focus_Winter_Dreamland.webp/revision/latest/scale-to-width-down/640?cb=20231217185611"
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a2/Banner_Focus_Rearmed_LArachel_Aided_Lute.webp/revision/latest/scale-to-width-down/640?cb=20260110095023"
   }
  ],
  "pools": {
