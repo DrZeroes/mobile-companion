@@ -176,8 +176,8 @@ export async function renderBanners(box, api) {
     const tabs = el('div', 'ban-tabs');
     tabs.setAttribute('role', 'tablist');
     for (const tab of GAME_TABS) {
-      const n = now.filter((b) => gameTab(b) === tab).length;
-      const m = soon.filter((b) => gameTab(b) === tab).length;
+      const n = now.filter((b) => gameTab(b, api.heroById) === tab).length;
+      const m = soon.filter((b) => gameTab(b, api.heroById) === tab).length;
       const btn = el('button', 'ban-tabbtn', `${api.t(`banners.tab.${tab}`)} (${n}${m ? ` + ${m}` : ''})`);
       btn.type = 'button';
       btn.setAttribute('role', 'tab');
@@ -187,7 +187,7 @@ export async function renderBanners(box, api) {
       tabs.append(btn);
     }
     parts.push(tabs);
-    const inTab = (list) => list.filter((b) => gameTab(b) === api.prefs.tab);
+    const inTab = (list) => list.filter((b) => gameTab(b, api.heroById) === api.prefs.tab);
     const nowTab = inTab(now);
     const soonTab = inTab(soon);
     parts.push(el('h2', 'ban-section', `${api.t('banners.current')} (${nowTab.length})`));

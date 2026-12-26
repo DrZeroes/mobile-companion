@@ -19,13 +19,23 @@ export function bannerHeroes(b, pools, ownedIds) {
 
 // Onglet du jeu (Nouveautés / Recommandés / Retours) d'après le type wiki ; une bannière ajoutée à la main peut le donner (tab).
 export const GAME_TABS = ['new', 'recommended', 'revival'];
-const NEW_TYPES = new Set(['New Heroes', 'Special', 'Celebratory', 'Legendary', 'Mythic', 'Legendary Heroes', 'Mythic Heroes']); // Double Special Heroes : « Recommandés » dans le jeu (vu le 2026-12-23)
-export function gameTab(b) {
+const NEW_TYPES = new Set(['New Heroes', 'Special', 'Emblem', 'Celebratory', 'Legendary', 'Mythic', 'Legendary Heroes', 'Mythic Heroes']); // Double Special Heroes : « Recommandés » dans le jeu (vu le 2026-12-23)
+// Types rediffusés sous le même nom de type : « Retours » si aucun héros en vedette n'est récent.
+const RERUN_TYPES = new Set(['New Heroes', 'Special', 'Emblem']);
+const RERUN_DAYS = 30; // héros le plus récent sorti plus de 30 jours avant le début de la bannière
+function isRerun(b, heroById) {
+  if (!RERUN_TYPES.has(b.type) || !b.focus?.length || !b.start || !heroById) return false;
+  const start = Date.parse(b.start);
+  // Héros absent du catalogue ou sans date : sans doute tout nouveau.
+  return b.focus.every((id) => start - Date.parse(heroById.get(id)?.releaseDate || b.start) > RERUN_DAYS * 86400000);
+}
+export function gameTab(b, heroById = null) {
   if (GAME_TABS.includes(b.tab)) return b.tab;
   // Retours : les rediffusions, et les bannières que le jeu range aussi dans « Retours »
-  // (tour de l'éveil, tourmente, nouveau pouvoir).
-  if (/Revival|Hall of Forms|Tempest Trials|New Power/i.test(b.type || '')) return 'revival';
+  // (tour de l'éveil, tourmente, nouveau pouvoir, héros avec une compétence donnée : Aria…).
+  if (/Revival|Hall of Forms|Tempest Trials|New Power|^Skill$/i.test(b.type || '')) return 'revival';
   if (/Arena Reward/i.test(b.name || '')) return 'revival'; // récompense d'arène : « Retours » dans le jeu
+  if (isRerun(b, heroById)) return 'revival';
   return NEW_TYPES.has(b.type) ? 'new' : 'recommended';
 }
 

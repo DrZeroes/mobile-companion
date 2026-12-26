@@ -46,6 +46,17 @@ test('gameTab : Nouveautés / Recommandés / Retours', () => {
   assert.equal(gameTab({ type: 'Weekly Revival', tab: 'new' }), 'new');
 });
 
+test('gameTab : bannières saisonnières rediffusées en Retours, premières en Nouveautés', () => {
+  const heroes = new Map([['Old', { releaseDate: '2025-12-15' }], ['New', { releaseDate: '2026-12-25' }]]);
+  const b = (type, ...focus) => ({ type, focus, start: '2026-12-25T07:00:00Z' });
+  assert.equal(gameTab(b('Special', 'Old'), heroes), 'revival');
+  assert.equal(gameTab(b('New Heroes', 'Old'), heroes), 'revival');
+  assert.equal(gameTab(b('Special', 'Old', 'New'), heroes), 'new');
+  assert.equal(gameTab(b('Emblem', 'New', 'Old'), heroes), 'new');
+  assert.equal(gameTab(b('Special', 'Old', 'Inconnu'), heroes), 'new');
+  assert.equal(gameTab(b('Skill', 'Old'), heroes), 'revival');
+});
+
 test('mergeManual : ajoute les bannières à la main, retirées quand le wiki les liste', () => {
   const manual = { banners: [{ name: 'Cadeau de Fortuna', hideIf: 'Fortuna', start: 'a', end: 'b', focus: ['X'] }, { name: 'incomplète' }] };
   const merged = mergeManual({ banners: [{ name: 'Weekly' }], pools: { p: [] } }, manual);
