@@ -1,8 +1,62 @@
 {
-  "generatedAt": "2026-12-25T19:29:08.336Z",
+  "generatedAt": "2026-12-26T07:29:36.239Z",
   "source": "feheroes.fandom.com Cargo API (Units + UnitStats + LegendaryHero + MythicHero + SummoningAvailability)",
-  "count": 1446,
+  "count": 1447,
   "heroes": [
+    {
+      "id": "Camilla Of Revelation",
+      "name": "Camilla",
+      "title": "Of Revelation",
+      "titleFr": null,
+      "person": "Camilla",
+      "color": "v",
+      "weapon": "axe",
+      "move": "flying",
+      "gender": "female",
+      "origin": "Fates,Engage",
+      "origins": [
+        "Fates",
+        "Engage"
+      ],
+      "category": "emblem",
+      "properties": [
+        "emblem"
+      ],
+      "blessing": null,
+      "poolRarity": null,
+      "poolFlags": [],
+      "artist": "ゲソきんぐ",
+      "actorEn": [
+        "Misty Lee"
+      ],
+      "actorJp": [
+        "沢城みゆき"
+      ],
+      "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f0/Camilla_Of_Revelation_Face_FC.webp",
+      "imageFull": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/89/Camilla_Of_Revelation_Face.webp",
+      "releaseDate": "2026-12-25",
+      "nameFr": null,
+      "book": "10",
+      "partner": null,
+      "aliases": [],
+      "intId": 1447,
+      "stats": {
+        "base": [
+          18,
+          11,
+          10,
+          12,
+          6
+        ],
+        "growth": [
+          50,
+          85,
+          90,
+          80,
+          35
+        ]
+      }
+    },
     {
       "id": "Elincia Serene Heart",
       "name": "Elincia",
@@ -2779,7 +2833,7 @@
         "tiara"
       ],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "野間崇史",
       "actorEn": [
@@ -4827,7 +4881,7 @@
       "category": "standard",
       "properties": [],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "北千里",
       "actorEn": [
@@ -11553,7 +11607,7 @@
         "notRandomized"
       ],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "Daisuke Izuka",
       "actorEn": [
@@ -15656,7 +15710,7 @@
         "refresher"
       ],
       "blessing": null,
-      "poolRarity": 4,
+      "poolRarity": 3,
       "poolFlags": [],
       "artist": "ekao",
       "actorEn": [
@@ -54636,9 +54690,7 @@
       ],
       "blessing": null,
       "poolRarity": 5,
-      "poolFlags": [
-        "specialRate"
-      ],
+      "poolFlags": [],
       "artist": "由良",
       "actorEn": [
         "Chris Cason"
