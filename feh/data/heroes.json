@@ -13,10 +13,10 @@
       "weapon": "axe",
       "move": "flying",
       "gender": "female",
-      "origin": "Fates,Engage",
+      "origin": "Fire Emblem Fates,Fire Emblem Engage",
       "origins": [
-        "Fates",
-        "Engage"
+        "Fire Emblem Fates",
+        "Fire Emblem Engage"
       ],
       "category": "emblem",
       "properties": [

@@ -2,6 +2,7 @@
 // Fonctions pures de normalisation du catalogue FEH. Aucun I/O, aucun réseau.
 
 import { createHash } from 'node:crypto';
+import { GAME_GROUPS } from '../../js/catalog-view.mjs';
 
 const COLOR_CODE = { Red: 'r', Blue: 'b', Green: 'v', Colorless: 'g' };
 const WEAPON_CODE = {
@@ -117,7 +118,7 @@ export function normalizeUnit(raw) {
   const properties = parseListField(raw.Properties);
   const releaseDate = String(raw.ReleaseDate ?? '').slice(0, 10) || null;
   const intIdNum = Number.parseInt(raw.IntID, 10);
-  const origin = String(raw.Origin ?? '').trim() || null;
+  const origins = parseOrigins(raw.Origin);
   const { image, imageFull } = heroImageUrls(raw.WikiName);
   return {
     id: String(raw.WikiName ?? '').trim(),
@@ -129,8 +130,8 @@ export function normalizeUnit(raw) {
     weapon,
     move: normalizeMoveType(raw.MoveType),
     gender: normalizeGender(raw.Gender),
-    origin,
-    origins: parseOrigins(raw.Origin),
+    origin: origins.join(',') || null,
+    origins,
     category: deriveCategory(properties),
     properties,
     blessing: null,
@@ -228,9 +229,14 @@ export function normalizeGender(raw) {
   return 'other';
 }
 
+// Le wiki abrège parfois un jeu (« Fates » au lieu de « Fire Emblem Fates ») : nom court -> nom complet.
+const FULL_ORIGIN = new Map(GAME_GROUPS.flatMap(([, raws]) => raws)
+  .map((full) => [full.replace(/^Fire Emblem:? /, ''), full]));
+
 export function parseOrigins(raw) {
   return String(raw ?? '')
     .split(',')
     .map((x) => x.trim())
-    .filter((x) => x.length > 0);
+    .filter((x) => x.length > 0)
+    .map((x) => FULL_ORIGIN.get(x) ?? x);
 }

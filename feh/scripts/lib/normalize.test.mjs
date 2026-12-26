@@ -267,6 +267,12 @@ test('normalizeGender ramène à female/male/multi/other', () => {
   assert.equal(normalizeGender(null), 'other');
 });
 
+test('parseOrigins complète les noms de jeu abrégés par le wiki', () => {
+  assert.deepEqual(parseOrigins('Fates,Engage'), ['Fire Emblem Fates', 'Fire Emblem Engage']);
+  assert.deepEqual(parseOrigins('Three Houses'), ['Fire Emblem: Three Houses']);
+  assert.deepEqual(parseOrigins('Heroes'), ['Fire Emblem Heroes']);
+});
+
 test('parseOrigins scinde sur la virgule', () => {
   assert.deepEqual(parseOrigins('Fire Emblem Awakening'), ['Fire Emblem Awakening']);
   assert.deepEqual(
