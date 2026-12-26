@@ -19,11 +19,13 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Run tests
-        run: node --test
-
       - name: Regenerate catalog
         run: node pogo/scripts/fetch-pogo.mjs
+
+      - name: Run tests
+        # Après le téléchargement et avant le commit : des données invalides ne sont jamais publiées.
+        # Seulement ce jeu et le code commun : un souci sur un jeu ne bloque pas les autres.
+        run: node --test $(git ls-files 'pogo/*.test.mjs' 'shared/*.test.mjs')
 
       - name: Commit if changed
         run: |
@@ -32,6 +34,7 @@ jobs:
             git config user.email "pogo-bot@users.noreply.github.com"
             git add pogo/data/pokedex.json
             git commit -m "chore: update pogo pokedex ($(date -u +%F))"
+            git pull --rebase --autostash
             git push
           else
             echo "No substantive pokedex changes."

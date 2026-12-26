@@ -22,11 +22,13 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Run tests
-        run: node --test
-
       - name: Regenerate catalog
         run: node ptcgp/scripts/fetch-ptcgp.mjs
+
+      - name: Run tests
+        # Après le téléchargement et avant le commit : des données invalides ne sont jamais publiées.
+        # Seulement ce jeu et le code commun : un souci sur un jeu ne bloque pas les autres.
+        run: node --test $(git ls-files 'ptcgp/*.test.mjs' 'shared/*.test.mjs')
 
       - name: Commit if changed
         run: |
@@ -35,7 +37,7 @@ jobs:
             git config user.email "ptcgp-bot@users.noreply.github.com"
             git add ptcgp/data/cards.json ptcgp/data/sets.json ptcgp/data/missions.json
             git commit -m "chore: update ptcgp catalog ($(date -u +%F))"
-            git pull --rebase
+            git pull --rebase --autostash
             git push
           else
             echo "No substantive catalog changes."

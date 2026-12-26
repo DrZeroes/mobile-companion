@@ -24,9 +24,6 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Run tests
-        run: node --test
-
       - name: Regenerate catalog
         # Le wiki limite parfois le robot (« ratelimited ») : on patiente 4 min et on recommence, 3 essais en tout.
         run: |
@@ -40,6 +37,11 @@ jobs:
         # Bannières en cours / à venir : facultatif, un échec garde l'ancien banners.json.
         run: node feh/scripts/fetch-banners.mjs || echo "::warning::Bannières non mises à jour"
 
+      - name: Run tests
+        # Après le téléchargement et avant le commit : des données invalides ne sont jamais publiées.
+        # Seulement ce jeu et le code commun : un souci sur un jeu ne bloque pas les autres.
+        run: node --test $(git ls-files 'feh/*.test.mjs' 'shared/*.test.mjs')
+
       - name: Commit if changed
         run: |
           if ! git diff --quiet -I'"generatedAt":' -- feh/data/heroes.json feh/data/hero-dex.json feh/data/banners.json; then
@@ -47,7 +49,7 @@ jobs:
             git config user.email "feh-bot@users.noreply.github.com"
             git add feh/data/heroes.json feh/data/hero-dex.json feh/data/banners.json
             git commit -m "chore: update heroes catalog ($(date -u +%F))"
-            git pull --rebase
+            git pull --rebase --autostash
             git push
           else
             echo "No substantive catalog changes."
