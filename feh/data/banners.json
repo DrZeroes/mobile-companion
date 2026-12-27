@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T07:29:36.349Z",
+ "generatedAt": "2026-12-27T07:30:12.343Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -136,69 +136,6 @@
     "focus5": 100
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c5/Banner_Focus_Free_Summon_Fortunas_Gift.webp/revision/latest/scale-to-width-down/640?cb=20261220110555"
-  },
-  {
-   "page": "Focus: Weekly Revival 133",
-   "name": "Focus: Weekly Revival 133",
-   "type": "Weekly Revival",
-   "start": "2026-12-20T07:00:00Z",
-   "end": "2026-12-27T06:59:59Z",
-   "focus": [
-    "Ivy Snow Queen",
-    "Eirika Resolute Princess",
-    "Ginnungagap Ruler of Nihility"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 4,
-    "r5": 2,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/85/Banner_Focus_Focus_Weekly_Revival_133.webp/revision/latest/scale-to-width-down/640?cb=20261004073926"
-  },
-  {
-   "page": "Focus: Weekly Revival 52",
-   "name": "Focus: Weekly Revival 52",
-   "type": "Weekly Revival",
-   "start": "2026-12-20T07:00:00Z",
-   "end": "2026-12-27T06:59:59Z",
-   "focus": [
-    "Camilla Light of Nohr",
-    "Byleth Tested Professor",
-    "Eliwood Marquess Pherae"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 4,
-    "r5": 2,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e2/Banner_Focus_Focus_Weekly_Revival_52.webp/revision/latest/scale-to-width-down/640?cb=20230305212936"
-  },
-  {
-   "page": "Focus: Weekly Revival 95",
-   "name": "Focus: Weekly Revival 95",
-   "type": "Weekly Revival",
-   "start": "2026-12-20T07:00:00Z",
-   "end": "2026-12-27T06:59:59Z",
-   "focus": [
-    "Laegjarn Flame Ascendant",
-    "Flavia Feroxi East-Khan",
-    "Hapi Drawn-Out Sigh"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 4,
-    "r5": 2,
-    "sp4": 3,
-    "r4": 55,
-    "r3": 36
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/de/Banner_Focus_Focus_Weekly_Revival_95.webp/revision/latest/scale-to-width-down/640?cb=20241020073931"
   },
   {
    "page": "New Heroes Return (Dec 21, 2026)",
