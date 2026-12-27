@@ -1,27 +1,8 @@
 {
-  "generatedAt": "2026-12-25T12:23:09.276Z",
+  "generatedAt": "2026-12-27T11:54:01.281Z",
   "source": "https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/summons.json",
-  "count": 197,
+  "count": 196,
   "banners": [
-    {
-      "id": "2024_2024summer_participation_cp2_pu",
-      "name": "「水着イベント2024」参加条件クリア応援キャンペーン 第2弾ピックアップ召喚",
-      "type": "limited",
-      "startJP": "2024-07-10",
-      "endJP": "2024-07-22",
-      "image": "https://news.fate-go.jp/wp-content/uploads/2024/2024summer_participation_cp2_pu_lgvbn/top_banner.png",
-      "imageAlt": "https://media.fgo.wiki/5/57/「泳装活动2024」参加条件达成应援活动_第2弹推荐召唤_jp.png",
-      "link": "https://news.fate-go.jp/2024/2024summer_participation_cp2_pu/",
-      "servants": [
-        385,
-        386,
-        390,
-        387,
-        388,
-        391,
-        392
-      ]
-    },
     {
       "id": "2024_2024summer_participation_cp2_pu2",
       "name": "「水着イベント2024」参加条件クリア応援キャンペーン 第2弾ピックアップ2召喚",
