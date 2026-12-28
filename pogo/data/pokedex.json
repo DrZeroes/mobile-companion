@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:19:11.901Z",
+ "generatedAt": "2026-12-28T15:50:51.744Z",
  "source": "https://pokemon-go-api.github.io/pokemon-go-api/api/pokedex.json",
  "wiki": "https://pokemongo.fandom.com",
  "count": 1690,
@@ -11789,12 +11789,11 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2017-02-16",
-    "shiny": "2020-07-25",
+    "released": null,
+    "shiny": "2022-06-04",
     "shadow": null,
     "dynamax": null,
-    "gmax": null,
-    "event": "the main release of Johto-region Pokémon"
+    "gmax": null
    }
   },
   {
@@ -11815,12 +11814,11 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2017-02-16",
-    "shiny": "2020-07-25",
+    "released": null,
+    "shiny": "2020-11-22",
     "shadow": null,
     "dynamax": null,
-    "gmax": null,
-    "event": "the main release of Johto-region Pokémon"
+    "gmax": null
    }
   },
   {
@@ -11919,12 +11917,11 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2017-02-16",
-    "shiny": "2020-07-25",
+    "released": null,
+    "shiny": "2021-07-17",
     "shadow": null,
     "dynamax": null,
-    "gmax": null,
-    "event": "the main release of Johto-region Pokémon"
+    "gmax": null
    }
   },
   {
@@ -11971,12 +11968,11 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2017-02-16",
-    "shiny": "2020-07-25",
+    "released": null,
+    "shiny": "2023-02-18",
     "shadow": null,
     "dynamax": null,
-    "gmax": null,
-    "event": "the main release of Johto-region Pokémon"
+    "gmax": null
    }
   },
   {
@@ -12023,12 +12019,11 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2017-02-16",
-    "shiny": "2020-07-25",
+    "released": null,
+    "shiny": "2022-02-26",
     "shadow": null,
     "dynamax": null,
-    "gmax": null,
-    "event": "the main release of Johto-region Pokémon"
+    "gmax": null
    }
   },
   {
@@ -12205,12 +12200,11 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2017-02-16",
-    "shiny": "2020-07-25",
+    "released": null,
+    "shiny": "2026-05-25",
     "shadow": null,
     "dynamax": null,
-    "gmax": null,
-    "event": "the main release of Johto-region Pokémon"
+    "gmax": null
    }
   },
   {
@@ -12439,12 +12433,11 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2017-02-16",
-    "shiny": "2020-07-25",
+    "released": null,
+    "shiny": "2022-09-23",
     "shadow": null,
     "dynamax": null,
-    "gmax": null,
-    "event": "the main release of Johto-region Pokémon"
+    "gmax": null
    }
   },
   {
@@ -12465,12 +12458,11 @@
    "mega": false,
    "gmax": false,
    "rel": {
-    "released": "2017-02-16",
-    "shiny": "2020-07-25",
+    "released": null,
+    "shiny": "2026-02-20",
     "shadow": null,
     "dynamax": null,
-    "gmax": null,
-    "event": "the main release of Johto-region Pokémon"
+    "gmax": null
    }
   },
   {
