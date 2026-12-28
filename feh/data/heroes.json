@@ -1,8 +1,224 @@
 {
-  "generatedAt": "2026-12-27T07:30:12.236Z",
+  "generatedAt": "2026-12-28T23:32:07.462Z",
   "source": "feheroes.fandom.com Cargo API (Units + UnitStats + LegendaryHero + MythicHero + SummoningAvailability)",
-  "count": 1447,
+  "count": 1451,
   "heroes": [
+    {
+      "id": "Amber Blazing Sunrise",
+      "name": "Amber",
+      "title": "Blazing Sunrise",
+      "titleFr": null,
+      "person": "Amber",
+      "color": "v",
+      "weapon": "axe",
+      "move": "cavalry",
+      "gender": "male",
+      "origin": "Fire Emblem Engage",
+      "origins": [
+        "Fire Emblem Engage"
+      ],
+      "category": "special",
+      "properties": [
+        "special"
+      ],
+      "blessing": null,
+      "poolRarity": null,
+      "poolFlags": [],
+      "artist": "黒田ヱリ",
+      "actorEn": [
+        "Parker Way"
+      ],
+      "actorJp": [
+        "田丸篤志"
+      ],
+      "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/40/Amber_Blazing_Sunrise_Face_FC.webp",
+      "imageFull": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/5d/Amber_Blazing_Sunrise_Face.webp",
+      "releaseDate": "2027-01-01",
+      "nameFr": null,
+      "book": "10",
+      "partner": null,
+      "aliases": [],
+      "intId": 1450,
+      "stats": {
+        "base": [
+          20,
+          11,
+          10,
+          11,
+          3
+        ],
+        "growth": [
+          60,
+          90,
+          70,
+          85,
+          30
+        ]
+      }
+    },
+    {
+      "id": "Fimbulvetr Frigid Tidings",
+      "name": "Fimbulvetr",
+      "title": "Frigid Tidings",
+      "titleFr": null,
+      "person": "Fimbulvetr",
+      "color": "b",
+      "weapon": "tome",
+      "move": "infantry",
+      "gender": "multi",
+      "origin": "Fire Emblem Heroes",
+      "origins": [
+        "Fire Emblem Heroes"
+      ],
+      "category": "duo",
+      "properties": [
+        "special",
+        "duo",
+        "hat"
+      ],
+      "blessing": null,
+      "poolRarity": null,
+      "poolFlags": [],
+      "artist": "萩原凛",
+      "actorEn": [
+        "Crystal Lee",
+        "Anairis Quiñones"
+      ],
+      "actorJp": [
+        "伊藤美来",
+        "高橋李依"
+      ],
+      "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/77/Fimbulvetr_Frigid_Tidings_Face_FC.webp",
+      "imageFull": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/77/Fimbulvetr_Frigid_Tidings_Face.webp",
+      "releaseDate": "2027-01-01",
+      "nameFr": null,
+      "book": "10",
+      "partner": null,
+      "aliases": [],
+      "intId": 1448,
+      "stats": {
+        "base": [
+          19,
+          11,
+          10,
+          11,
+          4
+        ],
+        "growth": [
+          50,
+          90,
+          60,
+          90,
+          40
+        ]
+      }
+    },
+    {
+      "id": "Jormungandr Sleepy Celebrant",
+      "name": "Jörmungandr",
+      "title": "Sleepy Celebrant",
+      "titleFr": null,
+      "person": "Jörmungandr",
+      "color": "r",
+      "weapon": "beast",
+      "move": "armored",
+      "gender": "female",
+      "origin": "Fire Emblem Heroes",
+      "origins": [
+        "Fire Emblem Heroes"
+      ],
+      "category": "special",
+      "properties": [
+        "special"
+      ],
+      "blessing": null,
+      "poolRarity": null,
+      "poolFlags": [],
+      "artist": "cuboon",
+      "actorEn": [
+        "Jennifer Sun Bell"
+      ],
+      "actorJp": [
+        "皆口裕子"
+      ],
+      "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2c/Jormungandr_Sleepy_Celebrant_Face_FC.webp",
+      "imageFull": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c5/Jormungandr_Sleepy_Celebrant_Face.webp",
+      "releaseDate": "2027-01-01",
+      "nameFr": null,
+      "book": "10",
+      "partner": null,
+      "aliases": [],
+      "intId": 1451,
+      "stats": {
+        "base": [
+          25,
+          12,
+          3,
+          11,
+          12
+        ],
+        "growth": [
+          70,
+          80,
+          30,
+          90,
+          85
+        ]
+      }
+    },
+    {
+      "id": "Micaela Nurturing Spark",
+      "name": "Micaela",
+      "title": "Nurturing Spark",
+      "titleFr": null,
+      "person": "Micaela",
+      "color": "g",
+      "weapon": "staff",
+      "move": "infantry",
+      "gender": "female",
+      "origin": "Fire Emblem Shadows",
+      "origins": [
+        "Fire Emblem Shadows"
+      ],
+      "category": "rearmed",
+      "properties": [
+        "rearmed"
+      ],
+      "blessing": null,
+      "poolRarity": null,
+      "poolFlags": [],
+      "artist": "ネコモチ",
+      "actorEn": [
+        "Marissa Lenti"
+      ],
+      "actorJp": [
+        "大西沙織"
+      ],
+      "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/1/1d/Micaela_Nurturing_Spark_Face_FC.webp",
+      "imageFull": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/84/Micaela_Nurturing_Spark_Face.webp",
+      "releaseDate": "2027-01-01",
+      "nameFr": null,
+      "book": "10",
+      "partner": null,
+      "aliases": [],
+      "intId": 1449,
+      "stats": {
+        "base": [
+          17,
+          13,
+          3,
+          12,
+          10
+        ],
+        "growth": [
+          50,
+          80,
+          30,
+          80,
+          90
+        ]
+      }
+    },
     {
       "id": "Camilla Of Revelation",
       "name": "Camilla",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:30:12.343Z",
+ "generatedAt": "2026-12-28T23:32:07.569Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -441,6 +441,27 @@
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/48/Banner_Focus_Yearning_to_Give.webp/revision/latest/scale-to-width-down/640?cb=20241214155127"
   },
   {
+   "page": "Focus: Weekly Revival 139",
+   "name": "Focus: Weekly Revival 139",
+   "type": "Weekly Revival",
+   "start": "2026-12-27T07:00:00Z",
+   "end": "2027-01-03T06:59:59Z",
+   "focus": [
+    "Ivy Snow Queen",
+    "Veyle Fell Successor",
+    "Rosado Adorable Artist"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c2/Banner_Focus_Focus_Weekly_Revival_139.webp/revision/latest/scale-to-width-down/640?cb=20261228181223"
+  },
+  {
    "page": "Focus: Weekly Revival 53",
    "name": "Focus: Weekly Revival 53",
    "type": "Weekly Revival",
@@ -503,6 +524,212 @@
     "r3": 36
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a2/Banner_Focus_Rearmed_LArachel_Aided_Lute.webp/revision/latest/scale-to-width-down/640?cb=20260110095023"
+  },
+  {
+   "page": "Focus: Tempest Trials (Dec 31, 2026)",
+   "name": "Focus: Tempest Trials",
+   "type": "Tempest Trials",
+   "start": "2026-12-31T07:00:00Z",
+   "end": "2027-01-11T06:59:59Z",
+   "focus": [
+    "Eir Merciful Death",
+    "Fjorm Princess of Ice",
+    "Laegjarn Sheathed Steel"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 3,
+    "r5": 3,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": null
+  },
+  {
+   "page": "New Warmth (Focus)",
+   "name": "New Warmth",
+   "type": "Special",
+   "start": "2027-01-01T07:00:00Z",
+   "end": "2027-02-01T06:59:59Z",
+   "focus": [
+    "Fimbulvetr Frigid Tidings",
+    "Micaela Nurturing Spark",
+    "Jormungandr Sleepy Celebrant",
+    "Amber Blazing Sunrise"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 3,
+    "r5": 3,
+    "sp4": 3,
+    "r4": 52,
+    "r3": 36
+   },
+   "image": null
+  },
+  {
+   "page": "New Year: ω Special Heroes (2027)",
+   "name": "New Year: ω Special Heroes 1",
+   "type": "ω Special Heroes",
+   "start": "2027-01-01T07:00:00Z",
+   "end": "2027-02-01T06:59:59Z",
+   "focus": [
+    "Heidrun Sisters of Healing",
+    "Nidhoggr Daze of Healing",
+    "Hraesvelgr Wings of Healing",
+    "Tana Soaring New Year",
+    "Baldr New Years Elite",
+    "Vali Devoted Sister",
+    "Heimdallr New Years Vision",
+    "Sedgar Festive Horseman"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 6,
+    "r5": 2,
+    "sp4": 3,
+    "r4": 50,
+    "r3": 36
+   },
+   "image": null
+  },
+  {
+   "page": "New Year: ω Special Heroes (2025)",
+   "name": "New Year: ω Special Heroes 2",
+   "type": "ω Special Heroes",
+   "start": "2027-01-01T07:00:00Z",
+   "end": "2027-02-01T06:59:59Z",
+   "focus": [
+    "Askr Renewed Gods",
+    "Ash Earnest Greetings",
+    "Elm Resolute Grouch",
+    "Panne Welcoming Dawn",
+    "Seidr Times Goddesses",
+    "Nerthuz New-Year Doter",
+    "Kvasir Unknown Future",
+    "Kana Rising Dragon"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 6,
+    "r5": 2,
+    "sp4": 3,
+    "r4": 50,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/82/Banner_Focus_New_Year_o_Special_Heroes_1_2025.webp/revision/latest/scale-to-width-down/640?cb=20250101095725"
+  },
+  {
+   "page": "New Year: ω Special Heroes (2023)",
+   "name": "New Year: ω Special Heroes 3",
+   "type": "ω Special Heroes",
+   "start": "2027-01-01T07:00:00Z",
+   "end": "2027-02-01T06:59:59Z",
+   "focus": [
+    "Peony Alfar Dream Duo",
+    "Plumeria Temptation Anew",
+    "Velouria Renewed Wolfpup",
+    "Kaden Refreshed Kitsune",
+    "Dagr New Year Jotnar",
+    "Reginn Bearing Dawn",
+    "Fafnir Fresh Ambition",
+    "Lyre Lap Cat of Luxury"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 6,
+    "r5": 2,
+    "sp4": 3,
+    "r4": 50,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e5/Banner_Focus_New_Year_o_Special_Heroes_2023.webp/revision/latest/scale-to-width-down/640?cb=20250101095745"
+  },
+  {
+   "page": "Focus: Weekly Revival 134",
+   "name": "Focus: Weekly Revival 134",
+   "type": "Weekly Revival",
+   "start": "2027-01-03T07:00:00Z",
+   "end": "2027-01-10T06:59:59Z",
+   "focus": [
+    "Ced Sage of the Wind",
+    "Febail Mercenary Waif",
+    "Safy Font of Piety"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/fd/Banner_Focus_Focus_Weekly_Revival_134.webp/revision/latest/scale-to-width-down/640?cb=20261018135138"
+  },
+  {
+   "page": "Focus: Weekly Revival 54",
+   "name": "Focus: Weekly Revival 54",
+   "type": "Weekly Revival",
+   "start": "2027-01-03T07:00:00Z",
+   "end": "2027-01-10T06:59:59Z",
+   "focus": [
+    "Micaiah Queen of Dawn",
+    "Alm Imperial Ascent",
+    "Corrin Wailing Soul"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/cf/Banner_Focus_Focus_Weekly_Revival_54.webp/revision/latest/scale-to-width-down/640?cb=20230402172715"
+  },
+  {
+   "page": "Focus: Weekly Revival 97",
+   "name": "Focus: Weekly Revival 97",
+   "type": "Weekly Revival",
+   "start": "2027-01-03T07:00:00Z",
+   "end": "2027-01-10T06:59:59Z",
+   "focus": [
+    "Joshua Resolute Tempest",
+    "Volke Man of Mysteries",
+    "Astrid Resolute Damsel"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 4,
+    "r5": 2,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/0/06/Banner_Focus_Focus_Weekly_Revival_97.webp/revision/latest/scale-to-width-down/640?cb=20241117134026"
+  },
+  {
+   "page": "Focus: Hall of Forms (Apr 2025)",
+   "name": "Focus: Hall of Forms Revival",
+   "type": "Hall of Forms Revival",
+   "start": "2027-01-04T07:00:00Z",
+   "end": "2027-01-19T06:59:59Z",
+   "focus": [
+    "Corrin Nightfall Ninja Act",
+    "Camilla Midnight Bloom",
+    "Takumi Troubled Heart",
+    "Leo Shrouded Heart"
+   ],
+   "pool": null,
+   "rates": {
+    "focus5": 3,
+    "r5": 3,
+    "sp4": 3,
+    "r4": 55,
+    "r3": 36
+   },
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/3/37/Banner_Focus_Focus_Hall_of_Forms_Apr_2025.webp/revision/latest/scale-to-width-down/640?cb=20250422185612"
   }
  ],
  "pools": {
