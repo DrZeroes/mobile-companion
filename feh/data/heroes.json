@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:32:07.462Z",
+  "generatedAt": "2026-12-29T08:33:02.690Z",
   "source": "feheroes.fandom.com Cargo API (Units + UnitStats + LegendaryHero + MythicHero + SummoningAvailability)",
   "count": 1451,
   "heroes": [
@@ -182,7 +182,8 @@
       ],
       "category": "rearmed",
       "properties": [
-        "rearmed"
+        "rearmed",
+        "special"
       ],
       "blessing": null,
       "poolRarity": null,
