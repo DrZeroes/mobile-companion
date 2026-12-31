@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T15:50:51.744Z",
+ "generatedAt": "2026-12-31T14:02:10.508Z",
  "source": "https://pokemon-go-api.github.io/pokemon-go-api/api/pokedex.json",
  "wiki": "https://pokemongo.fandom.com",
  "count": 1690,
@@ -30999,7 +30999,7 @@
     "shadow": null,
     "dynamax": null,
     "gmax": null,
-    "event": "on Kalos Celebration Event"
+    "event": "Kalos Celebration Event"
    }
   },
   {
@@ -31026,7 +31026,7 @@
     "shadow": null,
     "dynamax": null,
     "gmax": null,
-    "event": "on Kalos Celebration Event"
+    "event": "Kalos Celebration Event"
    }
   },
   {
