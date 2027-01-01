@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T13:16:07.114Z",
+ "generatedAt": "2027-01-01T13:47:01.027Z",
  "source": "Atlas Academy exports (JP/nice_mystic_code_lang_en.json + NA/nice_mystic_code.json)",
  "count": 28,
  "mysticCodes": [
@@ -3419,14 +3419,14 @@
    "name": "Winter Casual",
    "image": "https://static.atlasacademy.io/JP/Items/masterequip00411.png",
    "imageF": "https://static.atlasacademy.io/JP/Items/masterequip00412.png",
-   "naAvailable": false,
+   "naAvailable": true,
    "maxLv": 10,
-   "addedNA": null,
+   "addedNA": "2027-01-01",
    "skills": [
     {
-     "name": "スノーボール・ファイト",
+     "name": "Snowball Fight",
      "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00314.png",
-     "detail": null,
+     "detail": "Increase Quick Card effectiveness (1 turn) & Arts Card effectiveness (1 turn) for all allies",
      "cd": [
       15,
       15,
@@ -3483,9 +3483,9 @@
      ]
     },
     {
-     "name": "クール・スケーティング",
+     "name": "Cool Skating",
      "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00402.png",
-     "detail": null,
+     "detail": "Apply Evade (1 time, 3 turns) for a single ally + Gain C. Stars ",
      "cd": [
       15,
       15,
@@ -3551,9 +3551,9 @@
      ]
     },
     {
-     "name": "ホットココア・ブレイク",
+     "name": "Hot Cocoa Break",
      "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00600.png",
-     "detail": null,
+     "detail": "Restore HP & increase NP Gauge for all allies",
      "cd": [
       15,
       15,

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T13:16:07.114Z",
+  "generatedAt": "2027-01-01T13:47:01.027Z",
   "source": "Atlas Academy exports (JP basic_equip_lang_en + NA basic_equip)",
-  "count": 2737,
+  "count": 2743,
   "ces": [
     {
       "id": 1,
@@ -37340,11 +37340,11 @@
     },
     {
       "id": 2155,
-      "name": "The Glow of Dawn",
+      "name": "Halo of Dawn",
       "rarity": 5,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94082700.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 100,
       "effects": [
         "npRegen",
@@ -37354,16 +37354,16 @@
       "obtain": "limited",
       "releasedJP": "2025-01-01",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2027-01-01",
+      "releasedNAApprox": true
     },
     {
       "id": 2156,
-      "name": "Waiting for Spring With You",
+      "name": "Waiting for Spring with You",
       "rarity": 4,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94082800.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 80,
       "effects": [
         "npGain",
@@ -37373,16 +37373,16 @@
       "obtain": "limited",
       "releasedJP": "2025-01-01",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2027-01-01",
+      "releasedNAApprox": true
     },
     {
       "id": 2157,
-      "name": "The One Who Roughs Up Old Ruins",
+      "name": "Raiders of the Lost Tomb",
       "rarity": 3,
       "ceType": "svtEquipEvent",
       "image": "https://static.atlasacademy.io/JP/Faces/f_94082900.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 60,
       "effects": [
         "starWeight",
@@ -37391,8 +37391,8 @@
       "obtain": "limited",
       "releasedJP": "2025-01-01",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2027-01-01",
+      "releasedNAApprox": true
     },
     {
       "id": 2158,
@@ -37400,7 +37400,7 @@
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93088900.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 80,
       "effects": [
         "debuffSuccess"
@@ -37408,8 +37408,8 @@
       "obtain": "campaign",
       "releasedJP": "2025-01-01",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2027-01-01",
+      "releasedNAApprox": true
     },
     {
       "id": 2159,
@@ -37417,14 +37417,14 @@
       "rarity": 4,
       "ceType": "svtEquipExp",
       "image": "https://static.atlasacademy.io/JP/Faces/f_98092800.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 1,
       "effects": [],
       "obtain": "exp",
       "releasedJP": "2025-01-01",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2027-01-01",
+      "releasedNAApprox": false
     },
     {
       "id": 2160,
@@ -37445,11 +37445,11 @@
     },
     {
       "id": 2161,
-      "name": "Let's Play Soccer!",
+      "name": "Let's Play Xokta!",
       "rarity": 4,
       "ceType": "svtEquipCampaign",
       "image": "https://static.atlasacademy.io/JP/Faces/f_93089000.png",
-      "naAvailable": false,
+      "naAvailable": true,
       "lvMax": 80,
       "effects": [
         "friendPoint"
@@ -37457,8 +37457,8 @@
       "obtain": "campaign",
       "releasedJP": "2025-01-03",
       "releasedJPApprox": false,
-      "releasedNA": null,
-      "releasedNAApprox": null
+      "releasedNA": "2027-01-03",
+      "releasedNAApprox": true
     },
     {
       "id": 2162,
@@ -47479,7 +47479,7 @@
         "evade",
         "event"
       ],
-      "obtain": null,
+      "obtain": "limited",
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
@@ -47501,7 +47501,7 @@
         "arts",
         "event"
       ],
-      "obtain": null,
+      "obtain": "limited",
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
@@ -47520,7 +47520,7 @@
         "damage",
         "event"
       ],
-      "obtain": null,
+      "obtain": "limited",
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
@@ -47541,7 +47541,7 @@
         "damage",
         "event"
       ],
-      "obtain": null,
+      "obtain": "eventReward",
       "releasedJP": "2026-12-17",
       "releasedJPApprox": false,
       "releasedNA": null,
@@ -47585,6 +47585,117 @@
       "releasedNA": null,
       "releasedNAApprox": null,
       "nameJP": "悪い子用プレゼント袋"
+    },
+    {
+      "id": 2731,
+      "name": "Evil-Warding Arrow",
+      "rarity": 5,
+      "ceType": "svtEquipEvent",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_94098400.png",
+      "naAvailable": false,
+      "lvMax": 100,
+      "effects": [
+        "npStart",
+        "overcharge",
+        "debuffRes"
+      ],
+      "obtain": "limited",
+      "releasedJP": "2027-01-01",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null,
+      "nameJP": "厄除けの一矢"
+    },
+    {
+      "id": 2732,
+      "name": "From This Side of the Coming Year",
+      "rarity": 4,
+      "ceType": "svtEquipEvent",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_94098500.png",
+      "naAvailable": false,
+      "lvMax": 80,
+      "effects": [
+        "npRegen",
+        "critDamage",
+        "starWeight"
+      ],
+      "obtain": "limited",
+      "releasedJP": "2027-01-01",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null,
+      "nameJP": "明くる年の此方から"
+    },
+    {
+      "id": 2733,
+      "name": "The Silence of the Lambs",
+      "rarity": 3,
+      "ceType": "svtEquipEvent",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_94098600.png",
+      "naAvailable": false,
+      "lvMax": 60,
+      "effects": [
+        "debuffRes",
+        "qp"
+      ],
+      "obtain": "limited",
+      "releasedJP": "2027-01-01",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null,
+      "nameJP": "子羊たちの沈黙"
+    },
+    {
+      "id": 2734,
+      "name": "Snow Craft",
+      "rarity": 4,
+      "ceType": "svtEquipCampaign",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_93127500.png",
+      "naAvailable": false,
+      "lvMax": 80,
+      "effects": [
+        "defense"
+      ],
+      "obtain": "campaign",
+      "releasedJP": "2027-01-01",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null,
+      "nameJP": "スノー・クラフト"
+    },
+    {
+      "id": 2735,
+      "name": "Craft Essence EXP Card: Counting Sheep",
+      "rarity": 4,
+      "ceType": "svtEquipExp",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_98102300.png",
+      "naAvailable": false,
+      "lvMax": 1,
+      "effects": [],
+      "obtain": "exp",
+      "releasedJP": "2027-01-01",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null,
+      "nameJP": "概念礼装EXPカード：羊を数える"
+    },
+    {
+      "id": 2736,
+      "name": "Klein Gate",
+      "rarity": 4,
+      "ceType": "svtEquipFriendShip",
+      "image": "https://static.atlasacademy.io/JP/Faces/f_93127800.png",
+      "naAvailable": false,
+      "lvMax": 80,
+      "effects": [
+        "npDamage"
+      ],
+      "obtain": "bond",
+      "releasedJP": "2027-01-01",
+      "releasedJPApprox": false,
+      "releasedNA": null,
+      "releasedNAApprox": null,
+      "nameJP": "クライン・ゲート"
     },
     {
       "id": 402020,

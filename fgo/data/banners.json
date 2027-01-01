@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T13:16:07.114Z",
+  "generatedAt": "2027-01-01T13:47:01.027Z",
   "source": "https://raw.githubusercontent.com/chaldea-center/chaldea-data/main/wiki/summons.json",
-  "count": 196,
+  "count": 197,
   "banners": [
     {
       "id": "2024_2024summer_participation_cp2_pu2",
@@ -4773,6 +4773,33 @@
       "link": "https://news.fate-go.jp/2026/12/christmas2026_pu3/",
       "servants": [
         93
+      ]
+    },
+    {
+      "id": "2027_01_newyear2027_pu",
+      "name": "ニューイヤー2027ピックアップ召喚",
+      "type": "limited",
+      "startJP": "2027-01-01",
+      "endJP": "2027-01-15",
+      "image": "https://news.fate-go.jp/wp-content/uploads/2027/01/newyear2027_pu_rdkad/top_banner.png",
+      "imageAlt": "https://media.fgo.wiki/e/e9/新年2027推荐召唤_jp.png",
+      "link": "https://news.fate-go.jp/2027/01/newyear2027_pu/",
+      "servants": [
+        490,
+        302,
+        187,
+        452,
+        347,
+        314,
+        387,
+        355,
+        217,
+        438,
+        130,
+        469,
+        439,
+        334,
+        164
       ]
     }
   ]

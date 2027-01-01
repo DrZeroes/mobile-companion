@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T13:16:07.114Z",
+ "generatedAt": "2027-01-01T13:47:01.027Z",
  "source": "Atlas Academy exports (JP/nice_command_code_lang_en.json + NA/nice_command_code.json)",
- "count": 239,
+ "count": 240,
  "commandCodes": [
   {
    "id": 8400010,
@@ -5328,13 +5328,13 @@
   {
    "id": 8401900,
    "no": 187,
-   "name": "Mount Ibuki’s child",
+   "name": "Child of Mt. Ibuki",
    "rarity": 3,
    "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8401900.png",
    "art": "https://static.atlasacademy.io/JP/CommandGraph/8401900a.png",
    "illustrator": "Zap. (LASENGLE)",
-   "naAvailable": false,
-   "detail": null,
+   "naAvailable": true,
+   "detail": "Apply 5% Special Attack [Undead] effect to the engraved Card & increase NP Gain by 3%",
    "fx": [
     {
      "fn": "addStateShort",
@@ -7166,6 +7166,41 @@
      "unit": "pct",
      "values": [
       99555
+     ],
+     "turn": null,
+     "count": null
+    }
+   ]
+  },
+  {
+   "id": 8402430,
+   "no": 240,
+   "name": "羊飼いの王",
+   "rarity": 3,
+   "image": "https://static.atlasacademy.io/JP/CommandCodes/c_8402430.png",
+   "art": "https://static.atlasacademy.io/JP/CommandGraph/8402430a.png",
+   "illustrator": "Shoko Suzuki (LASENGLE)",
+   "naAvailable": false,
+   "detail": null,
+   "fx": [
+    {
+     "fn": "addStateShort",
+     "buff": "Bonus Effect with Command Code Attack",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      99555.1
+     ],
+     "turn": null,
+     "count": null
+    },
+    {
+     "fn": "addStateShort",
+     "buff": "Strength Up [Giant]",
+     "target": "self",
+     "unit": "pct",
+     "values": [
+      10
      ],
      "turn": null,
      "count": null

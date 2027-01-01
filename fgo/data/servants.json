@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T13:16:07.114Z",
+  "generatedAt": "2027-01-01T13:47:01.027Z",
   "source": "Atlas Academy exports (JP nice_servant_lore_lang_en + NA basic_servant) + Chaldea (chaldea-center/chaldea-data, obtain)",
-  "count": 477,
+  "count": 478,
   "naLagDays": 720,
   "servants": [
     {
@@ -22890,6 +22890,47 @@
       ],
       "releasedJPApprox": true,
       "nameJP": "天草四郎〔サンタ〕"
+    },
+    {
+      "id": 490,
+      "name": "Aozaki Tōko",
+      "aliases": [],
+      "className": "caster",
+      "classGroup": "caster",
+      "rarity": 5,
+      "attribute": "human",
+      "deck": [
+        "quick",
+        "arts",
+        "arts",
+        "buster",
+        "buster"
+      ],
+      "npCard": "arts",
+      "npTarget": "aoe",
+      "alignments": [
+        "chaotic",
+        "good"
+      ],
+      "gender": "female",
+      "illustrator": "Koyama Hirokazu",
+      "voice": "青木瑠璃子",
+      "costumes": [],
+      "image": "https://static.atlasacademy.io/JP/Faces/f_5062000.png",
+      "imageFull": "https://static.atlasacademy.io/JP/CharaGraph/506200/506200a@1.png",
+      "naAvailable": false,
+      "obtain": [
+        "limited"
+      ],
+      "releasedJP": "2027-01-01",
+      "svtId": 506200,
+      "traits": [
+        "convertScoreStartingNpToNpDamage",
+        "livingHuman",
+        "standardClassServant"
+      ],
+      "releasedJPApprox": false,
+      "nameJP": "蒼崎橙子"
     }
   ]
 }
