@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T08:33:02.784Z",
+ "generatedAt": "2027-01-01T21:02:53.652Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -506,7 +506,7 @@
   {
    "page": "Rearmed L'Arachel & Aided Lute",
    "name": "Revival: Rea. L'Arachel & Aid. Lute",
-   "type": "New Heroes",
+   "type": "New Heroes Revival",
    "start": "2026-12-30T07:00:00Z",
    "end": "2027-01-07T06:59:59Z",
    "focus": [
@@ -544,7 +544,7 @@
     "r4": 55,
     "r3": 36
    },
-   "image": null
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/5b/Banner_Focus_Focus_Tempest_Trials_Dec_31_2026.webp/revision/latest/scale-to-width-down/640?cb=20270101090702"
   },
   {
    "page": "New Warmth (Focus)",
@@ -566,7 +566,7 @@
     "r4": 52,
     "r3": 36
    },
-   "image": null
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/3/39/Banner_Focus_New_Warmth.webp/revision/latest/scale-to-width-down/640?cb=20270101090306"
   },
   {
    "page": "New Year: ω Special Heroes (2027)",
@@ -592,7 +592,7 @@
     "r4": 50,
     "r3": 36
    },
-   "image": null
+   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/50/Banner_Focus_New_Year_o_Special_Heroes_2027.webp/revision/latest/scale-to-width-down/640?cb=20270101090315"
   },
   {
    "page": "New Year: ω Special Heroes (2025)",
