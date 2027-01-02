@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T21:02:53.652Z",
+ "generatedAt": "2027-01-02T07:56:49.404Z",
  "source": "feheroes.fandom.com Cargo API (SummoningEvents + SummoningEventFocuses + SummoningAvailability)",
  "unknown": [],
  "banners": [
@@ -114,28 +114,6 @@
     "r3": 36
    },
    "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/7d/Banner_Focus_Focus_Hall_of_Forms_Dec_2026.webp/revision/latest/scale-to-width-down/640?cb=20261220110546"
-  },
-  {
-   "page": "Free Summon: Fortuna's Gift",
-   "name": "Free Summon: Fortuna's Gift",
-   "type": "Free Summon",
-   "start": "2026-12-18T07:00:00Z",
-   "end": "2027-01-02T06:59:59Z",
-   "focus": [
-    "Fomortiis Dark of Night",
-    "Alear Gifted Dragons",
-    "Hilda Holiday Layabout",
-    "Black Knight The Nights Blade",
-    "Sothis Silver Specter",
-    "Lysithea Gifted Students",
-    "Gatekeeper Midwinter Toil",
-    "Yunaka Spirited Envoy"
-   ],
-   "pool": null,
-   "rates": {
-    "focus5": 100
-   },
-   "image": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c5/Banner_Focus_Free_Summon_Fortunas_Gift.webp/revision/latest/scale-to-width-down/640?cb=20261220110555"
   },
   {
    "page": "New Heroes Return (Dec 21, 2026)",
